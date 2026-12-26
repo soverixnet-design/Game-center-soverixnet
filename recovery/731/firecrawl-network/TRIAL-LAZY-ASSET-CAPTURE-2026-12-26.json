@@ -1,0 +1,71 @@
+{
+  "catalogueId": 731,
+  "title": "Plinko Football",
+  "capturedAt": "2026-12-26",
+  "source": "Public trial lazy-load network capture; exact URLs observed in browser network responses.",
+  "assetsDownloadedAndVerified": 4,
+  "sourceBytes": 2048762,
+  "assets": [
+    {
+      "index": 286,
+      "uuid": "11cbea4fe",
+      "version": "c2852",
+      "extension": "webp",
+      "filename": "11cbea4fe.c2852.webp",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/11/11cbea4fe.c2852.webp",
+      "signature": "webp",
+      "httpStatus": 200,
+      "contentType": "image/webp",
+      "bytes": 12074,
+      "sha256": "dcce24a194bfa67cf2f437e9dd9b76a36ae01e1b523e0f7a53fddefed7fdae84",
+      "archivedPath": "recovery/731/recovered-native/11cbea4fe.c2852.webp",
+      "signatureVerified": true
+    },
+    {
+      "index": 287,
+      "uuid": "1205f7aee",
+      "version": "c9499",
+      "extension": "astc",
+      "filename": "1205f7aee.c9499.astc",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/12/1205f7aee.c9499.astc",
+      "signature": "astc",
+      "httpStatus": 200,
+      "contentType": "text/astc",
+      "bytes": 1048592,
+      "sha256": "10d429355148847d5371af3c394a6795838ee92b7def93159d4009b2aee9fac6",
+      "archivedPath": "recovery/731/recovered-native/1205f7aee.c9499.astc",
+      "signatureVerified": true
+    },
+    {
+      "index": 300,
+      "uuid": "1a2449d44",
+      "version": "590e5",
+      "extension": "astc",
+      "filename": "1a2449d44.590e5.astc",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1a/1a2449d44.590e5.astc",
+      "signature": "astc",
+      "httpStatus": 200,
+      "contentType": "text/astc",
+      "bytes": 395280,
+      "sha256": "3d832eebf99c8dda3ac731069f51903bee2229337b74db8c7d7b18d58d75fd57",
+      "archivedPath": "recovery/731/recovered-native/1a2449d44.590e5.astc",
+      "signatureVerified": true
+    },
+    {
+      "index": 311,
+      "uuid": "1dfe9860c",
+      "version": "df534",
+      "extension": "astc",
+      "filename": "1dfe9860c.df534.astc",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1d/1dfe9860c.df534.astc",
+      "signature": "astc",
+      "httpStatus": 200,
+      "contentType": "text/astc",
+      "bytes": 592816,
+      "sha256": "3d3e6e569ef4c4fee4f4adcc3dfea9b8692ea038e0dac32ed5a80b1eeb99cd81",
+      "archivedPath": "recovery/731/recovered-native/1dfe9860c.df534.astc",
+      "signatureVerified": true
+    }
+  ],
+  "gameplayVerified": false
+}
