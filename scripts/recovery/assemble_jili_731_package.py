@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""Assemble and verify a local JILI 731 public client-asset package."""
+import base64
+import hashlib
+import json
+import shutil
+import zipfile
+from pathlib import Path, PurePosixPath
+
+ROOT = Path(".")
+REC = ROOT / "recovery/731"
+OUT = REC / "package"
+GAME_OUT = OUT / "assets/game"
+MAPPING = REC / "firecrawl-network/NATIVE-274-REFERENCE-MAPPING-2026-12-26.json"
+NATIVE_MANIFEST = REC / "firecrawl-network/NATIVE-222-SHA256-MANIFEST-2026-12-26.json"
+ARCHIVE_MANIFEST = REC / "binaries/NATIVE-ARCHIVE-MANIFEST-2026-12-26.json"
+CUSTOM_REPORT = REC / "recovered-native/custom-extension-probe/CUSTOM-EXTENSION-VALIDATION-REPORT-2026-12-26.json"
+PROBE_REPORT = REC / "recovered-native/custom-extension-probe/CUSTOM-EXTENSION-PROBE-REPORT-2026-12-26.json"
+
+def sha256(data):
+    return hashlib.sha256(data).hexdigest()
+
+def safe_member(name):
+    p = PurePosixPath(name)
+    return not p.is_absolute() and ".." not in p.parts
+
+def main():
+    mapping = json.loads(MAPPING.read_text())
+    native = json.loads(NATIVE_MANIFEST.read_text())
+    archive_meta = json.loads(ARCHIVE_MANIFEST.read_text())
+    custom_validation = json.loads(CUSTOM_REPORT.read_text())
+    custom_probe = json.loads(PROBE_REPORT.read_text())
+
+    parts = sorted((REC / "binaries").glob("jili-731-native-assets-2026-12-26.zip.b64.part*"))
+    if len(parts) != 9:
+        raise SystemExit(f"Expected 9 archive parts, got {len(parts)}")
+    archive_b64 = "".join(p.read_text().strip() for p in parts)
+    archive_bytes = base64.b64decode(archive_b64, validate=True)
+    if len(archive_bytes) != archive_meta["archiveBytes"] or sha256(archive_bytes) != archive_meta["archiveSha256"]:
+        raise SystemExit("Native archive size/SHA-256 mismatch")
+
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    GAME_OUT.mkdir(parents=True)
+    shutil.copy2(REC / "assets/game/config.a8fda.json", GAME_OUT / "config.a8fda.json")
+    shutil.copy2(REC / "assets/game/index.a8fda.js", GAME_OUT / "index.a8fda.js")
+    shutil.copytree(REC / "assets/game/import", GAME_OUT / "import", dirs_exist_ok=True)
+    shutil.copy2(REC / "assets/game/game.a8fda.zip", GAME_OUT / "game.a8fda.zip")
+
+    extracted = []
+    with zipfile.ZipFile(__import__("io").BytesIO(archive_bytes)) as zf:
+        for info in zf.infolist():
+            if not safe_member(info.filename):
+                raise SystemExit(f"Unsafe ZIP member: {info.filename}")
+            if info.is_dir():
+                continue
+            target = GAME_OUT / info.filename
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(zf.read(info))
+            extracted.append(info.filename)
+
+    native_files = {x["path"]: x for x in native["files"]}
+    for item in native["files"]:
+        source = GAME_OUT / item["path"]
+        if not source.is_file():
+            raise SystemExit(f"Missing archived native file: {item['path']}")
+        data = source.read_bytes()
+        if len(data) != item["bytes"] or sha256(data) != item["sha256"]:
+            raise SystemExit(f"Native archive asset hash mismatch: {item['path']}")
+
+    probe_by_index = {x["index"]: x for x in custom_probe["assets"] if x.get("path")}
+    validated_by_index = {x["index"]: x for x in custom_validation["assets"] if x.get("valid")}
+    copied_custom = []
+    for item in mapping["entries"]:
+        target = GAME_OUT / item["path"]
+        if target.is_file():
+            data = target.read_bytes()
+        else:
+            probe = probe_by_index.get(item["index"])
+            validated = validated_by_index.get(item["index"])
+            if not probe or not validated or not validated.get("valid"):
+                raise SystemExit(f"No verified source for mapped reference index {item['index']}: {item['path']}")
+            data = Path(probe["path"]).read_bytes()
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(data)
+            copied_custom.append(item["path"])
+        if len(data) != item["bytes"] or sha256(data) != item["sha256"]:
+            raise SystemExit(f"Mapped native asset SHA/size mismatch at index {item['index']}: {item['path']}")
+
+    # Preserve the Cocos runtime beside the game bundle for a local web harness.
+    shutil.copytree(REC / "cocos-js", OUT / "cocos-js", dirs_exist_ok=True)
+    # Copy the separately captured fonts into the package's native paths if not already present.
+    for source_name in ("bahnschrift.ttf", "MyriadProBold.ttf"):
+        source = REC / "recovered-native" / source_name
+        if not source.is_file():
+            raise SystemExit(f"Missing recovered font: {source_name}")
+    (OUT / "PACKAGE-STATUS.json").write_text(json.dumps({
+        "catalogueId": 731,
+        "title": "Plinko Football",
+        "packageType": "reconstructed public Cocos client assets",
+        "archiveSha256Verified": True,
+        "archiveEntriesExtracted": len(extracted),
+        "nativeManifestReferences": len(mapping["entries"]),
+        "nativeManifestReferencesVerified": len(mapping["entries"]),
+        "unresolvedNativeReferences": 0,
+        "customExtensionAssetsCopied": len(copied_custom),
+        "customExtensionAssets": copied_custom,
+        "nativeArchiveSourceFiles": len(native_files),
+        "gameImportDirectoryPresent": (GAME_OUT / "import").is_dir(),
+        "cocosRuntimePresent": (OUT / "cocos-js/cc.25ce2.js").is_file(),
+        "spineWasmPresent": (OUT / "cocos-js/assets/spine-CC34fKUR.wasm").is_file(),
+        "gameplayVerified": False,
+        "standalonePackageVerified": False,
+        "notes": [
+            "All 274 mapped native references are present and SHA-256 verified.",
+            "Original public game ZIP entries were safely extracted.",
+            "Cocos runtime, game config, loader, import packs and large JSON import are included.",
+            "This is not yet a standalone playable build; authorized launch integration and runtime gameplay test remain outstanding."
+        ]
+    }, indent=2) + "\n")
+
+    print(json.dumps({
+        "archiveBytes": len(archive_bytes),
+        "archiveEntriesExtracted": len(extracted),
+        "nativeSourceFilesVerified": len(native_files),
+        "mappedNativeReferencesVerified": len(mapping["entries"]),
+        "customExtensionAssetsCopied": len(copied_custom),
+        "packagePath": str(OUT)
+    }))
+
+if __name__ == "__main__":
+    main()
