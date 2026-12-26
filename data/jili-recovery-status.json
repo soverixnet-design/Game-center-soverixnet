@@ -143,7 +143,12 @@
         "all_415_import_manifest_references_accounted_for",
         "339_additional_import_json_files_downloaded",
         "five_import_bin_files_verified_in_original_zip",
-        "import_json_archives_committed_to_github_as_base64_text"
+        "import_json_archives_committed_to_github_as_base64_text",
+        "209_additional_native_manifest_references_recovered",
+        "214_native_files_downloaded_and_sha256_verified",
+        "native_candidate_probe_1259_urls_tested",
+        "279_of_345_native_references_now_found",
+        "66_native_manifest_references_still_unobserved"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -162,10 +167,10 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "Public ZIP endpoint re-downloaded and audited. It is the same previously known 95,206-byte ZIP (SHA-256 386741571fd8a670cac788cbfd7e1c3afc240f6f4cd8225f064ce4f2b2aef2a8), with 18 entries: 13 native + 5 import, 363,465 uncompressed bytes. Therefore the 126,944-character Base64 response is not a new larger ZIP; it is this same archive. Public Spine WASM separately verified at 205,175 bytes, SHA-256 b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2. Manifest has 345 native references and only 13 are represented in this ZIP; full native recovery remains pending. Binary files are not yet committed as raw GitHub assets; no gameplay test. Public browser session observed 129 additional HTTP 200 loaded native/import resource URLs (native 58, import 71), inventory saved at recovery/737/firecrawl-capture/NATIVE-IMPORT-LOADED-ASSET-INVENTORY-2026-12-26.json. These are observed loaded requests only; binary payloads are not yet mirrored and all 345 manifest native entries are not yet mapped. Successfully downloaded all 129 observed public trial assets (58 native + 71 import; 9,960,750 source bytes), all HTTP 200, calculated SHA-256 per file, and archived them into three ZIPs (43 files each). The ZIP archives are committed as Base64 text files under recovery/737/binaries/*.zip.b64; decode Base64 to restore the ZIPs. This is a substantial partial asset mirror, but it does not yet cover all 345 native manifest references, so package completeness and playability remain unverified. Cocos 3.8 UUID decoding applied to all 345 native manifest entries; 70 matched exactly against the original ZIP and loaded trial resources (ZIP 13, trial 57), leaving 275 native references not observed. Mapping saved at recovery/737/firecrawl-capture/NATIVE-345-REFERENCE-MAPPING-2026-12-26.json Import side now fully accounted: all 415 manifest import references mapped; 339 additional JSON responses downloaded and archived (1,163,925 bytes), 71 JSON files were already in the public-loaded mirror, and 5 references are represented as .bin import packs in the original ZIP. Native side remains 70/345 found, 275 not observed.",
+        "notes": "Public ZIP endpoint re-downloaded and audited. It is the same previously known 95,206-byte ZIP (SHA-256 386741571fd8a670cac788cbfd7e1c3afc240f6f4cd8225f064ce4f2b2aef2a8), with 18 entries: 13 native + 5 import, 363,465 uncompressed bytes. Therefore the 126,944-character Base64 response is not a new larger ZIP; it is this same archive. Public Spine WASM separately verified at 205,175 bytes, SHA-256 b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2. Manifest has 345 native references and only 13 are represented in this ZIP; full native recovery remains pending. Binary files are not yet committed as raw GitHub assets; no gameplay test. Public browser session observed 129 additional HTTP 200 loaded native/import resource URLs (native 58, import 71), inventory saved at recovery/737/firecrawl-capture/NATIVE-IMPORT-LOADED-ASSET-INVENTORY-2026-12-26.json. These are observed loaded requests only; binary payloads are not yet mirrored and all 345 manifest native entries are not yet mapped. Successfully downloaded all 129 observed public trial assets (58 native + 71 import; 9,960,750 source bytes), all HTTP 200, calculated SHA-256 per file, and archived them into three ZIPs (43 files each). The ZIP archives are committed as Base64 text files under recovery/737/binaries/*.zip.b64; decode Base64 to restore the ZIPs. This is a substantial partial asset mirror, but it does not yet cover all 345 native manifest references, so package completeness and playability remain unverified. Cocos 3.8 UUID decoding applied to all 345 native manifest entries; 70 matched exactly against the original ZIP and loaded trial resources (ZIP 13, trial 57), leaving 275 native references not observed. Mapping saved at recovery/737/firecrawl-capture/NATIVE-345-REFERENCE-MAPPING-2026-12-26.json Import side now fully accounted: all 415 manifest import references mapped; 339 additional JSON responses downloaded and archived (1,163,925 bytes), 71 JSON files were already in the public-loaded mirror, and 5 references are represented as .bin import packs in the original ZIP. Native side remains 70/345 found, 275 not observed. Additional type-derived public native URL probing tested 1,259 candidate URLs and recovered 214 files representing 209 additional unique native manifest references (12,631,750 bytes), each SHA-256 verified and stored in five Base64 ZIP archives. Combined native manifest coverage is now 279/345; 66 remain unobserved.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 415,
-        "gameNativeResourcesPreserved": 70,
+        "gameNativeResourcesPreserved": 279,
         "gameBundleManifestPreserved": true,
         "gameLoaderPreserved": true,
         "gameImportPackCount": 45,
@@ -297,12 +302,12 @@
         "all345NativeAssetsMapped": false,
         "nativeReferenceMapping": {
           "path": "recovery/737/firecrawl-capture/NATIVE-345-REFERENCE-MAPPING-2026-12-26.json",
-          "commit": "f1f1048117e1adec921a7823c46054051d153519",
+          "commit": "9cef1ac2f6b9765283541b7181f00b26ded6d565",
           "total": 345,
-          "matched": 70,
+          "matched": 279,
           "originalZipMatches": 13,
           "loadedTrialMatches": 57,
-          "notObserved": 275,
+          "notObserved": 66,
           "typeCounts": {
             "cc.ImageAsset": 190,
             "cc.ParticleAsset": 1,
@@ -312,7 +317,9 @@
             "unknown": 45,
             "cc.TTFFont": 3
           },
-          "extensionGuessingUsed": false
+          "extensionGuessingUsed": false,
+          "additionalProbeMatches": 209,
+          "extensionGuessingUsedForProbe": true
         },
         "importReferenceMapping": {
           "path": "recovery/737/firecrawl-capture/IMPORT-415-REFERENCE-MAPPING-2026-12-26.json",
@@ -361,8 +368,54 @@
             }
           ]
         },
-        "gameNativeResourcesMissing": 275,
-        "allImportReferencesAccountedFor": true
+        "gameNativeResourcesMissing": 66,
+        "allImportReferencesAccountedFor": true,
+        "nativeAssetRecovery": {
+          "path": "recovery/737/firecrawl-capture/NATIVE-ADDITIONAL-PROBE-2026-12-26.json",
+          "commit": "46b69f6e6b1910cb23103431d2d361d2b9d69d7b",
+          "candidateUrlsTested": 1259,
+          "successfulFiles": 214,
+          "uniqueManifestReferences": 209,
+          "totalBytes": 12631750,
+          "sha256PerFile": true,
+          "archives": [
+            {
+              "path": "recovery/737/binaries/jili-737-public-native-assets-part-1-2026-12-26.zip.b64",
+              "archiveBytes": 2778504,
+              "archiveSha256": "2d98036dd198e1ec944cf488418221a3aac3cc565021f2b31b924e60a15874e0",
+              "files": 54,
+              "base64Characters": 3704672
+            },
+            {
+              "path": "recovery/737/binaries/jili-737-public-native-assets-part-2-2026-12-26.zip.b64",
+              "archiveBytes": 1137341,
+              "archiveSha256": "04b099849b0dbe271fc2a99488707586e9ee34e224d04ba6d8705859ecc8a946",
+              "files": 54,
+              "base64Characters": 1516456
+            },
+            {
+              "path": "recovery/737/binaries/jili-737-public-native-assets-part-3a-2026-12-26.zip.b64",
+              "archiveBytes": 2988060,
+              "archiveSha256": "7a12c0d6f189c2e8016aae7799a2731b4b0821b01fabc7a14fe5daa17c776ed4",
+              "files": 27,
+              "base64Characters": 3984080
+            },
+            {
+              "path": "recovery/737/binaries/jili-737-public-native-assets-part-3b-2026-12-26.zip.b64",
+              "archiveBytes": 2711975,
+              "archiveSha256": "10e8fd27116649b0fc6a1cabfdb40ba1e4cae4531bf85b222e1ba7ef65e9a44f",
+              "files": 27,
+              "base64Characters": 3615968
+            },
+            {
+              "path": "recovery/737/binaries/jili-737-public-native-assets-part-4-2026-12-26.zip.b64",
+              "archiveBytes": 1100339,
+              "archiveSha256": "46ba1d9dff19d0abd506114efa289582df63b94091ddc4cad1f9c393d7a6af74",
+              "files": 52,
+              "base64Characters": 1467120
+            }
+          ]
+        }
       }
     },
     {
@@ -4475,6 +4528,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T21:30:00Z",
-  "auditNote": "All 415 JILI 737 import manifest references are accounted for: 339 newly downloaded JSON files, 71 already mirrored JSON files, and 5 .bin import packs in original ZIP. Native side: 70 of 345 found, 275 remain not observed."
+  "auditUpdatedAt": "2026-12-26T22:15:00Z",
+  "auditNote": "JILI 737 native recovery advanced: 214 additional public native files recovered from 1,259 candidate URLs, covering 209 new manifest references. Combined native coverage is 279/345; 66 remain unobserved. All 415 import references are accounted for."
 }
