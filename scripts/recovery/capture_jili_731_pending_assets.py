@@ -17,7 +17,7 @@ TARGETS = {
     "11cbea4fe": {"expected_ext": "png", "bytes": 27015, "sha256": "5166a9ce7ce940d1b17794995bca63281b541f8bc0761d3e5550b171599e2248"},
     "1205f7aee": {"expected_ext": "astc", "bytes": 1048592, "sha256": "10d429355148847d5371af3c394a6795838ee92b7def93159d4009b2aee9fac6"},
     "1a2449d44": {"expected_ext": "astc", "bytes": 395280, "sha256": "3d832eebf99c8dda3ac731069f51903bee2229337b74db8c7d7b18d58d75fd57"},
-    "1dfe9860c": {"expected_ext": "astc", "bytes": 592816, "sha256": "3d3e6e569ef4c4fee1f4adcc3dfea9b8692ea038e0dac32ed5a80b1eeb99cd81"},
+    "1dfe9860c": {"expected_ext": "astc", "bytes": 592816, "sha256": "3d3e6e569ef4c4fee4f4adcc3dfea9b8692ea038e0dac32ed5a80b1eeb99cd81"},
 }
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
