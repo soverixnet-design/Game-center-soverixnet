@@ -72,7 +72,10 @@
         "public_game_bundle_manifest_accessible",
         "game_bundle_js_preserved",
         "game_import_packs_preserved",
-        "game_native_resources_preserved"
+        "game_native_resources_preserved",
+        "44_of_45_game_import_packs_preserved",
+        "one_game_import_pack_public_404",
+        "game_native_reference_count_345"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -91,12 +94,15 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "Public game bundle manifest, game loader, 10 import resources, and 2 native resources preserved. Native binary responses are stored as base64 text pending byte decoding. Remaining manifest resources and runtime/gameplay completeness are not yet verified.",
+        "notes": "Game bundle manifest and loader preserved. 44 of 45 declared game import packs are publicly accessible and preserved; the remaining manifest-referenced pack returned HTTP 404. Two native resources preserved, while the manifest references 345 native versions. Runtime/gameplay completeness is unverified.",
         "gameManifestUUIDs": 820,
-        "gameImportResourcesPreserved": 10,
+        "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
         "gameBundleManifestPreserved": true,
-        "gameLoaderPreserved": true
+        "gameLoaderPreserved": true,
+        "gameImportPackCount": 45,
+        "gameImportPacksMissing": 1,
+        "gameNativeAssetsReferenced": 345
       }
     },
     {
