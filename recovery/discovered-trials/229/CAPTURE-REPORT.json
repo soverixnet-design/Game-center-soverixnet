@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 229,
+  "title": "Mines",
+  "trial_url": "https://jiligames.com/PlusTrial/229/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/minesweeper/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 43386,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/minesweeper/",
+      "content_type": "text/html",
+      "bytes": 23392,
+      "sha256": "a29c4a09c5816ef68488a950d136749c9349caa880f2f85ac6194b8d30dbc601",
+      "repository_path": "recovery/discovered-trials/229/casino-wbgame.jiligames.com/minesweeper/.html.__q_6aa1dfa7"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/minesweeper/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/229/casino-wbgame.jiligames.com/minesweeper/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/minesweeper/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/discovered-trials/229/casino-wbgame.jiligames.com/minesweeper/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/minesweeper/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/229/casino-wbgame.jiligames.com/minesweeper/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/minesweeper/src/import-map.6a86b.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "59f5f83da9bcfd9ef7202c2aec57f7da5790880167a3bbb35ff41e54be21cefa",
+      "repository_path": "recovery/discovered-trials/229/casino-wbgame.jiligames.com/minesweeper/src/import-map.6a86b.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

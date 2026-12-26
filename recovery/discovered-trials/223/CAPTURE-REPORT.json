@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 223,
+  "title": "Fortune Gems 2",
+  "trial_url": "https://jiligames.com/PlusTrial/223/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/fgp/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 48825,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fgp/",
+      "content_type": "text/html",
+      "bytes": 21770,
+      "sha256": "ab21fd25dbbf460932815765b6487f94ea91c2ff2a243dcc3982de17d4d6eff0",
+      "repository_path": "recovery/discovered-trials/223/casino-wbgame.jiligames.com/fgp/.html.__q_512ab3c9"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fgp/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/223/casino-wbgame.jiligames.com/fgp/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fgp/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/223/casino-wbgame.jiligames.com/fgp/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fgp/src/import-map.0f09f.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "2d82939e1dce44acfe4d2df79655f65100902a41952e7768dc960e64f2a04821",
+      "repository_path": "recovery/discovered-trials/223/casino-wbgame.jiligames.com/fgp/src/import-map.0f09f.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
