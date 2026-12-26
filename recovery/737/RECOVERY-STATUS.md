@@ -93,3 +93,10 @@ The manifest declares 45 import packs. 44 corresponding JSON packs are preserved
 The browser's loaded `fflate` library successfully opened `game.2f8ed.zip` in memory. The archive contains 18 entries totaling 363465 uncompressed bytes: 5 import `.bin` packs and 13 native `.bin`/`.plist` assets. Crucially, the import payload whose standalone JSON URL returned HTTP 404 (`095e6da4e.68034`) is present inside the archive as `import/09/095e6da4e.68034.bin`. Therefore the payload is not considered missing; the standalone JSON endpoint is unavailable, but its matching binary payload is preserved inside the ZIP.
 
 The archive itself is committed as a binary file. Its 19 entries have been inventoried in `GAME-ZIP-ENTRY-INVENTORY.json`; they have not yet been expanded into individual repository files. The game's manifest references 345 native versions, so archive extraction and full native-resource reconciliation remain necessary. The game is still marked partial and not independently playable-tested.
+
+
+## Native asset recovery follow-up (2026-12-26)
+
+- Generated `NATIVE-ASSET-INVENTORY.json` directly from the recovered Cocos game manifest: 345 native asset references, all 345 UUIDs unique.
+- The inventory records each UUID, version hash, resource path and Cocos resource type. File extensions are deliberately left unresolved until confirmed from the bundle runtime mapping or a successful public fetch; no guessed binary files are presented as recovered.
+- Native asset fetching could not continue in this run because the connected Firecrawl account returned an insufficient-credits response before the requests were executed. No additional native resources were retrieved in this run.
