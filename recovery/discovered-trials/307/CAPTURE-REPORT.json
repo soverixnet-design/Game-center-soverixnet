@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 307,
+  "title": "Treasure Quest",
+  "trial_url": "https://jiligames.com/PlusTrial/307/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/tsq/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 47878,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tsq/",
+      "content_type": "text/html",
+      "bytes": 19601,
+      "sha256": "b0357a17630f6c0e87df0acba85aea164613c072c426ac43d498d2053bb40482",
+      "repository_path": "recovery/discovered-trials/307/casino-wbgame.jiligames.com/tsq/.html.__q_396ee683"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tsq/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/307/casino-wbgame.jiligames.com/tsq/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tsq/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/307/casino-wbgame.jiligames.com/tsq/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tsq/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/307/casino-wbgame.jiligames.com/tsq/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tsq/src/import-map.1a22f.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "ce8527e92f2139b24826e8055ce061526e99d95af8efb1dbcd1fdcd289719362",
+      "repository_path": "recovery/discovered-trials/307/casino-wbgame.jiligames.com/tsq/src/import-map.1a22f.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

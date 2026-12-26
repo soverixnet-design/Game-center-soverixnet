@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 441,
+  "title": "Fortune Gems Scratch",
+  "trial_url": "https://jiligames.com/PlusTrial/441/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/441/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36865,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/441/",
+      "content_type": "text/html",
+      "bytes": 23338,
+      "sha256": "bb553796ac0ea4ce70137be22fc1ef2603ca9a21dc2b9dfe31843305407f044f",
+      "repository_path": "recovery/discovered-trials/441/casino-wbgame.jiligames.com/441/.html.__q_1be9bd8a"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/441/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/441/casino-wbgame.jiligames.com/441/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/441/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/441/casino-wbgame.jiligames.com/441/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/441/src/import-map.5f72e.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "bd5157bd421dd9b39b88d471dd51beb879b71c761ff43c3a9e7cf36a9643836b",
+      "repository_path": "recovery/discovered-trials/441/casino-wbgame.jiligames.com/441/src/import-map.5f72e.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
