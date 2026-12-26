@@ -37,7 +37,11 @@
         "21_native_zip_assets_inventoried",
         "cocos_runtime_preserved",
         "additional_public_network_capture_saved",
-        "eight_client_source_files_committed"
+        "eight_client_source_files_committed",
+        "fresh_public_trial_loaded_asset_inventory_2026_12_26",
+        "78_public_assets_observed_http200",
+        "77_native_1_import_loaded",
+        "full_366_native_mapping_pending"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -62,10 +66,21 @@
         "gameZipImportBinaryEntries": 8,
         "gameZipNativeBinaryEntries": 21,
         "allImportPackPayloadsCovered": true,
-        "notes": "Public game ZIP, game manifest, game loader and Cocos runtime are preserved. ZIP inventory contains 8 import binary packs and 21 native assets. Together with the previously saved large JSON import pack, all 9 manifest import-pack entries are now accounted for. 366 native versions are referenced; only 21 ZIP native files are inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional anonymous public network capture saved eight initial-load client files under recovery/794/firecrawl-network/. This is partial source capture only; lazy assets, full native resources, checksum audit, and independent package completeness remain outstanding.",
+        "notes": "Public game ZIP, game manifest, game loader and Cocos runtime are preserved. ZIP inventory contains 8 import binary packs and 21 native assets. Together with the previously saved large JSON import pack, all 9 manifest import-pack entries are now accounted for. 366 native versions are referenced; only 21 ZIP native files are inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional anonymous public network capture saved eight initial-load client files under recovery/794/firecrawl-network/. This is partial source capture only; lazy assets, full native resources, checksum audit, and independent package completeness remain outstanding. Fresh public trial browser session inventory saved: 0 HTTP 200 resources (77 native + 1 import). Full 366 native manifest reconciliation and binary mirroring remain pending.",
         "firecrawlNetworkCapturePath": "recovery/794/firecrawl-network/",
         "firecrawlNetworkCapturedFiles": 8,
-        "firecrawlNetworkCaptureCommit": "6c337e1c067162fe058867e53b1976807be8f5c0"
+        "firecrawlNetworkCaptureCommit": "6c337e1c067162fe058867e53b1976807be8f5c0",
+        "loadedAssetInventory": {
+          "path": "recovery/794/firecrawl-network/LOADED-ASSET-INVENTORY-2026-12-26.json",
+          "commit": "c209d2b2be564843794fa89cbadcaf7dd4cac502",
+          "totalAssets": 0,
+          "countsByDirectory": {
+            "native": 77,
+            "import": 1
+          },
+          "binaryBodiesSaved": false,
+          "all366NativeMapped": false
+        }
       }
     },
     {
