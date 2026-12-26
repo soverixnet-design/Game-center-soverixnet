@@ -94,6 +94,15 @@
     "Cocos runtime, game config, loader, import packs, large JSON import, browser bootstrap, project main/internal bundles and public aeon bootstrap files are included.",
     "Local reconstructed package browser boot was verified with the Cocos Game.scene load event, zero local HTTP 404s and zero page errors; no SSO key or provider session was used.",
     "The official public trial also emitted the Game.scene load event in a read-only browser smoke test.",
-    "This is not yet a standalone playable build; provider-authorized launch integration and actual gameplay remain unverified."
-  ]
+    "This is not yet a standalone playable build; provider-authorized launch integration and actual gameplay remain unverified.",
+    "Passive 60-second local lazy-asset observation succeeded: Game.scene loaded, 29 local HTTP 200 responses, zero local 404s, zero page errors, and no additional delayed requests observed; the only blocked request was nonessential external Google Analytics. Gameplay remains unverified."
+  ],
+  "passiveLazyAssetAuditVerified": true,
+  "passiveLazyAssetAuditWorkflowRun": 52004223002,
+  "passiveLazyAssetAuditReport": "recovery/731/lazy-asset-audit/PASSIVE-AUDIT-2026-12-27.json",
+  "passiveLazyAssetObservationSeconds": 60,
+  "passiveLazyAssetRequestsObserved": 0,
+  "passiveLazyAssetLocalHttp200": 29,
+  "passiveLazyAssetLocalHttp404": 0,
+  "passiveLazyAssetPageErrors": 0
 }
