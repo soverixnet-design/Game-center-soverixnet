@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 274,
+  "title": "Keno Extra Bet",
+  "trial_url": "https://jiligames.com/PlusTrial/274/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/274/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36865,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/274/",
+      "content_type": "text/html",
+      "bytes": 23338,
+      "sha256": "2a99687ed66986aae7ec0e3857dcda129b782cfa47c87c5a82b0338013a8e68a",
+      "repository_path": "recovery/discovered-trials/274/casino-wbgame.jiligames.com/274/.html.__q_c0d7a82d"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/274/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/274/casino-wbgame.jiligames.com/274/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/274/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/274/casino-wbgame.jiligames.com/274/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/274/src/import-map.6a86b.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "59f5f83da9bcfd9ef7202c2aec57f7da5790880167a3bbb35ff41e54be21cefa",
+      "repository_path": "recovery/discovered-trials/274/casino-wbgame.jiligames.com/274/src/import-map.6a86b.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
