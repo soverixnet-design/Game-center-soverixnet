@@ -7,6 +7,8 @@ on:
       - "scripts/recovery/assemble_jili_731_package.py"
       - "recovery/731/package/PACKAGE-STATUS.json"
       - "recovery/731/lazy-asset-audit/**"
+      - "recovery/731/public-bootstrap/aeon/**"
+      - "recovery/731/aeon-native-probe/**"
   workflow_dispatch:
 permissions:
   contents: write
