@@ -709,7 +709,7 @@
         "repositoryPath": "recovery/731/",
         "gameBundleZipPreserved": true,
         "gameBundleZipBytes": 279410,
-        "notes": "Public game ZIP, manifest, loader, Cocos runtime, Spine WASM, and first large import JSON are preserved. ZIP inventory contains 5 import binary packs and 25 native assets, accounting for all 6 import pack entries together with the large JSON import resource. 274 native versions are referenced; 25 ZIP native files inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional public initial-load network capture saved 11 source/config files under recovery/731/firecrawl-network/. This does not resolve all native assets or lazy-loaded resources; package completeness and gameplay verification remain false. Updated 2026-12-26: Cocos native manifest reconciliation produced 274 unique native references. 2,080 type-specific candidate URLs were tested; 222 unique assets returned HTTP 200 and were downloaded with per-file SHA-256 checksums (10,068,760 source bytes, zero download failures). These 222 files are archived in a 5,164,022-byte ZIP (SHA-256 6d860e9aed75689fc3aed39b0cb6f179016dff60407460cf6c2becc67f39fbc0), split into 9 Base64 parts in recovery/731/binaries/. A full 274-reference mapping and per-file checksum manifest are committed. 52 references remain unresolved under the tested extension matrix; this is not proof that no alternate extension or source exists. Existing 30-entry game ZIP and initial public source/runtime captures remain preserved. No standalone package or gameplay verification is claimed. Additional verified font recovery 2026-12-26: bahnschrift.ttf and MyriadProBold.ttf downloaded from exact live public native URLs, recognized by TTF/OTF signatures, archived under recovery/731/recovered-native/, and SHA-256 verified. Native recovery was 224/274 after the two verified fonts. A follow-up public static GET recovered four additional mapped native assets (11cbea4fe PNG, 1205f7aee ASTC, 1a2449d44 ASTC, 1dfe9860c ASTC), all HTTP 200 and SHA-256 verified. The four binaries and capture report are committed under recovery/731/recovered-native/. UUID-mapped recovery is 224/274; 50 cc.Asset references remain unresolved. The four public binaries are SHA-256 verified and mapped to exact live config UUID/version rows at indices 286, 287, 300 and 311; they are already included in the 224/274 mapped entries, not additional references. Gameplay remains unverified. Supplemental mapping audit: four additional exact public native payloads were saved and SHA-256 verified; the mapping records them separately until each can be tied to a specific UUID row. Total native recovery count 228/274, 46 unresolved; gameplay remains unverified. Audit correction 2026-12-26: the canonical mapping contains 224 UUID-mapped entries and 50 unresolved references. Four additional public binary captures (2,063,703 bytes) are preserved separately and are not counted as mapped references. The 17,500-URL hashed-path probe and 22,200-URL short-name/extensionless probe found zero new mapped candidates. Gameplay remains unverified. Final mapping audit: the four captures match config UUIDs 11cbea4fe, 1205f7aee, 1a2449d44 and 1dfe9860c and their native versions exactly; they are included in 224/274, not additional. Final native recovery 2026-12-26: recovered the final 50 cc.Asset references by extracting custom hashed extensions from the game import JSON. The Cocos 3.8.8 loader decodes compressed UUIDs before native URL construction; all 50 decoded-UUID public URLs returned HTTP 200. All 50 payloads (44,690 bytes total) were SHA-256 verified and ffprobe validated as MP3 audio streams (44.1 kHz mono, 32 kbps). Canonical mapping now contains 274/274 unique decoded UUID references with zero unresolved. The four previously supplemental files are already included in the mapped entries. Gameplay, standalone package completeness and in-game audio playback remain unverified.",
+        "notes": "Final recovery audit 2026-12-26: canonical mapping has 274/274 unique native references, zero unresolved. The 222-file native archive and original 30-entry game ZIP were reassembled/extracted; all 274 mapped native files were copied into recovery/731/package/assets/game/native and individually checked against expected byte sizes and SHA-256. Package contains all six import resources (five ZIP binaries plus the large JSON import), game config/loader, Cocos runtime and Spine WASM. Package assembly workflow succeeded; 286 package files total, 15,712,008 bytes. This is a reconstructed public client-asset package, not a standalone playable build. Provider launch integration, runtime rendering, audio playback and gameplay remain unverified.",
         "firecrawlNetworkCapturePath": "recovery/731/firecrawl-network/",
         "firecrawlNetworkCapturedFiles": 11,
         "firecrawlNetworkCaptureCommit": "998983c0741d4d42b101a2bdd72d5238ca58e89b",
@@ -833,7 +833,28 @@
           "bitRate": 32000,
           "gameplayVerified": false,
           "validationReportBlobSha": "d549bb23ca547365dc2e28b811e044dd27dc6fd7"
-        }
+        },
+        "publicClientAssetPackage": {
+          "path": "recovery/731/package/",
+          "packageStatusPath": "recovery/731/package/PACKAGE-STATUS.json",
+          "packageStatusBlobSha": "2039af5745897c393f229ef3ec31633d95cea148",
+          "assembled": true,
+          "archiveSha256Verified": true,
+          "nativeFiles": 274,
+          "nativeFilesSha256Verified": 274,
+          "unresolvedNativeFiles": 0,
+          "importFiles": 6,
+          "extractedArchiveEntries": 252,
+          "packageFiles": 286,
+          "packageBytes": 15712008,
+          "cocosRuntimeIncluded": true,
+          "spineWasmIncluded": true,
+          "gameLoaderIncluded": true,
+          "gameConfigIncluded": true,
+          "gameplayVerified": false,
+          "standalonePackageVerified": false
+        },
+        "packageAssemblyCommit": "5636faab99243c9699379827f2083252869cdee1"
       },
       "nativeManifestReferencesResolved": 274,
       "gameNativeResourcesMissing": 0,
@@ -846,7 +867,10 @@
         "candidateUrlsTested": 2080,
         "successfulCandidateUrls": 260,
         "path": "recovery/731/firecrawl-network/NATIVE-274-REFERENCE-MAPPING-2026-12-26.json"
-      }
+      },
+      "accessibleImportPacks": 6,
+      "packageComplete": false,
+      "playableVerified": false
     },
     {
       "catalogueId": 719,
