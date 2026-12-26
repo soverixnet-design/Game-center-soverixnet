@@ -1,0 +1,120 @@
+name: JILI 731 passive lazy-asset audit
+
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/test-jili-731-lazy-assets.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  passive-lazy-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Serve reconstructed package locally
+        shell: bash
+        run: |
+          python3 -m http.server 8000 --bind 0.0.0.0 --directory recovery/731/package >/tmp/jili731-http.log 2>&1 &
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8000/index.html >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/jili731-http.log
+          exit 1
+      - name: Observe passive scene and delayed asset requests
+        shell: bash
+        run: |
+          mkdir -p jili-731-lazy-audit
+          cat > jili-731-lazy-audit/audit.cjs <<'JS'
+          const { chromium } = require('playwright');
+          const fs = require('fs');
+          const strip = (value) => {
+            try { const u = new URL(value); return u.origin + u.pathname; }
+            catch { return String(value).split('?')[0]; }
+          };
+          (async () => {
+            const report = {
+              game: 731,
+              scope: 'Passive local package audit only; no clicks, login, SSO, bets, payments, forms, or provider API actions.',
+              startedAt: new Date().toISOString(),
+              responses: [], requests: [], failedRequests: [], consoleErrors: [], pageErrors: [],
+              sceneLoadObserved: false
+            };
+            const browser = await chromium.launch({headless:true,args:[
+              '--use-angle=swiftshader','--enable-webgl','--ignore-gpu-blocklist',
+              '--host-resolver-rules=MAP game.local 127.0.0.1'
+            ]});
+            const context = await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:1,locale:'en-US'});
+            const page = await context.newPage();
+            await page.addInitScript(() => { window.LobbyData = { cdnHost: location.origin + '/' }; });
+            await page.route('https://www.googletagmanager.com/**', route => route.abort());
+            page.on('request', r => {
+              if (report.requests.length < 2000) report.requests.push({url:strip(r.url()),type:r.resourceType()});
+            });
+            page.on('response', r => {
+              if (report.responses.length < 2000) report.responses.push({url:strip(r.url()),status:r.status(),type:r.request().resourceType()});
+            });
+            page.on('requestfailed', r => {
+              if (report.failedRequests.length < 300) report.failedRequests.push({url:strip(r.url()),type:r.resourceType(),failure:r.failure()?.errorText||'failed'});
+            });
+            page.on('console', m => {
+              if (m.type()==='error' && report.consoleErrors.length<200) report.consoleErrors.push(m.text().slice(0,600));
+              if (m.text().includes('LoadScene db://assets/Game.scene')) report.sceneLoadObserved = true;
+            });
+            page.on('pageerror', e => { if(report.pageErrors.length<100) report.pageErrors.push(String(e).slice(0,600)); });
+            try {
+              const nav = await page.goto('http://game.local:8000/index.html?demo=true&gameId=731&apiId=2&skin=0&lang=en-US',
+                {waitUntil:'commit',timeout:20000});
+              report.navigationStatus = nav?.status() ?? null;
+            } catch(e) { report.navigationError = String(e).slice(0,600); }
+
+            const sceneDeadline = Date.now()+45000;
+            while (!report.sceneLoadObserved && Date.now()<sceneDeadline) await new Promise(r=>setTimeout(r,500));
+            report.sceneLoadAtSeconds = report.sceneLoadObserved ? (Date.now()-new Date(report.startedAt).getTime())/1000 : null;
+            report.passiveObservationSeconds = 60;
+            await new Promise(r=>setTimeout(r,60000));
+            report.localResponses = report.responses.filter(x=>x.url.startsWith('http://game.local:8000/'));
+            report.local200 = report.localResponses.filter(x=>x.status===200).length;
+            report.local404 = report.localResponses.filter(x=>x.status===404).length;
+            report.nonLocalResponses = report.responses.filter(x=>!x.url.startsWith('http://game.local:8000/'));
+            report.finishedAt = new Date().toISOString();
+            fs.writeFileSync('jili-731-lazy-audit/report.json',JSON.stringify(report,null,2));
+            const summary = {
+              sceneLoadObserved:report.sceneLoadObserved,
+              sceneLoadAtSeconds:report.sceneLoadAtSeconds,
+              totalRequests:report.requests.length,
+              totalResponses:report.responses.length,
+              local200:report.local200,
+              local404:report.local404,
+              nonLocalResponses:report.nonLocalResponses.length,
+              failedRequests:report.failedRequests.length,
+              consoleErrors:report.consoleErrors.length,
+              pageErrors:report.pageErrors.length
+            };
+            console.log(JSON.stringify(summary,null,2));
+            await browser.close();
+            if (!report.sceneLoadObserved || report.local404>0 || report.pageErrors.length>0) process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exit(1);});
+          JS
+          node jili-731-lazy-audit/audit.cjs
+      - name: Upload passive lazy-asset audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-731-passive-lazy-asset-audit
+          path: jili-731-lazy-audit/
+          if-no-files-found: warn
+          retention-days: 14
