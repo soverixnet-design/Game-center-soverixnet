@@ -1,5 +1,5 @@
 name: Probe JILI 731 imports with Cocos UUID decoder
-# Re-run public-only availability probe after package assembly #18.
+# Re-run public-only import probe and check a second static host explicitly referenced by recovered public code.
 
 on:
   push:
@@ -151,6 +151,63 @@ jobs:
           print(json.dumps(report["summary"], indent=2))
           if report["summary"]["bundleConfigsFetched"] == 0:
             raise SystemExit("No public bundle configs fetched")
+          PY
+      - name: Probe alternate public static host referenced by recovered client
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import json, hashlib, urllib.request, urllib.error
+          from pathlib import Path
+          from datetime import datetime, timezone
+          base = "https://test-wbgame.jlfafafa1.com/"
+          ua = "Mozilla/5.0 (compatible; JILI-Public-Asset-Recovery/1.3)"
+          def get(path):
+            req = urllib.request.Request(base + path, headers={"User-Agent":ua,"Accept":"*/*"})
+            try:
+              with urllib.request.urlopen(req,timeout=15) as r:
+                b=r.read(2*1024*1024+1)
+                return {"status":r.status,"bytes":len(b),"sha256":hashlib.sha256(b).hexdigest(),"contentType":r.headers.get("Content-Type",""),"body":b}
+            except urllib.error.HTTPError as e:
+              return {"status":e.code,"error":str(e)}
+            except Exception as e:
+              return {"status":None,"error":str(e)}
+          out={"game":731,"date":datetime.now(timezone.utc).isoformat(),"host":base,"scope":"Unauthenticated public static GET only; no cookies, credentials, sessions, provider APIs, bets or transactions.","checks":[]}
+          v=get("assets/versions.json")
+          out["checks"].append({"path":"assets/versions.json",**{k:x for k,x in v.items() if k!="body"}})
+          if v.get("status")==200:
+            try:
+              versions=json.loads(v["body"].decode("utf-8"))
+              out["versionKeys"]=sorted(versions.keys())
+              main=versions.get("main")
+              if main:
+                c=get(f"assets/main/config.{main}.json")
+                out["checks"].append({"path":f"assets/main/config.{main}.json",**{k:x for k,x in c.items() if k!="body"}})
+                if c.get("status")==200:
+                  cfg=json.loads(c["body"].decode("utf-8"))
+                  pairs=cfg.get("versions",{}).get("import",[])
+                  uuids=cfg.get("uuids",[])
+                  if len(pairs)>=2 and isinstance(pairs[0],int) and pairs[0]<len(uuids):
+                    aid=str(uuids[pairs[0]]).split("@",1)[0]
+                    ver=str(pairs[1])
+                    if len(aid)==22:
+                      alphabet="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"
+                      dec={ch:i for i,ch in enumerate(alphabet)}
+                      hx="0123456789abcdef"
+                      outid=aid[:2]
+                      for i in range(2,22,2):
+                        a,b=dec[aid[i]],dec[aid[i+1]]
+                        outid+=hx[a>>2]+hx[((a&3)<<2)|(b>>4)]+hx[b&15]
+                      aid=f"{outid[:8]}-{outid[8:12]}-{outid[12:16]}-{outid[16:20]}-{outid[20:]}"
+                    rel=f"assets/main/import/{aid[:2]}/{aid}.{ver}.json"
+                    q=get(rel)
+                    out["checks"].append({"path":rel,**{k:x for k,x in q.items() if k!="body"}})
+            except Exception as e:
+              out["parseError"]=str(e)
+          p=Path("recovery/731/cocos-uuid-import-probe/ALT-HOST-PROBE.json")
+          p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_text(json.dumps(out,indent=2)+"\n")
+          print(json.dumps({k:v for k,v in out.items() if k!="checks"},indent=2))
+          print(json.dumps(out["checks"],indent=2))
           PY
       - name: Commit public assets and probe report
         shell: bash
