@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 404,
+  "title": "Ultimate Texas Hold'em",
+  "trial_url": "https://jiligames.com/PlusTrial/404/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/ultitexasholdem/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36879,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ultitexasholdem/index.html",
+      "content_type": "text/html",
+      "bytes": 23352,
+      "sha256": "2ff8d53acb85909f792766e9e93abe0f51db6c1ff8a3385b180390e8f1861069",
+      "repository_path": "recovery/discovered-trials/404/casino-wbgame.jiligames.com/ultitexasholdem/index.html.__q_4bfce4db"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ultitexasholdem/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/404/casino-wbgame.jiligames.com/ultitexasholdem/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ultitexasholdem/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/404/casino-wbgame.jiligames.com/ultitexasholdem/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ultitexasholdem/src/import-map.6a86b.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "59f5f83da9bcfd9ef7202c2aec57f7da5790880167a3bbb35ff41e54be21cefa",
+      "repository_path": "recovery/discovered-trials/404/casino-wbgame.jiligames.com/ultitexasholdem/src/import-map.6a86b.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

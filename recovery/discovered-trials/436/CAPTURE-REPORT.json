@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 436,
+  "title": "Fortune Roulette",
+  "trial_url": "https://jiligames.com/PlusTrial/436/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/436/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36739,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/436/",
+      "content_type": "text/html",
+      "bytes": 23212,
+      "sha256": "c6d18e49843fc5062fd5ba38c95eee013e6a06240954b671d8375704d339eca5",
+      "repository_path": "recovery/discovered-trials/436/casino-wbgame.jiligames.com/436/.html.__q_512f5c30"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/436/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/436/casino-wbgame.jiligames.com/436/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/436/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/436/casino-wbgame.jiligames.com/436/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/436/src/import-map.99168.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "1563e040122ad2f509901ae52011802e40a438df79c30dad3b3703da37f9156e",
+      "repository_path": "recovery/discovered-trials/436/casino-wbgame.jiligames.com/436/src/import-map.99168.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 421,
+  "title": "Lucky Jaguar",
+  "trial_url": "https://jiligames.com/PlusTrial/421/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/lj/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 46241,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/lj/",
+      "content_type": "text/html",
+      "bytes": 17964,
+      "sha256": "96a164e3864662a849fb52956b84118c4bee122c669c67978e5de741711309d4",
+      "repository_path": "recovery/discovered-trials/421/casino-wbgame.jiligames.com/lj/.html.__q_cab74bb0"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/lj/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/421/casino-wbgame.jiligames.com/lj/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/lj/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/421/casino-wbgame.jiligames.com/lj/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/lj/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/421/casino-wbgame.jiligames.com/lj/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/lj/src/import-map.d1e1b.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "7330715b49890869350f4169861689b349c8de036b4e92400e1bf5f0699abc76",
+      "repository_path": "recovery/discovered-trials/421/casino-wbgame.jiligames.com/lj/src/import-map.d1e1b.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
