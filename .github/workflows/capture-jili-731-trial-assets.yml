@@ -1,0 +1,45 @@
+name: Capture Observed JILI 731 Native Assets
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - jili-recovery-continuation
+    paths:
+      - ".github/workflows/capture-jili-731-trial-assets.yml"
+      - "scripts/recovery/capture_jili_731_trial_assets.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jili-731-observed-native-assets
+  cancel-in-progress: false
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout recovery snapshot
+        uses: actions/checkout@v4
+        with:
+          ref: jili-recovery-continuation
+          fetch-depth: 0
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download exact observed assets and verify signatures
+        run: python scripts/recovery/capture_jili_731_trial_assets.py
+      - name: Commit verified binaries and manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/731/recovered-native/ recovery/731/firecrawl-network/TRIAL-LAZY-ASSET-CAPTURE-2026-12-26.json
+          if git diff --cached --quiet; then
+            echo "No new verified assets."
+          else
+            git commit -m "Capture four observed Plinko Football native assets"
+            git push origin HEAD:jili-recovery-continuation
+          fi
