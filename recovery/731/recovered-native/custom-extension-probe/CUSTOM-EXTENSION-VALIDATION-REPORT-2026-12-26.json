@@ -1,0 +1,1667 @@
+{
+  "catalogueId": 731,
+  "title": "Plinko Football",
+  "validatedAtUtc": "2026-12-26T19:53:33Z",
+  "method": "local_sha256_id3_ffprobe_validation_no_network",
+  "inputCandidates": 50,
+  "validMp3Assets": 50,
+  "invalidAssets": 0,
+  "uniqueSha256": 50,
+  "assets": [
+    {
+      "index": 7,
+      "uuid": "08CkLSEllNBaSvYKX1t3vU",
+      "decodedUuid": "080a42d2-1259-4d05-a4af-60a5f5b77bd4",
+      "version": "bccfa",
+      "extension": ".fxw84fywxw6",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/08/080a42d2-1259-4d05-a4af-60a5f5b77bd4.bccfa.fxw84fywxw6",
+      "path": "recovery/731/recovered-native/custom-extension-probe/007-decoded_uuid-08CkLSEllNBaSvYKX1t3vU.bccfa.fxw84fywxw6",
+      "bytes": 972,
+      "expectedBytes": 972,
+      "sha256": "a0554c3cfdb2c09752d0c39494b321ede1e3e55683d8051116f700641b32aa07",
+      "expectedSha256": "a0554c3cfdb2c09752d0c39494b321ede1e3e55683d8051116f700641b32aa07",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1865,
+        "size": 972,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 9,
+      "uuid": "0aJTfVHMxFb7xQGmNboA11",
+      "decodedUuid": "0a2537d5-1ccc-456f-bc50-1a635ba00d75",
+      "version": "9885d",
+      "extension": ".p4e2694z2ur",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0a/0a2537d5-1ccc-456f-bc50-1a635ba00d75.9885d.p4e2694z2ur",
+      "path": "recovery/731/recovered-native/custom-extension-probe/009-decoded_uuid-0aJTfVHMxFb7xQGmNboA11.9885d.p4e2694z2ur",
+      "bytes": 927,
+      "expectedBytes": 927,
+      "sha256": "b91e96fbcdc841d39ec39f27bf89b8a43f1e0758bdadab06098969880fe45180",
+      "expectedSha256": "b91e96fbcdc841d39ec39f27bf89b8a43f1e0758bdadab06098969880fe45180",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.17525,
+        "size": 927,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 12,
+      "uuid": "0dBIIKdaBCw6t/h3E5wIj2",
+      "decodedUuid": "0d04820a-75a0-42c3-ab7f-877139c088f6",
+      "version": "5ebcb",
+      "extension": ".akqw584gjhv",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0d/0d04820a-75a0-42c3-ab7f-877139c088f6.5ebcb.akqw584gjhv",
+      "path": "recovery/731/recovered-native/custom-extension-probe/012-decoded_uuid-0dBIIKdaBCw6t/h3E5wIj2.5ebcb.akqw584gjhv",
+      "bytes": 929,
+      "expectedBytes": 929,
+      "sha256": "dedfb569efcecdeae00438ccbf749ce2721e12d26416a0debb884ae084684f06",
+      "expectedSha256": "dedfb569efcecdeae00438ccbf749ce2721e12d26416a0debb884ae084684f06",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.17575,
+        "size": 929,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 24,
+      "uuid": "13uZLIUk5Mhp1VwJht1WBV",
+      "decodedUuid": "13b992c8-524e-4c86-9d55-c0986dd56055",
+      "version": "6d345",
+      "extension": ".g8fqkh6jypd",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/13/13b992c8-524e-4c86-9d55-c0986dd56055.6d345.g8fqkh6jypd",
+      "path": "recovery/731/recovered-native/custom-extension-probe/024-decoded_uuid-13uZLIUk5Mhp1VwJht1WBV.6d345.g8fqkh6jypd",
+      "bytes": 866,
+      "expectedBytes": 866,
+      "sha256": "b5a767502636bf18fe4b9c012113f8a598aa364329bb78c7213506cc76397c56",
+      "expectedSha256": "b5a767502636bf18fe4b9c012113f8a598aa364329bb78c7213506cc76397c56",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.16,
+        "size": 866,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 33,
+      "uuid": "1cNW8VXDpAIp/A9Q9b2Sve",
+      "decodedUuid": "1c356f15-5c3a-4022-9fc0-f50f5bd92bde",
+      "version": "a8f62",
+      "extension": ".lk47nqd4rq",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1c/1c356f15-5c3a-4022-9fc0-f50f5bd92bde.a8f62.lk47nqd4rq",
+      "path": "recovery/731/recovered-native/custom-extension-probe/033-decoded_uuid-1cNW8VXDpAIp/A9Q9b2Sve.a8f62.lk47nqd4rq",
+      "bytes": 814,
+      "expectedBytes": 814,
+      "sha256": "e54addd8910a6a42ab7f5afb26880be87bb3d38c1414deffe74936a92306c65d",
+      "expectedSha256": "e54addd8910a6a42ab7f5afb26880be87bb3d38c1414deffe74936a92306c65d",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.147,
+        "size": 814,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 35,
+      "uuid": "1eI9e8VCxC85X4gx5YYU6t",
+      "decodedUuid": "1e23d7bc-542c-42f3-95f8-831e58614ead",
+      "version": "90e18",
+      "extension": ".3b4rqskz4ra",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1e/1e23d7bc-542c-42f3-95f8-831e58614ead.90e18.3b4rqskz4ra",
+      "path": "recovery/731/recovered-native/custom-extension-probe/035-decoded_uuid-1eI9e8VCxC85X4gx5YYU6t.90e18.3b4rqskz4ra",
+      "bytes": 906,
+      "expectedBytes": 906,
+      "sha256": "e45c9d7010f22cea162c0d41d4f46abd7407164655e96693d5c9019020df5d1f",
+      "expectedSha256": "e45c9d7010f22cea162c0d41d4f46abd7407164655e96693d5c9019020df5d1f",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.17,
+        "size": 906,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 42,
+      "uuid": "248+XfOVZOlb1wge9L5vQz",
+      "decodedUuid": "24f3e5df-3956-4e95-bd70-81ef4be6f433",
+      "version": "e8c9a",
+      "extension": ".4rv6uck70gq",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/24/24f3e5df-3956-4e95-bd70-81ef4be6f433.e8c9a.4rv6uck70gq",
+      "path": "recovery/731/recovered-native/custom-extension-probe/042-decoded_uuid-248+XfOVZOlb1wge9L5vQz.e8c9a.4rv6uck70gq",
+      "bytes": 921,
+      "expectedBytes": 921,
+      "sha256": "9dfa6f25bd56a33173f28eeb816a0b91823b5318d6fe9e59c5b6397bf7930263",
+      "expectedSha256": "9dfa6f25bd56a33173f28eeb816a0b91823b5318d6fe9e59c5b6397bf7930263",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.17375,
+        "size": 921,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 49,
+      "uuid": "2cYgyjy+RFjLl2ojdmDjgd",
+      "decodedUuid": "2c620ca3-cbe4-458c-b976-a237660e381d",
+      "version": "90c08",
+      "extension": ".lbgc7nxnv1",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2c/2c620ca3-cbe4-458c-b976-a237660e381d.90c08.lbgc7nxnv1",
+      "path": "recovery/731/recovered-native/custom-extension-probe/049-decoded_uuid-2cYgyjy+RFjLl2ojdmDjgd.90c08.lbgc7nxnv1",
+      "bytes": 968,
+      "expectedBytes": 968,
+      "sha256": "32b7f1009e88b6b9c94c4f9862e910a0fe0e2316de95cbf520bf17d2cc404caf",
+      "expectedSha256": "32b7f1009e88b6b9c94c4f9862e910a0fe0e2316de95cbf520bf17d2cc404caf",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1855,
+        "size": 968,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 53,
+      "uuid": "2d0HuMqixCe5PMgpt4m/iA",
+      "decodedUuid": "2dd07b8c-aa2c-427b-93cc-829b789bf880",
+      "version": "883dc",
+      "extension": ".8dum5nmlarf",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2d/2dd07b8c-aa2c-427b-93cc-829b789bf880.883dc.8dum5nmlarf",
+      "path": "recovery/731/recovered-native/custom-extension-probe/053-decoded_uuid-2d0HuMqixCe5PMgpt4m/iA.883dc.8dum5nmlarf",
+      "bytes": 863,
+      "expectedBytes": 863,
+      "sha256": "8f0c841fa6bda3e9775e987d3c0a55c3e47e9f09501c0c6527902e8798604e35",
+      "expectedSha256": "8f0c841fa6bda3e9775e987d3c0a55c3e47e9f09501c0c6527902e8798604e35",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.15925,
+        "size": 863,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 69,
+      "uuid": "42x7T8XvtIp5wwVS/JqGuf",
+      "decodedUuid": "42c7b4fc-5efb-48a7-9c30-552fc9a86b9f",
+      "version": "ea7dd",
+      "extension": ".uhjnltuar7",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/42/42c7b4fc-5efb-48a7-9c30-552fc9a86b9f.ea7dd.uhjnltuar7",
+      "path": "recovery/731/recovered-native/custom-extension-probe/069-decoded_uuid-42x7T8XvtIp5wwVS/JqGuf.ea7dd.uhjnltuar7",
+      "bytes": 986,
+      "expectedBytes": 986,
+      "sha256": "3a805223233ee7e4916f1da3337a7f5712e3d934f62727416ddf3191ff467ab3",
+      "expectedSha256": "3a805223233ee7e4916f1da3337a7f5712e3d934f62727416ddf3191ff467ab3",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.19,
+        "size": 986,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 75,
+      "uuid": "4a76rlUpBEbI/zSKdlNd78",
+      "decodedUuid": "4aefaae5-5290-446c-8ff3-48a76535defc",
+      "version": "49e82",
+      "extension": ".665ug4yfo4i",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4a/4aefaae5-5290-446c-8ff3-48a76535defc.49e82.665ug4yfo4i",
+      "path": "recovery/731/recovered-native/custom-extension-probe/075-decoded_uuid-4a76rlUpBEbI/zSKdlNd78.49e82.665ug4yfo4i",
+      "bytes": 912,
+      "expectedBytes": 912,
+      "sha256": "5225ac7984ca0ce2c314b4cf1e5ef5de9b30e6048c579fa6bff30f6e82bdec7d",
+      "expectedSha256": "5225ac7984ca0ce2c314b4cf1e5ef5de9b30e6048c579fa6bff30f6e82bdec7d",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1715,
+        "size": 912,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 76,
+      "uuid": "4c6gPBXG5DWY9QyhJpfgIH",
+      "decodedUuid": "4cea03c1-5c6e-4359-8f50-ca12697e0207",
+      "version": "ffb1c",
+      "extension": ".igqrwazgg8",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4c/4cea03c1-5c6e-4359-8f50-ca12697e0207.ffb1c.igqrwazgg8",
+      "path": "recovery/731/recovered-native/custom-extension-probe/076-decoded_uuid-4c6gPBXG5DWY9QyhJpfgIH.ffb1c.igqrwazgg8",
+      "bytes": 771,
+      "expectedBytes": 771,
+      "sha256": "f6e6ef22bd41075c000ed8e54ff8ae06ef9751d9127372d58c9a3753137f6463",
+      "expectedSha256": "f6e6ef22bd41075c000ed8e54ff8ae06ef9751d9127372d58c9a3753137f6463",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1,
+        "size": 771,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 91,
+      "uuid": "5dZjdvcfVBsbCjLGVetd5i",
+      "decodedUuid": "5d66376f-71f5-41b1-b0a3-2c655eb5de62",
+      "version": "10b3b",
+      "extension": ".fahyru727d8",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/5d/5d66376f-71f5-41b1-b0a3-2c655eb5de62.10b3b.fahyru727d8",
+      "path": "recovery/731/recovered-native/custom-extension-probe/091-decoded_uuid-5dZjdvcfVBsbCjLGVetd5i.10b3b.fahyru727d8",
+      "bytes": 997,
+      "expectedBytes": 997,
+      "sha256": "d33538d2b2d6a5c58882c1f52851d4957296db8fdd166c04c34c3198a63886c3",
+      "expectedSha256": "d33538d2b2d6a5c58882c1f52851d4957296db8fdd166c04c34c3198a63886c3",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.19275,
+        "size": 997,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 92,
+      "uuid": "5eATArs4pJkJ7jjBdmSxk4",
+      "decodedUuid": "5e01302b-b38a-4990-9ee3-8c17664b1938",
+      "version": "2b76f",
+      "extension": ".k17s1umcl9c",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/5e/5e01302b-b38a-4990-9ee3-8c17664b1938.2b76f.k17s1umcl9c",
+      "path": "recovery/731/recovered-native/custom-extension-probe/092-decoded_uuid-5eATArs4pJkJ7jjBdmSxk4.2b76f.k17s1umcl9c",
+      "bytes": 906,
+      "expectedBytes": 906,
+      "sha256": "7d782e38a6e72e85afc2e7dc6effcc9bd0fac917f63476fcb51c7b142fbdfd4f",
+      "expectedSha256": "7d782e38a6e72e85afc2e7dc6effcc9bd0fac917f63476fcb51c7b142fbdfd4f",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.17,
+        "size": 906,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 99,
+      "uuid": "607zZrzkpBHIsuiDnSBQS/",
+      "decodedUuid": "60ef366b-ce4a-411c-8b2e-8839d20504bf",
+      "version": "1c621",
+      "extension": ".12nuqruwjzhp",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/60/60ef366b-ce4a-411c-8b2e-8839d20504bf.1c621.12nuqruwjzhp",
+      "path": "recovery/731/recovered-native/custom-extension-probe/099-decoded_uuid-607zZrzkpBHIsuiDnSBQS/.1c621.12nuqruwjzhp",
+      "bytes": 824,
+      "expectedBytes": 824,
+      "sha256": "3d2b3ee9e1f66258e698d7ec148734f1212bdccca483f9675e823143564c7dd3",
+      "expectedSha256": "3d2b3ee9e1f66258e698d7ec148734f1212bdccca483f9675e823143564c7dd3",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1495,
+        "size": 824,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 107,
+      "uuid": "66w/vCmYpNApwvKBivT189",
+      "decodedUuid": "66c3fbc2-998a-4d02-9c2f-2818af4f5f3d",
+      "version": "61207",
+      "extension": ".t335slw1z3e",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/66/66c3fbc2-998a-4d02-9c2f-2818af4f5f3d.61207.t335slw1z3e",
+      "path": "recovery/731/recovered-native/custom-extension-probe/107-decoded_uuid-66w/vCmYpNApwvKBivT189.61207.t335slw1z3e",
+      "bytes": 934,
+      "expectedBytes": 934,
+      "sha256": "a7c05d842ef491cbeadebcc2229d247f408eba3366a280f00f9d9bd81ee771f3",
+      "expectedSha256": "a7c05d842ef491cbeadebcc2229d247f408eba3366a280f00f9d9bd81ee771f3",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.177,
+        "size": 934,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 108,
+      "uuid": "689g/SgidECKQ9uTJKEcoO",
+      "decodedUuid": "68f60fd2-8227-4408-a43d-b9324a11ca0e",
+      "version": "96a14",
+      "extension": ".kfwamrr53b",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/68/68f60fd2-8227-4408-a43d-b9324a11ca0e.96a14.kfwamrr53b",
+      "path": "recovery/731/recovered-native/custom-extension-probe/108-decoded_uuid-689g/SgidECKQ9uTJKEcoO.96a14.kfwamrr53b",
+      "bytes": 804,
+      "expectedBytes": 804,
+      "sha256": "4d84dd989ac18cb5b9900cc12d68b8b8af4f9097c2e0a61799cae731c399e021",
+      "expectedSha256": "4d84dd989ac18cb5b9900cc12d68b8b8af4f9097c2e0a61799cae731c399e021",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1445,
+        "size": 804,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 112,
+      "uuid": "6eWUPkBoRKiJ2qMoB1oBmy",
+      "decodedUuid": "6e5943e4-0684-4a88-9daa-328075a019b2",
+      "version": "c83f9",
+      "extension": ".anhsl88ml4",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/6e/6e5943e4-0684-4a88-9daa-328075a019b2.c83f9.anhsl88ml4",
+      "path": "recovery/731/recovered-native/custom-extension-probe/112-decoded_uuid-6eWUPkBoRKiJ2qMoB1oBmy.c83f9.anhsl88ml4",
+      "bytes": 837,
+      "expectedBytes": 837,
+      "sha256": "23a8ce9aef74c4c0a1f8c379739e88dcb5aa025a2ee95e11fa180db803f7465d",
+      "expectedSha256": "23a8ce9aef74c4c0a1f8c379739e88dcb5aa025a2ee95e11fa180db803f7465d",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.15275,
+        "size": 837,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 116,
+      "uuid": "71eEGbw/1GE5y0dH/uFBWB",
+      "decodedUuid": "7178419b-c3fd-4613-9cb4-747fee141581",
+      "version": "4f61e",
+      "extension": ".8g4tll5yfie",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/71/7178419b-c3fd-4613-9cb4-747fee141581.4f61e.8g4tll5yfie",
+      "path": "recovery/731/recovered-native/custom-extension-probe/116-decoded_uuid-71eEGbw/1GE5y0dH/uFBWB.4f61e.8g4tll5yfie",
+      "bytes": 921,
+      "expectedBytes": 921,
+      "sha256": "2ca04a8f3f9c74e3f3aa60747f294d91f8d2d01c533e01603f08722f2ad5c004",
+      "expectedSha256": "2ca04a8f3f9c74e3f3aa60747f294d91f8d2d01c533e01603f08722f2ad5c004",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.17375,
+        "size": 921,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 117,
+      "uuid": "74kTYhKkJMuqCpwtEgZmm+",
+      "decodedUuid": "74913621-2a42-4cba-a0a9-c2d1206669be",
+      "version": "bcb00",
+      "extension": ".ubnajpeydyh",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/74/74913621-2a42-4cba-a0a9-c2d1206669be.bcb00.ubnajpeydyh",
+      "path": "recovery/731/recovered-native/custom-extension-probe/117-decoded_uuid-74kTYhKkJMuqCpwtEgZmm+.bcb00.ubnajpeydyh",
+      "bytes": 965,
+      "expectedBytes": 965,
+      "sha256": "4057e9544c772f5a5c4f43fe865dc354679b34e5d44ae64c2c3199ee0101fb21",
+      "expectedSha256": "4057e9544c772f5a5c4f43fe865dc354679b34e5d44ae64c2c3199ee0101fb21",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.18475,
+        "size": 965,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 127,
+      "uuid": "85n2hCtMtJ8qRwMDsmZYLD",
+      "decodedUuid": "859f6842-b4cb-49f2-a470-303b266582c3",
+      "version": "58d02",
+      "extension": ".kzxb6uzfeos",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/85/859f6842-b4cb-49f2-a470-303b266582c3.58d02.kzxb6uzfeos",
+      "path": "recovery/731/recovered-native/custom-extension-probe/127-decoded_uuid-85n2hCtMtJ8qRwMDsmZYLD.58d02.kzxb6uzfeos",
+      "bytes": 957,
+      "expectedBytes": 957,
+      "sha256": "58b0aba52b4bb1cdaa187cb863d13f36a7e79cfddd00b583fe95ad99af37f361",
+      "expectedSha256": "58b0aba52b4bb1cdaa187cb863d13f36a7e79cfddd00b583fe95ad99af37f361",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.18275,
+        "size": 957,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 135,
+      "uuid": "8fjpmEDpxPmIpjT5l2dGj5",
+      "decodedUuid": "8f8e9984-0e9c-4f98-8a63-4f99767468f9",
+      "version": "3da00",
+      "extension": ".vy9bup6rw5",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/8f/8f8e9984-0e9c-4f98-8a63-4f99767468f9.3da00.vy9bup6rw5",
+      "path": "recovery/731/recovered-native/custom-extension-probe/135-decoded_uuid-8fjpmEDpxPmIpjT5l2dGj5.3da00.vy9bup6rw5",
+      "bytes": 908,
+      "expectedBytes": 908,
+      "sha256": "31d04ca50e143f0bca498faf7d2ecf517a33b7b3f12a68ddf9eed2f602d536a7",
+      "expectedSha256": "31d04ca50e143f0bca498faf7d2ecf517a33b7b3f12a68ddf9eed2f602d536a7",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1705,
+        "size": 908,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 140,
+      "uuid": "91wwALZmdJMaNT8LuM0hVk",
+      "decodedUuid": "91c3000b-6667-4931-a353-f0bb8cd21564",
+      "version": "62010",
+      "extension": ".l3msn42g00s",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/91/91c3000b-6667-4931-a353-f0bb8cd21564.62010.l3msn42g00s",
+      "path": "recovery/731/recovered-native/custom-extension-probe/140-decoded_uuid-91wwALZmdJMaNT8LuM0hVk.62010.l3msn42g00s",
+      "bytes": 864,
+      "expectedBytes": 864,
+      "sha256": "b771dc34110d23e8c6c6bf1cbf0befe495ba7bcf089ddbfa341c97a1c73ee40a",
+      "expectedSha256": "b771dc34110d23e8c6c6bf1cbf0befe495ba7bcf089ddbfa341c97a1c73ee40a",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1595,
+        "size": 864,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 143,
+      "uuid": "94s3/3WxVEbJkLOuJ/RJrk",
+      "decodedUuid": "94b37ff7-5b15-446c-990b-3ae27f449ae4",
+      "version": "d4df2",
+      "extension": ".ol9yteobk0g",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/94/94b37ff7-5b15-446c-990b-3ae27f449ae4.d4df2.ol9yteobk0g",
+      "path": "recovery/731/recovered-native/custom-extension-probe/143-decoded_uuid-94s3/3WxVEbJkLOuJ/RJrk.d4df2.ol9yteobk0g",
+      "bytes": 954,
+      "expectedBytes": 954,
+      "sha256": "174f736f3ac3c1c4731464b81952e7d4b10ad0d7fee51756cf3971947fb2d3c2",
+      "expectedSha256": "174f736f3ac3c1c4731464b81952e7d4b10ad0d7fee51756cf3971947fb2d3c2",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.182,
+        "size": 954,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 150,
+      "uuid": "9a7iKHNz1PupTi03Q0R8pu",
+      "decodedUuid": "9aee2287-373d-4fba-94e2-d3743447ca6e",
+      "version": "0760f",
+      "extension": ".ayqofdlw3f",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/9a/9aee2287-373d-4fba-94e2-d3743447ca6e.0760f.ayqofdlw3f",
+      "path": "recovery/731/recovered-native/custom-extension-probe/150-decoded_uuid-9a7iKHNz1PupTi03Q0R8pu.0760f.ayqofdlw3f",
+      "bytes": 803,
+      "expectedBytes": 803,
+      "sha256": "8e7a83f7c5e4c89b4015dbbb4225286fb34200cd34229c748b86a56258097981",
+      "expectedSha256": "8e7a83f7c5e4c89b4015dbbb4225286fb34200cd34229c748b86a56258097981",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.14425,
+        "size": 803,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 158,
+      "uuid": "a0YVnf+JFGz56xDnftAgx0",
+      "decodedUuid": "a06159df-f891-46cf-9eb1-0e77ed020c74",
+      "version": "b0216",
+      "extension": ".em2910zwnxo",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a0/a06159df-f891-46cf-9eb1-0e77ed020c74.b0216.em2910zwnxo",
+      "path": "recovery/731/recovered-native/custom-extension-probe/158-decoded_uuid-a0YVnf+JFGz56xDnftAgx0.b0216.em2910zwnxo",
+      "bytes": 951,
+      "expectedBytes": 951,
+      "sha256": "e84c39a6e04194cb35fcdb28e1d05a992b740415e076b9226d5189f767c1f931",
+      "expectedSha256": "e84c39a6e04194cb35fcdb28e1d05a992b740415e076b9226d5189f767c1f931",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.18125,
+        "size": 951,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 166,
+      "uuid": "a4U+/BEr9I0Z+nD+0h7Ibr",
+      "decodedUuid": "a453efc1-12bf-48d1-9fa7-0fed21ec86eb",
+      "version": "e8bf0",
+      "extension": ".xi1ef6yh0ba",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a4/a453efc1-12bf-48d1-9fa7-0fed21ec86eb.e8bf0.xi1ef6yh0ba",
+      "path": "recovery/731/recovered-native/custom-extension-probe/166-decoded_uuid-a4U+/BEr9I0Z+nD+0h7Ibr.e8bf0.xi1ef6yh0ba",
+      "bytes": 875,
+      "expectedBytes": 875,
+      "sha256": "e996b9c04a09b4008edc997252caa79fceacd70e13d6de5c6d041b2ab4df33fd",
+      "expectedSha256": "e996b9c04a09b4008edc997252caa79fceacd70e13d6de5c6d041b2ab4df33fd",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.16225,
+        "size": 875,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 167,
+      "uuid": "a6QARVhEdF+agXeh4rIi2B",
+      "decodedUuid": "a6400455-8447-45f9-a817-7a1e2b222d81",
+      "version": "2d512",
+      "extension": ".bhuxhqc6xbm",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a6/a6400455-8447-45f9-a817-7a1e2b222d81.2d512.bhuxhqc6xbm",
+      "path": "recovery/731/recovered-native/custom-extension-probe/167-decoded_uuid-a6QARVhEdF+agXeh4rIi2B.2d512.bhuxhqc6xbm",
+      "bytes": 952,
+      "expectedBytes": 952,
+      "sha256": "a90169bc14330c20ffa2eeeac04e273c63ee496f7edd25851d5ac4bd76fae992",
+      "expectedSha256": "a90169bc14330c20ffa2eeeac04e273c63ee496f7edd25851d5ac4bd76fae992",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1815,
+        "size": 952,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 170,
+      "uuid": "a7DZlLd1JKuoh2vcJLqNCE",
+      "decodedUuid": "a70d994b-7752-4aba-8876-bdc24ba8d084",
+      "version": "6314a",
+      "extension": ".i4ryplwohu",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a7/a70d994b-7752-4aba-8876-bdc24ba8d084.6314a.i4ryplwohu",
+      "path": "recovery/731/recovered-native/custom-extension-probe/170-decoded_uuid-a7DZlLd1JKuoh2vcJLqNCE.6314a.i4ryplwohu",
+      "bytes": 882,
+      "expectedBytes": 882,
+      "sha256": "3deb45abf589dc3a295a93ee0ca0c54f485d2aef02dba21b82d64a3e68f27379",
+      "expectedSha256": "3deb45abf589dc3a295a93ee0ca0c54f485d2aef02dba21b82d64a3e68f27379",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.164,
+        "size": 882,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 185,
+      "uuid": "b7E/lamApJBLvJYyPi+wTx",
+      "decodedUuid": "b713f95a-980a-4904-bbc9-6323e2fb04f1",
+      "version": "30e67",
+      "extension": ".hfyj0qj7u34",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b7/b713f95a-980a-4904-bbc9-6323e2fb04f1.30e67.hfyj0qj7u34",
+      "path": "recovery/731/recovered-native/custom-extension-probe/185-decoded_uuid-b7E/lamApJBLvJYyPi+wTx.30e67.hfyj0qj7u34",
+      "bytes": 926,
+      "expectedBytes": 926,
+      "sha256": "328f2c9e018bba1cb2cc64c08dd06625667c8aab73910c6387bc45d566e3ea02",
+      "expectedSha256": "328f2c9e018bba1cb2cc64c08dd06625667c8aab73910c6387bc45d566e3ea02",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.175,
+        "size": 926,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 186,
+      "uuid": "b8ypawEzxIYaCl8Tb2fUaC",
+      "decodedUuid": "b8ca96b0-133c-4861-a0a5-f136f67d4682",
+      "version": "68261",
+      "extension": ".ng5cdsr81b",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b8/b8ca96b0-133c-4861-a0a5-f136f67d4682.68261.ng5cdsr81b",
+      "path": "recovery/731/recovered-native/custom-extension-probe/186-decoded_uuid-b8ypawEzxIYaCl8Tb2fUaC.68261.ng5cdsr81b",
+      "bytes": 762,
+      "expectedBytes": 762,
+      "sha256": "d26ab50ba5aad8d5a11149073b97264fd40779d49f303d2ce31da16a8b3e3fe8",
+      "expectedSha256": "d26ab50ba5aad8d5a11149073b97264fd40779d49f303d2ce31da16a8b3e3fe8",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1,
+        "size": 762,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 187,
+      "uuid": "b9h7J2d6dJwZ4Mgn3XFHU4",
+      "decodedUuid": "b987b276-77a7-49c1-9e0c-827dd7147538",
+      "version": "70d37",
+      "extension": ".rqk5se2yfrc",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b9/b987b276-77a7-49c1-9e0c-827dd7147538.70d37.rqk5se2yfrc",
+      "path": "recovery/731/recovered-native/custom-extension-probe/187-decoded_uuid-b9h7J2d6dJwZ4Mgn3XFHU4.70d37.rqk5se2yfrc",
+      "bytes": 820,
+      "expectedBytes": 820,
+      "sha256": "f47166539cd96e7063c5a0fc79bc04bf10cda0ec1a071062985373436360011d",
+      "expectedSha256": "f47166539cd96e7063c5a0fc79bc04bf10cda0ec1a071062985373436360011d",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1485,
+        "size": 820,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 194,
+      "uuid": "c1Zw/94qtABZYLf1jlztL9",
+      "decodedUuid": "c1670ffd-e2ab-4005-960b-7f58e5ced2fd",
+      "version": "04c0d",
+      "extension": ".7at3yubfygi",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c1670ffd-e2ab-4005-960b-7f58e5ced2fd.04c0d.7at3yubfygi",
+      "path": "recovery/731/recovered-native/custom-extension-probe/194-decoded_uuid-c1Zw/94qtABZYLf1jlztL9.04c0d.7at3yubfygi",
+      "bytes": 889,
+      "expectedBytes": 889,
+      "sha256": "444b1ff04c6be4d001101ee7d4134e42e5a27b4aabbe74721149625e49eb711c",
+      "expectedSha256": "444b1ff04c6be4d001101ee7d4134e42e5a27b4aabbe74721149625e49eb711c",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.16575,
+        "size": 889,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 195,
+      "uuid": "c14JRV3cJNf71g0tURpk3x",
+      "decodedUuid": "c1e09455-ddc2-4d7f-bd60-d2d511a64df1",
+      "version": "87482",
+      "extension": ".gdvrkhuspjc",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c1e09455-ddc2-4d7f-bd60-d2d511a64df1.87482.gdvrkhuspjc",
+      "path": "recovery/731/recovered-native/custom-extension-probe/195-decoded_uuid-c14JRV3cJNf71g0tURpk3x.87482.gdvrkhuspjc",
+      "bytes": 824,
+      "expectedBytes": 824,
+      "sha256": "706eb7fe9d1fcf1acdddcb40124ed2030d45222897680180c5d4d4ff93c26fc5",
+      "expectedSha256": "706eb7fe9d1fcf1acdddcb40124ed2030d45222897680180c5d4d4ff93c26fc5",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1495,
+        "size": 824,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 199,
+      "uuid": "c3Z7Rs6EJD4LtJ6RMfALmw",
+      "decodedUuid": "c367b46c-e842-43e0-bb49-e9131f00b9b0",
+      "version": "bdbdb",
+      "extension": ".xwv9noq2fle",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c3/c367b46c-e842-43e0-bb49-e9131f00b9b0.bdbdb.xwv9noq2fle",
+      "path": "recovery/731/recovered-native/custom-extension-probe/199-decoded_uuid-c3Z7Rs6EJD4LtJ6RMfALmw.bdbdb.xwv9noq2fle",
+      "bytes": 782,
+      "expectedBytes": 782,
+      "sha256": "df7b93aa3900e6dd21b1aaa5023a222d65efe325b65a4603ea24ff053e24a941",
+      "expectedSha256": "df7b93aa3900e6dd21b1aaa5023a222d65efe325b65a4603ea24ff053e24a941",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1,
+        "size": 782,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 202,
+      "uuid": "c6TfWfY4lIbpAR2D4Z2JBF",
+      "decodedUuid": "c64df59f-6389-486e-9011-d83e19d89045",
+      "version": "be96c",
+      "extension": ".4iu2nty4uns",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c6/c64df59f-6389-486e-9011-d83e19d89045.be96c.4iu2nty4uns",
+      "path": "recovery/731/recovered-native/custom-extension-probe/202-decoded_uuid-c6TfWfY4lIbpAR2D4Z2JBF.be96c.4iu2nty4uns",
+      "bytes": 873,
+      "expectedBytes": 873,
+      "sha256": "785a00d2b0185378a1ceaddea57c53dc305cd03d9ee47c34e5267cfc348c5b49",
+      "expectedSha256": "785a00d2b0185378a1ceaddea57c53dc305cd03d9ee47c34e5267cfc348c5b49",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.16175,
+        "size": 873,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 205,
+      "uuid": "caygAjdZhP6IeCNXKlKptn",
+      "decodedUuid": "caca0023-7598-4fe8-8782-3572a52a9b67",
+      "version": "a0d4c",
+      "extension": ".uov8bmvd82j",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ca/caca0023-7598-4fe8-8782-3572a52a9b67.a0d4c.uov8bmvd82j",
+      "path": "recovery/731/recovered-native/custom-extension-probe/205-decoded_uuid-caygAjdZhP6IeCNXKlKptn.a0d4c.uov8bmvd82j",
+      "bytes": 941,
+      "expectedBytes": 941,
+      "sha256": "97404528b63ad2ec32a04678f1aed7ec346d2a3f4652168ae8b3ec2f1dc4d4a3",
+      "expectedSha256": "97404528b63ad2ec32a04678f1aed7ec346d2a3f4652168ae8b3ec2f1dc4d4a3",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.17875,
+        "size": 941,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 206,
+      "uuid": "cb34DTMOVA/Ka7CuhNHF6w",
+      "decodedUuid": "cbdf80d3-30e5-40fc-a6bb-0ae84d1c5eb0",
+      "version": "4f498",
+      "extension": ".0g9dkziju0f",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cb/cbdf80d3-30e5-40fc-a6bb-0ae84d1c5eb0.4f498.0g9dkziju0f",
+      "path": "recovery/731/recovered-native/custom-extension-probe/206-decoded_uuid-cb34DTMOVA/Ka7CuhNHF6w.4f498.0g9dkziju0f",
+      "bytes": 998,
+      "expectedBytes": 998,
+      "sha256": "22317edd6c9b56202937f1271a36b9b16b970228986a464dc9f9c20a70aead0a",
+      "expectedSha256": "22317edd6c9b56202937f1271a36b9b16b970228986a464dc9f9c20a70aead0a",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.193,
+        "size": 998,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 208,
+      "uuid": "ccEx8iSnlGF6KsKp//w+nZ",
+      "decodedUuid": "cc131f22-4a79-4617-a2ac-2a9fffc3e9d9",
+      "version": "d4b2f",
+      "extension": ".h7yygb414j7",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cc/cc131f22-4a79-4617-a2ac-2a9fffc3e9d9.d4b2f.h7yygb414j7",
+      "path": "recovery/731/recovered-native/custom-extension-probe/208-decoded_uuid-ccEx8iSnlGF6KsKp/w+nZ.d4b2f.h7yygb414j7",
+      "bytes": 959,
+      "expectedBytes": 959,
+      "sha256": "84cf61e3822c4888492c393c63d637d1e7f0f0049a33ede3b61bd3c67f1ea261",
+      "expectedSha256": "84cf61e3822c4888492c393c63d637d1e7f0f0049a33ede3b61bd3c67f1ea261",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.18325,
+        "size": 959,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 209,
+      "uuid": "ccSVuJXqpAY4Q4QBhdhcPE",
+      "decodedUuid": "cc495b89-5eaa-4063-8438-40185d85c3c4",
+      "version": "bc6ce",
+      "extension": ".pu7cjdxih9",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cc/cc495b89-5eaa-4063-8438-40185d85c3c4.bc6ce.pu7cjdxih9",
+      "path": "recovery/731/recovered-native/custom-extension-probe/209-decoded_uuid-ccSVuJXqpAY4Q4QBhdhcPE.bc6ce.pu7cjdxih9",
+      "bytes": 993,
+      "expectedBytes": 993,
+      "sha256": "aaabc06e0fb586e356bcd456f94c867bc4159dbe1fa961ef6d17697be52584c3",
+      "expectedSha256": "aaabc06e0fb586e356bcd456f94c867bc4159dbe1fa961ef6d17697be52584c3",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.19175,
+        "size": 993,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 213,
+      "uuid": "ce0eZrmnJKLY5CikD8ujgE",
+      "decodedUuid": "ced1e66b-9a72-4a2d-8e42-8a40fcba3804",
+      "version": "daa67",
+      "extension": ".tixtm17zmxf",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ce/ced1e66b-9a72-4a2d-8e42-8a40fcba3804.daa67.tixtm17zmxf",
+      "path": "recovery/731/recovered-native/custom-extension-probe/213-decoded_uuid-ce0eZrmnJKLY5CikD8ujgE.daa67.tixtm17zmxf",
+      "bytes": 985,
+      "expectedBytes": 985,
+      "sha256": "ef872911f4132327a7794ec0994a2c8df1dbbd6e77eef635cae5b018b4f56770",
+      "expectedSha256": "ef872911f4132327a7794ec0994a2c8df1dbbd6e77eef635cae5b018b4f56770",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.18975,
+        "size": 985,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 216,
+      "uuid": "d07Z3Mkq9LJJd6UPMzJ+RA",
+      "decodedUuid": "d0ed9dcc-92af-4b24-977a-50f33327e440",
+      "version": "c7ad1",
+      "extension": ".v21wpwy1tdd",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/d0/d0ed9dcc-92af-4b24-977a-50f33327e440.c7ad1.v21wpwy1tdd",
+      "path": "recovery/731/recovered-native/custom-extension-probe/216-decoded_uuid-d07Z3Mkq9LJJd6UPMzJ+RA.c7ad1.v21wpwy1tdd",
+      "bytes": 978,
+      "expectedBytes": 978,
+      "sha256": "5e8816e6838545cd60091d5008b8e3e4a9856df868857a52096d9f225337f8d5",
+      "expectedSha256": "5e8816e6838545cd60091d5008b8e3e4a9856df868857a52096d9f225337f8d5",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.188,
+        "size": 978,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 221,
+      "uuid": "d2kUX0oSNLRo2HimwuNyOK",
+      "decodedUuid": "d29145f4-a123-4b46-8d87-8a6c2e37238a",
+      "version": "1fc0e",
+      "extension": ".tjyb4jp2x7",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/d2/d29145f4-a123-4b46-8d87-8a6c2e37238a.1fc0e.tjyb4jp2x7",
+      "path": "recovery/731/recovered-native/custom-extension-probe/221-decoded_uuid-d2kUX0oSNLRo2HimwuNyOK.1fc0e.tjyb4jp2x7",
+      "bytes": 815,
+      "expectedBytes": 815,
+      "sha256": "1d7c55e67e5c1cff3205bdc72761498db15898e835e0bfab54331e1bcd5a426c",
+      "expectedSha256": "1d7c55e67e5c1cff3205bdc72761498db15898e835e0bfab54331e1bcd5a426c",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.14725,
+        "size": 815,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 236,
+      "uuid": "ddVdS2bOVGBrNfc/mpC72U",
+      "decodedUuid": "dd55d4b6-6ce5-4606-b35f-73f9a90bbd94",
+      "version": "54555",
+      "extension": ".111yigtswph",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dd/dd55d4b6-6ce5-4606-b35f-73f9a90bbd94.54555.111yigtswph",
+      "path": "recovery/731/recovered-native/custom-extension-probe/236-decoded_uuid-ddVdS2bOVGBrNfc/mpC72U.54555.111yigtswph",
+      "bytes": 974,
+      "expectedBytes": 974,
+      "sha256": "77acf0a47d840246f8a9e2abb5a98514f185d4727cb5759a034bf8178f647cce",
+      "expectedSha256": "77acf0a47d840246f8a9e2abb5a98514f185d4727cb5759a034bf8178f647cce",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.187,
+        "size": 974,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 244,
+      "uuid": "e2tCebrHBJHJjicv6nN4A/",
+      "decodedUuid": "e2b4279b-ac70-491c-98e2-72fea737803f",
+      "version": "094f0",
+      "extension": ".slfw5t49gyn",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/e2/e2b4279b-ac70-491c-98e2-72fea737803f.094f0.slfw5t49gyn",
+      "path": "recovery/731/recovered-native/custom-extension-probe/244-decoded_uuid-e2tCebrHBJHJjicv6nN4A/.094f0.slfw5t49gyn",
+      "bytes": 807,
+      "expectedBytes": 807,
+      "sha256": "ec19408b2262d76ed5e0976a5825a40b6be933a7ddd9f8d212eb71f8b3cd1a2e",
+      "expectedSha256": "ec19408b2262d76ed5e0976a5825a40b6be933a7ddd9f8d212eb71f8b3cd1a2e",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.14525,
+        "size": 807,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 259,
+      "uuid": "f0FUacJ11P6pXlyGSckxAR",
+      "decodedUuid": "f015469c-275d-4fea-95e5-c8649c931011",
+      "version": "3ad39",
+      "extension": ".jro9zz7bwqp",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f0/f015469c-275d-4fea-95e5-c8649c931011.3ad39.jro9zz7bwqp",
+      "path": "recovery/731/recovered-native/custom-extension-probe/259-decoded_uuid-f0FUacJ11P6pXlyGSckxAR.3ad39.jro9zz7bwqp",
+      "bytes": 961,
+      "expectedBytes": 961,
+      "sha256": "4f086a3342346d8514addf5244a46025baa4e89a1db353b9b90d25d3c7342a7f",
+      "expectedSha256": "4f086a3342346d8514addf5244a46025baa4e89a1db353b9b90d25d3c7342a7f",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.18375,
+        "size": 961,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 265,
+      "uuid": "f9VmJ55AlBUJQoTHDKSMtv",
+      "decodedUuid": "f9566279-e409-4150-9428-4c70ca48cb6f",
+      "version": "b5c5f",
+      "extension": ".l9h0uhynma",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f9/f9566279-e409-4150-9428-4c70ca48cb6f.b5c5f.l9h0uhynma",
+      "path": "recovery/731/recovered-native/custom-extension-probe/265-decoded_uuid-f9VmJ55AlBUJQoTHDKSMtv.b5c5f.l9h0uhynma",
+      "bytes": 825,
+      "expectedBytes": 825,
+      "sha256": "574df73d2cad8793c38037fe82afdb4d8e019dd9be90ab8345c8c67a8030fab4",
+      "expectedSha256": "574df73d2cad8793c38037fe82afdb4d8e019dd9be90ab8345c8c67a8030fab4",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.14975,
+        "size": 825,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 266,
+      "uuid": "faQHJleORN0bn5d9SYGrVZ",
+      "decodedUuid": "fa407265-78e4-4dd1-b9f9-77d4981ab559",
+      "version": "6e22b",
+      "extension": ".0jari9geq4t",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fa/fa407265-78e4-4dd1-b9f9-77d4981ab559.6e22b.0jari9geq4t",
+      "path": "recovery/731/recovered-native/custom-extension-probe/266-decoded_uuid-faQHJleORN0bn5d9SYGrVZ.6e22b.0jari9geq4t",
+      "bytes": 779,
+      "expectedBytes": 779,
+      "sha256": "ae3e51732e93910fdd628cea6e2a05d08f484008342775491ac28d40c2c51fec",
+      "expectedSha256": "ae3e51732e93910fdd628cea6e2a05d08f484008342775491ac28d40c2c51fec",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1,
+        "size": 779,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 267,
+      "uuid": "fbJ1u7nnBPg4NbM4KLH2WY",
+      "decodedUuid": "fb275bbb-9e70-4f83-835b-33828b1f6598",
+      "version": "fda89",
+      "extension": ".e3j1ea43w9s",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fb/fb275bbb-9e70-4f83-835b-33828b1f6598.fda89.e3j1ea43w9s",
+      "path": "recovery/731/recovered-native/custom-extension-probe/267-decoded_uuid-fbJ1u7nnBPg4NbM4KLH2WY.fda89.e3j1ea43w9s",
+      "bytes": 772,
+      "expectedBytes": 772,
+      "sha256": "f03f90763df2433530dac99b17086f70b9c3bc0cc7b58ef3e13aca8572c2c250",
+      "expectedSha256": "f03f90763df2433530dac99b17086f70b9c3bc0cc7b58ef3e13aca8572c2c250",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.1,
+        "size": 772,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    },
+    {
+      "index": 271,
+      "uuid": "ffC3dqIxtEkbJLeSy4d4g1",
+      "decodedUuid": "ff0b776a-231b-4491-b24b-792cb8778835",
+      "version": "99c3c",
+      "extension": ".s1gr7hd5x8o",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ff/ff0b776a-231b-4491-b24b-792cb8778835.99c3c.s1gr7hd5x8o",
+      "path": "recovery/731/recovered-native/custom-extension-probe/271-decoded_uuid-ffC3dqIxtEkbJLeSy4d4g1.99c3c.s1gr7hd5x8o",
+      "bytes": 858,
+      "expectedBytes": 858,
+      "sha256": "08597a359df812fe5198344041c8b2afdb2c4e5cd11da6f94fb55fe4e20a5439",
+      "expectedSha256": "08597a359df812fe5198344041c8b2afdb2c4e5cd11da6f94fb55fe4e20a5439",
+      "id3Header": true,
+      "exactImportAndConfigMapping": true,
+      "ffprobe": {
+        "exitCode": 0,
+        "formatName": "mp3",
+        "durationSeconds": 0.158,
+        "size": 858,
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "codec_type": "audio",
+            "sample_rate": "44100",
+            "channels": 1,
+            "bit_rate": "32000"
+          }
+        ],
+        "stderr": "",
+        "validMp3": true
+      },
+      "valid": true
+    }
+  ],
+  "limitations": [
+    "MP3 stream validity and exact public URL/config/import mapping are checked; game-level audio playback is not tested.",
+    "No new network requests are made by this validation workflow.",
+    "Gameplay remains unverified."
+  ]
+}
