@@ -1,0 +1,71 @@
+{
+  "gameId": 709,
+  "gameTitle": "Lucky Caramelo",
+  "capturedAt": "2026-12-26",
+  "captureMethod": "Firecrawl anonymous public static network capture",
+  "files": [
+    {
+      "path": "lvlc/style.02f4a.css",
+      "bytes": 1222
+    },
+    {
+      "path": "lvlc/src/system.bundle.543e6.js",
+      "bytes": 12259
+    },
+    {
+      "path": "lvlc/src/polyfills.bundle.5adbf.js",
+      "bytes": 14749
+    },
+    {
+      "path": "lvlc/index.c8f0f.js",
+      "bytes": 824
+    },
+    {
+      "path": "lvlc/application.081b5.js",
+      "bytes": 9040
+    },
+    {
+      "path": "lvlc/cocos-js/cc.a435d.js",
+      "bytes": 8088
+    },
+    {
+      "path": "lvlc/cocos-js/_virtual_cc-oh5XZhdy.js",
+      "bytes": 2094222
+    },
+    {
+      "path": "lvlc/src/settings.c6261.json",
+      "bytes": 21629
+    },
+    {
+      "path": "lvlc/cocos-js/spine.wasm-Cl5Wrs0U.js",
+      "bytes": 22167
+    },
+    {
+      "path": "lvlc/cocos-js/assets/spine-CC34fKUR.wasm",
+      "bytes": 205176
+    },
+    {
+      "path": "lvlc/src/chunks/bundle.c1b66.js",
+      "bytes": 9821
+    },
+    {
+      "path": "lvlc/assets/internal/index.63d56.js",
+      "bytes": 8006
+    },
+    {
+      "path": "lvlc/assets/internal/config.63d56.json",
+      "bytes": 2693
+    },
+    {
+      "path": "lvlc/assets/internal/import/07/07467f153.edfd7.json",
+      "bytes": 610535
+    },
+    {
+      "path": "recovery/709/firecrawl-capture/casino-wbgame.jiligames.com/lvlc/src/aeon-framework/scripts/utils/fflate.min.5fd4f.js",
+      "bytes": 33382
+    }
+  ],
+  "packageComplete": false,
+  "playableVerified": false,
+  "notes": "Captured public initial-load source/runtime/internal import asset. SSO/query URLs, HTML, APIs and placeholder logos excluded. Native game assets and full package are not yet reconciled."
+}
