@@ -1,0 +1,26 @@
+{
+  "gameId": 794,
+  "title": "Chicken Dash Jackpot",
+  "testedAt": "2026-12-26",
+  "sourcePage": "https://jiligames.com/PlusTrial/794/en-US",
+  "testMode": "Read-only public trial smoke test; no game controls, bets, wagers, spins or purchases clicked",
+  "canvas": {
+    "exists": true,
+    "id": "GameCanvas",
+    "width": 1920,
+    "height": 993,
+    "clientWidth": 1920,
+    "clientHeight": 993
+  },
+  "cocosRuntime": {
+    "present": true,
+    "version": "3.8.8"
+  },
+  "visibleLoadingOverlayText": ".",
+  "waitedSeconds": 20,
+  "overlayChanged": false,
+  "visibleErrorText": [],
+  "javascriptConsoleErrors": [],
+  "networkFailures": "Not reliably enumerated because the diagnostic request timed out; no failed-request absence is claimed.",
+  "conclusion": "The public trial page initializes a 1920x993 Cocos canvas and runtime objects with no reported JavaScript console errors, but the visible loading overlay remains '.' after 20 seconds. This is a runtime initialization observation only; the game did not reach a verified playable state. Two native TTFFont references remain unresolved. No gameplay action was taken."
+}
