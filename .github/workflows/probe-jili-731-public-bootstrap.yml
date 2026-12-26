@@ -74,7 +74,7 @@ jobs:
               shell=res.read(5*1024*1024+1)
               if len(shell)>5*1024*1024: raise RuntimeError("Trial HTML shell exceeds size limit")
               shell_text=shell.decode("utf-8","replace")
-              shell_text=re.sub(r'(?i)([?&]ssoKey=)[^&"\\'\\s]+',r'\\1[REDACTED]',shell_text)
+              shell_text=re.sub(r"(?i)([?&]ssoKey=)[^&\\s\\\"']+",r"\\1[REDACTED]",shell_text)
               shell_bytes=shell_text.encode("utf-8")
               shell_path=ROOT/"trial-shell.html"
               shell_path.write_bytes(shell_bytes)
