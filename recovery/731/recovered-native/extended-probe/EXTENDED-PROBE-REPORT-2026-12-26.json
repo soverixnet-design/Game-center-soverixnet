@@ -1,0 +1,40 @@
+{
+  "catalogue_id": 731,
+  "captured_at_utc": "2026-12-26T19:25:27Z",
+  "method": "anonymous_public_native_extension_probe",
+  "unresolved_input_count": 50,
+  "additional_extensions": [
+    "cconb",
+    "prefab",
+    "mtl",
+    "material",
+    "wav",
+    "ogg",
+    "m4a",
+    "mp4",
+    "webm",
+    "ktx",
+    "ktx2",
+    "pvr",
+    "pkm",
+    "wasm",
+    "zip",
+    "dat",
+    "bytes",
+    "jpeg",
+    "gif",
+    "svg",
+    "fnt",
+    "otf",
+    "woff",
+    "woff2"
+  ],
+  "candidate_requests": 1200,
+  "saved_candidates": 0,
+  "assets": [],
+  "limitations": [
+    "HTTP 200 and a non-HTML body do not by themselves prove the asset belongs to the expected runtime type.",
+    "Every candidate requires later format and UUID-row validation.",
+    "No authentication or access-control bypass; gameplay remains unverified."
+  ]
+}
