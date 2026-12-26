@@ -4,6 +4,15 @@
   "scope": "Public unauthenticated GET only; no cookies, credentials, session tokens, or form submissions.",
   "files": [
     {
+      "path": "trial-shell.html",
+      "url": "https://jiligames.com/PlusTrial/731/en-US",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 23210,
+      "sha256": "a924e1156598b2752ad3ef3260ab028adbbd51ab1be49101de32ebf04a8e5c96",
+      "saved": true
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/versions.json",
       "url": "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/assets/versions.json",
       "status": 200,
@@ -543,9 +552,9 @@
     "finalPath": "/plinkofootball/"
   },
   "summary": {
-    "checked": 53,
-    "http200": 53,
-    "saved": 53,
+    "checked": 54,
+    "http200": 54,
+    "saved": 54,
     "failed": 0
   }
 }
