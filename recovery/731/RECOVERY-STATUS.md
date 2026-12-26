@@ -1,58 +1,69 @@
 # JILI game 731 — public client asset recovery
 
-Date: 2026-12-26
+Date: 2026-12-27
 
 ## Scope
+
 - Catalogue ID: 731
 - Title: Plinko Football
 - Engine: Cocos Creator 3.8.8
-- Source: public, unauthenticated game trial assets only.
+- Source: public, unauthenticated game-trial assets only.
 - No authenticated launch, wagers, bets, payments, or access-control bypasses.
+- No Sharika Android app or Production D1 wallet changes.
 
-## Preserved source files
-- `assets/game/config.a8fda.json` — live game manifest (584 UUID entries).
-- `assets/game/index.a8fda.js` — game bundle loader.
-- `assets/game/game.a8fda.zip` — original 30-entry startup ZIP (5 import binary packs + 25 native resources).
-- `assets/game/import/09/09642f7c3.7ae65.json` — large public import JSON.
-- `cocos-js/cc.25ce2.js` — Cocos engine runtime.
-- `cocos-js/assets/spine-CC34fKUR.wasm` — Spine WASM runtime.
-- Public initial-load captures under `firecrawl-network/plinkofootball/`.
+## Native asset recovery
 
-## Corrected native-reference status — 2026-12-26
-- Live config references audited: 274 unique native resources.
+- Live game config references audited: 274 unique native resources.
 - Canonical mapping: `firecrawl-network/NATIVE-274-REFERENCE-MAPPING-2026-12-26.json`.
-- **274/274 references mapped; 0 unresolved.**
-- 222 original native files have per-file SHA-256 records in `firecrawl-network/NATIVE-222-SHA256-MANIFEST-2026-12-26.json`.
-- The last 50 `cc.Asset` resources were recovered by extracting custom hashed extensions from the public import JSON and applying the Cocos decoded-UUID native URL rule.
-- All 50 returned HTTP 200, were saved, SHA-256 verified, and validated as MP3 audio streams by ffprobe.
-- The 50 MP3 files total 44,690 bytes.
-- Two separately recovered font files are also preserved: `bahnschrift.ttf` and `MyriadProBold.ttf`.
-- Four previously supplemental captures (indices 286, 287, 300 and 311) are included in the canonical mapping; do not count them again.
-- Earlier probe runs: hashed-path probe 17,500 requests; short-name probe 22,200 requests; those did not produce new candidates. Custom-extension probe: 250 requests, 50 valid assets.
-- Do not use the former 224/274 or 228/274 status; those were superseded by the completed 274/274 mapping and final audit.
+- **274/274 native references mapped; 0 unresolved.**
+- All 274 mapped native assets are present in the reconstructed package and individually SHA-256 verified.
+- The original 222-native archive is preserved in 9 Base64 parts; its SHA-256 is `6d860e9aed75689fc3aed39b0cb6f179016dff60407460cf6c2becc67f39fbc0`.
+- The original startup ZIP contains 30 entries (5 import binaries and 25 native resources).
+- All six game import resources are preserved (five ZIP binaries plus the large JSON import).
+- 50 custom-extension assets were recovered as MP3 audio, SHA-256 verified, and ffprobe validated.
+- Two font files and four additional native captures are included in the canonical mapping; no duplicate counting.
+
+## Public bootstrap recovery — 2026-12-27
+
+- Public bootstrap report: `public-bootstrap/RECOVERY-REPORT.json`.
+- **62/62 public bootstrap assets returned HTTP 200 and were SHA-256 recorded.**
+- Total captured public bootstrap bytes: 10,639,151.
+- Preserved the official trial HTML shell at `public-bootstrap/trial-shell.html`; its redirected URL query string was not stored.
+- Captured Cocos browser bootstrap, SystemJS, settings/import map, Spine JS/WASM wrappers, Cocos fflate plugin, official logo, project main/internal bundles, import packs, four main native textures, project chunk, aeon versions manifest, and all versioned aeon core/feature bundles.
+- No SSO/demo session key was saved or reused.
 
 ## Reconstructed package
-- Package root: `recovery/731/package/`.
-- `PACKAGE-STATUS.json` records archive verification, 274/274 native SHA-256 checks, and package contents.
-- Package assembly workflow completed successfully (latest verified run `52000826145`).
-- This is a reconstructed public client asset directory, not yet a standalone playable build.
 
-## Original ZIP and import resources
-- Original startup ZIP: 30 entries, 5 import binaries and 25 native resources; inventory at `GAME-ZIP-ENTRY-INVENTORY.json`.
-- Large import JSON is separately preserved under `assets/game/import/09/`.
-- The separate 222-native archive is Base64-split into 9 parts under `binaries/jili-731-native-assets-2026-12-26.zip.b64.part001` through `part009`.
-- Archive size: 5,164,022 bytes; SHA-256: `6d860e9aed75689fc3aed39b0cb6f179016dff60407460cf6c2becc67f39fbc0`.
-- Archive metadata: `binaries/NATIVE-ARCHIVE-MANIFEST-2026-12-26.json`.
+- Package root: `recovery/731/package/`.
+- Includes the game bundle, all 274 mapped native files, six game import resources, Cocos runtime, Spine WASM, browser bootstrap, official HTML shell, project main/internal bundles and import packs, aeon shared runtime and feature bundles, fflate plugin, and logo.
+- **369 files total** including the package manifest.
+- `PACKAGE-MANIFEST.json` contains SHA-256 entries for the other 368 files; those files total 27,437,384 bytes. The manifest itself is 73,471 bytes.
+- Total package size including the manifest: **27,510,855 bytes**.
+- Package assembly workflow run: `52003841017` — success.
+- Package status: `package/PACKAGE-STATUS.json`.
+
+## Runtime verification
+
+- Official public trial smoke test: workflow run `52002569570` — success.
+  - Public trial route returned through its official redirect.
+  - Browser observed `LoadScene db://assets/Game.scene`.
+  - No page errors or failed JILI requests were recorded.
+  - No clicks, bets, forms, purchases, or login actions were performed.
+- Local reconstructed package boot: workflow run `52003656573` — success.
+  - Opened `package/index.html` on a local static server with no SSO key and no provider session.
+  - Browser observed `LoadScene db://assets/Game.scene`.
+  - 30 local responses returned HTTP 200; 0 local HTTP 404; 0 page errors.
+  - External Google Analytics was blocked; it is not required for the local client boot.
 
 ## Current verification boundary
-- Native-reference mapping and individual file integrity: **verified 274/274**.
-- Custom MP3 format validation: **verified 50/50**.
-- Reconstructed public client-asset package: **assembled successfully** at `recovery/731/package/`.
-- Package contains 286 files (15,712,008 bytes), including 274 native assets (all SHA-256 verified), six import resources, game config/loader, Cocos runtime and Spine WASM.
-- Package assembly workflow run: `52000826145` — success.
-- Standalone package, authorized provider launch, runtime rendering, audio playback and gameplay: **not verified**.
-- Standalone package: **not yet verified**.
-- Authorized provider launch integration: **not verified**.
-- In-game rendering, audio playback, and gameplay: **not verified**.
 
-## Launch-readiness follow-up — 2026-12-27\n- Bootstrap audit: `LAUNCH-READINESS-2026-12-27.md`.\n- The captured settings require `main`, `internal`, and `game` project bundles; the reconstructed package currently contains only `game` plus the Cocos runtime.\n- Application startup also preloads versioned remote `aeon` chunks and `aeon-script` / `aeon-loading` bundles. These were not part of the preserved initial capture.\n- A local harness was not created because it would be incomplete and could not provide a valid runtime test. No session token was fabricated and no access controls were bypassed.\n\nNo production Sharika resources, Android app, or D1 wallet are part of this recovery task.
+- Native mapping and per-file integrity: **verified 274/274**.
+- Public bootstrap assets: **verified 62/62**.
+- Package manifest: **verified 368/368 entries**.
+- Local Cocos client boot and Game.scene load: **verified**.
+- Official public trial Game.scene load: **observed**.
+- Standalone playable package: **not verified**.
+- Provider-authorized launch integration: **not verified**.
+- Actual in-game interaction, round execution, audio playback, and gameplay: **not verified**.
+
+The local boot test proves that the reconstructed static client reaches the Cocos Game.scene without a provider session. It does not prove that the game can start or complete a round. Any gameplay test must use a legitimate provider-issued demo/launch context; do not fabricate or reuse SSO tokens.
