@@ -75,7 +75,9 @@
         "game_native_resources_preserved",
         "44_of_45_game_import_packs_preserved",
         "one_game_import_pack_public_404",
-        "game_native_reference_count_345"
+        "game_native_reference_count_345",
+        "public_trial_canvas_running",
+        "game_zip_bundle_captured_and_preserved"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -94,7 +96,7 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "Game bundle manifest and loader preserved. 44 of 45 declared game import packs are publicly accessible and preserved; the remaining manifest-referenced pack returned HTTP 404. Two native resources preserved, while the manifest references 345 native versions. Runtime/gameplay completeness is unverified.",
+        "notes": "Public free-trial Cocos client reached the running canvas. The complete game ZIP resource (95,206 bytes) has been preserved as a binary Git blob in the repo. Manifest inventory shows 45 import packs: 44 public pack JSON files saved, one public path returns 404. 345 native versions are referenced; 2 native resources saved so far. ZIP extraction, all native files, API/launch requirements and independent gameplay validation remain outstanding.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
@@ -102,7 +104,10 @@
         "gameLoaderPreserved": true,
         "gameImportPackCount": 45,
         "gameImportPacksMissing": 1,
-        "gameNativeAssetsReferenced": 345
+        "gameNativeAssetsReferenced": 345,
+        "gameBundleZipPreserved": true,
+        "gameBundleZipPath": "recovery/737/assets/game/game.2f8ed.zip",
+        "gameBundleZipBytes": 95206
       }
     },
     {
