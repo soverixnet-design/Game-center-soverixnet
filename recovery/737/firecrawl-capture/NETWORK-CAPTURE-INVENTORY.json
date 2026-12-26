@@ -1,0 +1,103 @@
+{
+  "gameId": "737",
+  "gameName": "Jackpot Football",
+  "sourcePage": "https://jiligames.com/PlusTrial/737/en-US",
+  "capturedAt": "2026-12-26",
+  "method": "Public network response capture; no login or gameplay",
+  "responseCount": 11,
+  "files": [
+    {
+      "path": "recovery/737/firecrawl-capture/index.html",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/",
+      "contentType": "text/html; charset=utf-8",
+      "characters": 21662,
+      "gitBlobSha": "a001c057d701db6aabf8f355989b7c58867e3dd1",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/src/system.bundle.543e6.js",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/src/system.bundle.543e6.js",
+      "contentType": "text/javascript",
+      "characters": 12259,
+      "gitBlobSha": "f56a7b724904eaf490f1acfbd192ebc566b8bb27",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/src/import-map.5f72e.json",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/src/import-map.5f72e.json",
+      "contentType": "application/json; charset=utf-8",
+      "characters": 46,
+      "gitBlobSha": "518a9309406d104bb866ae2441143baa38a26266",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/index.dc053.js",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/index.dc053.js",
+      "contentType": "text/javascript; charset=utf-8",
+      "characters": 2159,
+      "gitBlobSha": "a8065b34b2c2c1ca06d2c5c2ea46494e19ae77b2",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/application.4b736.js",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/application.4b736.js",
+      "contentType": "text/javascript; charset=utf-8",
+      "characters": 11104,
+      "gitBlobSha": "7622da199647f2fc7a10188db046fe90c2d734dd",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/cocos-js/cc.25ce2.js",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/cocos-js/cc.25ce2.js",
+      "contentType": "text/javascript; charset=utf-8",
+      "characters": 1592005,
+      "gitBlobSha": "f4fd05b63ead624a0531466ee7f72cfcf64a4c2d",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/src/settings.3e694.json",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/src/settings.3e694.json",
+      "contentType": "application/json; charset=utf-8",
+      "characters": 21404,
+      "gitBlobSha": "d6f9a4adaa2e02425601e059d5faa022542c5acf",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/cocos-js/assets/spine-CC34fKUR.wasm",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/cocos-js/assets/spine-CC34fKUR.wasm",
+      "contentType": "application/wasm",
+      "characters": 273568,
+      "gitBlobSha": "bb963bb3da4833ad14eecce05c903c2c9df2806f",
+      "encoding": "base64"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/assets/main/config.9dcb0.json",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/main/config.9dcb0.json",
+      "contentType": "application/json; charset=utf-8",
+      "characters": 1113,
+      "gitBlobSha": "30ced1900eacdabfab177bfa824ef1a4f16cb509",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/assets/main/index.9dcb0.js",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/main/index.9dcb0.js",
+      "contentType": "text/javascript; charset=utf-8",
+      "characters": 476211,
+      "gitBlobSha": "cb6f0d657ef0eb0849affe923ea1e0d8a6f97739",
+      "encoding": "utf-8"
+    },
+    {
+      "path": "recovery/737/firecrawl-capture/assets/main/import/01/01136d8b1.2aef7.json",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/main/import/01/01136d8b1.2aef7.json",
+      "contentType": "application/json; charset=utf-8",
+      "characters": 9080,
+      "gitBlobSha": "131391c78bdcd15448d40562c6ad322652ef441c",
+      "encoding": "utf-8"
+    }
+  ],
+  "limitations": [
+    "Partial initial-load capture only; not a complete package.",
+    "Lazy-loaded native assets may be missing.",
+    "SHA-256 verification pending; Git blob SHAs recorded."
+  ]
+}
