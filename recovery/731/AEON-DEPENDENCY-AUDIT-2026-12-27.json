@@ -1,0 +1,113 @@
+{
+  "catalogueId": 731,
+  "title": "Plinko Football",
+  "auditDate": "2026-12-27",
+  "scope": "Static inspection of the public Cocos aeon shared-bundle manifests already captured for Game 731. No authenticated endpoints, cookies, session tokens, bets, or payments.",
+  "source": "recovery/731/package/aeon/3.8/web-mobile/assets/versions.json",
+  "versionsManifestAdvertises": {
+    "aeonBundleKeys": 20,
+    "featureBundleKeys": [
+      "aeon-backpack",
+      "aeon-bell",
+      "aeon-booster",
+      "aeon-buyChip",
+      "aeon-grandPrize",
+      "aeon-highlight",
+      "aeon-jackPot",
+      "aeon-livebet",
+      "aeon-loading",
+      "aeon-mission",
+      "aeon-mustHitBy",
+      "aeon-notification",
+      "aeon-popup",
+      "aeon-puzzleParcel",
+      "aeon-rankboard",
+      "aeon-script",
+      "aeon-simple",
+      "aeon-streaming",
+      "aeon-winmore"
+    ]
+  },
+  "inspectedFeatureBundleConfigs": [
+    {
+      "name": "aeon-backpack",
+      "uuidCount": 409,
+      "importVersionPairs": 6,
+      "nativeVersionPairs": 120
+    },
+    {
+      "name": "aeon-bell",
+      "uuidCount": 126,
+      "importVersionPairs": 6,
+      "nativeVersionPairs": 27
+    },
+    {
+      "name": "aeon-booster",
+      "uuidCount": 1114,
+      "importVersionPairs": 27,
+      "nativeVersionPairs": 377
+    },
+    {
+      "name": "aeon-buyChip",
+      "uuidCount": 65,
+      "importVersionPairs": 3,
+      "nativeVersionPairs": 21
+    },
+    {
+      "name": "aeon-grandPrize",
+      "uuidCount": 860,
+      "importVersionPairs": 32,
+      "nativeVersionPairs": 363
+    },
+    {
+      "name": "aeon-highlight",
+      "uuidCount": 303,
+      "importVersionPairs": 8,
+      "nativeVersionPairs": 95
+    },
+    {
+      "name": "aeon-jackPot",
+      "uuidCount": 1915,
+      "importVersionPairs": 33,
+      "nativeVersionPairs": 232
+    },
+    {
+      "name": "aeon-livebet",
+      "uuidCount": 138,
+      "importVersionPairs": 8,
+      "nativeVersionPairs": 41
+    }
+  ],
+  "partialTotals": {
+    "inspectedBundles": 8,
+    "uuidEntries": 4930,
+    "importVersionPairs": 123,
+    "nativeVersionPairs": 1276
+  },
+  "currentPackageInventory": {
+    "totalFilesIncludingManifest": 369,
+    "aeonDirectoryFiles": 44,
+    "aeonDirectoryCurrentlyContainsConfigsAndVersionedJavaScriptBundles": true,
+    "aeonImportAssetCoverage": "not yet recovered or verified",
+    "aeonNativeAssetCoverage": "not yet recovered or verified"
+  },
+  "recoveryAutomation": {
+    "intendedWorkflow": ".github/workflows/recover-jili-731-aeon-imports.yml",
+    "workflowCommit": "dd1db3045f7a4945e3a03e79bca72467a6782cac",
+    "workflowState": "active",
+    "triggerCommit": "6c6e97cadf80e53644340694080be5fb48375769",
+    "noRunFoundForTriggerCommit": true,
+    "existingPublicProbeWorkflowExtended": true,
+    "extensionCommit": "b15c7fa2599fbccac337d4a2da6ca5922badc0d4",
+    "extensionPurpose": "Attempt public unauthenticated GET of Cocos aeon import files derived from bundle config UUID/version mappings; save only HTTP 200 responses and record unresolved references."
+  },
+  "verificationBoundary": {
+    "currentAeonFeatureBundlesBootVerified": false,
+    "aeonImportFilesRecoveredByNewWorkflow": false,
+    "aeonNativeAssetsRecoveredByNewWorkflow": false,
+    "game731LocalGameSceneLoadVerified": true,
+    "gameplayVerified": false,
+    "standalonePackageVerified": false
+  },
+  "nextStep": "Run the extended public bootstrap workflow, inspect the import-recovery report, and then use recovered import metadata to derive exact native resource paths. Do not mark any guessed or failed path as recovered."
+}
