@@ -8,9 +8,9 @@
     "uniqueIds": 276,
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
-    "partialAssetRecoveries": 9,
-    "trialPagesObserved": 34,
-    "catalogueOnly": 236
+    "partialAssetRecoveries": 6,
+    "trialPagesObserved": 36,
+    "catalogueOnly": 240
   },
   "games": [
     {
@@ -1635,13 +1635,33 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Bu4OJBJObweXJxHQUDAVxBzgL0if9zK7c3b0DBtF.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/jcsQ8uogamUXHKGSSggy01cIgHlBcYN5iIYdByVa.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "five_public_static_assets_captured_http200_sha256_verified",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/573/en-US",
+      "clientCanvasContainerObserved": false,
+      "recoveryNotes": {
+        "repositoryPath": "recovery/discovered-trials/573/",
+        "captureReportPath": "recovery/discovered-trials/573/CAPTURE-REPORT.json",
+        "capturedStaticAssets": 5,
+        "capturedBytes": 47661,
+        "sha256Verified": true,
+        "browserCanvasVerified": false,
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": "Anonymous public trial GET returned HTTP 200. Five directly referenced public static files (47,661 bytes) were preserved with SHA-256 records. No browser canvas or gameplay verification; no login, private API, or access-control bypass."
+      }
     },
     {
       "catalogueId": 474,
@@ -5010,6 +5030,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T19:41:51Z",
-  "auditNote": "Game 731 audit: 224/274 native references mapped; 50 unresolved. The four previously supplemental binaries are now mapped to exact live config UUID/version rows 286, 287, 300 and 311 and are already included in the 224. No extra count. Alternative public URL probes yielded zero additional candidates. Gameplay remains unverified. No Sharika or production D1 changes."
+  "auditUpdatedAt": "2026-12-26T22:23:15Z",
+  "auditNote": "Game 573 Fortune Coins 2: anonymous public trial fetch HTTP 200; 5 direct static assets (47,661 bytes) preserved with SHA-256 records. Browser canvas, complete package and gameplay remain unverified. Transient redirect query credentials are not retained in report."
 }
