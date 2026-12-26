@@ -41,7 +41,7 @@ All listed resources returned HTTP 200 during the public trial-page inspection. 
 
 - Cocos runtime and client bootstrap scripts were publicly served.
 - Main manifest and its single declared import pack were preserved.
-- Internal manifest is preserved, but its import pack has not yet been copied into the repository.
+- Internal manifest and its single import pack are preserved in the repository.
 - Native asset references remain incomplete.
 - The game-specific launch configuration references a separate game bundle; that bundle was not recovered in this pass.
 - No gameplay test was performed; this is **not** a complete or playable package.
@@ -59,3 +59,10 @@ Transient SSO query strings were intentionally not stored or reused. No authenti
 - `assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.47bbc.webp` — 92 bytes (captured response representation; verify actual binary decoding before runtime use).
 
 These are preserved client resources, not proof of a complete game package. The main game-specific bundle, full native asset set, launch configuration and an end-to-end gameplay test remain outstanding.
+
+
+## Game bundle resources preserved — 2026-12-26
+
+The public Cocos `game` bundle manifest `assets/game/config.2f8ed.json` was accessible (HTTP 200) and declares 820 UUID entries. The game loader `assets/game/index.2f8ed.js`, 10 game import resources, and 2 native resources were preserved. The native resources were captured as base64 text and require binary decoding before runtime use.
+
+**Status:** substantially expanded partial client recovery; still not a complete or playable package. Manifest-to-file reconciliation, remaining native resources, launch requirements, and end-to-end gameplay validation remain outstanding. Temporary SSO query parameters were not saved or reused.
