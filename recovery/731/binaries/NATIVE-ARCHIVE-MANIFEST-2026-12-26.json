@@ -1,0 +1,16 @@
+{
+  "catalogueId": 731,
+  "title": "Plinko Football",
+  "archive": "jili-731-native-assets-2026-12-26.zip.b64.part001..part009",
+  "archiveFormat": "ZIP, Base64 split into 9 text parts",
+  "archiveBytes": 5164022,
+  "archiveSha256": "6d860e9aed75689fc3aed39b0cb6f179016dff60407460cf6c2becc67f39fbc0",
+  "base64Characters": 6885364,
+  "sourceFiles": 222,
+  "sourceBytes": 10068760,
+  "failedDownloads": 0,
+  "perFileSha256Manifest": "../firecrawl-network/NATIVE-222-SHA256-MANIFEST-2026-12-26.json",
+  "reassembly": "Concatenate part001 through part009 in numeric order, Base64-decode the concatenated text, then extract the resulting ZIP.",
+  "branch": "jili-catalog-inventory",
+  "generatedAt": "2026-12-26"
+}
