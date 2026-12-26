@@ -1,0 +1,60 @@
+{
+  "gameId": 737,
+  "title": "Jackpot Football",
+  "auditedAt": "2026-12-26",
+  "bundles": {
+    "game": {
+      "configPath": "recovery/737/runtime-assets/assets/game/config.2f8ed.json",
+      "indexPath": "recovery/737/runtime-assets/assets/game/index.2f8ed.js",
+      "uuidSlots": 820,
+      "nativeReferences": 345,
+      "nativeRecovered": 345,
+      "importReferences": 415,
+      "importRecovered": 415,
+      "nativeCoverage": "345/345",
+      "importCoverage": "415/415"
+    },
+    "main": {
+      "configPath": "recovery/737/runtime-assets/assets/main/config.9dcb0.json",
+      "indexPath": "recovery/737/runtime-assets/assets/main/index.9dcb0.js",
+      "uuidSlots": 20,
+      "nativeReferences": 5,
+      "nativeRecovered": 5,
+      "importReferences": 1,
+      "importRecovered": 1,
+      "additionalNativeArchive": "recovery/737/binaries/jili-737-main-native-assets-2026-12-26.zip.b64",
+      "additionalNativeFiles": 2,
+      "initialNetworkNativeResponses": 3
+    },
+    "internal": {
+      "configPath": "recovery/737/runtime-assets/assets/internal/config.58359.json",
+      "indexPath": "recovery/737/runtime-assets/assets/internal/index.58359.js",
+      "uuidSlots": 19,
+      "nativeReferences": 0,
+      "nativeRecovered": 0,
+      "importReferences": 1,
+      "importRecovered": 1
+    }
+  },
+  "runtimeBootstrap": {
+    "archivePath": "recovery/737/binaries/jili-737-runtime-bootstrap-2026-12-26.zip.b64",
+    "archiveSha256": "dee6ca031551f82e6a26c0d4220223d19137b504650240d99ca29c738f81e052",
+    "files": [
+      "style.02f4a.css",
+      "src/system.bundle.543e6.js",
+      "src/import-map.5f72e.json",
+      "index.dc053.js"
+    ]
+  },
+  "binaryPreservation": {
+    "originalGameZip": "recovery/737/binaries/game-2f8ed-original-2026-12-26.zip.b64",
+    "spineWasm": "recovery/737/binaries/spine-CC34fKUR-2026-12-26.wasm.b64",
+    "allArchivesStoredAsBase64Text": true
+  },
+  "notes": [
+    "All manifest-listed native/import resources in game, main and internal bundle configs are accounted for and preserved in GitHub files/archives.",
+    "All recovered binary archives are stored as Base64 text; decode to restore ZIP/WASM bytes before extraction/use.",
+    "No bet, wager, purchase or account action was performed.",
+    "A separate runtime smoke test is still needed before marking the standalone game playable."
+  ]
+}
