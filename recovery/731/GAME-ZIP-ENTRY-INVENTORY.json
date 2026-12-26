@@ -1,0 +1,162 @@
+{
+  "catalogueId": 731,
+  "title": "Plinko Football",
+  "archive": "assets/game/game.a8fda.zip",
+  "archiveSizeBytes": 279410,
+  "entryCount": 30,
+  "importBinaryEntries": 5,
+  "nativeBinaryEntries": 25,
+  "totalUncompressedBytes": 775671,
+  "entries": [
+    {
+      "path": "import/0c/0ce57e759.b04fc.bin",
+      "sizeBytes": 54608,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/54/54e08c55-4315-4da2-b62a-a9632ce442a5.8f88a.bin",
+      "sizeBytes": 29168,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/60/60175f61-41da-41bc-b591-95b4318bb1b8.23c7a.bin",
+      "sizeBytes": 30440,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/76/76ffa1f0-fb80-46ac-aae1-66b45491fc7b.4b009.bin",
+      "sizeBytes": 29528,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/c5/c5dcbf9b-a1b3-4573-ad46-04de9f6f85d9.17dd8.bin",
+      "sizeBytes": 17654,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/00/00849832-c32c-47fa-b1e5-d81588ba71b4.c646c.plist",
+      "sizeBytes": 3824,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/04/0480268b-9607-4af9-8591-f1e70be6effe.72f3a.astc",
+      "sizeBytes": 100816,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/06/06f619d3-7982-4d79-8b56-ead4443a94fa.f69f8.bin",
+      "sizeBytes": 6125,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/10/10307f9c-2940-48e8-8dc3-b1e41906e12b.75a40.bin",
+      "sizeBytes": 8649,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/16/16b3cdbfa.cd50d.astc",
+      "sizeBytes": 3344,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/1a/1a896a829.4fff4.astc",
+      "sizeBytes": 50192,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/1b/1b2c1edac.cda6a.astc",
+      "sizeBytes": 123920,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/1b/1bc9dabbf.e69f7.astc",
+      "sizeBytes": 10576,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/2d/2da83330-30b9-4066-a808-41abe1fca277.309ac.bin",
+      "sizeBytes": 13847,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/34/3438481d-90ca-49de-be58-31199da8eefb.213c8.bin",
+      "sizeBytes": 3032,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/59/5948402b-62d5-4557-b466-e4419d575f9d.b3a2c.bin",
+      "sizeBytes": 17647,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/5a/5a254b14-deff-4cef-8004-a4082dfb68b1.0a0ea.bin",
+      "sizeBytes": 9047,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/62/62fb7584-9cef-4fd6-b26d-5850f58c6e46.4ae80.astc",
+      "sizeBytes": 71360,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/87/87699f82-7354-45f2-8db8-0968cd204e1e.18dc4.astc",
+      "sizeBytes": 58384,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/9f/9fd78114-cab1-4a37-9da2-6324fad0cf72.0fe39.astc",
+      "sizeBytes": 18512,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/b1/b156b76f-0d5b-4570-8a29-19ca7b36d670.b0414.bin",
+      "sizeBytes": 13741,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/ba/ba31a0b5-b9d1-4787-bee8-47b40e12fde4.9c4b2.bin",
+      "sizeBytes": 7194,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/be/beec77f6-c50e-4ab0-8449-ab35ba224588.2e4fc.astc",
+      "sizeBytes": 16400,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/c0/c0a52ce6-63f8-4b07-b973-05f215edbd70.319c9.bin",
+      "sizeBytes": 15628,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/cb/cbebd31d-30e5-45b0-b9a1-b2f2a60ec673.5674f.bin",
+      "sizeBytes": 6396,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/d0/d039b10c-da3e-4ac4-bb35-61d9fcc77bc1.5f1e8.bin",
+      "sizeBytes": 1868,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/d5/d5add72d-fc9b-4fdf-99bb-c1c0c366f494.e7e54.astc",
+      "sizeBytes": 528,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/d7/d7babcd1-2f8d-4559-bc15-81bcc03d2a7b.90e2f.bin",
+      "sizeBytes": 8097,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/d8/d8f15edd-ca41-4c2c-b92f-72c89c5cdd0c.88688.bin",
+      "sizeBytes": 23498,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/f1/f172be98-cf6f-4e09-b8f4-e42a848efd37.37a7a.astc",
+      "sizeBytes": 21648,
+      "extractedToRepository": false
+    }
+  ]
+}
