@@ -2,10 +2,15 @@
   "catalogueId": 731,
   "title": "Plinko Football",
   "generatedBy": "scripts/recovery/assemble_jili_731_package.py",
-  "filesBeforeManifest": 285,
-  "totalBytesBeforeManifest": 15707481,
+  "filesBeforeManifest": 286,
+  "totalBytesBeforeManifest": 15712008,
   "sha256PerFile": true,
   "files": [
+    {
+      "path": "PACKAGE-STATUS.json",
+      "bytes": 4527,
+      "sha256": "34497ac280c6a1f39460560e6b439da94cf65321984ab346e3ac7b7a21459f46"
+    },
     {
       "path": "assets/game/config.a8fda.json",
       "bytes": 49860,
