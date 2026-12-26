@@ -1,0 +1,55 @@
+{
+  "generatedAtUtc": "2026-12-26T18:13:31Z",
+  "method": "anonymous_public_https_get",
+  "downloadedAndVerified": 4,
+  "entries": [
+    {
+      "gameId": 731,
+      "slug": "plinkofootball",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5/bahnschrift.ttf",
+      "repositoryPath": "recovery/731/recovered-native/bahnschrift.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 371380,
+      "sha256": "bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd",
+      "fontSignature": "00010000"
+    },
+    {
+      "gameId": 731,
+      "slug": "plinkofootball",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf",
+      "repositoryPath": "recovery/731/recovered-native/MyriadProBold.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 96484,
+      "sha256": "ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160",
+      "fontSignature": "4f54544f"
+    },
+    {
+      "gameId": 794,
+      "slug": "chickendash3",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5/bahnschrift.ttf",
+      "repositoryPath": "recovery/794/recovered-native/bahnschrift.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 371380,
+      "sha256": "bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd",
+      "fontSignature": "00010000"
+    },
+    {
+      "gameId": 794,
+      "slug": "chickendash3",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf",
+      "repositoryPath": "recovery/794/recovered-native/MyriadProBold.ttf",
+      "status": 200,
+      "contentType": "font/ttf",
+      "bytes": 96484,
+      "sha256": "ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160",
+      "fontSignature": "4f54544f"
+    }
+  ],
+  "limitations": [
+    "Only the four named public font binaries are included.",
+    "Gameplay remains unverified."
+  ]
+}
