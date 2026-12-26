@@ -238,10 +238,10 @@
         "gameZipBundleObserved": false,
         "packageComplete": false,
         "playableVerified": false,
-        "notes": "Public initial-load source capture saved in recovery/719/firecrawl-network/. The capture bundle contains 15 network response records; individual source/config files include the Cocos runtime, loader scripts, settings, import manifests and internal configuration. Package completeness and native-asset reconciliation remain unverified. No gameplay test performed.",
+        "notes": "11 individual public initial-load source/config files are present in recovery/719/firecrawl-network/, plus SOURCE-BUNDLE.json containing the captured response bundle. Includes Cocos runtime, loader scripts, settings, import manifests and internal configuration. Package completeness and native-asset reconciliation remain unverified. No gameplay test performed.",
         "firecrawlNetworkCapturePath": "recovery/719/firecrawl-network/",
-        "firecrawlNetworkCapturedFiles": 15,
-        "firecrawlNetworkCaptureCommit": "817d7f35bcc9dbf3ec36ee1772a646668321b4c8"
+        "firecrawlNetworkCapturedFiles": 11,
+        "firecrawlNetworkCaptureCommit": "e7ac35ef086ef53090a21502d2b455f8ec1286c7"
       }
     },
     {
