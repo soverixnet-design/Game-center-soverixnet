@@ -1,20 +1,123 @@
 {
   "catalogueId": 731,
   "title": "Plinko Football",
-  "capturedAtUtc": "2026-12-26T19:49:50Z",
-  "method": "anonymous_public_exact_cocos_native_extension_probe",
-  "unresolvedInputCount": 50,
-  "candidateRequests": 50,
+  "capturedAtUtc": "2026-12-26T19:51:24Z",
+  "method": "anonymous_public_custom_native_extension_probe_with_path_variants",
+  "unresolvedInputCount": 250,
+  "candidateRequests": 250,
+  "pathVariants": [
+    "compressed_uuid_engine",
+    "decoded_uuid",
+    "compressed_uuid_percent_encoded",
+    "asset_path_hash_prefixed",
+    "asset_path_hash_unprefixed"
+  ],
   "extensionSource": "recovery/731/assets/game/import/09/09642f7c3.7ae65.json",
   "loaderSource": "recovery/731/cocos-js/cc.25ce2.js",
   "loaderRule": "native/{uuid[:2]}/{uuid}.{nativeVersion}{nativeExt}",
-  "savedCandidates": 0,
+  "savedCandidates": 50,
   "assets": [
+    {
+      "index": 7,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/qw6dbszg2gf.bccfa.fxw84fywxw6",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 7,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/qw/qw6dbszg2gf.bccfa.fxw84fywxw6",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
     {
       "index": 7,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/08/08CkLSEllNBaSvYKX1t3vU.bccfa.fxw84fywxw6",
       "httpStatus": 404,
       "status": "http_error"
+    },
+    {
+      "index": 7,
+      "uuid": "08CkLSEllNBaSvYKX1t3vU",
+      "decodedUuid": "080a42d2-1259-4d05-a4af-60a5f5b77bd4",
+      "version": "bccfa",
+      "assetPathToken": "qw6dbszg2gf",
+      "extension": ".fxw84fywxw6",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "qw6dbszg2gf",
+            ".fxw84fywxw6"
+          ],
+          "importPath": "$[5][14][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/08/080a42d2-1259-4d05-a4af-60a5f5b77bd4.bccfa.fxw84fywxw6",
+      "loaderPath": "native/08/080a42d2-1259-4d05-a4af-60a5f5b77bd4.bccfa.fxw84fywxw6",
+      "engineExpectedPath": "native/08/08CkLSEllNBaSvYKX1t3vU.bccfa.fxw84fywxw6",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 972,
+      "sha256": "a0554c3cfdb2c09752d0c39494b321ede1e3e55683d8051116f700641b32aa07",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/007-decoded_uuid-08CkLSEllNBaSvYKX1t3vU.bccfa.fxw84fywxw6",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 7,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/08/08CkLSEllNBaSvYKX1t3vU.bccfa.fxw84fywxw6",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 9,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/gjs5xf9thm.9885d.p4e2694z2ur",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 9,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/gj/gjs5xf9thm.9885d.p4e2694z2ur",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 9,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0a/0aJTfVHMxFb7xQGmNboA11.9885d.p4e2694z2ur",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 9,
+      "uuid": "0aJTfVHMxFb7xQGmNboA11",
+      "decodedUuid": "0a2537d5-1ccc-456f-bc50-1a635ba00d75",
+      "version": "9885d",
+      "assetPathToken": "gjs5xf9thm",
+      "extension": ".p4e2694z2ur",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "gjs5xf9thm",
+            ".p4e2694z2ur"
+          ],
+          "importPath": "$[5][16][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0a/0a2537d5-1ccc-456f-bc50-1a635ba00d75.9885d.p4e2694z2ur",
+      "loaderPath": "native/0a/0a2537d5-1ccc-456f-bc50-1a635ba00d75.9885d.p4e2694z2ur",
+      "engineExpectedPath": "native/0a/0aJTfVHMxFb7xQGmNboA11.9885d.p4e2694z2ur",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 927,
+      "sha256": "b91e96fbcdc841d39ec39f27bf89b8a43f1e0758bdadab06098969880fe45180",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/009-decoded_uuid-0aJTfVHMxFb7xQGmNboA11.9885d.p4e2694z2ur",
+      "status": "unclassified_public_candidate"
     },
     {
       "index": 9,
@@ -29,6 +132,102 @@
       "status": "http_error"
     },
     {
+      "index": 12,
+      "uuid": "0dBIIKdaBCw6t/h3E5wIj2",
+      "decodedUuid": "0d04820a-75a0-42c3-ab7f-877139c088f6",
+      "version": "5ebcb",
+      "assetPathToken": "f8o3t1si3ei",
+      "extension": ".akqw584gjhv",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "f8o3t1si3ei",
+            ".akqw584gjhv"
+          ],
+          "importPath": "$[5][22][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0d/0d04820a-75a0-42c3-ab7f-877139c088f6.5ebcb.akqw584gjhv",
+      "loaderPath": "native/0d/0d04820a-75a0-42c3-ab7f-877139c088f6.5ebcb.akqw584gjhv",
+      "engineExpectedPath": "native/0d/0dBIIKdaBCw6t/h3E5wIj2.5ebcb.akqw584gjhv",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 929,
+      "sha256": "dedfb569efcecdeae00438ccbf749ce2721e12d26416a0debb884ae084684f06",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/012-decoded_uuid-0dBIIKdaBCw6t/h3E5wIj2.5ebcb.akqw584gjhv",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 12,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f8o3t1si3ei.5ebcb.akqw584gjhv",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 12,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f8/f8o3t1si3ei.5ebcb.akqw584gjhv",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 12,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0d/0dBIIKdaBCw6t%2Fh3E5wIj2.5ebcb.akqw584gjhv",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 24,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/wfeflg3hwfq.6d345.g8fqkh6jypd",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 24,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/13/13uZLIUk5Mhp1VwJht1WBV.6d345.g8fqkh6jypd",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 24,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/wf/wfeflg3hwfq.6d345.g8fqkh6jypd",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 24,
+      "uuid": "13uZLIUk5Mhp1VwJht1WBV",
+      "decodedUuid": "13b992c8-524e-4c86-9d55-c0986dd56055",
+      "version": "6d345",
+      "assetPathToken": "wfeflg3hwfq",
+      "extension": ".g8fqkh6jypd",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "wfeflg3hwfq",
+            ".g8fqkh6jypd"
+          ],
+          "importPath": "$[5][41][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/13/13b992c8-524e-4c86-9d55-c0986dd56055.6d345.g8fqkh6jypd",
+      "loaderPath": "native/13/13b992c8-524e-4c86-9d55-c0986dd56055.6d345.g8fqkh6jypd",
+      "engineExpectedPath": "native/13/13uZLIUk5Mhp1VwJht1WBV.6d345.g8fqkh6jypd",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 866,
+      "sha256": "b5a767502636bf18fe4b9c012113f8a598aa364329bb78c7213506cc76397c56",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/024-decoded_uuid-13uZLIUk5Mhp1VwJht1WBV.6d345.g8fqkh6jypd",
+      "status": "unclassified_public_candidate"
+    },
+    {
       "index": 24,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/13/13uZLIUk5Mhp1VwJht1WBV.6d345.g8fqkh6jypd",
       "httpStatus": 404,
@@ -39,6 +238,102 @@
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1c/1cNW8VXDpAIp/A9Q9b2Sve.a8f62.lk47nqd4rq",
       "httpStatus": 404,
       "status": "http_error"
+    },
+    {
+      "index": 33,
+      "uuid": "1cNW8VXDpAIp/A9Q9b2Sve",
+      "decodedUuid": "1c356f15-5c3a-4022-9fc0-f50f5bd92bde",
+      "version": "a8f62",
+      "assetPathToken": "epcmipyo1b5",
+      "extension": ".lk47nqd4rq",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "epcmipyo1b5",
+            ".lk47nqd4rq"
+          ],
+          "importPath": "$[5][72][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1c/1c356f15-5c3a-4022-9fc0-f50f5bd92bde.a8f62.lk47nqd4rq",
+      "loaderPath": "native/1c/1c356f15-5c3a-4022-9fc0-f50f5bd92bde.a8f62.lk47nqd4rq",
+      "engineExpectedPath": "native/1c/1cNW8VXDpAIp/A9Q9b2Sve.a8f62.lk47nqd4rq",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 814,
+      "sha256": "e54addd8910a6a42ab7f5afb26880be87bb3d38c1414deffe74936a92306c65d",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/033-decoded_uuid-1cNW8VXDpAIp/A9Q9b2Sve.a8f62.lk47nqd4rq",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 33,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ep/epcmipyo1b5.a8f62.lk47nqd4rq",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 33,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1c/1cNW8VXDpAIp%2FA9Q9b2Sve.a8f62.lk47nqd4rq",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 33,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/epcmipyo1b5.a8f62.lk47nqd4rq",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 35,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/7k/7k10195sasl.90e18.3b4rqskz4ra",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 35,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1e/1eI9e8VCxC85X4gx5YYU6t.90e18.3b4rqskz4ra",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 35,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/7k10195sasl.90e18.3b4rqskz4ra",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 35,
+      "uuid": "1eI9e8VCxC85X4gx5YYU6t",
+      "decodedUuid": "1e23d7bc-542c-42f3-95f8-831e58614ead",
+      "version": "90e18",
+      "assetPathToken": "7k10195sasl",
+      "extension": ".3b4rqskz4ra",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "7k10195sasl",
+            ".3b4rqskz4ra"
+          ],
+          "importPath": "$[5][80][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1e/1e23d7bc-542c-42f3-95f8-831e58614ead.90e18.3b4rqskz4ra",
+      "loaderPath": "native/1e/1e23d7bc-542c-42f3-95f8-831e58614ead.90e18.3b4rqskz4ra",
+      "engineExpectedPath": "native/1e/1eI9e8VCxC85X4gx5YYU6t.90e18.3b4rqskz4ra",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 906,
+      "sha256": "e45c9d7010f22cea162c0d41d4f46abd7407164655e96693d5c9019020df5d1f",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/035-decoded_uuid-1eI9e8VCxC85X4gx5YYU6t.90e18.3b4rqskz4ra",
+      "status": "unclassified_public_candidate"
     },
     {
       "index": 35,
@@ -53,14 +348,158 @@
       "status": "http_error"
     },
     {
+      "index": 42,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/24/248%2BXfOVZOlb1wge9L5vQz.e8c9a.4rv6uck70gq",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 42,
+      "uuid": "248+XfOVZOlb1wge9L5vQz",
+      "decodedUuid": "24f3e5df-3956-4e95-bd70-81ef4be6f433",
+      "version": "e8c9a",
+      "assetPathToken": "7le3crp8ppb",
+      "extension": ".4rv6uck70gq",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "7le3crp8ppb",
+            ".4rv6uck70gq"
+          ],
+          "importPath": "$[5][96][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/24/24f3e5df-3956-4e95-bd70-81ef4be6f433.e8c9a.4rv6uck70gq",
+      "loaderPath": "native/24/24f3e5df-3956-4e95-bd70-81ef4be6f433.e8c9a.4rv6uck70gq",
+      "engineExpectedPath": "native/24/248+XfOVZOlb1wge9L5vQz.e8c9a.4rv6uck70gq",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 921,
+      "sha256": "9dfa6f25bd56a33173f28eeb816a0b91823b5318d6fe9e59c5b6397bf7930263",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/042-decoded_uuid-248+XfOVZOlb1wge9L5vQz.e8c9a.4rv6uck70gq",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 42,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/7l/7le3crp8ppb.e8c9a.4rv6uck70gq",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 42,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/7le3crp8ppb.e8c9a.4rv6uck70gq",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 49,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/y8/y8eo3kvctug.90c08.lbgc7nxnv1",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 49,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2c/2cYgyjy%2BRFjLl2ojdmDjgd.90c08.lbgc7nxnv1",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 49,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/y8eo3kvctug.90c08.lbgc7nxnv1",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 49,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2c/2cYgyjy+RFjLl2ojdmDjgd.90c08.lbgc7nxnv1",
       "httpStatus": 404,
       "status": "http_error"
     },
     {
+      "index": 49,
+      "uuid": "2cYgyjy+RFjLl2ojdmDjgd",
+      "decodedUuid": "2c620ca3-cbe4-458c-b976-a237660e381d",
+      "version": "90c08",
+      "assetPathToken": "y8eo3kvctug",
+      "extension": ".lbgc7nxnv1",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "y8eo3kvctug",
+            ".lbgc7nxnv1"
+          ],
+          "importPath": "$[5][109][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2c/2c620ca3-cbe4-458c-b976-a237660e381d.90c08.lbgc7nxnv1",
+      "loaderPath": "native/2c/2c620ca3-cbe4-458c-b976-a237660e381d.90c08.lbgc7nxnv1",
+      "engineExpectedPath": "native/2c/2cYgyjy+RFjLl2ojdmDjgd.90c08.lbgc7nxnv1",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 968,
+      "sha256": "32b7f1009e88b6b9c94c4f9862e910a0fe0e2316de95cbf520bf17d2cc404caf",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/049-decoded_uuid-2cYgyjy+RFjLl2ojdmDjgd.90c08.lbgc7nxnv1",
+      "status": "unclassified_public_candidate"
+    },
+    {
       "index": 53,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2d/2d0HuMqixCe5PMgpt4m/iA.883dc.8dum5nmlarf",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 53,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2d/2d0HuMqixCe5PMgpt4m%2FiA.883dc.8dum5nmlarf",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 53,
+      "uuid": "2d0HuMqixCe5PMgpt4m/iA",
+      "decodedUuid": "2dd07b8c-aa2c-427b-93cc-829b789bf880",
+      "version": "883dc",
+      "assetPathToken": "dyuryc5nyav",
+      "extension": ".8dum5nmlarf",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "dyuryc5nyav",
+            ".8dum5nmlarf"
+          ],
+          "importPath": "$[5][116][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2d/2dd07b8c-aa2c-427b-93cc-829b789bf880.883dc.8dum5nmlarf",
+      "loaderPath": "native/2d/2dd07b8c-aa2c-427b-93cc-829b789bf880.883dc.8dum5nmlarf",
+      "engineExpectedPath": "native/2d/2d0HuMqixCe5PMgpt4m/iA.883dc.8dum5nmlarf",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 863,
+      "sha256": "8f0c841fa6bda3e9775e987d3c0a55c3e47e9f09501c0c6527902e8798604e35",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/053-decoded_uuid-2d0HuMqixCe5PMgpt4m/iA.883dc.8dum5nmlarf",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 53,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dy/dyuryc5nyav.883dc.8dum5nmlarf",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 53,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dyuryc5nyav.883dc.8dum5nmlarf",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -71,8 +510,152 @@
       "status": "http_error"
     },
     {
+      "index": 69,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/42/42x7T8XvtIp5wwVS%2FJqGuf.ea7dd.uhjnltuar7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 69,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4djzil3m4hy.ea7dd.uhjnltuar7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 69,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4d/4djzil3m4hy.ea7dd.uhjnltuar7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 69,
+      "uuid": "42x7T8XvtIp5wwVS/JqGuf",
+      "decodedUuid": "42c7b4fc-5efb-48a7-9c30-552fc9a86b9f",
+      "version": "ea7dd",
+      "assetPathToken": "4djzil3m4hy",
+      "extension": ".uhjnltuar7",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "4djzil3m4hy",
+            ".uhjnltuar7"
+          ],
+          "importPath": "$[5][152][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/42/42c7b4fc-5efb-48a7-9c30-552fc9a86b9f.ea7dd.uhjnltuar7",
+      "loaderPath": "native/42/42c7b4fc-5efb-48a7-9c30-552fc9a86b9f.ea7dd.uhjnltuar7",
+      "engineExpectedPath": "native/42/42x7T8XvtIp5wwVS/JqGuf.ea7dd.uhjnltuar7",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 986,
+      "sha256": "3a805223233ee7e4916f1da3337a7f5712e3d934f62727416ddf3191ff467ab3",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/069-decoded_uuid-42x7T8XvtIp5wwVS/JqGuf.ea7dd.uhjnltuar7",
+      "status": "unclassified_public_candidate"
+    },
+    {
       "index": 75,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4a/4a76rlUpBEbI/zSKdlNd78.49e82.665ug4yfo4i",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 75,
+      "uuid": "4a76rlUpBEbI/zSKdlNd78",
+      "decodedUuid": "4aefaae5-5290-446c-8ff3-48a76535defc",
+      "version": "49e82",
+      "assetPathToken": "zd9mqh35rv",
+      "extension": ".665ug4yfo4i",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "zd9mqh35rv",
+            ".665ug4yfo4i"
+          ],
+          "importPath": "$[5][167][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4a/4aefaae5-5290-446c-8ff3-48a76535defc.49e82.665ug4yfo4i",
+      "loaderPath": "native/4a/4aefaae5-5290-446c-8ff3-48a76535defc.49e82.665ug4yfo4i",
+      "engineExpectedPath": "native/4a/4a76rlUpBEbI/zSKdlNd78.49e82.665ug4yfo4i",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 912,
+      "sha256": "5225ac7984ca0ce2c314b4cf1e5ef5de9b30e6048c579fa6bff30f6e82bdec7d",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/075-decoded_uuid-4a76rlUpBEbI/zSKdlNd78.49e82.665ug4yfo4i",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 75,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4a/4a76rlUpBEbI%2FzSKdlNd78.49e82.665ug4yfo4i",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 75,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/zd/zd9mqh35rv.49e82.665ug4yfo4i",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 75,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/zd9mqh35rv.49e82.665ug4yfo4i",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 76,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4c/4c6gPBXG5DWY9QyhJpfgIH.ffb1c.igqrwazgg8",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 76,
+      "uuid": "4c6gPBXG5DWY9QyhJpfgIH",
+      "decodedUuid": "4cea03c1-5c6e-4359-8f50-ca12697e0207",
+      "version": "ffb1c",
+      "assetPathToken": "dx7k3hwa8u",
+      "extension": ".igqrwazgg8",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "dx7k3hwa8u",
+            ".igqrwazgg8"
+          ],
+          "importPath": "$[5][169][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4c/4cea03c1-5c6e-4359-8f50-ca12697e0207.ffb1c.igqrwazgg8",
+      "loaderPath": "native/4c/4cea03c1-5c6e-4359-8f50-ca12697e0207.ffb1c.igqrwazgg8",
+      "engineExpectedPath": "native/4c/4c6gPBXG5DWY9QyhJpfgIH.ffb1c.igqrwazgg8",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 771,
+      "sha256": "f6e6ef22bd41075c000ed8e54ff8ae06ef9751d9127372d58c9a3753137f6463",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/076-decoded_uuid-4c6gPBXG5DWY9QyhJpfgIH.ffb1c.igqrwazgg8",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 76,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dx/dx7k3hwa8u.ffb1c.igqrwazgg8",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 76,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dx7k3hwa8u.ffb1c.igqrwazgg8",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -84,7 +667,103 @@
     },
     {
       "index": 91,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c2/c26wzp7ptu6.10b3b.fahyru727d8",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 91,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/5d/5dZjdvcfVBsbCjLGVetd5i.10b3b.fahyru727d8",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 91,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c26wzp7ptu6.10b3b.fahyru727d8",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 91,
+      "uuid": "5dZjdvcfVBsbCjLGVetd5i",
+      "decodedUuid": "5d66376f-71f5-41b1-b0a3-2c655eb5de62",
+      "version": "10b3b",
+      "assetPathToken": "c26wzp7ptu6",
+      "extension": ".fahyru727d8",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "c26wzp7ptu6",
+            ".fahyru727d8"
+          ],
+          "importPath": "$[5][200][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/5d/5d66376f-71f5-41b1-b0a3-2c655eb5de62.10b3b.fahyru727d8",
+      "loaderPath": "native/5d/5d66376f-71f5-41b1-b0a3-2c655eb5de62.10b3b.fahyru727d8",
+      "engineExpectedPath": "native/5d/5dZjdvcfVBsbCjLGVetd5i.10b3b.fahyru727d8",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 997,
+      "sha256": "d33538d2b2d6a5c58882c1f52851d4957296db8fdd166c04c34c3198a63886c3",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/091-decoded_uuid-5dZjdvcfVBsbCjLGVetd5i.10b3b.fahyru727d8",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 91,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/5d/5dZjdvcfVBsbCjLGVetd5i.10b3b.fahyru727d8",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 92,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/5e/5eATArs4pJkJ7jjBdmSxk4.2b76f.k17s1umcl9c",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 92,
+      "uuid": "5eATArs4pJkJ7jjBdmSxk4",
+      "decodedUuid": "5e01302b-b38a-4990-9ee3-8c17664b1938",
+      "version": "2b76f",
+      "assetPathToken": "4r4qq47pfll",
+      "extension": ".k17s1umcl9c",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "4r4qq47pfll",
+            ".k17s1umcl9c"
+          ],
+          "importPath": "$[5][202][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/5e/5e01302b-b38a-4990-9ee3-8c17664b1938.2b76f.k17s1umcl9c",
+      "loaderPath": "native/5e/5e01302b-b38a-4990-9ee3-8c17664b1938.2b76f.k17s1umcl9c",
+      "engineExpectedPath": "native/5e/5eATArs4pJkJ7jjBdmSxk4.2b76f.k17s1umcl9c",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 906,
+      "sha256": "7d782e38a6e72e85afc2e7dc6effcc9bd0fac917f63476fcb51c7b142fbdfd4f",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/092-decoded_uuid-5eATArs4pJkJ7jjBdmSxk4.2b76f.k17s1umcl9c",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 92,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4r/4r4qq47pfll.2b76f.k17s1umcl9c",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 92,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4r4qq47pfll.2b76f.k17s1umcl9c",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -101,14 +780,206 @@
       "status": "http_error"
     },
     {
+      "index": 99,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/60/607zZrzkpBHIsuiDnSBQS%2F.1c621.12nuqruwjzhp",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 99,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/i3/i3nt8ubyzgb.1c621.12nuqruwjzhp",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 99,
+      "uuid": "607zZrzkpBHIsuiDnSBQS/",
+      "decodedUuid": "60ef366b-ce4a-411c-8b2e-8839d20504bf",
+      "version": "1c621",
+      "assetPathToken": "i3nt8ubyzgb",
+      "extension": ".12nuqruwjzhp",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "i3nt8ubyzgb",
+            ".12nuqruwjzhp"
+          ],
+          "importPath": "$[5][211][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/60/60ef366b-ce4a-411c-8b2e-8839d20504bf.1c621.12nuqruwjzhp",
+      "loaderPath": "native/60/60ef366b-ce4a-411c-8b2e-8839d20504bf.1c621.12nuqruwjzhp",
+      "engineExpectedPath": "native/60/607zZrzkpBHIsuiDnSBQS/.1c621.12nuqruwjzhp",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 824,
+      "sha256": "3d2b3ee9e1f66258e698d7ec148734f1212bdccca483f9675e823143564c7dd3",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/099-decoded_uuid-607zZrzkpBHIsuiDnSBQS/.1c621.12nuqruwjzhp",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 99,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/i3nt8ubyzgb.1c621.12nuqruwjzhp",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 107,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/66/66w/vCmYpNApwvKBivT189.61207.t335slw1z3e",
       "httpStatus": 404,
       "status": "http_error"
     },
     {
+      "index": 107,
+      "uuid": "66w/vCmYpNApwvKBivT189",
+      "decodedUuid": "66c3fbc2-998a-4d02-9c2f-2818af4f5f3d",
+      "version": "61207",
+      "assetPathToken": "0dopf1is1ch",
+      "extension": ".t335slw1z3e",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "0dopf1is1ch",
+            ".t335slw1z3e"
+          ],
+          "importPath": "$[5][224][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/66/66c3fbc2-998a-4d02-9c2f-2818af4f5f3d.61207.t335slw1z3e",
+      "loaderPath": "native/66/66c3fbc2-998a-4d02-9c2f-2818af4f5f3d.61207.t335slw1z3e",
+      "engineExpectedPath": "native/66/66w/vCmYpNApwvKBivT189.61207.t335slw1z3e",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 934,
+      "sha256": "a7c05d842ef491cbeadebcc2229d247f408eba3366a280f00f9d9bd81ee771f3",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/107-decoded_uuid-66w/vCmYpNApwvKBivT189.61207.t335slw1z3e",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 107,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/66/66w%2FvCmYpNApwvKBivT189.61207.t335slw1z3e",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 107,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0d/0dopf1is1ch.61207.t335slw1z3e",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 107,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0dopf1is1ch.61207.t335slw1z3e",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 108,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/68/689g/SgidECKQ9uTJKEcoO.96a14.kfwamrr53b",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 108,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/68/689g%2FSgidECKQ9uTJKEcoO.96a14.kfwamrr53b",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 108,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dx/dxjz8h2vf6.96a14.kfwamrr53b",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 108,
+      "uuid": "689g/SgidECKQ9uTJKEcoO",
+      "decodedUuid": "68f60fd2-8227-4408-a43d-b9324a11ca0e",
+      "version": "96a14",
+      "assetPathToken": "dxjz8h2vf6",
+      "extension": ".kfwamrr53b",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "dxjz8h2vf6",
+            ".kfwamrr53b"
+          ],
+          "importPath": "$[5][226][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/68/68f60fd2-8227-4408-a43d-b9324a11ca0e.96a14.kfwamrr53b",
+      "loaderPath": "native/68/68f60fd2-8227-4408-a43d-b9324a11ca0e.96a14.kfwamrr53b",
+      "engineExpectedPath": "native/68/689g/SgidECKQ9uTJKEcoO.96a14.kfwamrr53b",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 804,
+      "sha256": "4d84dd989ac18cb5b9900cc12d68b8b8af4f9097c2e0a61799cae731c399e021",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/108-decoded_uuid-689g/SgidECKQ9uTJKEcoO.96a14.kfwamrr53b",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 108,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dxjz8h2vf6.96a14.kfwamrr53b",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 112,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/6e/6eWUPkBoRKiJ2qMoB1oBmy.c83f9.anhsl88ml4",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 112,
+      "uuid": "6eWUPkBoRKiJ2qMoB1oBmy",
+      "decodedUuid": "6e5943e4-0684-4a88-9daa-328075a019b2",
+      "version": "c83f9",
+      "assetPathToken": "xnv8jhc797l",
+      "extension": ".anhsl88ml4",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "xnv8jhc797l",
+            ".anhsl88ml4"
+          ],
+          "importPath": "$[5][236][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/6e/6e5943e4-0684-4a88-9daa-328075a019b2.c83f9.anhsl88ml4",
+      "loaderPath": "native/6e/6e5943e4-0684-4a88-9daa-328075a019b2.c83f9.anhsl88ml4",
+      "engineExpectedPath": "native/6e/6eWUPkBoRKiJ2qMoB1oBmy.c83f9.anhsl88ml4",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 837,
+      "sha256": "23a8ce9aef74c4c0a1f8c379739e88dcb5aa025a2ee95e11fa180db803f7465d",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/112-decoded_uuid-6eWUPkBoRKiJ2qMoB1oBmy.c83f9.anhsl88ml4",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 112,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/xn/xnv8jhc797l.c83f9.anhsl88ml4",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 112,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/xnv8jhc797l.c83f9.anhsl88ml4",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -125,8 +996,152 @@
       "status": "http_error"
     },
     {
+      "index": 116,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/71/71eEGbw%2F1GE5y0dH%2FuFBWB.4f61e.8g4tll5yfie",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 116,
+      "uuid": "71eEGbw/1GE5y0dH/uFBWB",
+      "decodedUuid": "7178419b-c3fd-4613-9cb4-747fee141581",
+      "version": "4f61e",
+      "assetPathToken": "m7wd2y9bdin",
+      "extension": ".8g4tll5yfie",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "m7wd2y9bdin",
+            ".8g4tll5yfie"
+          ],
+          "importPath": "$[5][242][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/71/7178419b-c3fd-4613-9cb4-747fee141581.4f61e.8g4tll5yfie",
+      "loaderPath": "native/71/7178419b-c3fd-4613-9cb4-747fee141581.4f61e.8g4tll5yfie",
+      "engineExpectedPath": "native/71/71eEGbw/1GE5y0dH/uFBWB.4f61e.8g4tll5yfie",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 921,
+      "sha256": "2ca04a8f3f9c74e3f3aa60747f294d91f8d2d01c533e01603f08722f2ad5c004",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/116-decoded_uuid-71eEGbw/1GE5y0dH/uFBWB.4f61e.8g4tll5yfie",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 116,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/m7/m7wd2y9bdin.4f61e.8g4tll5yfie",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 116,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/m7wd2y9bdin.4f61e.8g4tll5yfie",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 117,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/74/74kTYhKkJMuqCpwtEgZmm+.bcb00.ubnajpeydyh",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 117,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/74/74kTYhKkJMuqCpwtEgZmm%2B.bcb00.ubnajpeydyh",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 117,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/z7/z7pzwix0sf8.bcb00.ubnajpeydyh",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 117,
+      "uuid": "74kTYhKkJMuqCpwtEgZmm+",
+      "decodedUuid": "74913621-2a42-4cba-a0a9-c2d1206669be",
+      "version": "bcb00",
+      "assetPathToken": "z7pzwix0sf8",
+      "extension": ".ubnajpeydyh",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "z7pzwix0sf8",
+            ".ubnajpeydyh"
+          ],
+          "importPath": "$[5][244][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/74/74913621-2a42-4cba-a0a9-c2d1206669be.bcb00.ubnajpeydyh",
+      "loaderPath": "native/74/74913621-2a42-4cba-a0a9-c2d1206669be.bcb00.ubnajpeydyh",
+      "engineExpectedPath": "native/74/74kTYhKkJMuqCpwtEgZmm+.bcb00.ubnajpeydyh",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 965,
+      "sha256": "4057e9544c772f5a5c4f43fe865dc354679b34e5d44ae64c2c3199ee0101fb21",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/117-decoded_uuid-74kTYhKkJMuqCpwtEgZmm+.bcb00.ubnajpeydyh",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 117,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/z7pzwix0sf8.bcb00.ubnajpeydyh",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 127,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/85/85n2hCtMtJ8qRwMDsmZYLD.58d02.kzxb6uzfeos",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 127,
+      "uuid": "85n2hCtMtJ8qRwMDsmZYLD",
+      "decodedUuid": "859f6842-b4cb-49f2-a470-303b266582c3",
+      "version": "58d02",
+      "assetPathToken": "bts82ej468l",
+      "extension": ".kzxb6uzfeos",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "bts82ej468l",
+            ".kzxb6uzfeos"
+          ],
+          "importPath": "$[5][269][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/85/859f6842-b4cb-49f2-a470-303b266582c3.58d02.kzxb6uzfeos",
+      "loaderPath": "native/85/859f6842-b4cb-49f2-a470-303b266582c3.58d02.kzxb6uzfeos",
+      "engineExpectedPath": "native/85/85n2hCtMtJ8qRwMDsmZYLD.58d02.kzxb6uzfeos",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 957,
+      "sha256": "58b0aba52b4bb1cdaa187cb863d13f36a7e79cfddd00b583fe95ad99af37f361",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/127-decoded_uuid-85n2hCtMtJ8qRwMDsmZYLD.58d02.kzxb6uzfeos",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 127,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/bt/bts82ej468l.58d02.kzxb6uzfeos",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 127,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/bts82ej468l.58d02.kzxb6uzfeos",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -143,6 +1158,102 @@
       "status": "http_error"
     },
     {
+      "index": 135,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4t/4t59tnw28ki.3da00.vy9bup6rw5",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 135,
+      "uuid": "8fjpmEDpxPmIpjT5l2dGj5",
+      "decodedUuid": "8f8e9984-0e9c-4f98-8a63-4f99767468f9",
+      "version": "3da00",
+      "assetPathToken": "4t59tnw28ki",
+      "extension": ".vy9bup6rw5",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "4t59tnw28ki",
+            ".vy9bup6rw5"
+          ],
+          "importPath": "$[5][284][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/8f/8f8e9984-0e9c-4f98-8a63-4f99767468f9.3da00.vy9bup6rw5",
+      "loaderPath": "native/8f/8f8e9984-0e9c-4f98-8a63-4f99767468f9.3da00.vy9bup6rw5",
+      "engineExpectedPath": "native/8f/8fjpmEDpxPmIpjT5l2dGj5.3da00.vy9bup6rw5",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 908,
+      "sha256": "31d04ca50e143f0bca498faf7d2ecf517a33b7b3f12a68ddf9eed2f602d536a7",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/135-decoded_uuid-8fjpmEDpxPmIpjT5l2dGj5.3da00.vy9bup6rw5",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 135,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4t59tnw28ki.3da00.vy9bup6rw5",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 135,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/8f/8fjpmEDpxPmIpjT5l2dGj5.3da00.vy9bup6rw5",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 140,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/91/91wwALZmdJMaNT8LuM0hVk.62010.l3msn42g00s",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 140,
+      "uuid": "91wwALZmdJMaNT8LuM0hVk",
+      "decodedUuid": "91c3000b-6667-4931-a353-f0bb8cd21564",
+      "version": "62010",
+      "assetPathToken": "y93tefrhk9d",
+      "extension": ".l3msn42g00s",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "y93tefrhk9d",
+            ".l3msn42g00s"
+          ],
+          "importPath": "$[5][292][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/91/91c3000b-6667-4931-a353-f0bb8cd21564.62010.l3msn42g00s",
+      "loaderPath": "native/91/91c3000b-6667-4931-a353-f0bb8cd21564.62010.l3msn42g00s",
+      "engineExpectedPath": "native/91/91wwALZmdJMaNT8LuM0hVk.62010.l3msn42g00s",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 864,
+      "sha256": "b771dc34110d23e8c6c6bf1cbf0befe495ba7bcf089ddbfa341c97a1c73ee40a",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/140-decoded_uuid-91wwALZmdJMaNT8LuM0hVk.62010.l3msn42g00s",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 140,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/y9/y93tefrhk9d.62010.l3msn42g00s",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 140,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/y93tefrhk9d.62010.l3msn42g00s",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 140,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/91/91wwALZmdJMaNT8LuM0hVk.62010.l3msn42g00s",
       "httpStatus": 404,
@@ -151,6 +1262,102 @@
     {
       "index": 143,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/94/94s3/3WxVEbJkLOuJ/RJrk.d4df2.ol9yteobk0g",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 143,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/94/94s3%2F3WxVEbJkLOuJ%2FRJrk.d4df2.ol9yteobk0g",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 143,
+      "uuid": "94s3/3WxVEbJkLOuJ/RJrk",
+      "decodedUuid": "94b37ff7-5b15-446c-990b-3ae27f449ae4",
+      "version": "d4df2",
+      "assetPathToken": "6xu73xp161n",
+      "extension": ".ol9yteobk0g",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "6xu73xp161n",
+            ".ol9yteobk0g"
+          ],
+          "importPath": "$[5][298][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/94/94b37ff7-5b15-446c-990b-3ae27f449ae4.d4df2.ol9yteobk0g",
+      "loaderPath": "native/94/94b37ff7-5b15-446c-990b-3ae27f449ae4.d4df2.ol9yteobk0g",
+      "engineExpectedPath": "native/94/94s3/3WxVEbJkLOuJ/RJrk.d4df2.ol9yteobk0g",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 954,
+      "sha256": "174f736f3ac3c1c4731464b81952e7d4b10ad0d7fee51756cf3971947fb2d3c2",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/143-decoded_uuid-94s3/3WxVEbJkLOuJ/RJrk.d4df2.ol9yteobk0g",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 143,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/6xu73xp161n.d4df2.ol9yteobk0g",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 143,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/6x/6xu73xp161n.d4df2.ol9yteobk0g",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 150,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/9a/9a7iKHNz1PupTi03Q0R8pu.0760f.ayqofdlw3f",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 150,
+      "uuid": "9a7iKHNz1PupTi03Q0R8pu",
+      "decodedUuid": "9aee2287-373d-4fba-94e2-d3743447ca6e",
+      "version": "0760f",
+      "assetPathToken": "xom9wkcm2s",
+      "extension": ".ayqofdlw3f",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "xom9wkcm2s",
+            ".ayqofdlw3f"
+          ],
+          "importPath": "$[5][312][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/9a/9aee2287-373d-4fba-94e2-d3743447ca6e.0760f.ayqofdlw3f",
+      "loaderPath": "native/9a/9aee2287-373d-4fba-94e2-d3743447ca6e.0760f.ayqofdlw3f",
+      "engineExpectedPath": "native/9a/9a7iKHNz1PupTi03Q0R8pu.0760f.ayqofdlw3f",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 803,
+      "sha256": "8e7a83f7c5e4c89b4015dbbb4225286fb34200cd34229c748b86a56258097981",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/150-decoded_uuid-9a7iKHNz1PupTi03Q0R8pu.0760f.ayqofdlw3f",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 150,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/xo/xom9wkcm2s.0760f.ayqofdlw3f",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 150,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/xom9wkcm2s.0760f.ayqofdlw3f",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -167,14 +1374,206 @@
       "status": "http_error"
     },
     {
+      "index": 158,
+      "uuid": "a0YVnf+JFGz56xDnftAgx0",
+      "decodedUuid": "a06159df-f891-46cf-9eb1-0e77ed020c74",
+      "version": "b0216",
+      "assetPathToken": "gbh4seqia4r",
+      "extension": ".em2910zwnxo",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "gbh4seqia4r",
+            ".em2910zwnxo"
+          ],
+          "importPath": "$[5][328][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a0/a06159df-f891-46cf-9eb1-0e77ed020c74.b0216.em2910zwnxo",
+      "loaderPath": "native/a0/a06159df-f891-46cf-9eb1-0e77ed020c74.b0216.em2910zwnxo",
+      "engineExpectedPath": "native/a0/a0YVnf+JFGz56xDnftAgx0.b0216.em2910zwnxo",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 951,
+      "sha256": "e84c39a6e04194cb35fcdb28e1d05a992b740415e076b9226d5189f767c1f931",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/158-decoded_uuid-a0YVnf+JFGz56xDnftAgx0.b0216.em2910zwnxo",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 158,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a0/a0YVnf%2BJFGz56xDnftAgx0.b0216.em2910zwnxo",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 158,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/gb/gbh4seqia4r.b0216.em2910zwnxo",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 158,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/gbh4seqia4r.b0216.em2910zwnxo",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 166,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a4/a4U+/BEr9I0Z+nD+0h7Ibr.e8bf0.xi1ef6yh0ba",
       "httpStatus": 404,
       "status": "http_error"
     },
     {
+      "index": 166,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a4/a4U%2B%2FBEr9I0Z%2BnD%2B0h7Ibr.e8bf0.xi1ef6yh0ba",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 166,
+      "uuid": "a4U+/BEr9I0Z+nD+0h7Ibr",
+      "decodedUuid": "a453efc1-12bf-48d1-9fa7-0fed21ec86eb",
+      "version": "e8bf0",
+      "assetPathToken": "btt89eo5tts",
+      "extension": ".xi1ef6yh0ba",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "btt89eo5tts",
+            ".xi1ef6yh0ba"
+          ],
+          "importPath": "$[5][339][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a4/a453efc1-12bf-48d1-9fa7-0fed21ec86eb.e8bf0.xi1ef6yh0ba",
+      "loaderPath": "native/a4/a453efc1-12bf-48d1-9fa7-0fed21ec86eb.e8bf0.xi1ef6yh0ba",
+      "engineExpectedPath": "native/a4/a4U+/BEr9I0Z+nD+0h7Ibr.e8bf0.xi1ef6yh0ba",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 875,
+      "sha256": "e996b9c04a09b4008edc997252caa79fceacd70e13d6de5c6d041b2ab4df33fd",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/166-decoded_uuid-a4U+/BEr9I0Z+nD+0h7Ibr.e8bf0.xi1ef6yh0ba",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 166,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/bt/btt89eo5tts.e8bf0.xi1ef6yh0ba",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 166,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/btt89eo5tts.e8bf0.xi1ef6yh0ba",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 167,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a6/a6QARVhEdF+agXeh4rIi2B.2d512.bhuxhqc6xbm",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 167,
+      "uuid": "a6QARVhEdF+agXeh4rIi2B",
+      "decodedUuid": "a6400455-8447-45f9-a817-7a1e2b222d81",
+      "version": "2d512",
+      "assetPathToken": "nkc8wincgf",
+      "extension": ".bhuxhqc6xbm",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "nkc8wincgf",
+            ".bhuxhqc6xbm"
+          ],
+          "importPath": "$[5][340][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a6/a6400455-8447-45f9-a817-7a1e2b222d81.2d512.bhuxhqc6xbm",
+      "loaderPath": "native/a6/a6400455-8447-45f9-a817-7a1e2b222d81.2d512.bhuxhqc6xbm",
+      "engineExpectedPath": "native/a6/a6QARVhEdF+agXeh4rIi2B.2d512.bhuxhqc6xbm",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 952,
+      "sha256": "a90169bc14330c20ffa2eeeac04e273c63ee496f7edd25851d5ac4bd76fae992",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/167-decoded_uuid-a6QARVhEdF+agXeh4rIi2B.2d512.bhuxhqc6xbm",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 167,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a6/a6QARVhEdF%2BagXeh4rIi2B.2d512.bhuxhqc6xbm",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 167,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/nk/nkc8wincgf.2d512.bhuxhqc6xbm",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 167,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/nkc8wincgf.2d512.bhuxhqc6xbm",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 170,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a7/a7DZlLd1JKuoh2vcJLqNCE.6314a.i4ryplwohu",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 170,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/or/orgy33jqx4f.6314a.i4ryplwohu",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 170,
+      "uuid": "a7DZlLd1JKuoh2vcJLqNCE",
+      "decodedUuid": "a70d994b-7752-4aba-8876-bdc24ba8d084",
+      "version": "6314a",
+      "assetPathToken": "orgy33jqx4f",
+      "extension": ".i4ryplwohu",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "orgy33jqx4f",
+            ".i4ryplwohu"
+          ],
+          "importPath": "$[5][345][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a7/a70d994b-7752-4aba-8876-bdc24ba8d084.6314a.i4ryplwohu",
+      "loaderPath": "native/a7/a70d994b-7752-4aba-8876-bdc24ba8d084.6314a.i4ryplwohu",
+      "engineExpectedPath": "native/a7/a7DZlLd1JKuoh2vcJLqNCE.6314a.i4ryplwohu",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 882,
+      "sha256": "3deb45abf589dc3a295a93ee0ca0c54f485d2aef02dba21b82d64a3e68f27379",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/170-decoded_uuid-a7DZlLd1JKuoh2vcJLqNCE.6314a.i4ryplwohu",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 170,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/orgy33jqx4f.6314a.i4ryplwohu",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -191,6 +1590,102 @@
       "status": "http_error"
     },
     {
+      "index": 185,
+      "uuid": "b7E/lamApJBLvJYyPi+wTx",
+      "decodedUuid": "b713f95a-980a-4904-bbc9-6323e2fb04f1",
+      "version": "30e67",
+      "assetPathToken": "265w6p32s61",
+      "extension": ".hfyj0qj7u34",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "265w6p32s61",
+            ".hfyj0qj7u34"
+          ],
+          "importPath": "$[5][377][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b7/b713f95a-980a-4904-bbc9-6323e2fb04f1.30e67.hfyj0qj7u34",
+      "loaderPath": "native/b7/b713f95a-980a-4904-bbc9-6323e2fb04f1.30e67.hfyj0qj7u34",
+      "engineExpectedPath": "native/b7/b7E/lamApJBLvJYyPi+wTx.30e67.hfyj0qj7u34",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 926,
+      "sha256": "328f2c9e018bba1cb2cc64c08dd06625667c8aab73910c6387bc45d566e3ea02",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/185-decoded_uuid-b7E/lamApJBLvJYyPi+wTx.30e67.hfyj0qj7u34",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 185,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b7/b7E%2FlamApJBLvJYyPi%2BwTx.30e67.hfyj0qj7u34",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 185,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/26/265w6p32s61.30e67.hfyj0qj7u34",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 185,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/265w6p32s61.30e67.hfyj0qj7u34",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 186,
+      "uuid": "b8ypawEzxIYaCl8Tb2fUaC",
+      "decodedUuid": "b8ca96b0-133c-4861-a0a5-f136f67d4682",
+      "version": "68261",
+      "assetPathToken": "8jt94q9praa",
+      "extension": ".ng5cdsr81b",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "8jt94q9praa",
+            ".ng5cdsr81b"
+          ],
+          "importPath": "$[5][379][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b8/b8ca96b0-133c-4861-a0a5-f136f67d4682.68261.ng5cdsr81b",
+      "loaderPath": "native/b8/b8ca96b0-133c-4861-a0a5-f136f67d4682.68261.ng5cdsr81b",
+      "engineExpectedPath": "native/b8/b8ypawEzxIYaCl8Tb2fUaC.68261.ng5cdsr81b",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 762,
+      "sha256": "d26ab50ba5aad8d5a11149073b97264fd40779d49f303d2ce31da16a8b3e3fe8",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/186-decoded_uuid-b8ypawEzxIYaCl8Tb2fUaC.68261.ng5cdsr81b",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 186,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b8/b8ypawEzxIYaCl8Tb2fUaC.68261.ng5cdsr81b",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 186,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/8j/8jt94q9praa.68261.ng5cdsr81b",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 186,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/8jt94q9praa.68261.ng5cdsr81b",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 186,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b8/b8ypawEzxIYaCl8Tb2fUaC.68261.ng5cdsr81b",
       "httpStatus": 404,
@@ -203,8 +1698,152 @@
       "status": "http_error"
     },
     {
+      "index": 187,
+      "uuid": "b9h7J2d6dJwZ4Mgn3XFHU4",
+      "decodedUuid": "b987b276-77a7-49c1-9e0c-827dd7147538",
+      "version": "70d37",
+      "assetPathToken": "7oosmsz4pzg",
+      "extension": ".rqk5se2yfrc",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "7oosmsz4pzg",
+            ".rqk5se2yfrc"
+          ],
+          "importPath": "$[5][380][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b9/b987b276-77a7-49c1-9e0c-827dd7147538.70d37.rqk5se2yfrc",
+      "loaderPath": "native/b9/b987b276-77a7-49c1-9e0c-827dd7147538.70d37.rqk5se2yfrc",
+      "engineExpectedPath": "native/b9/b9h7J2d6dJwZ4Mgn3XFHU4.70d37.rqk5se2yfrc",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 820,
+      "sha256": "f47166539cd96e7063c5a0fc79bc04bf10cda0ec1a071062985373436360011d",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/187-decoded_uuid-b9h7J2d6dJwZ4Mgn3XFHU4.70d37.rqk5se2yfrc",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 187,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/7o/7oosmsz4pzg.70d37.rqk5se2yfrc",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 187,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/7oosmsz4pzg.70d37.rqk5se2yfrc",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 187,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b9/b9h7J2d6dJwZ4Mgn3XFHU4.70d37.rqk5se2yfrc",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 194,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c1Zw%2F94qtABZYLf1jlztL9.04c0d.7at3yubfygi",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 194,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c1Zw/94qtABZYLf1jlztL9.04c0d.7at3yubfygi",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 194,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/tf/tfwtus9s7cs.04c0d.7at3yubfygi",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 194,
+      "uuid": "c1Zw/94qtABZYLf1jlztL9",
+      "decodedUuid": "c1670ffd-e2ab-4005-960b-7f58e5ced2fd",
+      "version": "04c0d",
+      "assetPathToken": "tfwtus9s7cs",
+      "extension": ".7at3yubfygi",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "tfwtus9s7cs",
+            ".7at3yubfygi"
+          ],
+          "importPath": "$[5][400][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c1670ffd-e2ab-4005-960b-7f58e5ced2fd.04c0d.7at3yubfygi",
+      "loaderPath": "native/c1/c1670ffd-e2ab-4005-960b-7f58e5ced2fd.04c0d.7at3yubfygi",
+      "engineExpectedPath": "native/c1/c1Zw/94qtABZYLf1jlztL9.04c0d.7at3yubfygi",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 889,
+      "sha256": "444b1ff04c6be4d001101ee7d4134e42e5a27b4aabbe74721149625e49eb711c",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/194-decoded_uuid-c1Zw/94qtABZYLf1jlztL9.04c0d.7at3yubfygi",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 194,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/tfwtus9s7cs.04c0d.7at3yubfygi",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 195,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c14JRV3cJNf71g0tURpk3x.87482.gdvrkhuspjc",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 195,
+      "uuid": "c14JRV3cJNf71g0tURpk3x",
+      "decodedUuid": "c1e09455-ddc2-4d7f-bd60-d2d511a64df1",
+      "version": "87482",
+      "assetPathToken": "ibfx64ae1",
+      "extension": ".gdvrkhuspjc",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "ibfx64ae1",
+            ".gdvrkhuspjc"
+          ],
+          "importPath": "$[5][401][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c1e09455-ddc2-4d7f-bd60-d2d511a64df1.87482.gdvrkhuspjc",
+      "loaderPath": "native/c1/c1e09455-ddc2-4d7f-bd60-d2d511a64df1.87482.gdvrkhuspjc",
+      "engineExpectedPath": "native/c1/c14JRV3cJNf71g0tURpk3x.87482.gdvrkhuspjc",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 824,
+      "sha256": "706eb7fe9d1fcf1acdddcb40124ed2030d45222897680180c5d4d4ff93c26fc5",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/195-decoded_uuid-c14JRV3cJNf71g0tURpk3x.87482.gdvrkhuspjc",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 195,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ib/ibfx64ae1.87482.gdvrkhuspjc",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 195,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ibfx64ae1.87482.gdvrkhuspjc",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -221,8 +1860,152 @@
       "status": "http_error"
     },
     {
+      "index": 199,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/tv/tv8g2x8x9nh.bdbdb.xwv9noq2fle",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 199,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/tv8g2x8x9nh.bdbdb.xwv9noq2fle",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 199,
+      "uuid": "c3Z7Rs6EJD4LtJ6RMfALmw",
+      "decodedUuid": "c367b46c-e842-43e0-bb49-e9131f00b9b0",
+      "version": "bdbdb",
+      "assetPathToken": "tv8g2x8x9nh",
+      "extension": ".xwv9noq2fle",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "tv8g2x8x9nh",
+            ".xwv9noq2fle"
+          ],
+          "importPath": "$[5][409][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c3/c367b46c-e842-43e0-bb49-e9131f00b9b0.bdbdb.xwv9noq2fle",
+      "loaderPath": "native/c3/c367b46c-e842-43e0-bb49-e9131f00b9b0.bdbdb.xwv9noq2fle",
+      "engineExpectedPath": "native/c3/c3Z7Rs6EJD4LtJ6RMfALmw.bdbdb.xwv9noq2fle",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 782,
+      "sha256": "df7b93aa3900e6dd21b1aaa5023a222d65efe325b65a4603ea24ff053e24a941",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/199-decoded_uuid-c3Z7Rs6EJD4LtJ6RMfALmw.bdbdb.xwv9noq2fle",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 199,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c3/c3Z7Rs6EJD4LtJ6RMfALmw.bdbdb.xwv9noq2fle",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 202,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c6/c6TfWfY4lIbpAR2D4Z2JBF.be96c.4iu2nty4uns",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 202,
+      "uuid": "c6TfWfY4lIbpAR2D4Z2JBF",
+      "decodedUuid": "c64df59f-6389-486e-9011-d83e19d89045",
+      "version": "be96c",
+      "assetPathToken": "sggwkvfb73",
+      "extension": ".4iu2nty4uns",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "sggwkvfb73",
+            ".4iu2nty4uns"
+          ],
+          "importPath": "$[5][414][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c6/c64df59f-6389-486e-9011-d83e19d89045.be96c.4iu2nty4uns",
+      "loaderPath": "native/c6/c64df59f-6389-486e-9011-d83e19d89045.be96c.4iu2nty4uns",
+      "engineExpectedPath": "native/c6/c6TfWfY4lIbpAR2D4Z2JBF.be96c.4iu2nty4uns",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 873,
+      "sha256": "785a00d2b0185378a1ceaddea57c53dc305cd03d9ee47c34e5267cfc348c5b49",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/202-decoded_uuid-c6TfWfY4lIbpAR2D4Z2JBF.be96c.4iu2nty4uns",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 202,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/sg/sggwkvfb73.be96c.4iu2nty4uns",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 202,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/sggwkvfb73.be96c.4iu2nty4uns",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 202,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c6/c6TfWfY4lIbpAR2D4Z2JBF.be96c.4iu2nty4uns",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 205,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ca/caygAjdZhP6IeCNXKlKptn.a0d4c.uov8bmvd82j",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 205,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/an/an4s9z6cvza.a0d4c.uov8bmvd82j",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 205,
+      "uuid": "caygAjdZhP6IeCNXKlKptn",
+      "decodedUuid": "caca0023-7598-4fe8-8782-3572a52a9b67",
+      "version": "a0d4c",
+      "assetPathToken": "an4s9z6cvza",
+      "extension": ".uov8bmvd82j",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "an4s9z6cvza",
+            ".uov8bmvd82j"
+          ],
+          "importPath": "$[5][420][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ca/caca0023-7598-4fe8-8782-3572a52a9b67.a0d4c.uov8bmvd82j",
+      "loaderPath": "native/ca/caca0023-7598-4fe8-8782-3572a52a9b67.a0d4c.uov8bmvd82j",
+      "engineExpectedPath": "native/ca/caygAjdZhP6IeCNXKlKptn.a0d4c.uov8bmvd82j",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 941,
+      "sha256": "97404528b63ad2ec32a04678f1aed7ec346d2a3f4652168ae8b3ec2f1dc4d4a3",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/205-decoded_uuid-caygAjdZhP6IeCNXKlKptn.a0d4c.uov8bmvd82j",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 205,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/an4s9z6cvza.a0d4c.uov8bmvd82j",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -239,8 +2022,152 @@
       "status": "http_error"
     },
     {
+      "index": 206,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cb/cb34DTMOVA%2FKa7CuhNHF6w.4f498.0g9dkziju0f",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 206,
+      "uuid": "cb34DTMOVA/Ka7CuhNHF6w",
+      "decodedUuid": "cbdf80d3-30e5-40fc-a6bb-0ae84d1c5eb0",
+      "version": "4f498",
+      "assetPathToken": "t156n3w3mlk",
+      "extension": ".0g9dkziju0f",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "t156n3w3mlk",
+            ".0g9dkziju0f"
+          ],
+          "importPath": "$[5][421][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cb/cbdf80d3-30e5-40fc-a6bb-0ae84d1c5eb0.4f498.0g9dkziju0f",
+      "loaderPath": "native/cb/cbdf80d3-30e5-40fc-a6bb-0ae84d1c5eb0.4f498.0g9dkziju0f",
+      "engineExpectedPath": "native/cb/cb34DTMOVA/Ka7CuhNHF6w.4f498.0g9dkziju0f",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 998,
+      "sha256": "22317edd6c9b56202937f1271a36b9b16b970228986a464dc9f9c20a70aead0a",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/206-decoded_uuid-cb34DTMOVA/Ka7CuhNHF6w.4f498.0g9dkziju0f",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 206,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/t1/t156n3w3mlk.4f498.0g9dkziju0f",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 206,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/t156n3w3mlk.4f498.0g9dkziju0f",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 208,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cc/ccEx8iSnlGF6KsKp//w+nZ.d4b2f.h7yygb414j7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 208,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/9c/9cck06jd5x8.d4b2f.h7yygb414j7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 208,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/9cck06jd5x8.d4b2f.h7yygb414j7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 208,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cc/ccEx8iSnlGF6KsKp%2F%2Fw%2BnZ.d4b2f.h7yygb414j7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 208,
+      "uuid": "ccEx8iSnlGF6KsKp//w+nZ",
+      "decodedUuid": "cc131f22-4a79-4617-a2ac-2a9fffc3e9d9",
+      "version": "d4b2f",
+      "assetPathToken": "9cck06jd5x8",
+      "extension": ".h7yygb414j7",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "9cck06jd5x8",
+            ".h7yygb414j7"
+          ],
+          "importPath": "$[5][423][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cc/cc131f22-4a79-4617-a2ac-2a9fffc3e9d9.d4b2f.h7yygb414j7",
+      "loaderPath": "native/cc/cc131f22-4a79-4617-a2ac-2a9fffc3e9d9.d4b2f.h7yygb414j7",
+      "engineExpectedPath": "native/cc/ccEx8iSnlGF6KsKp//w+nZ.d4b2f.h7yygb414j7",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 959,
+      "sha256": "84cf61e3822c4888492c393c63d637d1e7f0f0049a33ede3b61bd3c67f1ea261",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/208-decoded_uuid-ccEx8iSnlGF6KsKp/w+nZ.d4b2f.h7yygb414j7",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 209,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cc/ccSVuJXqpAY4Q4QBhdhcPE.bc6ce.pu7cjdxih9",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 209,
+      "uuid": "ccSVuJXqpAY4Q4QBhdhcPE",
+      "decodedUuid": "cc495b89-5eaa-4063-8438-40185d85c3c4",
+      "version": "bc6ce",
+      "assetPathToken": "ltpxgzagmen",
+      "extension": ".pu7cjdxih9",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "ltpxgzagmen",
+            ".pu7cjdxih9"
+          ],
+          "importPath": "$[5][424][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cc/cc495b89-5eaa-4063-8438-40185d85c3c4.bc6ce.pu7cjdxih9",
+      "loaderPath": "native/cc/cc495b89-5eaa-4063-8438-40185d85c3c4.bc6ce.pu7cjdxih9",
+      "engineExpectedPath": "native/cc/ccSVuJXqpAY4Q4QBhdhcPE.bc6ce.pu7cjdxih9",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 993,
+      "sha256": "aaabc06e0fb586e356bcd456f94c867bc4159dbe1fa961ef6d17697be52584c3",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/209-decoded_uuid-ccSVuJXqpAY4Q4QBhdhcPE.bc6ce.pu7cjdxih9",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 209,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/lt/ltpxgzagmen.bc6ce.pu7cjdxih9",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 209,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ltpxgzagmen.bc6ce.pu7cjdxih9",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -257,8 +2184,152 @@
       "status": "http_error"
     },
     {
+      "index": 213,
+      "uuid": "ce0eZrmnJKLY5CikD8ujgE",
+      "decodedUuid": "ced1e66b-9a72-4a2d-8e42-8a40fcba3804",
+      "version": "daa67",
+      "assetPathToken": "29r8lbuz3l",
+      "extension": ".tixtm17zmxf",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "29r8lbuz3l",
+            ".tixtm17zmxf"
+          ],
+          "importPath": "$[5][427][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ce/ced1e66b-9a72-4a2d-8e42-8a40fcba3804.daa67.tixtm17zmxf",
+      "loaderPath": "native/ce/ced1e66b-9a72-4a2d-8e42-8a40fcba3804.daa67.tixtm17zmxf",
+      "engineExpectedPath": "native/ce/ce0eZrmnJKLY5CikD8ujgE.daa67.tixtm17zmxf",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 985,
+      "sha256": "ef872911f4132327a7794ec0994a2c8df1dbbd6e77eef635cae5b018b4f56770",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/213-decoded_uuid-ce0eZrmnJKLY5CikD8ujgE.daa67.tixtm17zmxf",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 213,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/29r8lbuz3l.daa67.tixtm17zmxf",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 213,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/29/29r8lbuz3l.daa67.tixtm17zmxf",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 213,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ce/ce0eZrmnJKLY5CikD8ujgE.daa67.tixtm17zmxf",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 216,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/d0/d07Z3Mkq9LJJd6UPMzJ+RA.c7ad1.v21wpwy1tdd",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 216,
+      "uuid": "d07Z3Mkq9LJJd6UPMzJ+RA",
+      "decodedUuid": "d0ed9dcc-92af-4b24-977a-50f33327e440",
+      "version": "c7ad1",
+      "assetPathToken": "tdgh3ypdgia",
+      "extension": ".v21wpwy1tdd",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "tdgh3ypdgia",
+            ".v21wpwy1tdd"
+          ],
+          "importPath": "$[5][431][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/d0/d0ed9dcc-92af-4b24-977a-50f33327e440.c7ad1.v21wpwy1tdd",
+      "loaderPath": "native/d0/d0ed9dcc-92af-4b24-977a-50f33327e440.c7ad1.v21wpwy1tdd",
+      "engineExpectedPath": "native/d0/d07Z3Mkq9LJJd6UPMzJ+RA.c7ad1.v21wpwy1tdd",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 978,
+      "sha256": "5e8816e6838545cd60091d5008b8e3e4a9856df868857a52096d9f225337f8d5",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/216-decoded_uuid-d07Z3Mkq9LJJd6UPMzJ+RA.c7ad1.v21wpwy1tdd",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 216,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/d0/d07Z3Mkq9LJJd6UPMzJ%2BRA.c7ad1.v21wpwy1tdd",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 216,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/td/tdgh3ypdgia.c7ad1.v21wpwy1tdd",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 216,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/tdgh3ypdgia.c7ad1.v21wpwy1tdd",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 221,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/d2/d2kUX0oSNLRo2HimwuNyOK.1fc0e.tjyb4jp2x7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 221,
+      "uuid": "d2kUX0oSNLRo2HimwuNyOK",
+      "decodedUuid": "d29145f4-a123-4b46-8d87-8a6c2e37238a",
+      "version": "1fc0e",
+      "assetPathToken": "im12cwkyny",
+      "extension": ".tjyb4jp2x7",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "im12cwkyny",
+            ".tjyb4jp2x7"
+          ],
+          "importPath": "$[5][439][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/d2/d29145f4-a123-4b46-8d87-8a6c2e37238a.1fc0e.tjyb4jp2x7",
+      "loaderPath": "native/d2/d29145f4-a123-4b46-8d87-8a6c2e37238a.1fc0e.tjyb4jp2x7",
+      "engineExpectedPath": "native/d2/d2kUX0oSNLRo2HimwuNyOK.1fc0e.tjyb4jp2x7",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 815,
+      "sha256": "1d7c55e67e5c1cff3205bdc72761498db15898e835e0bfab54331e1bcd5a426c",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/221-decoded_uuid-d2kUX0oSNLRo2HimwuNyOK.1fc0e.tjyb4jp2x7",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 221,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/im/im12cwkyny.1fc0e.tjyb4jp2x7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 221,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/im12cwkyny.1fc0e.tjyb4jp2x7",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -275,8 +2346,152 @@
       "status": "http_error"
     },
     {
+      "index": 236,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dd/ddVdS2bOVGBrNfc%2FmpC72U.54555.111yigtswph",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 236,
+      "uuid": "ddVdS2bOVGBrNfc/mpC72U",
+      "decodedUuid": "dd55d4b6-6ce5-4606-b35f-73f9a90bbd94",
+      "version": "54555",
+      "assetPathToken": "hf07b096dmm",
+      "extension": ".111yigtswph",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "hf07b096dmm",
+            ".111yigtswph"
+          ],
+          "importPath": "$[5][475][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dd/dd55d4b6-6ce5-4606-b35f-73f9a90bbd94.54555.111yigtswph",
+      "loaderPath": "native/dd/dd55d4b6-6ce5-4606-b35f-73f9a90bbd94.54555.111yigtswph",
+      "engineExpectedPath": "native/dd/ddVdS2bOVGBrNfc/mpC72U.54555.111yigtswph",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 974,
+      "sha256": "77acf0a47d840246f8a9e2abb5a98514f185d4727cb5759a034bf8178f647cce",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/236-decoded_uuid-ddVdS2bOVGBrNfc/mpC72U.54555.111yigtswph",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 236,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/hf/hf07b096dmm.54555.111yigtswph",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 236,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/hf07b096dmm.54555.111yigtswph",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 244,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/e2/e2tCebrHBJHJjicv6nN4A/.094f0.slfw5t49gyn",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 244,
+      "uuid": "e2tCebrHBJHJjicv6nN4A/",
+      "decodedUuid": "e2b4279b-ac70-491c-98e2-72fea737803f",
+      "version": "094f0",
+      "assetPathToken": "3y7zzcbwu64",
+      "extension": ".slfw5t49gyn",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "3y7zzcbwu64",
+            ".slfw5t49gyn"
+          ],
+          "importPath": "$[5][490][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/e2/e2b4279b-ac70-491c-98e2-72fea737803f.094f0.slfw5t49gyn",
+      "loaderPath": "native/e2/e2b4279b-ac70-491c-98e2-72fea737803f.094f0.slfw5t49gyn",
+      "engineExpectedPath": "native/e2/e2tCebrHBJHJjicv6nN4A/.094f0.slfw5t49gyn",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 807,
+      "sha256": "ec19408b2262d76ed5e0976a5825a40b6be933a7ddd9f8d212eb71f8b3cd1a2e",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/244-decoded_uuid-e2tCebrHBJHJjicv6nN4A/.094f0.slfw5t49gyn",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 244,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/e2/e2tCebrHBJHJjicv6nN4A%2F.094f0.slfw5t49gyn",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 244,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/3y/3y7zzcbwu64.094f0.slfw5t49gyn",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 244,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/3y7zzcbwu64.094f0.slfw5t49gyn",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 259,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f0/f0FUacJ11P6pXlyGSckxAR.3ad39.jro9zz7bwqp",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 259,
+      "uuid": "f0FUacJ11P6pXlyGSckxAR",
+      "decodedUuid": "f015469c-275d-4fea-95e5-c8649c931011",
+      "version": "3ad39",
+      "assetPathToken": "ao056beuxwq",
+      "extension": ".jro9zz7bwqp",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "ao056beuxwq",
+            ".jro9zz7bwqp"
+          ],
+          "importPath": "$[5][522][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f0/f015469c-275d-4fea-95e5-c8649c931011.3ad39.jro9zz7bwqp",
+      "loaderPath": "native/f0/f015469c-275d-4fea-95e5-c8649c931011.3ad39.jro9zz7bwqp",
+      "engineExpectedPath": "native/f0/f0FUacJ11P6pXlyGSckxAR.3ad39.jro9zz7bwqp",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 961,
+      "sha256": "4f086a3342346d8514addf5244a46025baa4e89a1db353b9b90d25d3c7342a7f",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/259-decoded_uuid-f0FUacJ11P6pXlyGSckxAR.3ad39.jro9zz7bwqp",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 259,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ao056beuxwq.3ad39.jro9zz7bwqp",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 259,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ao/ao056beuxwq.3ad39.jro9zz7bwqp",
       "httpStatus": 404,
       "status": "http_error"
     },
@@ -293,6 +2508,102 @@
       "status": "http_error"
     },
     {
+      "index": 265,
+      "uuid": "f9VmJ55AlBUJQoTHDKSMtv",
+      "decodedUuid": "f9566279-e409-4150-9428-4c70ca48cb6f",
+      "version": "b5c5f",
+      "assetPathToken": "mf2fblzxl7",
+      "extension": ".l9h0uhynma",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "mf2fblzxl7",
+            ".l9h0uhynma"
+          ],
+          "importPath": "$[5][536][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f9/f9566279-e409-4150-9428-4c70ca48cb6f.b5c5f.l9h0uhynma",
+      "loaderPath": "native/f9/f9566279-e409-4150-9428-4c70ca48cb6f.b5c5f.l9h0uhynma",
+      "engineExpectedPath": "native/f9/f9VmJ55AlBUJQoTHDKSMtv.b5c5f.l9h0uhynma",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 825,
+      "sha256": "574df73d2cad8793c38037fe82afdb4d8e019dd9be90ab8345c8c67a8030fab4",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/265-decoded_uuid-f9VmJ55AlBUJQoTHDKSMtv.b5c5f.l9h0uhynma",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 265,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/mf/mf2fblzxl7.b5c5f.l9h0uhynma",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 265,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/mf2fblzxl7.b5c5f.l9h0uhynma",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 265,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f9/f9VmJ55AlBUJQoTHDKSMtv.b5c5f.l9h0uhynma",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 266,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fa/faQHJleORN0bn5d9SYGrVZ.6e22b.0jari9geq4t",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 266,
+      "uuid": "faQHJleORN0bn5d9SYGrVZ",
+      "decodedUuid": "fa407265-78e4-4dd1-b9f9-77d4981ab559",
+      "version": "6e22b",
+      "assetPathToken": "s0qc7vg0l8a",
+      "extension": ".0jari9geq4t",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "s0qc7vg0l8a",
+            ".0jari9geq4t"
+          ],
+          "importPath": "$[5][537][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fa/fa407265-78e4-4dd1-b9f9-77d4981ab559.6e22b.0jari9geq4t",
+      "loaderPath": "native/fa/fa407265-78e4-4dd1-b9f9-77d4981ab559.6e22b.0jari9geq4t",
+      "engineExpectedPath": "native/fa/faQHJleORN0bn5d9SYGrVZ.6e22b.0jari9geq4t",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 779,
+      "sha256": "ae3e51732e93910fdd628cea6e2a05d08f484008342775491ac28d40c2c51fec",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/266-decoded_uuid-faQHJleORN0bn5d9SYGrVZ.6e22b.0jari9geq4t",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 266,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/s0qc7vg0l8a.6e22b.0jari9geq4t",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 266,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/s0/s0qc7vg0l8a.6e22b.0jari9geq4t",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
       "index": 266,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fa/faQHJleORN0bn5d9SYGrVZ.6e22b.0jari9geq4t",
       "httpStatus": 404,
@@ -301,6 +2612,102 @@
     {
       "index": 267,
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fb/fbJ1u7nnBPg4NbM4KLH2WY.fda89.e3j1ea43w9s",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 267,
+      "uuid": "fbJ1u7nnBPg4NbM4KLH2WY",
+      "decodedUuid": "fb275bbb-9e70-4f83-835b-33828b1f6598",
+      "version": "fda89",
+      "assetPathToken": "orhill5ib6",
+      "extension": ".e3j1ea43w9s",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "orhill5ib6",
+            ".e3j1ea43w9s"
+          ],
+          "importPath": "$[5][538][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fb/fb275bbb-9e70-4f83-835b-33828b1f6598.fda89.e3j1ea43w9s",
+      "loaderPath": "native/fb/fb275bbb-9e70-4f83-835b-33828b1f6598.fda89.e3j1ea43w9s",
+      "engineExpectedPath": "native/fb/fbJ1u7nnBPg4NbM4KLH2WY.fda89.e3j1ea43w9s",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 772,
+      "sha256": "f03f90763df2433530dac99b17086f70b9c3bc0cc7b58ef3e13aca8572c2c250",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/267-decoded_uuid-fbJ1u7nnBPg4NbM4KLH2WY.fda89.e3j1ea43w9s",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 267,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/or/orhill5ib6.fda89.e3j1ea43w9s",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 267,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/orhill5ib6.fda89.e3j1ea43w9s",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 267,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fb/fbJ1u7nnBPg4NbM4KLH2WY.fda89.e3j1ea43w9s",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 271,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ff/ffC3dqIxtEkbJLeSy4d4g1.99c3c.s1gr7hd5x8o",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 271,
+      "uuid": "ffC3dqIxtEkbJLeSy4d4g1",
+      "decodedUuid": "ff0b776a-231b-4491-b24b-792cb8778835",
+      "version": "99c3c",
+      "assetPathToken": "c1p6166w4e",
+      "extension": ".s1gr7hd5x8o",
+      "importMetadataMatches": [
+        {
+          "tuple": [
+            21,
+            "c1p6166w4e",
+            ".s1gr7hd5x8o"
+          ],
+          "importPath": "$[5][546][0][0]"
+        }
+      ],
+      "variant": "decoded_uuid",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ff/ff0b776a-231b-4491-b24b-792cb8778835.99c3c.s1gr7hd5x8o",
+      "loaderPath": "native/ff/ff0b776a-231b-4491-b24b-792cb8778835.99c3c.s1gr7hd5x8o",
+      "engineExpectedPath": "native/ff/ffC3dqIxtEkbJLeSy4d4g1.99c3c.s1gr7hd5x8o",
+      "configType": "cc.Asset",
+      "httpStatus": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 858,
+      "sha256": "08597a359df812fe5198344041c8b2afdb2c4e5cd11da6f94fb55fe4e20a5439",
+      "first24Hex": "49443304000000000022545353450000000e0000034c6176",
+      "path": "recovery/731/recovered-native/custom-extension-probe/271-decoded_uuid-ffC3dqIxtEkbJLeSy4d4g1.99c3c.s1gr7hd5x8o",
+      "status": "unclassified_public_candidate"
+    },
+    {
+      "index": 271,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1p6166w4e.99c3c.s1gr7hd5x8o",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 271,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c1p6166w4e.99c3c.s1gr7hd5x8o",
       "httpStatus": 404,
       "status": "http_error"
     },
