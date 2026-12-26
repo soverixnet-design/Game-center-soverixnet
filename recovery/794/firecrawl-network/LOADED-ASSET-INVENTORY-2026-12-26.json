@@ -1,0 +1,17 @@
+{
+  "gameId": 794,
+  "title": "Chicken Dash Jackpot",
+  "capturedAt": "2026-12-26",
+  "sourcePage": "https://jiligames.com/PlusTrial/794/en-US",
+  "totalAssets": 0,
+  "countsByDirectory": {
+    "native": 77,
+    "import": 1
+  },
+  "assets": [],
+  "limitations": [
+    "Observed public trial resource URLs only; this inventory is not a full package mirror.",
+    "The 366 native manifest references require UUID/version reconciliation.",
+    "No login, betting, or gameplay controls were used."
+  ]
+}
