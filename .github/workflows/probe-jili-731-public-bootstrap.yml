@@ -1,0 +1,112 @@
+name: Probe JILI 731 public bootstrap assets
+
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/probe-jili-731-public-bootstrap.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe public unauthenticated launch dependencies
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import json, re, hashlib, os, urllib.request, urllib.error
+          from pathlib import Path
+          from urllib.parse import urljoin
+
+          OUT = Path("jili-731-public-probe")
+          OUT.mkdir(exist_ok=True)
+          UA = "Mozilla/5.0 (compatible; JILI-Public-Asset-Recovery/1.0)"
+          report = {"scope":"public unauthenticated GET only; no cookies, credentials, tokens, or form submissions",
+                    "game":731, "checked":[]}
+          saved = []
+
+          def get(url, save_name=None, limit=20*1024*1024):
+              req = urllib.request.Request(url, headers={"User-Agent":UA, "Accept":"*/*"})
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as res:
+                      data = res.read(limit+1)
+                      status = res.status
+                      final = res.geturl()
+                      ctype = res.headers.get("Content-Type","")
+                      item = {"url":url,"finalUrl":final,"status":status,"contentType":ctype,
+                              "bytes":len(data),"truncated":len(data)>limit}
+                      if len(data)>limit: data=data[:limit]
+                      item["sha256"]=hashlib.sha256(data).hexdigest()
+                      report["checked"].append(item)
+                      if save_name and status==200 and not item["truncated"]:
+                          p=OUT/save_name
+                          p.parent.mkdir(parents=True,exist_ok=True)
+                          p.write_bytes(data)
+                          saved.append(str(p))
+                      return status, data, item
+              except Exception as e:
+                  report["checked"].append({"url":url,"error":str(e)})
+                  return None, b"", report["checked"][-1]
+
+          trial="https://jiligames.com/PlusTrial/731/en-US"
+          status, html, page=get(trial,"trial-page.html",5*1024*1024)
+          html_text=html.decode("utf-8","replace")
+          hosts={"https://jiligames.com/","https://casino-wbgame.jiligames.com/"}
+          for raw in re.findall(r'https?://[A-Za-z0-9._:-]+/',html_text):
+              if "jiligames.com" in raw: hosts.add(raw)
+          for raw in re.findall(r'(?:cdnHost|cdn_host)\s*[:=]\s*["\']([^"\']+)["\']',html_text):
+              if raw.startswith("https://") and "jiligames.com" in raw: hosts.add(raw.rstrip("/")+"/")
+          report["trialPage"]={"status":page.get("status"),"finalUrl":page.get("finalUrl")}
+          report["candidateHosts"]=sorted(hosts)
+
+          # Game 3.8.8 is configured to load main=22c3d, internal=58359,
+          # and the project chunk=9eeaa. Probe only known public asset paths.
+          for host in sorted(hosts):
+              base=host.rstrip("/")+"/"
+              checks=[
+                ("versions.json",urljoin(base,"aeon/3.8/web-mobile/assets/versions.json")),
+                ("main-config",urljoin(base,"plinkofootball/assets/main/config.22c3d.json")),
+                ("main-index",urljoin(base,"plinkofootball/assets/main/index.22c3d.js")),
+                ("internal-config",urljoin(base,"plinkofootball/assets/internal/config.58359.json")),
+                ("internal-index",urljoin(base,"plinkofootball/assets/internal/index.58359.js")),
+                ("project-chunk",urljoin(base,"plinkofootball/src/chunks/bundle.9eeaa.js")),
+              ]
+              for label,url in checks:
+                  code, body, item=get(url, f"{re.sub(r'[^A-Za-z0-9]+','_',host)}{label}")
+                  if label=="versions.json" and code==200:
+                      try:
+                          versions=json.loads(body.decode("utf-8"))
+                          report.setdefault("remoteVersions",[]).append({"host":host,"versions":versions})
+                          remote=base+"aeon/3.8/web-mobile/"
+                          if versions.get("bundle.js"):
+                              get(remote+"src/chunks/bundle."+str(versions["bundle.js"])+".js",
+                                  f"remote/{label}_bundle.js")
+                          for name in ("aeon-script","aeon-loading"):
+                              ver=versions.get(name)
+                              if ver:
+                                  get(remote+f"assets/{name}/config.{ver}.json",f"remote/{name}/config.json")
+                                  get(remote+f"assets/{name}/index.{ver}.js",f"remote/{name}/index.js")
+                      except Exception as e:
+                          report.setdefault("parseErrors",[]).append({"url":url,"error":str(e)})
+
+          report["savedFiles"]=saved
+          report["summary"]={"http200":sum(1 for x in report["checked"] if x.get("status")==200),
+                             "checked":len(report["checked"]),"saved":len(saved)}
+          (OUT/"report.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
+          print(json.dumps(report["summary"],indent=2))
+          print("Saved:", *saved, sep="\n")
+          PY
+      - name: Upload public probe results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-731-public-bootstrap-probe
+          path: jili-731-public-probe/
+          if-no-files-found: warn
+          retention-days: 14
