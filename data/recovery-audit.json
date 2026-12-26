@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-12-26T03:47:15.831Z",
+  "jiliCatalog": {
+    "source": "https://jiligames.com/api/games?lang=en-US",
+    "totalEntries": 276,
+    "uniqueGameIds": 276,
+    "status": "catalog metadata recovered",
+    "recoveredPackageCount": 0,
+    "note": "Public catalog IDs and image metadata are not the same as standalone playable game packages."
+  },
+  "existingCloudflareRecoveryStores": {
+    "streamplay-assets-recovered": {
+      "objects": 1147,
+      "bytes": 193151495,
+      "sourceHtmlPages": [
+        "crash.html",
+        "crazy-gems.html",
+        "crazy777.html",
+        "fishing.html",
+        "foodroulette.html",
+        "fruit-machine.html",
+        "fruit-party.html",
+        "fruits.html",
+        "greedy-baby.html",
+        "greedy-cat-beach.html",
+        "greedy-cat-pink.html",
+        "greedy-cat.html",
+        "greedy-cat2.html",
+        "greedy-classic.html",
+        "greedy-dark.html",
+        "greedy-elephant.html",
+        "greedy-king.html",
+        "greedy-lion.html",
+        "greedy-monkey.html",
+        "greedy-star.html",
+        "greedy-star2.html",
+        "greedy.html",
+        "jackpot.html",
+        "jackpot777.html",
+        "lucky77.html",
+        "lucky99.html",
+        "ludo.html",
+        "roulette-room.html",
+        "roulette.html",
+        "slot77.html",
+        "super-ace.html",
+        "teen-patti.html",
+        "teenpatti-big.html",
+        "teenpatti-blue.html",
+        "teenpatti-gold.html",
+        "teenpatti-goldbig.html",
+        "teenpatti-green.html",
+        "teenpatti-india.html",
+        "teenpatti-pro.html"
+      ],
+      "deepSourceFiles": 52,
+      "note": "Recovered HTML pages and game assets for a separate existing Streamplay project; not assumed to be the JILI 276 package set."
+    },
+    "star-monkey-2-recovery": {
+      "objects": 2815,
+      "bytes": 75605556,
+      "catalogTitles": 38,
+      "recoveredDemoPages": 37,
+      "gameBundles": 37,
+      "backendStatus": "partial_demo",
+      "note": "Separate Star Games recovery project; not merged into the JILI catalog."
+    }
+  },
+  "liveGameHostObserved": {
+    "url": "https://livestreamgames.sheikhit.net/play",
+    "heading": "SheikhIT Gaming Platform",
+    "listedGames": 47,
+    "activeCountShown": 38,
+    "inactiveCountShown": 10,
+    "note": "Separate live host observed during recovery research; not copied or changed."
+  },
+  "safetyAndChangeLog": {
+    "noExistingWorkerModified": true,
+    "noR2ObjectModified": true,
+    "noD1WalletModified": true,
+    "noSharikaAppModified": true
+  }
+}
