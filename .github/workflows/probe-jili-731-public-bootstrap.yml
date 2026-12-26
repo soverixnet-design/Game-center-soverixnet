@@ -161,6 +161,7 @@ jobs:
         run: |
           python3 <<'PY'
           import base64, concurrent.futures, hashlib, json, urllib.request
+          from urllib.parse import quote
           from pathlib import Path
           from datetime import datetime, timezone
           BASE="https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/"
@@ -204,7 +205,14 @@ jobs:
                 try:
                   uid=decode_uuid(aid); candidates.append((f"import/{uid[:2]}/{uid}.{h}.json","decoded-uuid"))
                 except Exception: pass
-              if len(aid)>=2: candidates.append((f"import/{aid[:2]}/{aid}.{h}.json","raw-id"))
+              if len(aid)>=2:
+                candidates.append((f"import/{aid[:2]}/{aid}.{h}.json","raw-id"))
+                # Some compact Cocos UUIDs contain '/' or '+'; preserve the ID as one URL path segment.
+                candidates.append((f"import/{aid[:2]}/{quote(aid, safe='')}.{h}.json","raw-id-percent-encoded"))
+                # Also test the URL-safe Base64 spelling used by some CDN asset manifests.
+                if len(aid)==22:
+                  urlsafe=aid.replace("+","-").replace("/","_")
+                  candidates.append((f"import/{urlsafe[:2]}/{urlsafe}.{h}.json","raw-id-base64url"))
               seen=set(); candidates=[x for x in candidates if not (x[0] in seen or seen.add(x[0]))]
               tasks.append((name,aid,h,candidates))
           def fetch_one(task):
