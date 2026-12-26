@@ -623,7 +623,15 @@
         "large_import_pack_preserved",
         "cocos_runtime_preserved",
         "firecrawl_public_network_capture_saved",
-        "11_public_initial_load_source_files_committed"
+        "11_public_initial_load_source_files_committed",
+        "native_manifest_audited_274_references",
+        "222_native_assets_downloaded_sha256_verified",
+        "native_reference_mapping_222_of_274",
+        "native_asset_archive_saved_in_9_github_parts",
+        "native_sha256_manifest_saved",
+        "native_archive_sha256_manifest_saved",
+        "public_trial_network_capture_20_responses",
+        "gameplay_not_verified"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -641,10 +649,39 @@
         "repositoryPath": "recovery/731/",
         "gameBundleZipPreserved": true,
         "gameBundleZipBytes": 279410,
-        "notes": "Public game ZIP, manifest, loader, Cocos runtime, Spine WASM, and first large import JSON are preserved. ZIP inventory contains 5 import binary packs and 25 native assets, accounting for all 6 import pack entries together with the large JSON import resource. 274 native versions are referenced; 25 ZIP native files inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional public initial-load network capture saved 11 source/config files under recovery/731/firecrawl-network/. This does not resolve all native assets or lazy-loaded resources; package completeness and gameplay verification remain false.",
+        "notes": "Public game ZIP, manifest, loader, Cocos runtime, Spine WASM, and first large import JSON are preserved. ZIP inventory contains 5 import binary packs and 25 native assets, accounting for all 6 import pack entries together with the large JSON import resource. 274 native versions are referenced; 25 ZIP native files inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional public initial-load network capture saved 11 source/config files under recovery/731/firecrawl-network/. This does not resolve all native assets or lazy-loaded resources; package completeness and gameplay verification remain false. Updated 2026-12-26: Cocos native manifest reconciliation produced 274 unique native references. 2,080 type-specific candidate URLs were tested; 222 unique assets returned HTTP 200 and were downloaded with per-file SHA-256 checksums (10,068,760 source bytes, zero download failures). These 222 files are archived in a 5,164,022-byte ZIP (SHA-256 6d860e9aed75689fc3aed39b0cb6f179016dff60407460cf6c2becc67f39fbc0), split into 9 Base64 parts in recovery/731/binaries/. A full 274-reference mapping and per-file checksum manifest are committed. 52 references remain unresolved under the tested extension matrix; this is not proof that no alternate extension or source exists. Existing 30-entry game ZIP and initial public source/runtime captures remain preserved. No standalone package or gameplay verification is claimed.",
         "firecrawlNetworkCapturePath": "recovery/731/firecrawl-network/",
         "firecrawlNetworkCapturedFiles": 11,
-        "firecrawlNetworkCaptureCommit": "998983c0741d4d42b101a2bdd72d5238ca58e89b"
+        "firecrawlNetworkCaptureCommit": "998983c0741d4d42b101a2bdd72d5238ca58e89b",
+        "nativeAssetsReferenced": 274,
+        "nativeManifestReferencesResolved": 222,
+        "gameNativeResourcesMissing": 52,
+        "all274NativeAssetsMapped": false,
+        "nativeReferenceMapping": {
+          "path": "recovery/731/firecrawl-network/NATIVE-274-REFERENCE-MAPPING-2026-12-26.json",
+          "commit": "5d74d28e949b0503c9e700a09a295cedf6f12932",
+          "total": 274,
+          "matched": 222,
+          "notObserved": 52,
+          "candidateUrlsTested": 2080,
+          "successfulCandidateUrls": 260,
+          "uniqueResolved": 222
+        },
+        "nativeAssetRecovery": {
+          "path": "recovery/731/firecrawl-network/NATIVE-222-SHA256-MANIFEST-2026-12-26.json",
+          "commit": "6314a8832949838d9d45d2a620b96612e8451248",
+          "archivePath": "recovery/731/binaries/jili-731-native-assets-2026-12-26.zip.b64.part001..part009",
+          "archiveManifestPath": "recovery/731/binaries/NATIVE-ARCHIVE-MANIFEST-2026-12-26.json",
+          "archiveManifestCommit": "d3a6303a85c7447a6dd79d56eadd0b4cb0bd7590",
+          "archiveBytes": 5164022,
+          "archiveSha256": "6d860e9aed75689fc3aed39b0cb6f179016dff60407460cf6c2becc67f39fbc0",
+          "archiveBase64Parts": 9,
+          "base64Characters": 6885364,
+          "filesDownloaded": 222,
+          "sourceBytes": 10068760,
+          "sha256PerFile": true,
+          "failedDownloads": 0
+        }
       }
     },
     {
