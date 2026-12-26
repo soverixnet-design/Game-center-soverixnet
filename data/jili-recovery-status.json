@@ -44,7 +44,12 @@
         "full_366_native_mapping_pending",
         "game_native_manifest_mapping_364_of_366",
         "52_native_candidate_urls_tested_extra_exact_extension_recovery",
-        "two_ttf_font_resources_unresolved"
+        "two_ttf_font_resources_unresolved",
+        "364_native_assets_downloaded_sha256_verified",
+        "native_assets_archived_in_13_github_base64_parts",
+        "native_sha256_manifest_saved",
+        "two_ttf_font_assets_unresolved",
+        "all_9_import_pack_entries_accounted_for"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -69,7 +74,7 @@
         "gameZipImportBinaryEntries": 8,
         "gameZipNativeBinaryEntries": 21,
         "allImportPackPayloadsCovered": true,
-        "notes": "Public game ZIP, game manifest, game loader and Cocos runtime are preserved. ZIP inventory contains 8 import binary packs and 21 native assets. Together with the previously saved large JSON import pack, all 9 manifest import-pack entries are now accounted for. 366 native versions are referenced; only 21 ZIP native files are inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional anonymous public network capture saved eight initial-load client files under recovery/794/firecrawl-network/. This is partial source capture only; lazy assets, full native resources, checksum audit, and independent package completeness remain outstanding. Fresh public trial browser session inventory saved: 0 HTTP 200 resources (77 native + 1 import). Full 366 native manifest reconciliation and binary mirroring remain pending. Fresh public trial browser inventory saved: 78 HTTP 200 resources (77 native + 1 import). Full 366 native manifest reconciliation and binary mirroring remain pending. Public Cocos manifest audit now maps 364 of 366 native references. 1,836 type-specific candidate URLs plus 52 exact-extension/extended probes were tested; 50 further assets resolved from exact extensions embedded in the public import JSON. Only two TTF font references remain unresolved (bahnschrift and MyriadProBold). Native binaries have not yet been mirrored from all 364 matches.",
+        "notes": "Chicken Dash Jackpot 794 public recovery update: manifest has 366 native references. 364/366 have now been mapped, downloaded and SHA-256 verified (15,449,335 source bytes, zero download failures). All 364 files are preserved in an 8,341,528-byte ZIP split into 13 Base64 text parts under recovery/794/binaries/, with a per-file SHA-256 manifest and archive SHA-256. The 77 native files loaded by the public trial and 21 native files in the original 29-entry game ZIP are included in the 364-file mirror. Two TTF references remain unresolved: bahnschrift and MyriadProBold. The 9 import packs are accounted for in the existing 8 ZIP binary packs plus the 1.52 MB public JSON import pack. No gameplay or betting interaction was performed; package completeness and playability remain unverified.",
         "firecrawlNetworkCapturePath": "recovery/794/firecrawl-network/",
         "firecrawlNetworkCapturedFiles": 8,
         "firecrawlNetworkCaptureCommit": "6c337e1c067162fe058867e53b1976807be8f5c0",
@@ -81,8 +86,12 @@
             "/chickendash3/assets/game/import/": 1,
             "/chickendash3/assets/game/native/": 77
           },
-          "binaryBodiesSaved": false,
-          "all366NativeMapped": false
+          "binaryBodiesSaved": true,
+          "all366NativeMapped": false,
+          "downloadedAssets": 78,
+          "nativeAssets": 77,
+          "importAssets": 1,
+          "allDownloadsHttp200": true
         },
         "nativeReferenceMapping": {
           "path": "recovery/794/firecrawl-network/NATIVE-366-REFERENCE-MAPPING-2026-12-26.json",
@@ -91,7 +100,6 @@
           "matched": 364,
           "notObserved": 2,
           "candidateUrlsTested": 1888,
-          "additionalSuccessfulCandidates": 50,
           "exactExtensionsFromImportMetadata": 50,
           "unresolved": [
             {
@@ -109,7 +117,21 @@
         "nativeAssetsReferenced": 366,
         "nativeManifestReferencesResolved": 364,
         "gameNativeResourcesMissing": 2,
-        "all366NativeAssetsMapped": false
+        "all366NativeAssetsMapped": false,
+        "nativeAssetRecovery": {
+          "path": "recovery/794/firecrawl-network/NATIVE-364-SHA256-MANIFEST-2026-12-26.json",
+          "commit": "8ad80a769919f8bca8a007867bc1f5b4f3b500ec",
+          "archivePath": "recovery/794/binaries/jili-794-native-assets-2026-12-26.zip.b64.part001..part013",
+          "archiveManifestPath": "recovery/794/binaries/NATIVE-ARCHIVE-MANIFEST-2026-12-26.json",
+          "archiveManifestCommit": "141b69fabae28580d9f5e75f77d01fcd3d4448c9",
+          "archiveBytes": 8341528,
+          "archiveSha256": "92d71e0bcd7399c343b3cc40141cbd6e6c0d819a1133817078f1f0c82fde2da2",
+          "archiveBase64Parts": 13,
+          "filesDownloaded": 364,
+          "sourceBytes": 15449335,
+          "sha256PerFile": true,
+          "failedDownloads": 0
+        }
       }
     },
     {
@@ -4644,6 +4666,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T17:10:00Z",
-  "auditNote": "Corrected JILI 737 tracker fields after verifying mapping files, archives, shared bundle audit and read-only smoke test: native 345/345 and import 415/415 accounted for; runtime initializes, but gameplay and standalone playability remain unverified."
+  "auditUpdatedAt": "2026-12-26T17:30:00Z",
+  "auditNote": "Chicken Dash Jackpot 794: 364/366 native references downloaded and SHA-256 verified (15.45 MB), preserved in a 13-part Base64 ZIP with checksums. Two TTFFont references remain unresolved. Gameplay not tested."
 }
