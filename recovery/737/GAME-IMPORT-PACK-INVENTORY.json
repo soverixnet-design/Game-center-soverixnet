@@ -1,0 +1,327 @@
+{
+  "catalogueId": 737,
+  "title": "Jackpot Football",
+  "bundle": "game",
+  "manifest": "assets/game/config.2f8ed.json",
+  "declaredPackCount": 45,
+  "preservedPackCount": 44,
+  "public404PackCount": 1,
+  "generatedAt": "2026-12-26",
+  "packs": [
+    {
+      "packId": "0117541a6",
+      "version": "86e12",
+      "path": "assets/game/import/01/0117541a6.86e12.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0148d2728",
+      "version": "144c4",
+      "path": "assets/game/import/01/0148d2728.144c4.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "01f4d795d",
+      "version": "8df82",
+      "path": "assets/game/import/01/01f4d795d.8df82.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0205f7aee",
+      "version": "65277",
+      "path": "assets/game/import/02/0205f7aee.65277.json",
+      "assetCount": 62,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "022a01c0c",
+      "version": "055e2",
+      "path": "assets/game/import/02/022a01c0c.055e2.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "028d2bbec",
+      "version": "0a188",
+      "path": "assets/game/import/02/028d2bbec.0a188.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "032c0dd57",
+      "version": "834d9",
+      "path": "assets/game/import/03/032c0dd57.834d9.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "035b40780",
+      "version": "0502f",
+      "path": "assets/game/import/03/035b40780.0502f.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0364702e9",
+      "version": "aa867",
+      "path": "assets/game/import/03/0364702e9.aa867.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "04c7f609e",
+      "version": "dd766",
+      "path": "assets/game/import/04/04c7f609e.dd766.json",
+      "assetCount": 5,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "04e1aaf83",
+      "version": "30bc9",
+      "path": "assets/game/import/04/04e1aaf83.30bc9.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "05b1b0a0a",
+      "version": "cfd21",
+      "path": "assets/game/import/05/05b1b0a0a.cfd21.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "062fc79ae",
+      "version": "2b1dc",
+      "path": "assets/game/import/06/062fc79ae.2b1dc.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "064c06ea1",
+      "version": "b3e02",
+      "path": "assets/game/import/06/064c06ea1.b3e02.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "06b3cdbfa",
+      "version": "37669",
+      "path": "assets/game/import/06/06b3cdbfa.37669.json",
+      "assetCount": 7,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "06bc4caa5",
+      "version": "cf158",
+      "path": "assets/game/import/06/06bc4caa5.cf158.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "07d83c72a",
+      "version": "b29c9",
+      "path": "assets/game/import/07/07d83c72a.b29c9.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "080801b62",
+      "version": "c9524",
+      "path": "assets/game/import/08/080801b62.c9524.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "08156c4c9",
+      "version": "235f2",
+      "path": "assets/game/import/08/08156c4c9.235f2.json",
+      "assetCount": 84,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0818bb6ac",
+      "version": "16060",
+      "path": "assets/game/import/08/0818bb6ac.16060.json",
+      "assetCount": 7,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "08458caef",
+      "version": "6d96d",
+      "path": "assets/game/import/08/08458caef.6d96d.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "086a1985e",
+      "version": "f95dd",
+      "path": "assets/game/import/08/086a1985e.f95dd.json",
+      "assetCount": 27,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "095815f5b",
+      "version": "75e5f",
+      "path": "assets/game/import/09/095815f5b.75e5f.json",
+      "assetCount": 49,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "095e6da4e",
+      "version": "68034",
+      "path": "assets/game/import/09/095e6da4e.68034.json",
+      "assetCount": 17,
+      "status": "public_http_404"
+    },
+    {
+      "packId": "097e1fbec",
+      "version": "ddb9f",
+      "path": "assets/game/import/09/097e1fbec.ddb9f.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0a896a829",
+      "version": "b5955",
+      "path": "assets/game/import/0a/0a896a829.b5955.json",
+      "assetCount": 20,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0b0435f42",
+      "version": "47576",
+      "path": "assets/game/import/0b/0b0435f42.47576.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0b2c1edac",
+      "version": "3ff83",
+      "path": "assets/game/import/0b/0b2c1edac.3ff83.json",
+      "assetCount": 14,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0b4f30622",
+      "version": "3dda2",
+      "path": "assets/game/import/0b/0b4f30622.3dda2.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0b7dc2eb7",
+      "version": "a7711",
+      "path": "assets/game/import/0b/0b7dc2eb7.a7711.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0bc9dabbf",
+      "version": "1068a",
+      "path": "assets/game/import/0b/0bc9dabbf.1068a.json",
+      "assetCount": 3,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0c0fbbbf6",
+      "version": "37c8c",
+      "path": "assets/game/import/0c/0c0fbbbf6.37c8c.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0c9b0b557",
+      "version": "2da2a",
+      "path": "assets/game/import/0c/0c9b0b557.2da2a.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0c9ebb8a2",
+      "version": "b4cfa",
+      "path": "assets/game/import/0c/0c9ebb8a2.b4cfa.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0ceff0283",
+      "version": "53b2e",
+      "path": "assets/game/import/0c/0ceff0283.53b2e.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0cf258ef7",
+      "version": "1f1db",
+      "path": "assets/game/import/0c/0cf258ef7.1f1db.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0d5438300",
+      "version": "580af",
+      "path": "assets/game/import/0d/0d5438300.580af.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0d8ed6345",
+      "version": "68e72",
+      "path": "assets/game/import/0d/0d8ed6345.68e72.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0dc182c76",
+      "version": "9217f",
+      "path": "assets/game/import/0d/0dc182c76.9217f.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0dfe9860c",
+      "version": "933f9",
+      "path": "assets/game/import/0d/0dfe9860c.933f9.json",
+      "assetCount": 7,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0f5494e7a",
+      "version": "ddbad",
+      "path": "assets/game/import/0f/0f5494e7a.ddbad.json",
+      "assetCount": 9,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0f6708b85",
+      "version": "f5504",
+      "path": "assets/game/import/0f/0f6708b85.f5504.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0f70fa993",
+      "version": "99c25",
+      "path": "assets/game/import/0f/0f70fa993.99c25.json",
+      "assetCount": 14,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0f7198923",
+      "version": "837c5",
+      "path": "assets/game/import/0f/0f7198923.837c5.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    },
+    {
+      "packId": "0f8708ced",
+      "version": "864d3",
+      "path": "assets/game/import/0f/0f8708ced.864d3.json",
+      "assetCount": 2,
+      "status": "preserved_in_repository"
+    }
+  ]
+}
