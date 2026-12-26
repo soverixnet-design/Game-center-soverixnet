@@ -1,0 +1,118 @@
+name: JILI 731 official public trial smoke test
+
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/test-jili-731-public-trial.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  public-trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Open official public trial without interacting
+        shell: bash
+        run: |
+          mkdir -p jili-731-trial-smoke
+          cat > jili-731-trial-smoke/test.cjs <<'JS'
+          const { chromium } = require('playwright');
+          const fs = require('fs');
+          const strip = (u) => {
+            try { const x = new URL(u); return x.origin + x.pathname; }
+            catch { return String(u).split('?')[0]; }
+          };
+          (async () => {
+            const report = {
+              scope: 'Official public demo navigation only. No login, clicks, bets, forms, purchases, or token reuse.',
+              game: 731,
+              startedAt: new Date().toISOString(),
+              responses: [],
+              consoleErrors: [],
+              pageErrors: [],
+              failedRequests: []
+            };
+            const browser = await chromium.launch({
+              headless: true,
+              args: ['--use-gl=swiftshader', '--enable-webgl', '--ignore-gpu-blocklist']
+            });
+            const context = await browser.newContext({
+              viewport: { width: 390, height: 844 },
+              deviceScaleFactor: 1,
+              locale: 'en-US'
+            });
+            const page = await context.newPage();
+            page.on('response', r => {
+              const u = new URL(r.url());
+              if (u.hostname.endsWith('jiligames.com') && report.responses.length < 250) {
+                report.responses.push({url: strip(r.url()), status: r.status(), type: r.request().resourceType()});
+              }
+            });
+            page.on('console', m => {
+              if (m.type() === 'error' && report.consoleErrors.length < 80)
+                report.consoleErrors.push(m.text().slice(0,500));
+            });
+            page.on('pageerror', e => {
+              if (report.pageErrors.length < 80) report.pageErrors.push(String(e).slice(0,500));
+            });
+            page.on('requestfailed', r => {
+              if (report.failedRequests.length < 100)
+                report.failedRequests.push({url:strip(r.url()),failure:r.failure()?.errorText || 'failed'});
+            });
+            try {
+              const response = await page.goto('https://jiligames.com/PlusTrial/731/en-US',
+                {waitUntil:'domcontentloaded', timeout:60000});
+              report.navigationStatus = response?.status() ?? null;
+              await page.waitForTimeout(45000);
+              report.title = await page.title();
+              report.finalOrigin = await page.evaluate(() => location.origin);
+              report.finalPath = await page.evaluate(() => location.pathname);
+              report.documentReadyState = await page.evaluate(() => document.readyState);
+              report.canvas = await page.evaluate(() => Array.from(document.querySelectorAll('canvas')).map(c => ({
+                width:c.width,height:c.height,clientWidth:c.clientWidth,clientHeight:c.clientHeight
+              })));
+              report.visibleText = (await page.locator('body').innerText().catch(()=>'' )).slice(0,2000);
+              await page.screenshot({path:'jili-731-trial-smoke/screenshot.png',fullPage:true}).catch(e=>{
+                report.screenshotError=String(e).slice(0,300);
+              });
+            } catch (e) {
+              report.navigationError = String(e).slice(0,1000);
+            }
+            report.finishedAt = new Date().toISOString();
+            report.responseSummary = {
+              total:report.responses.length,
+              http200:report.responses.filter(x=>x.status===200).length,
+              http4xx:report.responses.filter(x=>x.status>=400 && x.status<500).length,
+              http5xx:report.responses.filter(x=>x.status>=500).length
+            };
+            fs.writeFileSync('jili-731-trial-smoke/report.json',JSON.stringify(report,null,2));
+            await context.close();
+            await browser.close();
+            console.log(JSON.stringify({navigationStatus:report.navigationStatus,finalOrigin:report.finalOrigin,
+              finalPath:report.finalPath,canvas:report.canvas,responseSummary:report.responseSummary,
+              consoleErrors:report.consoleErrors.length,pageErrors:report.pageErrors.length,
+              failedRequests:report.failedRequests.length,navigationError:report.navigationError},null,2));
+          })();
+          JS
+          node jili-731-trial-smoke/test.cjs
+      - name: Upload smoke-test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-731-public-trial-smoke
+          path: jili-731-trial-smoke/
+          if-no-files-found: warn
+          retention-days: 14
