@@ -82,7 +82,7 @@
         "gameZipImportBinaryEntries": 8,
         "gameZipNativeBinaryEntries": 21,
         "allImportPackPayloadsCovered": true,
-        "notes": "Chicken Dash Jackpot 794 public recovery update: manifest has 366 native references. 364/366 have now been mapped, downloaded and SHA-256 verified (15,449,335 source bytes, zero download failures). All 364 files are preserved in an 8,341,528-byte ZIP split into 13 Base64 text parts under recovery/794/binaries/, with a per-file SHA-256 manifest and archive SHA-256. The 77 native files loaded by the public trial and 21 native files in the original 29-entry game ZIP are included in the 364-file mirror. Two TTF references remain unresolved: bahnschrift and MyriadProBold. The 9 import packs are accounted for in the existing 8 ZIP binary packs plus the 1.52 MB public JSON import pack. No gameplay or betting interaction was performed; package completeness and playability remain unverified. Shared runtime recovery: 20 main/internal/bootstrap/Spine-WASM/shared-texture resources downloaded and archived (1,098,063 source bytes), all HTTP 200 and SHA-256 verified; main bundle has 4 native + 1 import, internal has 0 native + 1 import. Read-only smoke test shows Cocos 3.8.8 and 1920x993 canvas with no reported JS console errors, but visible loading overlay remains '.' after 20 seconds. Two native TTF references remain unresolved; gameplay and standalone playability are not verified.",
+        "notes": "Chicken Dash Jackpot 794 public recovery update: manifest has 366 native references. 364/366 have now been mapped, downloaded and SHA-256 verified (15,449,335 source bytes, zero download failures). All 364 files are preserved in an 8,341,528-byte ZIP split into 13 Base64 text parts under recovery/794/binaries/, with a per-file SHA-256 manifest and archive SHA-256. The 77 native files loaded by the public trial and 21 native files in the original 29-entry game ZIP are included in the 364-file mirror. Two TTF references remain unresolved: bahnschrift and MyriadProBold. The 9 import packs are accounted for in the existing 8 ZIP binary packs plus the 1.52 MB public JSON import pack. No gameplay or betting interaction was performed; package completeness and playability remain unverified. Shared runtime recovery: 20 main/internal/bootstrap/Spine-WASM/shared-texture resources downloaded and archived (1,098,063 source bytes), all HTTP 200 and SHA-256 verified; main bundle has 4 native + 1 import, internal has 0 native + 1 import. Read-only smoke test shows Cocos 3.8.8 and 1920x993 canvas with no reported JS console errors, but visible loading overlay remains '.' after 20 seconds. Two native TTF references remain unresolved; gameplay and standalone playability are not verified. Exact filenames for the two missing TTF assets were identified in the public import JSON (bahnschrift.ttf and MyriadProBold.ttf), but 72 public URL variants across game/main/internal bundles returned no successful resource; these remain unrecovered.",
         "firecrawlNetworkCapturePath": "recovery/794/firecrawl-network/",
         "firecrawlNetworkCapturedFiles": 8,
         "firecrawlNetworkCaptureCommit": "6c337e1c067162fe058867e53b1976807be8f5c0",
@@ -103,7 +103,7 @@
         },
         "nativeReferenceMapping": {
           "path": "recovery/794/firecrawl-network/NATIVE-366-REFERENCE-MAPPING-2026-12-26.json",
-          "commit": "d1757d643df1a022349ba4c4da62c59aa7c27d29",
+          "commit": "fb281f68859773bcb71327b509d0822a1a5a2bf2",
           "total": 366,
           "matched": 364,
           "notObserved": 2,
@@ -113,11 +113,13 @@
             {
               "index": 71,
               "path": "fastGameComm/font/bahnschrift",
+              "nativeFilename": "bahnschrift.ttf",
               "type": "cc.TTFFont"
             },
             {
               "index": 140,
               "path": "fastGameComm/font/MyriadProBold",
+              "nativeFilename": "MyriadProBold.ttf",
               "type": "cc.TTFFont"
             }
           ]
