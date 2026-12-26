@@ -1,4 +1,5 @@
 name: Discover Additional JILI Trial Routes\n# Triggered on the recovery branch to scan public trial pages without gameplay interaction.
+# 2026-12-27 continuation: refresh anonymous route discovery for remaining catalogue IDs.
 on:
   push:
     branches: [jili-catalog-inventory]
