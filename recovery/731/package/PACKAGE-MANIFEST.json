@@ -2,14 +2,14 @@
   "catalogueId": 731,
   "title": "Plinko Football",
   "generatedBy": "scripts/recovery/assemble_jili_731_package.py",
-  "filesBeforeManifest": 365,
-  "totalBytesBeforeManifest": 27315976,
+  "filesBeforeManifest": 367,
+  "totalBytesBeforeManifest": 27403467,
   "sha256PerFile": true,
   "files": [
     {
       "path": "PACKAGE-STATUS.json",
-      "bytes": 5074,
-      "sha256": "74c976ee5704baa5defde40fac37477a8882afba96e452eac4122d902752e983"
+      "bytes": 5139,
+      "sha256": "8f16c771a8fb3fd926cf251c53776a6ea8432c06ce5d26250410d9ab71fa9b6f"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon/config.76015.json",
@@ -1752,6 +1752,11 @@
       "sha256": "a924e1156598b2752ad3ef3260ab028adbbd51ab1be49101de32ebf04a8e5c96"
     },
     {
+      "path": "logo/ld_7c41e9a2.webp",
+      "bytes": 54044,
+      "sha256": "ba892be0bba397cdf8b37f800b66438100e284a415f77b9282a4c88af57a3541"
+    },
+    {
       "path": "plinkofootball/assets/internal/config.58359.json",
       "bytes": 1932,
       "sha256": "c70e3975c5a13a312084695fd13c1dbb8299737f80ef4b5853171e318d5bf4db"
@@ -1800,6 +1805,11 @@
       "path": "plinkofootball/assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.18587.astc",
       "bytes": 16560,
       "sha256": "9a4898d79bb43e476282a0b4e1352892d020c64b6afd7833fa19c5f841e12189"
+    },
+    {
+      "path": "plinkofootball/src/aeon-framework/scripts/utils/fflate.min.5fd4f.js",
+      "bytes": 33382,
+      "sha256": "2fbc2fce1d5a4b7aa0baa9c38827185a429b7a9e187c6c64e1c128890a5d6d9a"
     },
     {
       "path": "plinkofootball/src/chunks/bundle.9eeaa.js",
