@@ -31,6 +31,12 @@ Date: 2026-12-26
 - Earlier probe runs: hashed-path probe 17,500 requests; short-name probe 22,200 requests; those did not produce new candidates. Custom-extension probe: 250 requests, 50 valid assets.
 - Do not use the former 224/274 or 228/274 status; those were superseded by the completed 274/274 mapping and final audit.
 
+## Reconstructed package
+- Package root: `recovery/731/package/`.
+- `PACKAGE-STATUS.json` records archive verification, 274/274 native SHA-256 checks, and package contents.
+- Package assembly workflow completed successfully (run `52000552779`).
+- This is a reconstructed public client asset directory, not yet a standalone playable build.
+
 ## Original ZIP and import resources
 - Original startup ZIP: 30 entries, 5 import binaries and 25 native resources; inventory at `GAME-ZIP-ENTRY-INVENTORY.json`.
 - Large import JSON is separately preserved under `assets/game/import/09/`.
@@ -41,7 +47,10 @@ Date: 2026-12-26
 ## Current verification boundary
 - Native-reference mapping and individual file integrity: **verified 274/274**.
 - Custom MP3 format validation: **verified 50/50**.
-- Complete reconstructed package: **assembly and full package hash audit in progress**.
+- Reconstructed public client-asset package: **assembled successfully** at `recovery/731/package/`.
+- Package contains 286 files (15,712,008 bytes), including 274 native assets (all SHA-256 verified), six import resources, game config/loader, Cocos runtime and Spine WASM.
+- Package assembly workflow run: `52000552779` — success.
+- Standalone package, authorized provider launch, runtime rendering, audio playback and gameplay: **not verified**.
 - Standalone package: **not yet verified**.
 - Authorized provider launch integration: **not verified**.
 - In-game rendering, audio playback, and gameplay: **not verified**.
