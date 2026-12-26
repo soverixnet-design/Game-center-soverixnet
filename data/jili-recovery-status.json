@@ -35,7 +35,9 @@
         "game_zip_bundle_preserved",
         "all_9_import_pack_payloads_accounted_for",
         "21_native_zip_assets_inventoried",
-        "cocos_runtime_preserved"
+        "cocos_runtime_preserved",
+        "additional_public_network_capture_saved",
+        "eight_client_source_files_committed"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -60,7 +62,10 @@
         "gameZipImportBinaryEntries": 8,
         "gameZipNativeBinaryEntries": 21,
         "allImportPackPayloadsCovered": true,
-        "notes": "Public game ZIP, game manifest, game loader and Cocos runtime are preserved. ZIP inventory contains 8 import binary packs and 21 native assets. Together with the previously saved large JSON import pack, all 9 manifest import-pack entries are now accounted for. 366 native versions are referenced; only 21 ZIP native files are inventoried. Full native reconciliation and standalone gameplay test remain outstanding."
+        "notes": "Public game ZIP, game manifest, game loader and Cocos runtime are preserved. ZIP inventory contains 8 import binary packs and 21 native assets. Together with the previously saved large JSON import pack, all 9 manifest import-pack entries are now accounted for. 366 native versions are referenced; only 21 ZIP native files are inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional anonymous public network capture saved eight initial-load client files under recovery/794/firecrawl-network/. This is partial source capture only; lazy assets, full native resources, checksum audit, and independent package completeness remain outstanding.",
+        "firecrawlNetworkCapturePath": "recovery/794/firecrawl-network/",
+        "firecrawlNetworkCapturedFiles": 8,
+        "firecrawlNetworkCaptureCommit": "6c337e1c067162fe058867e53b1976807be8f5c0"
       }
     },
     {
@@ -4202,5 +4207,5 @@
     }
   ],
   "auditUpdatedAt": "2026-12-26",
-  "auditNote": "Added verified Firecrawl public network capture files for JILI 737 Jackpot Football; no package-complete or playable status promoted."
+  "auditNote": "Added eight public initial-load source files for JILI 794; package completeness and gameplay verification remain false."
 }
