@@ -681,6 +681,28 @@
           "sourceBytes": 10068760,
           "sha256PerFile": true,
           "failedDownloads": 0
+        },
+        "fontUrlProbe": {
+          "verifiedAt": "2026-12-26",
+          "verified": 2,
+          "contentType": "font/ttf",
+          "assets": [
+            {
+              "index": 57,
+              "filename": "bahnschrift.ttf",
+              "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5/bahnschrift.ttf",
+              "httpStatus": 200,
+              "binaryArchived": false
+            },
+            {
+              "index": 101,
+              "filename": "MyriadProBold.ttf",
+              "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf",
+              "httpStatus": 200,
+              "binaryArchived": false
+            }
+          ],
+          "note": "URLs are live and return HTTP 200, but binary payloads are not yet preserved or SHA-256 verified; native recovery remains 222/274."
         }
       }
     },
@@ -4750,6 +4772,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T17:45:00Z",
-  "auditNote": "Chicken Dash Jackpot 794: 364/366 native assets recovered and SHA-256 verified; 20 shared runtime/main/internal resources archived. Cocos canvas initializes but loading overlay remains '.', so game playability remains unverified."
+  "auditUpdatedAt": "2026-12-26T17:51:00Z",
+  "auditNote": "Plinko Football 731: 222/274 native assets preserved. Two previously unresolved font URLs (bahnschrift.ttf and MyriadProBold.ttf) now independently return HTTP 200 on the public trial origin; binary preservation and SHA-256 verification remain pending. Gameplay remains unverified."
 }
