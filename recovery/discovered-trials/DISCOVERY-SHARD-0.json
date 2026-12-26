@@ -4,14 +4,14 @@
   "shard": 0,
   "shards": 241,
   "new_game_routes_found": 1,
-  "total_bytes": 47661,
+  "total_bytes": 36873,
   "results": [
     {
-      "id": 573,
-      "title": "Fortune Coins 2",
+      "id": 474,
+      "title": "Amar Akbar Anthony",
       "status": 200,
-      "files": 5,
-      "bytes": 47661,
+      "files": 4,
+      "bytes": 36873,
       "result": "public_shell_assets_captured"
     }
   ],
