@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 571,
+  "title": "Royal Quest",
+  "trial_url": "https://jiligames.com/PlusTrial/571/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/crashfight/&lang=en-US&legalLang=true&gameId=571&loginFrom=trial&gs=1afafaflj&domain_platform=moc.semagilij.mroftalp-tolsbw-tau&domain_gs=1afafaflj&be=moc.2afafaflj.ipabewbw-tau&iu=true&apiId=2&demo=true&skin=0",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 43398,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashfight/",
+      "content_type": "text/html",
+      "bytes": 23404,
+      "sha256": "b47a9eef2412b12bafa74d78ce642005f12d5c96342707008736829d0918e742",
+      "repository_path": "recovery/discovered-trials/571/casino-wbgame.jiligames.com/crashfight/.html.__q_60c20c90"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashfight/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/571/casino-wbgame.jiligames.com/crashfight/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashfight/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/discovered-trials/571/casino-wbgame.jiligames.com/crashfight/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashfight/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/571/casino-wbgame.jiligames.com/crashfight/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashfight/src/import-map.3a9a2.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "80ec468a9c595b498cd37d23184cc5d4c409ed49b2a895177b8bd249667ee7f9",
+      "repository_path": "recovery/discovered-trials/571/casino-wbgame.jiligames.com/crashfight/src/import-map.3a9a2.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

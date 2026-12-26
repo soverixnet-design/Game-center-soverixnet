@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 545,
+  "title": "Clover Coins 3x3",
+  "trial_url": "https://jiligames.com/PlusTrial/545/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/cc3x3/&lang=en-US&legalLang=true&gameId=545&loginFrom=trial&gs=moc.1afafaflj.df-tolsbw-tau&domain_platform=moc.semagilij.mroftalp-tolsbw-tau&domain_gs=1afafaflj&be=moc.2afafaflj.ipabewbw-tau&iu=true&apiId=2&demo=true&skin=0",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 48946,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/cc3x3/",
+      "content_type": "text/html",
+      "bytes": 21891,
+      "sha256": "1457fde5af348929ac987bd51565f39823e3cd7e35c9aeb036e78a8ada5384d1",
+      "repository_path": "recovery/discovered-trials/545/casino-wbgame.jiligames.com/cc3x3/.html.__q_3be8a79d"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/cc3x3/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/545/casino-wbgame.jiligames.com/cc3x3/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/cc3x3/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/545/casino-wbgame.jiligames.com/cc3x3/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/cc3x3/src/import-map.3604c.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "5538bcdff39fe7c0c0acacf947158eb6c395ba949c8fd222ef8f1c5a2af55a93",
+      "repository_path": "recovery/discovered-trials/545/casino-wbgame.jiligames.com/cc3x3/src/import-map.3604c.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

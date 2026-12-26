@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 626,
+  "title": "Golden Treasure Lightning",
+  "trial_url": "https://jiligames.com/PlusTrial/626/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/goldentreasure2/&lang=en-US&legalLang=true&gameId=626&loginFrom=trial&gs=1afafaflj&domain_platform=moc.semagilij.mroftalp-tolsbw-tau&domain_gs=1afafaflj&be=moc.2afafaflj.ipabewbw-tau&iu=true&apiId=2&demo=true&skin=0",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 30323,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/goldentreasure2/",
+      "content_type": "text/html",
+      "bytes": 16796,
+      "sha256": "e938a41df161c2b33b103b7299dc95576abba6aa984bfae32b5c2213e397b6f4",
+      "repository_path": "recovery/discovered-trials/626/casino-wbgame.jiligames.com/goldentreasure2/.html.__q_38019208"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/goldentreasure2/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/626/casino-wbgame.jiligames.com/goldentreasure2/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/goldentreasure2/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/626/casino-wbgame.jiligames.com/goldentreasure2/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/goldentreasure2/src/import-map.88a8f.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "ab23c379e678679f5d27a2336fb01e7fb9b35ee067f951a2d9cf7d605960285e",
+      "repository_path": "recovery/discovered-trials/626/casino-wbgame.jiligames.com/goldentreasure2/src/import-map.88a8f.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
