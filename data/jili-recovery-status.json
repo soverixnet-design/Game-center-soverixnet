@@ -2383,7 +2383,10 @@
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "client_canvas_or_cocos_container_observed"
+      ],
+      "clientCanvasContainerObserved": true
     },
     {
       "catalogueId": 209,
@@ -4021,7 +4024,10 @@
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "client_canvas_or_cocos_container_observed"
+      ],
+      "clientCanvasContainerObserved": true
     },
     {
       "catalogueId": 94,
