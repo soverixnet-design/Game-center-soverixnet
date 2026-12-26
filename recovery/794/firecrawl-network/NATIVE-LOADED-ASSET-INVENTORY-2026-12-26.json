@@ -1,0 +1,573 @@
+{
+  "gameId": 794,
+  "title": "Chicken Dash Jackpot",
+  "capturedAt": "2026-12-26",
+  "sourcePage": "https://jiligames.com/PlusTrial/794/en-US",
+  "sessionSecretsExcluded": true,
+  "loadedAssetCount": 92,
+  "byBundle": {
+    "game": 82,
+    "main": 7,
+    "internal": 3
+  },
+  "gameNativeCount": 78,
+  "assets": [
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/internal/config.91a60.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 811
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/internal/index.91a60.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 2490
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/internal/import/02/02d925cee.e1cb3.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 11688
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/config.91be3.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 581
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/index.91be3.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 121807
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/import/0e/0ee9afff4.28164.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 3250
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/native/c3/c390ac29-bdba-4545-854b-5ba343b60231.028e8.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 24175
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/native/b3/b3abe5e2-6c3e-48c1-b598-9ba94e2f36ee.9157a.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 26506
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/native/fd/fd3110c7-db93-44af-a57e-cb466fec54e2.ad7fc.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 136839
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/native/76/76e25a14-7d1d-4dec-a79c-ee9b7f5c3a35.37d31.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 7887
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/config.ab553.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 21121
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/index.ab553.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 1091187
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/game.ab553.zip",
+      "status": 200,
+      "contentType": "application/zip",
+      "bytes": 152899
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/import/0a/0a2f7f272.e4ce8.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 181466
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/df/dfbb7e7b-7865-473b-9abe-78036f1f80f1.cc075.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 146405
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/1e/1ecd2b934.d08dc.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 42699
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/1d/1db4aeccc.a6452.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 96046
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/0b/0b870586-231c-4df5-a55d-6693b9f0fb74.c3bba.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 125565
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/d8/d83474f9-53cd-4e10-ae0d-23e4f69c8d86.b4df7.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 87632
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/5e/5e35f30c-3baa-41ff-81cb-2085ccfde975.d7314.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 2857
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/30/300d10c7-7681-4d32-9d7a-e25c818ebdcd.dd51f.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 1192480
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/69/6970085d-7c2d-4fd6-87f0-d46751ad7f81.2916e.bin",
+      "status": 200,
+      "contentType": "text/bin",
+      "bytes": 101041
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/11/117069171.94ecd.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 20114
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/1e/1ea98552b.635c9.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 27038
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/20/20835ba4-6145-4fbc-a58a-051ce700aa3e.90cf4.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1082
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/54/544e49d6-3f05-4fa8-9a9e-091f98fc2ce8.83fcc.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1114
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/95/951249e0-9f16-456d-8b85-a6ca954da16b.c06a9.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1050
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 82
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/c1/c189b144-6932-4a89-8183-19a36aef9f23.7bc46.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 40955
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/e8/e8db620c-830a-44a9-a290-214bd043bf58.a3acf.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 87718
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/9d/9daf6689-dbad-4761-9ec5-21fcbe840275.29ad2.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 61157
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/1e/1e8561ab0.975c4.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 33208
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/94/941f955d-fba0-4ffe-ad5a-c38f369ce131.29ca2.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 810016
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/56/56a12701-2e8d-45b5-a109-ec110ea1c95b.05b0e.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 685600
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/5a/5acdaa36-4539-4abc-a19d-25772290acd1.47eeb.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 60601
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/1b/1bc9dabbf.995b5.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 1958
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/1d/1dfe9860c.52dfd.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 68523
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/12/1205f7aee.b9fd3.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 100497
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/00/005f6527-cf23-459f-9343-447c0ae53a40.77929.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 28580
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/58/5874aa67-1cbe-41cf-bc9c-e36108fff2f2.99800.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 1074
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/1e/1e0833178.033e0.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 103004
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/7b/7b614a09-d686-47d4-8553-f3d5e46314c4.5b7fa.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 29833
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/56/568515ff-f578-4845-b2cc-4451b2a86494.5e5d2.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 781472
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/be/bed8769d-4606-47b5-9d3c-ea800bb3d897.44faf.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 956048
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/4e/4ee78eef-4ff0-4f4a-a583-978556733706.89509.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 23294
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/18/18388de13.7abe0.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 108570
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/f7/f77975af-745b-4c70-8fcf-cd559318c773.8c185.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 435616
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/16/16b3cdbfa.6d6ba.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 890
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/0c/0c5eaab2-26b6-48b6-850f-f03e235a9391.057ed.astc",
+      "status": 200,
+      "contentType": "text/astc",
+      "bytes": 446240
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/90/90792bb8-692c-454b-9dee-9134e8bdf1c8.86371.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 254400
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/fe/fe01ca31-11f8-4dea-ad12-a2650cde28b1.8e2fe.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 5014
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/0d/0d9b4208-1a46-4313-a8a6-d772ffe71f6c.9a280.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 69007
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/13/13b1bfa7-100a-4de4-a079-59ab4a44aeb1.e32ce.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 18528
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/1f/1fe02244-5eee-4741-8f5c-acf95712a9ee.1e3d4.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 4176
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/23/23ca1979-20f8-4531-9601-34d33ff71679.19372.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 39956
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/60/60c9fb6b-2886-4da7-8d37-a2524087035a.c0635.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 10081
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/36/36bb9c92-ade3-47e5-a0ff-a96a4a5241c7.84ec2.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 29406
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/76/766d00f3-cd2b-497a-9c83-186ce0599f28.6350d.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 6313
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/9f/9f4abb01-d823-4dd1-abe5-6a65b5f72de2.317cc.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 13572
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/a1/a1392c9e-4aa1-4062-9432-93941b5ad032.e6a7f.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 18528
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/a1/a1722a76-fe9b-4dcf-9fec-6d01533b6401.d8e86.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 3132
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/b6/b667c379-ebe7-4ef7-9dd4-2d4c5ed49b4b.c5f46.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 57994
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/e6/e6b8822e-4cd8-4a56-b5e7-427bde75b123.f33be.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 60009
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/02/02fb9b05-4a12-4381-adff-a13e880887a9.018e8.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 65409
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/0d/0dbd22a3-7a65-47f4-947e-c744ec4ad95e.5ddb4.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 19434
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/25/2567d004-2757-4080-a409-c711e46b89f1.69725.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 24768
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/3c/3c6c047e-57e7-46ac-96c5-28885564ebe8.ccb8e.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 22777
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/44/4414c019-7463-469f-8074-99429ee89f41.b294b.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 43331
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/4b/4bd7b312-7c4f-4752-8336-e4bed056adf9.f55ef.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 10865
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/60/60e93080-f437-4de7-82d7-ef36aa4df864.c6266.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 93621
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/6d/6d36d0c3-d0dd-4163-8d14-45afb076910a.e3a58.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 20270
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/78/7828f439-0fcc-4817-b271-5fba4bbcb39b.1fea8.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 14418
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/7f/7f980062-5b85-47bf-a6bd-948a486cfef6.3c43a.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 6477
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/83/83196f6d-42cf-4c64-b3d2-ae200b2d3947.19372.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 39956
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/86/86a12b77-73fd-43f2-a0f2-eb8e599a03cd.2f288.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 6477
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/92/926e0249-1ebf-4ebf-90be-4985a1497d87.05311.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 15672
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/94/94217d4e-e675-4f29-9033-3fde72569821.88d44.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 4992
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/9b/9b31ff02-55ed-4d1b-a8de-48b9df8b46aa.3ed70.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 24768
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/b8/b82fe5ee-f241-4e58-bcee-39ab799d901f.0763d.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 39914
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/bd/bd1a97c9-41ed-4d74-89be-4963c50bf70f.2a1a5.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 4387
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/be/be91176b-029c-4054-9a81-66c8ed133d94.31c92.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 5952
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/c3/c3d138a6-b560-4baf-bd03-d86944a4478e.814f3.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 9194
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/c6/c63ba7ce-3a4a-408c-b1c2-4c705cb736ef.2afa2.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 3264
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/cb/cbc8ac05-cbac-450b-bf7b-5aeaa1b86120.797f2.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 20270
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/d7/d73dd504-129f-47ad-813c-f52b4b90af2d.aa674.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 9984
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/da/daf9abf8-d058-47cb-9089-52158d939641.aa4dc.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 36779
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/dd/dd263dab-bf55-4dd2-bc13-a8bfd0f193df.86fdd.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 16717
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/e6/e6bc3015-34da-4761-957b-9b3bdb7ccd76.99a33.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 3866
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/e9/e99f9d02-cd9c-4c1a-9718-829f91825d61.1b82b.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 15672
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/eb/eb62a07f-250f-4f18-9d71-3db484a29ac5.9e96c.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 39280
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/ef/ef26814f-1ba0-45ae-b3b1-3db4e5acf8bf.90539.mp3",
+      "status": 200,
+      "contentType": "audio/mpeg",
+      "bytes": 7488
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/77/77ae8e82-ee53-4996-b81d-c72a1cb2d987.dc96f.wjuzn9aptk",
+      "status": 200,
+      "contentType": "application/octet-stream",
+      "bytes": 774
+    }
+  ],
+  "limitations": [
+    "Observed public trial resources only; not a full manifest reconciliation.",
+    "No game controls, bets, wagers or purchases were clicked.",
+    "Query strings and SSO/session tokens were removed from the inventory."
+  ]
+}
