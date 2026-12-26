@@ -43,7 +43,7 @@ All listed resources returned HTTP 200 during the public trial-page inspection. 
 - Main manifest and its single declared import pack were preserved.
 - Internal manifest and its single import pack are preserved in the repository.
 - Native asset references remain incomplete.
-- The game-specific launch configuration references a separate game bundle; that bundle was not recovered in this pass.
+- The game-specific `game` bundle is now recovered partially: its manifest, loader and 44 of 45 declared import packs are preserved.
 - No gameplay test was performed; this is **not** a complete or playable package.
 
 Transient SSO query strings were intentionally not stored or reused. No authentication or access controls were bypassed.
@@ -63,6 +63,17 @@ These are preserved client resources, not proof of a complete game package. The 
 
 ## Game bundle resources preserved — 2026-12-26
 
-The public Cocos `game` bundle manifest `assets/game/config.2f8ed.json` was accessible (HTTP 200) and declares 820 UUID entries. The game loader `assets/game/index.2f8ed.js`, 10 game import resources, and 2 native resources were preserved. The native resources were captured as base64 text and require binary decoding before runtime use.
+The public Cocos `game` bundle manifest `assets/game/config.2f8ed.json` was accessible (HTTP 200) and declares 820 UUID entries. The game loader `assets/game/index.2f8ed.js` and 44 of 45 declared game import packs were preserved. One declared pack (`095e6da4e.68034.json`) returned HTTP 404. The manifest lists 345 native versions; 2 native resources have been captured so far. The native resources were captured as base64 text and require binary decoding before runtime use.
 
 **Status:** substantially expanded partial client recovery; still not a complete or playable package. Manifest-to-file reconciliation, remaining native resources, launch requirements, and end-to-end gameplay validation remain outstanding. Temporary SSO query parameters were not saved or reused.
+
+
+## Import-pack inventory update
+
+- Declared game import packs: 45.
+- Publicly retrieved and preserved: 44.
+- Unavailable on the public static path (HTTP 404): `assets/game/import/09/095e6da4e.68034.json`.
+- Native versions referenced by the game manifest: 345.
+- Native resources preserved so far: 2 (captured as base64 text; decode/verify before runtime use).
+
+The 44 preserved import resources are stored under `recovery/737/assets/game/import/`. The one 404 resource is marked missing rather than fabricated.
