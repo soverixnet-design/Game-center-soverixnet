@@ -4,14 +4,14 @@
   "shard": 2,
   "shards": 241,
   "new_game_routes_found": 1,
-  "total_bytes": 48946,
+  "total_bytes": 47661,
   "results": [
     {
-      "id": 545,
-      "title": "Clover Coins 3x3",
+      "id": 505,
+      "title": "3 Witch's Lamp",
       "status": 200,
-      "files": 4,
-      "bytes": 48946,
+      "files": 5,
+      "bytes": 47661,
       "result": "public_shell_assets_captured"
     }
   ],
