@@ -1,16 +1,12 @@
 #!/usr/bin/env python3
-"""Safely extract the already-preserved Jackpot Football Cocos ZIP.
-
-Run from the repository root:
-  python3 scripts/recovery/extract_jili_737_zip.py
-"""
+"""Safely extract and verify the preserved Jackpot Football Cocos ZIP."""
 from __future__ import annotations
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
 from zipfile import ZipFile
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 RECOVERY = ROOT / "recovery" / "737"
 ARCHIVE = RECOVERY / "assets" / "game" / "game.2f8ed.zip"
 INVENTORY = RECOVERY / "GAME-ZIP-ENTRY-INVENTORY.json"
