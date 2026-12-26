@@ -3,8 +3,8 @@
   "title": "Plinko Football",
   "generatedAt": "2026-12-26",
   "manifestNativeReferences": 274,
-  "resolved": 228,
-  "unresolved": 46,
+  "resolved": 224,
+  "unresolved": 50,
   "candidateUrlsTested": 2080,
   "successfulCandidateUrls": 260,
   "entries": [
@@ -5517,5 +5517,8 @@
       "extension": "astc"
     }
   ],
-  "supplementalVerifiedCaptureBytes": 2063703
+  "supplementalVerifiedCaptureBytes": 2063703,
+  "uniqueResolved": 224,
+  "auditUpdatedAt": "2026-12-26T19:41:51Z",
+  "auditNote": "Corrected reconciliation: this mapping file contains 224 UUID-mapped entries and 50 unresolved references (274 total). Four separately captured public binaries (2,063,703 bytes) are SHA-256 verified but remain supplemental/unassigned because no exact UUID-row mapping has been established. Two alternative public URL probes completed with zero additional candidates. Gameplay remains unverified."
 }
