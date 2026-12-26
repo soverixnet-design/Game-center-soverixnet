@@ -68,7 +68,11 @@
         "public_internal_config_accessible",
         "one_main_import_pack_preserved",
         "public_asset_manifest_http_200",
-        "gameplay_verification_not_performed"
+        "gameplay_verification_not_performed",
+        "public_game_bundle_manifest_accessible",
+        "game_bundle_js_preserved",
+        "game_import_packs_preserved",
+        "game_native_resources_preserved"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -81,13 +85,18 @@
         "mainImportPacksPreserved": 1,
         "internalManifestUUIDs": 19,
         "internalImportPackCount": 1,
-        "internalImportPacksPreserved": 0,
+        "internalImportPacksPreserved": 1,
         "nativeAssetsReferenced": 5,
         "coreNetworkResourcesObserved": 20,
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "Public client configs and one main import pack saved. Main game bundle and native assets not verified; no session URL or SSO token stored."
+        "notes": "Public game bundle manifest, game loader, 10 import resources, and 2 native resources preserved. Native binary responses are stored as base64 text pending byte decoding. Remaining manifest resources and runtime/gameplay completeness are not yet verified.",
+        "gameManifestUUIDs": 820,
+        "gameImportResourcesPreserved": 10,
+        "gameNativeResourcesPreserved": 2,
+        "gameBundleManifestPreserved": true,
+        "gameLoaderPreserved": true
       }
     },
     {
