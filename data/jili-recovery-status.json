@@ -111,7 +111,13 @@
         "cocos_engine_js_preserved",
         "spine_wasm_preserved",
         "main_import_json_preserved",
-        "network_capture_inventory_committed"
+        "network_capture_inventory_committed",
+        "fresh_public_network_capture_2026_12_26_saved",
+        "game_bundle_zip_126944_bytes_captured_base64",
+        "spine_wasm_http200_captured_base64",
+        "three_main_native_responses_http200_captured_base64",
+        "nine_import_or_config_responses_captured",
+        "full_native_reference_mapping_not_completed"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -130,7 +136,7 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "GitHub Actions run 51951669254 extracted all 18 entries from the 95,206-byte game ZIP into recovery/737/extracted/: 5 import binary packs and 13 native binary/plist files, totaling 363,465 bytes. Every extracted entry was size-checked and given a SHA-256 checksum. The 345 manifest native references are still unresolved as a set; the 13 ZIP native entries have not yet been mapped to those references. The 44/45 standalone JSON import packs remain preserved; the one standalone 404 payload is present as a ZIP .bin. Package completeness and independent gameplay verification remain false. Additional Firecrawl capture committed at recovery/737/firecrawl-capture/: index HTML, loader/application scripts, Cocos engine JS, settings, main manifest/import JSON, and Spine WASM. This is a separate initial-load network capture; package completeness remains false.",
+        "notes": "Existing recovery includes 44/45 standalone JSON import packs and a previously extracted 18-entry 95,206-byte ZIP. A fresh public trial network capture has now been preserved separately with 20 responses, including a newer 126,944-character Base64 game ZIP response, 273,568-character Base64 Spine WASM response, three main native responses and nine config/import JSON responses. New ZIP has not yet been decoded/extracted; 345 native manifest references have not been fully mapped. No gameplay test; package completeness and playability remain false.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
@@ -156,7 +162,34 @@
         "firecrawlCapturePath": "recovery/737/firecrawl-capture/",
         "firecrawlCapturedFiles": 11,
         "firecrawlCaptureInventory": "recovery/737/firecrawl-capture/NETWORK-CAPTURE-INVENTORY.json",
-        "firecrawlCaptureSha256": "pending"
+        "firecrawlCaptureSha256": "pending",
+        "latestNetworkCapture": {
+          "path": "recovery/737/firecrawl-capture/NETWORK-CAPTURE-2026-12-26.json",
+          "commit": "f36514a43a68c5889d76183013669bdaf156dc6e",
+          "responseCount": 20,
+          "gameZip": {
+            "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/game.2f8ed.zip",
+            "httpStatus": 200,
+            "base64Characters": 126944,
+            "storedAs": "Base64 response body inside network capture JSON; not yet decoded/extracted"
+          },
+          "spineWasm": {
+            "url": "https://casino-wbgame.jiligames.com/jackpotfootball/cocos-js/assets/spine-CC34fKUR.wasm",
+            "httpStatus": 200,
+            "base64Characters": 273568,
+            "storedAs": "Base64 response body inside network capture JSON"
+          },
+          "mainNativeResponses": 3,
+          "mainNativeUrls": [
+            "https://casino-wbgame.jiligames.com/jackpotfootball/assets/main/native/1c/1c06f480e.726e7.webp",
+            "https://casino-wbgame.jiligames.com/jackpotfootball/assets/main/native/b8/b8bdb155-8e33-4f7c-8c35-9bd97fd0515a.30ab3.webp",
+            "https://casino-wbgame.jiligames.com/jackpotfootball/assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.47bbc.webp"
+          ],
+          "importJsonResponses": 9,
+          "sha256": "pending",
+          "standalonePackageComplete": false,
+          "playableVerified": false
+        }
       }
     },
     {
@@ -4269,6 +4302,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T19:00:00Z",
-  "auditNote": "Added a targeted JILI 652 Spine WASM endpoint check; public endpoint returned HTTP 404, so no binary asset recovery or playable verification is claimed."
+  "auditUpdatedAt": "2026-12-26T19:30:00Z",
+  "auditNote": "Saved a fresh 20-response JILI 737 public asset capture including a newer game ZIP, Spine WASM, three main native responses and nine JSON responses; full extraction and native reference mapping remain pending."
 }
