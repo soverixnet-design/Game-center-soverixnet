@@ -2,14 +2,14 @@
   "catalogueId": 731,
   "title": "Plinko Football",
   "generatedBy": "scripts/recovery/assemble_jili_731_package.py",
-  "filesBeforeManifest": 367,
-  "totalBytesBeforeManifest": 27403467,
+  "filesBeforeManifest": 368,
+  "totalBytesBeforeManifest": 27436848,
   "sha256PerFile": true,
   "files": [
     {
       "path": "PACKAGE-STATUS.json",
-      "bytes": 5139,
-      "sha256": "8f16c771a8fb3fd926cf251c53776a6ea8432c06ce5d26250410d9ab71fa9b6f"
+      "bytes": 5138,
+      "sha256": "19be649601ffb3ebfc3b0b223ac9859b505ea9ec27ad640cf9db57f007370578"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon/config.76015.json",
@@ -1815,6 +1815,11 @@
       "path": "plinkofootball/src/chunks/bundle.9eeaa.js",
       "bytes": 155682,
       "sha256": "43eba434a4caff00f6a8647e9b1d84365ed7a39f0cb30aba221b9494d02e8958"
+    },
+    {
+      "path": "src/aeon-framework/scripts/utils/fflate.min.5fd4f.js",
+      "bytes": 33382,
+      "sha256": "2fbc2fce1d5a4b7aa0baa9c38827185a429b7a9e187c6c64e1c128890a5d6d9a"
     },
     {
       "path": "src/chunks/bundle.9eeaa.js",

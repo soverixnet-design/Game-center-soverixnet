@@ -75,7 +75,7 @@
   "projectMainNativeAssetsPresent": true,
   "officialHtmlShellPresent": true,
   "localLogoAssetPresent": true,
-  "fflatePluginPresent": false,
+  "fflatePluginPresent": true,
   "aeonBootstrapPresent": true,
   "browserBootstrapPresent": true,
   "spineWasmPresent": true,
