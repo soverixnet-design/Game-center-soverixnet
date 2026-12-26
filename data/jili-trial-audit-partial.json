@@ -1,0 +1,262 @@
+{
+  "source": "JILI public trial routes",
+  "checkedAt": "2026-12-26",
+  "catalogueTotal": 276,
+  "routeFetchCompleted": 35,
+  "routeFetchFailed": 0,
+  "remainingCancelled": 241,
+  "clientCanvasVerifiedIds": [
+    794,
+    253,
+    259,
+    297
+  ],
+  "note": "Completed means the page scrape request completed; it does not prove gameplay or full asset availability. Only IDs 794, 253, 259 and 297 were separately confirmed to include a game canvas/Cocos container. The 241 queued checks were cancelled to avoid further scraping credits.",
+  "games": [
+    {
+      "id": 794,
+      "name": "Chicken Dash Jackpot",
+      "route": "https://jiligames.com/PlusTrial/794/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 737,
+      "name": "Jackpot Football",
+      "route": "https://jiligames.com/PlusTrial/737/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 731,
+      "name": "Plinko Football",
+      "route": "https://jiligames.com/PlusTrial/731/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 719,
+      "name": "Grand Golden Treasure",
+      "route": "https://jiligames.com/PlusTrial/719/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 709,
+      "name": "Lucky Caramelo",
+      "route": "https://jiligames.com/PlusTrial/709/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 705,
+      "name": "Storm of Seth 2",
+      "route": "https://jiligames.com/PlusTrial/705/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 695,
+      "name": "Cash balloon",
+      "route": "https://jiligames.com/PlusTrial/695/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 652,
+      "name": "Speed Andar Bahar",
+      "route": "https://jiligames.com/PlusTrial/652/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 636,
+      "name": "Joker Coins Expanded",
+      "route": "https://jiligames.com/PlusTrial/636/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 635,
+      "name": "Joker's Fortune",
+      "route": "https://jiligames.com/PlusTrial/635/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 621,
+      "name": "Crown of Fortune",
+      "route": "https://jiligames.com/PlusTrial/621/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 595,
+      "name": "Dice & Drop",
+      "route": "https://jiligames.com/PlusTrial/595/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 540,
+      "name": "Fortune Gems 500",
+      "route": "https://jiligames.com/PlusTrial/540/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 539,
+      "name": "Super Ace SPEED",
+      "route": "https://jiligames.com/PlusTrial/539/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 515,
+      "name": "Thor Dice",
+      "route": "https://jiligames.com/PlusTrial/515/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 448,
+      "name": "Rapid Gems 777",
+      "route": "https://jiligames.com/PlusTrial/448/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 813,
+      "name": "Crash Cricket Legend",
+      "route": "https://jiligames.com/PlusTrial/813/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 812,
+      "name": "Fortune Gems Legend",
+      "route": "https://jiligames.com/PlusTrial/812/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 786,
+      "name": "Football Golden Cup",
+      "route": "https://jiligames.com/PlusTrial/786/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 665,
+      "name": "Mines football",
+      "route": "https://jiligames.com/PlusTrial/665/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 664,
+      "name": "Lucky Jaguar 500",
+      "route": "https://jiligames.com/PlusTrial/664/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 662,
+      "name": "Crash Trader",
+      "route": "https://jiligames.com/PlusTrial/662/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 653,
+      "name": "Crash Fruit",
+      "route": "https://jiligames.com/PlusTrial/653/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 624,
+      "name": "Lucky Roulette",
+      "route": "https://jiligames.com/PlusTrial/624/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 623,
+      "name": "Coin of Lightning",
+      "route": "https://jiligames.com/PlusTrial/623/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 613,
+      "name": "Mines Cricket",
+      "route": "https://jiligames.com/PlusTrial/613/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 598,
+      "name": "Lucky Macaw",
+      "route": "https://jiligames.com/PlusTrial/598/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 597,
+      "name": "Supernova",
+      "route": "https://jiligames.com/PlusTrial/597/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 594,
+      "name": "Fortune Hook Boom",
+      "route": "https://jiligames.com/PlusTrial/594/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 593,
+      "name": "Devil Fire Twins",
+      "route": "https://jiligames.com/PlusTrial/593/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 591,
+      "name": "100 Blazing Clover",
+      "route": "https://jiligames.com/PlusTrial/591/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 590,
+      "name": "Clover Coins 4x4",
+      "route": "https://jiligames.com/PlusTrial/590/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 589,
+      "name": "40 Sparkling Crown",
+      "route": "https://jiligames.com/PlusTrial/589/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 588,
+      "name": "3 Super Ace",
+      "route": "https://jiligames.com/PlusTrial/588/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    },
+    {
+      "id": 524,
+      "name": "Big Small Casino Royale",
+      "route": "https://jiligames.com/PlusTrial/524/en-US",
+      "pageFetch": "completed",
+      "gameplay": "not_verified"
+    }
+  ]
+}
