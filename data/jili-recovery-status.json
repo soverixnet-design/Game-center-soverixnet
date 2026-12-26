@@ -7,7 +7,8 @@
     "catalogueEntries": 276,
     "uniqueIds": 276,
     "standalonePackagesVerified": 0,
-    "authorizedLaunchIntegrationsVerified": 0
+    "authorizedLaunchIntegrationsVerified": 0,
+    "partialAssetRecoveries": 1
   },
   "games": [
     {
@@ -16,7 +17,7 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ZDM0PWKeTc8vm5VL2AjnTg0Zw0weLdHTuE8R1Y8s.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/dCommuzXncIgwlI2hsTChzjh8PpzlJkUr2HfKDCU.png",
-      "recoveryStatus": "trial_page_observed_package_not_recovered",
+      "recoveryStatus": "partial_public_client_assets_preserved_in_repo_incomplete",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
@@ -24,12 +25,29 @@
       "sandboxTest": "not_tested",
       "evidence": [
         "public_trial_page_fetch_completed",
-        "client_canvas_or_cocos_container_observed"
+        "client_canvas_or_cocos_container_observed",
+        "public_game_manifest_accessible",
+        "one_public_import_asset_pack_preserved",
+        "partial_client_assets_committed_to_recovery_repo",
+        "remaining_import_packs_and_native_assets_not_verified"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
       "trialRoute": "https://jiligames.com/PlusTrial/794/en-US",
-      "clientCanvasContainerObserved": true
+      "clientCanvasContainerObserved": true,
+      "recoveryNotes": {
+        "engine": "Cocos Creator 3.8.8",
+        "manifestUUIDs": 788,
+        "importPackCount": 9,
+        "accessibleImportPacks": 1,
+        "preservedImportPackUUIDs": 380,
+        "nativeAssetReferences": 366,
+        "missingImportPackHTTP404": 8,
+        "nativeAssetSampleHTTP404": true,
+        "packageComplete": false,
+        "playableVerified": false,
+        "repositoryPath": "recovery/794/"
+      }
     },
     {
       "catalogueId": 737,
