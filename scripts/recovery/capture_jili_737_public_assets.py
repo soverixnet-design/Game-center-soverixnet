@@ -18,8 +18,8 @@ from playwright.sync_api import sync_playwright
 
 TRIAL_URL = "https://jiligames.com/PlusTrial/737/en-US"
 OUT = Path("recovery/737/live-capture")
-MAX_FILE_BYTES = 20 * 1024 * 1024
-MAX_TOTAL_BYTES = 75 * 1024 * 1024
+MAX_FILE_BYTES = 8 * 1024 * 1024
+MAX_TOTAL_BYTES = 35 * 1024 * 1024
 STATIC_EXTS = {
     ".js", ".mjs", ".json", ".css", ".wasm", ".bin", ".plist",
     ".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg", ".mp3",
@@ -116,8 +116,8 @@ def main() -> None:
         page = context.new_page()
         page.on("response", on_response)
         try:
-            page.goto(TRIAL_URL, wait_until="domcontentloaded", timeout=90000)
-            page.wait_for_timeout(60000)
+            page.goto(TRIAL_URL, wait_until="domcontentloaded", timeout=45000)
+            page.wait_for_timeout(20000)
             page_title = page.title()
             canvas_info = page.locator("canvas").evaluate_all(
                 "(els) => els.map(e => ({width:e.width,height:e.height,rect:{w:e.getBoundingClientRect().width,h:e.getBoundingClientRect().height}}))"
