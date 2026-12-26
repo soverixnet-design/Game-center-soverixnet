@@ -110,6 +110,35 @@ def main():
         if len(data) != item["bytes"] or sha256(data) != item["sha256"]:
             raise SystemExit(f"Mapped native asset SHA/size mismatch at index {item['index']}: {item['path']}")
 
+    # Include the captured Cocos browser bootstrap and its exact project bundles.
+    bootstrap = REC / "firecrawl-network/plinkofootball"
+    for name in ("application.d5966.js", "index.9244b.js", "style.02f4a.css"):
+        source = bootstrap / name
+        if not source.is_file():
+            raise SystemExit(f"Missing captured browser bootstrap file: {source}")
+        shutil.copy2(source, OUT / name)
+    shutil.copytree(bootstrap / "src", OUT / "src", dirs_exist_ok=True)
+    shutil.copytree(bootstrap / "cocos-js", OUT / "cocos-js", dirs_exist_ok=True)
+
+    # Preserve the exact game project main/internal bundles and project chunk.
+    public_bootstrap = REC / "public-bootstrap"
+    report_path = public_bootstrap / "RECOVERY-REPORT.json"
+    if not report_path.is_file():
+        raise SystemExit("Missing public bootstrap recovery report")
+    public_report = json.loads(report_path.read_text())
+    verified_public = [x for x in public_report["files"] if x.get("saved") and x.get("status") == 200]
+    if not verified_public:
+        raise SystemExit("No verified public bootstrap assets recorded")
+    for item in verified_public:
+        source = public_bootstrap / item["path"]
+        if not source.is_file():
+            raise SystemExit(f"Missing recovered public bootstrap file: {item['path']}")
+        data = source.read_bytes()
+        if len(data) != item["bytes"] or sha256(data) != item["sha256"]:
+            raise SystemExit(f"Public bootstrap SHA/size mismatch: {item['path']}")
+    shutil.copytree(public_bootstrap / "aeon", OUT / "aeon", dirs_exist_ok=True)
+    shutil.copytree(public_bootstrap / "plinkofootball", OUT / "plinkofootball", dirs_exist_ok=True)
+
     # Preserve the Cocos runtime beside the game bundle for a local web harness.
     shutil.copytree(REC / "cocos-js", OUT / "cocos-js", dirs_exist_ok=True)
     # Copy the separately captured fonts into the package's native paths if not already present.
@@ -131,13 +160,20 @@ def main():
         "nativeArchiveSourceFiles": len(native_files),
         "gameImportDirectoryPresent": (GAME_OUT / "import").is_dir(),
         "cocosRuntimePresent": (OUT / "cocos-js/cc.25ce2.js").is_file(),
+        "publicBootstrapFilesVerified": len(verified_public),
+        "publicBootstrapFilesCopied": len(verified_public),
+        "projectMainBundlePresent": (OUT / "plinkofootball/assets/main/index.22c3d.js").is_file(),
+        "projectInternalBundlePresent": (OUT / "plinkofootball/assets/internal/index.58359.js").is_file(),
+        "projectChunkPresent": (OUT / "plinkofootball/src/chunks/bundle.9eeaa.js").is_file(),
+        "aeonBootstrapPresent": (OUT / "aeon/3.8/web-mobile/assets/versions.json").is_file(),
+        "browserBootstrapPresent": (OUT / "application.d5966.js").is_file() and (OUT / "index.9244b.js").is_file(),
         "spineWasmPresent": (OUT / "cocos-js/assets/spine-CC34fKUR.wasm").is_file(),
         "gameplayVerified": False,
         "standalonePackageVerified": False,
         "notes": [
             "All 274 mapped native references are present and SHA-256 verified.",
             "Original public game ZIP entries were safely extracted.",
-            "Cocos runtime, game config, loader, import packs and large JSON import are included.",
+            "Cocos runtime, game config, loader, import packs, large JSON import, browser bootstrap, project main/internal bundles and public aeon bootstrap files are included.",
             "This is not yet a standalone playable build; authorized launch integration and runtime gameplay test remain outstanding."
         ]
     }, indent=2) + "\n")
