@@ -88,12 +88,13 @@ jobs:
               for filename in (f"config.{ver}.json",f"index.{ver}.js"):
                 fetch(REMOTE+f"assets/{name}/{filename}",f"aeon/3.8/web-mobile/assets/{name}/{filename}")
 
-          # Current versioned project bundles advertised by versions.json.
-          for name in ("main","internal","game"):
+          # Current shared aeon bundles advertised by the remote versions.json.
+          # These live under the aeon remote root, not the game's /plinkofootball/ directory.
+          for name in ("aeon","main","internal","game"):
             ver=versions.get(name)
             if ver:
               for filename in (f"config.{ver}.json",f"index.{ver}.js"):
-                fetch(BASE+f"plinkofootball/assets/{name}/{filename}",f"plinkofootball/assets/{name}/{filename}")
+                fetch(REMOTE+f"assets/{name}/{filename}",f"aeon/3.8/web-mobile/assets/{name}/{filename}")
 
           # Previously captured project build versions: keep these as separate immutable versions.
           for name,ver in (("main","22c3d"),("internal","58359")):
