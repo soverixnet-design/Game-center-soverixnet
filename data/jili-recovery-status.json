@@ -9,8 +9,8 @@
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
     "partialAssetRecoveries": 6,
-    "trialPagesObserved": 36,
-    "catalogueOnly": 240
+    "trialPagesObserved": 37,
+    "catalogueOnly": 239
   },
   "games": [
     {
@@ -1669,13 +1669,33 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/P059ANetvhiwsGEhqm6D2K4wl63jDTLcpHnq0dyo.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/kYrpagdH5HUz5tE9ZFXYPMiftmoGiJecqs76irNh.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "four_public_static_assets_captured_http200_sha256_verified",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/474/en-US",
+      "clientCanvasContainerObserved": false,
+      "recoveryNotes": {
+        "repositoryPath": "recovery/discovered-trials/474/",
+        "captureReportPath": "recovery/discovered-trials/474/CAPTURE-REPORT.json",
+        "capturedStaticAssets": 4,
+        "capturedBytes": 36873,
+        "sha256Verified": true,
+        "browserCanvasVerified": false,
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": "Anonymous public trial GET returned HTTP 200. Four directly referenced public static files (36,873 bytes) preserved with SHA-256 records. Browser canvas, complete package and gameplay remain unverified; no login, private API, or access-control bypass."
+      }
     },
     {
       "catalogueId": 748,
@@ -5031,5 +5051,5 @@
     }
   ],
   "auditUpdatedAt": "2026-12-26T22:23:15Z",
-  "auditNote": "Game 573 Fortune Coins 2: anonymous public trial fetch HTTP 200; 5 direct static assets (47,661 bytes) preserved with SHA-256 records. Browser canvas, complete package and gameplay remain unverified. Transient redirect query credentials are not retained in report."
+  "auditNote": "Game 474 Amar Akbar Anthony: public trial HTTP 200; 4 static assets / 36,873 bytes SHA-256 verified. Game 573 Fortune Coins 2: 5 static assets / 47,661 bytes. Both browser canvas, complete package and gameplay unverified."
 }
