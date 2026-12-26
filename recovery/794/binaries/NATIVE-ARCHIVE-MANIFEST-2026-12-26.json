@@ -1,0 +1,97 @@
+{
+  "gameId": 794,
+  "archive": "jili-794-native-assets-2026-12-26.zip",
+  "archiveBytes": 8341528,
+  "archiveSha256": "92d71e0bcd7399c343b3cc40141cbd6e6c0d819a1133817078f1f0c82fde2da2",
+  "base64Characters": 11122040,
+  "partCount": 13,
+  "chunkCharacters": 900000,
+  "fileCount": 364,
+  "sourceBytes": 15449335,
+  "nativeReferencesResolved": 364,
+  "nativeReferencesUnresolved": [
+    71,
+    140
+  ],
+  "parts": [
+    {
+      "index": 1,
+      "path": "/tmp/jili794-native-parts/part-001.b64",
+      "base64Chars": 900000,
+      "sha256": "e95542f198c21ce638bbc1ebb56f1bea6df5464c442210b6987edf0eb0422d2d"
+    },
+    {
+      "index": 2,
+      "path": "/tmp/jili794-native-parts/part-002.b64",
+      "base64Chars": 900000,
+      "sha256": "621f89c279d548943e810dfdd89f3e055d5a34d1ec192f355713be0088516f55"
+    },
+    {
+      "index": 3,
+      "path": "/tmp/jili794-native-parts/part-003.b64",
+      "base64Chars": 900000,
+      "sha256": "5ff04c30a6f0fc9f7c3df065e2093921e60ba44afd55c58babf0c152ffc38775"
+    },
+    {
+      "index": 4,
+      "path": "/tmp/jili794-native-parts/part-004.b64",
+      "base64Chars": 900000,
+      "sha256": "bede198c6f9c8d15414454ca64eabee70e35317843b2c0b980ad63226aedf77d"
+    },
+    {
+      "index": 5,
+      "path": "/tmp/jili794-native-parts/part-005.b64",
+      "base64Chars": 900000,
+      "sha256": "d953cf4293d36e02c3ca4684f0cb69959547cc0defe19f7b249821992a684ad6"
+    },
+    {
+      "index": 6,
+      "path": "/tmp/jili794-native-parts/part-006.b64",
+      "base64Chars": 900000,
+      "sha256": "2144b8289c951cd32af2fbc55586024af4b73a7b786b99dcb5897a2a4eb9098c"
+    },
+    {
+      "index": 7,
+      "path": "/tmp/jili794-native-parts/part-007.b64",
+      "base64Chars": 900000,
+      "sha256": "72d2b803d3484727dc0b01b877cd2180ea0b4f5e37dfae68da970cdcb2ff5d12"
+    },
+    {
+      "index": 8,
+      "path": "/tmp/jili794-native-parts/part-008.b64",
+      "base64Chars": 900000,
+      "sha256": "70430d52f96c16c45aa502a84ba40de0108fcabe8489a7204fb9da5b7be1665f"
+    },
+    {
+      "index": 9,
+      "path": "/tmp/jili794-native-parts/part-009.b64",
+      "base64Chars": 900000,
+      "sha256": "6184e3b90ffe16267ef50a259e68244af87933a956266b6afec3e58669dd805e"
+    },
+    {
+      "index": 10,
+      "path": "/tmp/jili794-native-parts/part-010.b64",
+      "base64Chars": 900000,
+      "sha256": "d04a33ae2745c691feb64afba49700a4d4f49b3216adae717651e1b329ae8836"
+    },
+    {
+      "index": 11,
+      "path": "/tmp/jili794-native-parts/part-011.b64",
+      "base64Chars": 900000,
+      "sha256": "9c75e52e3fe226eb478de173620c029174c7b93ff7294c6ded0b419d8703a53b"
+    },
+    {
+      "index": 12,
+      "path": "/tmp/jili794-native-parts/part-012.b64",
+      "base64Chars": 900000,
+      "sha256": "ab533e87d2a2f3d9eb2727db85e354fd4a254a5701d48820177a8e7ba4d0f7ba"
+    },
+    {
+      "index": 13,
+      "path": "/tmp/jili794-native-parts/part-013.b64",
+      "base64Chars": 322040,
+      "sha256": "46ad71ce158d902cb0aac9e49693b742ed8a73a7ff0b710b3f74df570b7f962c"
+    }
+  ],
+  "restoreInstructions": "Concatenate the .b64.part files in numeric order to one Base64 string, Base64-decode it to the ZIP, then extract."
+}
