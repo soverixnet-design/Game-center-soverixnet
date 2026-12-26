@@ -2,8 +2,8 @@
   "catalogueId": 731,
   "title": "Plinko Football",
   "generatedBy": "scripts/recovery/assemble_jili_731_package.py",
-  "filesBeforeManifest": 368,
-  "totalBytesBeforeManifest": 27437384,
+  "filesBeforeManifest": 389,
+  "totalBytesBeforeManifest": 35315313,
   "sha256PerFile": true,
   "files": [
     {
@@ -17,6 +17,11 @@
       "sha256": "8b580eb72aadb95aa785d6b6db03511377d0f36de82f47a4e5bffa8c835cf1ae"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon/import/0f/0f7cc949a.c92b1.json",
+      "bytes": 368925,
+      "sha256": "9df144af877228b31f64f59971963c62c3c19ea0d6c2f17ccd28fbb7142fcf01"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon/index.76015.js",
       "bytes": 168098,
       "sha256": "3a57b6e0768bcaefa9784c7897019c90874ff2bbc7d1c2b132962fb9cb026ef9"
@@ -25,6 +30,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-backpack/config.2e548.json",
       "bytes": 30317,
       "sha256": "636a1da4fb5d787aa8c722a6d2abe6e16ddc82093dc746708fb6bdf1760515df"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-backpack/import/0f/0f745d27c.156be.json",
+      "bytes": 908339,
+      "sha256": "d469f427835fc8f2f189872a0413ee502c0c6d4fa04ad48d8ae8e44efea6f642"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-backpack/index.2e548.js",
@@ -37,6 +47,11 @@
       "sha256": "eca2ecf8a7df6adc4f12364d855eeb06da412c387d734f99a1031f0126d6e3ca"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-bell/import/04/044bc7230.35df8.json",
+      "bytes": 65332,
+      "sha256": "a398fdddbd806888a6630c188ab363c2ce271c54c1531e1e17771303fe020f42"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-bell/index.e942e.js",
       "bytes": 17172,
       "sha256": "989a6cb7695ad906f2918e587139b78545a37491f26490fe8037c42c352eade1"
@@ -45,6 +60,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-booster/config.cecd3.json",
       "bytes": 89705,
       "sha256": "7a58a746f2ac807a9a20cc2c0f3f2973f503c9e11ebd3083bc76e67b7bc73aeb"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-booster/import/08/087b5c303.564bc.json",
+      "bytes": 637268,
+      "sha256": "b7090a1d3419be3704953ff371bf7fd37449bb3c6f49d778b9c57a7f2d145df8"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-booster/index.cecd3.js",
@@ -57,6 +77,11 @@
       "sha256": "6f1d93b6c7431697e72915b7494516c25ba03eab57a750f22a1f4441d7bee31f"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-buyChip/import/08/08251b51d.06733.json",
+      "bytes": 30304,
+      "sha256": "5f451d9c404825842c7119ab65803b16a5beb759cdd71e0621fb2b45a627639c"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-buyChip/index.2734d.js",
       "bytes": 17347,
       "sha256": "0d823124a45f10fce7edffd7eddf99983783e0aae129412cd7a3a67bfb1cbe35"
@@ -65,6 +90,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/config.adb37.json",
       "bytes": 72540,
       "sha256": "dd70f80c9bbb9a7cd8432fa207732877e45f5886bb2fe01ea5fb60e19f60f0e4"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/import/03/03c18e571.b61d9.json",
+      "bytes": 1079981,
+      "sha256": "21250bf669c293a6dc56ec24d43efff0ae3be37a396c4e4afd8c1d52318df3ce"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-grandPrize/index.adb37.js",
@@ -77,6 +107,11 @@
       "sha256": "9ad317060813c0949e95f5b0f2f2d36f8af1a9764f80d58fba7377e64fed1559"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-highlight/import/03/03bf890dd.88470.json",
+      "bytes": 252880,
+      "sha256": "fb5d885249c83f1ecea7d1fe1e31f691ee2ece3a4f45d234fe8963232c718302"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-highlight/index.fbb8c.js",
       "bytes": 17338,
       "sha256": "1107a36d8b527501ae364af08b6f484a86ea966d1d9728ad878a0db39612f0fd"
@@ -85,6 +120,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/config.aa2e7.json",
       "bytes": 158856,
       "sha256": "630e6d90651fa9b3a8581b270667218ec0cfe33822903b67ad25f1cc40e4bb43"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/import/09/09b82b19f.5579c.json",
+      "bytes": 999662,
+      "sha256": "0328f805b79ba50407f41e84f68b7e0434ea89e27d1bda45df10a9ce88cc841b"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-jackPot/index.aa2e7.js",
@@ -97,6 +137,11 @@
       "sha256": "c0e880d0615d72031c95ff1fba3278591af576c8d5641f7fcf012fef0d6d72c0"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-livebet/import/0f/0fd41b700.19532.json",
+      "bytes": 390107,
+      "sha256": "0e1ae35ecc0c892f825b34fc4842e31e25e2112aaaeff1c4c5ac0c25197676ae"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-livebet/index.3d5df.js",
       "bytes": 17438,
       "sha256": "b59b1477985560b45becb05030b519cbdea4248467a2443a7262095040f6e052"
@@ -105,6 +150,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-loading/config.9b9af.json",
       "bytes": 49972,
       "sha256": "453ae43e1e2acc0ff21928d9a1e6842ce09a40595a4d3966886c307369ae4f55"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/import/07/07d30b1b3.060d8.json",
+      "bytes": 218686,
+      "sha256": "44ef5346ef78aa5c5cf44906379ad4db86e5454f5b933aa857ec25008fd94af0"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-loading/index.9b9af.js",
@@ -117,6 +167,11 @@
       "sha256": "330d8ec7e6eccfdc7ff16c678a96e7c45dd592a034a1c302fe83cb782d0274c2"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mission/import/04/043d56fc1.60d7d.json",
+      "bytes": 262938,
+      "sha256": "dc976a37036b71ea0a1397b9624d740d4e9743b777238d935b794ab2000d3404"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-mission/index.dbbd5.js",
       "bytes": 17426,
       "sha256": "cbeec4f3375509223300c012b8b9d7b072e70e585fd683a16ace35cdeded0226"
@@ -125,6 +180,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/config.59332.json",
       "bytes": 43393,
       "sha256": "41549855edd43bb98d8ecdde27d7cb0214eb150bd1c02c6407cd1e94292222a7"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/import/0d/0d1a7392e.2ceca.json",
+      "bytes": 393160,
+      "sha256": "feb4688a9dab6b0bc0b1f8951cf33a36649fd1b0fa7af7593347052b30c12ba5"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-mustHitBy/index.59332.js",
@@ -137,6 +197,11 @@
       "sha256": "489bf847c08641db80dfc8bf1330ba4762015ce59d48f25983332a35abed1481"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-notification/import/02/02f70628f.2d72c.json",
+      "bytes": 22858,
+      "sha256": "b208ee45a49bb8a10f9958364d6e61baf9383dd5c1bf9d6692bd6e6a4c94c575"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-notification/index.82dd1.js",
       "bytes": 17703,
       "sha256": "f4f299b4bd2f3e00126bc6c71cac58355b463ababbcf50f42c333f2b0d0cdcef"
@@ -145,6 +210,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-popup/config.809cf.json",
       "bytes": 14088,
       "sha256": "4113b281ae26086d63fa010d8da9aa20b866d4afaa28012acf6430e0b53f7a97"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-popup/import/03/037a8ec7e.9fdc9.json",
+      "bytes": 75990,
+      "sha256": "023117b1bde5dafb1b2aa8e7a0a5cfde2896647472035635f3b08d24b7ba8c65"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-popup/index.809cf.js",
@@ -157,6 +227,11 @@
       "sha256": "103cac974bfdb223181897ce13f2895e7a32eba9c0a66e05311e17eba053e711"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/import/0f/0fe9eb54d.d8637.json",
+      "bytes": 242081,
+      "sha256": "ff9e2973497b8c1c9278827865d4b6403be53fa805d99f651a79e3984b7adf52"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-puzzleParcel/index.74f23.js",
       "bytes": 17869,
       "sha256": "6801d153ccaae780242d62d75d13d339ec8cf057a2b1342868c10585ecf256b9"
@@ -165,6 +240,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-rankboard/config.3c438.json",
       "bytes": 30155,
       "sha256": "bf5a4a89ab09e2cd7efe31ff8a2da3f5f323774b61a90e18c2d9f5f71771b33b"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-rankboard/import/03/03b0b79fa.34cda.json",
+      "bytes": 299600,
+      "sha256": "46b16a6d43a5372e1972314ab7ec20fa9f48fd24e32a2745735d0c7b2915b5a7"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-rankboard/index.3c438.js",
@@ -197,6 +277,11 @@
       "sha256": "142ffeae78d57d42d8eb07a72b31ef6bcbb5b703931fd703be6d2909193b6833"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/aeon-streaming/import/07/07a66fdb2.a6ff9.json",
+      "bytes": 86786,
+      "sha256": "1534dc15b25ad33470ffe61697cc488acdec7ba806807fe2dc1cbc0ec2ca7f3c"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/aeon-streaming/index.45b57.js",
       "bytes": 17682,
       "sha256": "f415acaf5588ef99531eb02be318621bdbc122419021204a84bf9c00fea04e3f"
@@ -205,6 +290,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-winmore/config.37dae.json",
       "bytes": 42799,
       "sha256": "6b8e744a63951362b1d37070f7ff5da3e583f80494bb6886df88b867ba8feeea"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-winmore/import/01/019e1d061.30e27.json",
+      "bytes": 478153,
+      "sha256": "3f6abafab65e221abfae796f545d4b3279c5f5b8c8550330f97409f20b2fff4d"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-winmore/index.37dae.js",
@@ -217,6 +307,11 @@
       "sha256": "faddceb70fafde19fa561e2924024b9d1ed9f0890650f45ba1b8eab856abe9dc"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/game/import/0d/0d91d6503.3f111.json",
+      "bytes": 14067,
+      "sha256": "936e3741543647bb247f8c5344b2d207e38c486e59825b173bc07de3e13b3981"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/game/index.966f8.js",
       "bytes": 514519,
       "sha256": "f23edf8e8461632622370d68c7c2d448eb7fb2ecef1102cc7fe65edf8a7cf8ae"
@@ -227,6 +322,11 @@
       "sha256": "6f0875e2de833ac99ee1dee5a1f315237ecf373c7588efe412f2689c9a671f34"
     },
     {
+      "path": "aeon/3.8/web-mobile/assets/internal/import/0b/0b2bbb7a0.5c2d7.json",
+      "bytes": 1042687,
+      "sha256": "82673eafaa5f579c2562d66eb65f9f05d6a4fc917000e20d02dbc877639a06b4"
+    },
+    {
       "path": "aeon/3.8/web-mobile/assets/internal/index.2b5ff.js",
       "bytes": 7773,
       "sha256": "bdafb675f47427737dc0f09aba5885d1c1a0a9ffbb4fe7673ecd00bbad1f8a8c"
@@ -235,6 +335,11 @@
       "path": "aeon/3.8/web-mobile/assets/main/config.0cb21.json",
       "bytes": 1120,
       "sha256": "46c7393dc28385a1c6978d4f5a99daee220d6ba5aa6eb34dc0ae0cc5cbaec27c"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/main/import/08/088e03617.85b91.json",
+      "bytes": 8125,
+      "sha256": "3acdcdcf7d42e155887e35748b1a7cd498589e9495bb70ecf470a14e924ecc35"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/main/index.0cb21.js",
