@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 240,
+  "title": "Party Star",
+  "trial_url": "https://jiligames.com/PlusTrial/240/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/ps/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 47651,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ps/",
+      "content_type": "text/html",
+      "bytes": 19374,
+      "sha256": "a615bc1b42a8d946cede8f43dfc307ee1ac2a5457857c7a4c5fc9d305da9ca24",
+      "repository_path": "recovery/discovered-trials/240/casino-wbgame.jiligames.com/ps/.html.__q_3ad77ec6"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ps/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/240/casino-wbgame.jiligames.com/ps/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ps/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/240/casino-wbgame.jiligames.com/ps/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ps/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/240/casino-wbgame.jiligames.com/ps/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ps/src/import-map.f8dd2.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "6e8fa7692c9d04043da30d2a1c30052d0444840434748505ed11cb567000a4a9",
+      "repository_path": "recovery/discovered-trials/240/casino-wbgame.jiligames.com/ps/src/import-map.f8dd2.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

@@ -1,0 +1,20 @@
+{
+  "catalogue_total": 276,
+  "candidates_in_shard": 1,
+  "shard": 49,
+  "shards": 241,
+  "new_game_routes_found": 1,
+  "total_bytes": 51693,
+  "results": [
+    {
+      "id": 264,
+      "title": "Egypt's Glow",
+      "status": 200,
+      "files": 5,
+      "bytes": 51693,
+      "result": "public_shell_assets_captured"
+    }
+  ],
+  "complete_packages_verified": 0,
+  "gameplay_verified": 0
+}

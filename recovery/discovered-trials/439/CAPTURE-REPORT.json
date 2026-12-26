@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 439,
+  "title": "Super Ace Scratch",
+  "trial_url": "https://jiligames.com/PlusTrial/439/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/439/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36859,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/439/",
+      "content_type": "text/html",
+      "bytes": 23332,
+      "sha256": "1e1fa5012bcac4169bb595c3ad3a4ab1db04bd28530fef400fd4db6e7529d3d3",
+      "repository_path": "recovery/discovered-trials/439/casino-wbgame.jiligames.com/439/.html.__q_068691b7"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/439/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/439/casino-wbgame.jiligames.com/439/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/439/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/439/casino-wbgame.jiligames.com/439/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/439/src/import-map.5f72e.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "bd5157bd421dd9b39b88d471dd51beb879b71c761ff43c3a9e7cf36a9643836b",
+      "repository_path": "recovery/discovered-trials/439/casino-wbgame.jiligames.com/439/src/import-map.5f72e.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

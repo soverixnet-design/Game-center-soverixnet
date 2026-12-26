@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 264,
+  "title": "Egypt's Glow",
+  "trial_url": "https://jiligames.com/PlusTrial/264/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/eg/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 51693,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/eg/",
+      "content_type": "text/html",
+      "bytes": 23416,
+      "sha256": "c79877919dc9e1f04af256d8169ac44d2237390dddba51d9a6ade3ee38a09f39",
+      "repository_path": "recovery/discovered-trials/264/casino-wbgame.jiligames.com/eg/.html.__q_84029b13"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/eg/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/264/casino-wbgame.jiligames.com/eg/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/eg/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/264/casino-wbgame.jiligames.com/eg/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/eg/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/264/casino-wbgame.jiligames.com/eg/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/eg/src/import-map.d75bf.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "cc81a5cfdecae762f61a770d1c754d40bcc748b101ffa5902494516efaa5c5c1",
+      "repository_path": "recovery/discovered-trials/264/casino-wbgame.jiligames.com/eg/src/import-map.d75bf.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
