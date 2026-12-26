@@ -8,7 +8,7 @@
     "uniqueIds": 276,
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
-    "partialAssetRecoveries": 1
+    "partialAssetRecoveries": 2
   },
   "games": [
     {
@@ -55,18 +55,40 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/q9kDJw4mvJjjYthtFPPAOPomJkBEzmHIGR1fbCUh.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ceF3TX5NJElOiBrnMGJ9Ai8FftvcNrmc6Gs5tZda.png",
-      "recoveryStatus": "trial_page_observed_package_not_recovered",
+      "recoveryStatus": "partial_public_client_assets_preserved_in_repo_incomplete",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
       "evidence": [
-        "public_trial_page_fetch_completed"
+        "public_trial_page_fetch_completed",
+        "client_canvas_or_cocos_container_observed",
+        "public_main_config_accessible",
+        "public_internal_config_accessible",
+        "one_main_import_pack_preserved",
+        "public_asset_manifest_http_200",
+        "gameplay_verification_not_performed"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
-      "trialRoute": "https://jiligames.com/PlusTrial/737/en-US"
+      "trialRoute": "https://jiligames.com/PlusTrial/737/en-US",
+      "clientCanvasContainerObserved": true,
+      "recoveryNotes": {
+        "engine": "Cocos Creator 3.x (client files indicate Cocos runtime)",
+        "mainManifestUUIDs": 20,
+        "mainImportPackCount": 1,
+        "mainImportPacksPreserved": 1,
+        "internalManifestUUIDs": 19,
+        "internalImportPackCount": 1,
+        "internalImportPacksPreserved": 0,
+        "nativeAssetsReferenced": 5,
+        "coreNetworkResourcesObserved": 20,
+        "packageComplete": false,
+        "playableVerified": false,
+        "repositoryPath": "recovery/737/",
+        "notes": "Public client configs and one main import pack saved. Main game bundle and native assets not verified; no session URL or SSO token stored."
+      }
     },
     {
       "catalogueId": 731,
