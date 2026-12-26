@@ -1244,7 +1244,11 @@
       "typeName": "cc.TTFFont",
       "path": "fastGameComm/font/bahnschrift",
       "cconb": false,
-      "found": false
+      "found": false,
+      "nativeName": "bahnschrift",
+      "nativeFilename": "bahnschrift.ttf",
+      "nativeExtensionHint": ".ttf",
+      "extensionMetadataSource": "public game import JSON object [226, bahnschrift, bahnschrift.ttf]"
     },
     {
       "index": 72,
@@ -2207,7 +2211,11 @@
       "typeName": "cc.TTFFont",
       "path": "fastGameComm/font/MyriadProBold",
       "cconb": false,
-      "found": false
+      "found": false,
+      "nativeName": "MyriadProBold",
+      "nativeFilename": "MyriadProBold.ttf",
+      "nativeExtensionHint": ".ttf",
+      "extensionMetadataSource": "public game import JSON object [226, MyriadProBold, MyriadProBold.ttf]"
     },
     {
       "index": 141,
@@ -5485,5 +5493,35 @@
   ],
   "additionalExactAndExtendedCandidates": 52,
   "additionalSuccessfulCandidates": 50,
-  "exactExtensionsFromImportMetadata": 50
+  "exactExtensionsFromImportMetadata": 50,
+  "fontFollowUp": {
+    "testedBundles": [
+      "game",
+      "main",
+      "internal"
+    ],
+    "testedExtensions": [
+      "ttf",
+      "otf",
+      "woff",
+      "woff2",
+      "ttc",
+      "otc",
+      "fnt",
+      "font",
+      "eot",
+      "cconb",
+      "bin",
+      "json",
+      "dat",
+      ""
+    ],
+    "additionalFilenameVariants": [
+      "bahnschrift.ttf",
+      "MyriadProBold.ttf"
+    ],
+    "testedUrls": 72,
+    "successfulPublicUrls": 0,
+    "conclusion": "Exact native filenames are known from the public import JSON, but no public native URL variant tested returned HTTP 200. These two resources remain unobserved/unrecovered."
+  }
 }
