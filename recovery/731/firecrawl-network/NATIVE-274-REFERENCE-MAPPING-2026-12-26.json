@@ -3519,7 +3519,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 7,
+        "path": [
+          "qw6dbszg2gf",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "bccfa",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 9,
@@ -3546,7 +3558,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 9,
+        "path": [
+          "gjs5xf9thm",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "9885d",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 12,
@@ -3573,7 +3597,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 12,
+        "path": [
+          "f8o3t1si3ei",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "5ebcb",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 24,
@@ -3600,7 +3636,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 24,
+        "path": [
+          "wfeflg3hwfq",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "6d345",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 33,
@@ -3627,7 +3675,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 33,
+        "path": [
+          "epcmipyo1b5",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "a8f62",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 35,
@@ -3654,7 +3714,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 35,
+        "path": [
+          "7k10195sasl",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "90e18",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 42,
@@ -3681,7 +3753,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 42,
+        "path": [
+          "7le3crp8ppb",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "e8c9a",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 49,
@@ -3708,7 +3792,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 49,
+        "path": [
+          "y8eo3kvctug",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "90c08",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 53,
@@ -3735,7 +3831,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 53,
+        "path": [
+          "dyuryc5nyav",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "883dc",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 57,
@@ -3759,6 +3867,18 @@
         "contentType": "font/ttf",
         "verifiedAt": "2026-12-26",
         "binaryArchived": false
+      },
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 57,
+        "path": [
+          "fastGameComm/font/bahnschrift",
+          5,
+          1
+        ],
+        "type": "cc.TTFFont",
+        "nativeVersion": "551f5",
+        "verifiedAt": "2026-12-26"
       }
     },
     {
@@ -3786,7 +3906,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 69,
+        "path": [
+          "4djzil3m4hy",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "ea7dd",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 75,
@@ -3813,7 +3945,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 75,
+        "path": [
+          "zd9mqh35rv",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "49e82",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 76,
@@ -3840,7 +3984,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 76,
+        "path": [
+          "dx7k3hwa8u",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "ffb1c",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 91,
@@ -3867,7 +4023,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 91,
+        "path": [
+          "c26wzp7ptu6",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "10b3b",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 92,
@@ -3894,7 +4062,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 92,
+        "path": [
+          "4r4qq47pfll",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "2b76f",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 99,
@@ -3921,7 +4101,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 99,
+        "path": [
+          "i3nt8ubyzgb",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "1c621",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 101,
@@ -3945,6 +4137,18 @@
         "contentType": "font/ttf",
         "verifiedAt": "2026-12-26",
         "binaryArchived": false
+      },
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 101,
+        "path": [
+          "fastGameComm/font/MyriadProBold",
+          5,
+          1
+        ],
+        "type": "cc.TTFFont",
+        "nativeVersion": "5468e",
+        "verifiedAt": "2026-12-26"
       }
     },
     {
@@ -3972,7 +4176,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 107,
+        "path": [
+          "0dopf1is1ch",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "61207",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 108,
@@ -3999,7 +4215,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 108,
+        "path": [
+          "dxjz8h2vf6",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "96a14",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 112,
@@ -4026,7 +4254,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 112,
+        "path": [
+          "xnv8jhc797l",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "c83f9",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 116,
@@ -4053,7 +4293,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 116,
+        "path": [
+          "m7wd2y9bdin",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "4f61e",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 117,
@@ -4080,7 +4332,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 117,
+        "path": [
+          "z7pzwix0sf8",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "bcb00",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 127,
@@ -4107,7 +4371,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 127,
+        "path": [
+          "bts82ej468l",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "58d02",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 135,
@@ -4134,7 +4410,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 135,
+        "path": [
+          "4t59tnw28ki",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "3da00",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 140,
@@ -4161,7 +4449,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 140,
+        "path": [
+          "y93tefrhk9d",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "62010",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 143,
@@ -4188,7 +4488,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 143,
+        "path": [
+          "6xu73xp161n",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "d4df2",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 150,
@@ -4215,7 +4527,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 150,
+        "path": [
+          "xom9wkcm2s",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "0760f",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 158,
@@ -4242,7 +4566,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 158,
+        "path": [
+          "gbh4seqia4r",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "b0216",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 166,
@@ -4269,7 +4605,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 166,
+        "path": [
+          "btt89eo5tts",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "e8bf0",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 167,
@@ -4296,7 +4644,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 167,
+        "path": [
+          "nkc8wincgf",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "2d512",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 170,
@@ -4323,7 +4683,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 170,
+        "path": [
+          "orgy33jqx4f",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "6314a",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 185,
@@ -4350,7 +4722,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 185,
+        "path": [
+          "265w6p32s61",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "30e67",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 186,
@@ -4377,7 +4761,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 186,
+        "path": [
+          "8jt94q9praa",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "68261",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 187,
@@ -4404,7 +4800,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 187,
+        "path": [
+          "7oosmsz4pzg",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "70d37",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 194,
@@ -4431,7 +4839,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 194,
+        "path": [
+          "tfwtus9s7cs",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "04c0d",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 195,
@@ -4458,7 +4878,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 195,
+        "path": [
+          "ibfx64ae1",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "87482",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 199,
@@ -4485,7 +4917,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 199,
+        "path": [
+          "tv8g2x8x9nh",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "bdbdb",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 202,
@@ -4512,7 +4956,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 202,
+        "path": [
+          "sggwkvfb73",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "be96c",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 205,
@@ -4539,7 +4995,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 205,
+        "path": [
+          "an4s9z6cvza",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "a0d4c",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 206,
@@ -4566,7 +5034,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 206,
+        "path": [
+          "t156n3w3mlk",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "4f498",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 208,
@@ -4593,7 +5073,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 208,
+        "path": [
+          "9cck06jd5x8",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "d4b2f",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 209,
@@ -4620,7 +5112,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 209,
+        "path": [
+          "ltpxgzagmen",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "bc6ce",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 213,
@@ -4647,7 +5151,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 213,
+        "path": [
+          "29r8lbuz3l",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "daa67",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 216,
@@ -4674,7 +5190,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 216,
+        "path": [
+          "tdgh3ypdgia",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "c7ad1",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 221,
@@ -4701,7 +5229,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 221,
+        "path": [
+          "im12cwkyny",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "1fc0e",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 236,
@@ -4728,7 +5268,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 236,
+        "path": [
+          "hf07b096dmm",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "54555",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 244,
@@ -4755,7 +5307,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 244,
+        "path": [
+          "3y7zzcbwu64",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "094f0",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 259,
@@ -4782,7 +5346,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 259,
+        "path": [
+          "ao056beuxwq",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "3ad39",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 265,
@@ -4809,7 +5385,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 265,
+        "path": [
+          "mf2fblzxl7",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "b5c5f",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 266,
@@ -4836,7 +5424,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 266,
+        "path": [
+          "s0qc7vg0l8a",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "6e22b",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 267,
@@ -4863,7 +5463,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 267,
+        "path": [
+          "orhill5ib6",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "fda89",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 271,
@@ -4890,7 +5502,19 @@
         "astc",
         "skel"
       ],
-      "status": "unresolved_in_public_extension_probe"
+      "status": "unresolved_in_public_extension_probe",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 271,
+        "path": [
+          "c1p6166w4e",
+          8,
+          1
+        ],
+        "type": "cc.Asset",
+        "nativeVersion": "99c3c",
+        "verifiedAt": "2026-12-26"
+      }
     }
   ],
   "limitations": [
@@ -4900,5 +5524,14 @@
   ],
   "notes": [
     "Read-only live URL verification found HTTP 200 font/ttf responses for both unresolved font references (bahnschrift.ttf and MyriadProBold.ttf) on the Plinko Football public trial origin. Binary payloads are not yet archived or SHA-256 verified; these remain counted unresolved until preservation is completed."
-  ]
+  ],
+  "liveConfigVerification": {
+    "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/config.a8fda.json",
+    "httpStatus": 200,
+    "verifiedAt": "2026-12-26",
+    "uuidCount": 584,
+    "pathCount": 541,
+    "unresolvedRefsMapped": 52,
+    "notes": "All 52 unresolved UUIDs are present in the current live game bundle config, with authoritative native versions and resource paths. This validates the references, not the availability of the missing native payloads."
+  }
 }
