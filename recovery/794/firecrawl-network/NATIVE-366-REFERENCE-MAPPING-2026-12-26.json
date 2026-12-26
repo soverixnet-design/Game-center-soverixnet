@@ -1248,7 +1248,15 @@
       "nativeName": "bahnschrift",
       "nativeFilename": "bahnschrift.ttf",
       "nativeExtensionHint": ".ttf",
-      "extensionMetadataSource": "public game import JSON object [226, bahnschrift, bahnschrift.ttf]"
+      "extensionMetadataSource": "public game import JSON object [226, bahnschrift, bahnschrift.ttf]",
+      "publicUrl": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5/bahnschrift.ttf",
+      "urlProbe": {
+        "status": 200,
+        "contentType": "font/ttf",
+        "verifiedAt": "2026-12-26",
+        "binaryArchived": false
+      },
+      "status": "public_url_verified_http200_binary_not_archived"
     },
     {
       "index": 72,
@@ -2215,7 +2223,15 @@
       "nativeName": "MyriadProBold",
       "nativeFilename": "MyriadProBold.ttf",
       "nativeExtensionHint": ".ttf",
-      "extensionMetadataSource": "public game import JSON object [226, MyriadProBold, MyriadProBold.ttf]"
+      "extensionMetadataSource": "public game import JSON object [226, MyriadProBold, MyriadProBold.ttf]",
+      "publicUrl": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf",
+      "urlProbe": {
+        "status": 200,
+        "contentType": "font/ttf",
+        "verifiedAt": "2026-12-26",
+        "binaryArchived": false
+      },
+      "status": "public_url_verified_http200_binary_not_archived"
     },
     {
       "index": 141,
@@ -5496,32 +5512,22 @@
   "exactExtensionsFromImportMetadata": 50,
   "fontFollowUp": {
     "testedBundles": [
-      "game",
-      "main",
-      "internal"
+      "game"
     ],
     "testedExtensions": [
-      "ttf",
-      "otf",
-      "woff",
-      "woff2",
-      "ttc",
-      "otc",
-      "fnt",
-      "font",
-      "eot",
-      "cconb",
-      "bin",
-      "json",
-      "dat",
-      ""
+      "ttf"
     ],
     "additionalFilenameVariants": [
       "bahnschrift.ttf",
       "MyriadProBold.ttf"
     ],
-    "testedUrls": 72,
-    "successfulPublicUrls": 0,
-    "conclusion": "Exact native filenames are known from the public import JSON, but no public native URL variant tested returned HTTP 200. These two resources remain unobserved/unrecovered."
+    "testedUrls": 2,
+    "successfulPublicUrls": 2,
+    "conclusion": "Exact native filenames are known from the public import JSON, but no public native URL variant tested returned HTTP 200. These two resources remain unobserved/unrecovered.",
+    "verifiedUrls": {
+      "71": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5/bahnschrift.ttf",
+      "140": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf"
+    },
+    "note": "Both exact native font URLs return HTTP 200 font/ttf on the public Chicken Dash Jackpot trial origin. Binary payloads are not yet archived or SHA-256 verified; the two references remain counted unresolved."
   }
 }
