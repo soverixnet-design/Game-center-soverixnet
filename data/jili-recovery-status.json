@@ -153,7 +153,12 @@
         "63_generic_cc_asset_native_extensions_recovered_from_import_metadata",
         "two_additional_ttf_fonts_resolved",
         "native_manifest_coverage_345_of_345",
-        "native_references_unobserved_zero"
+        "native_references_unobserved_zero",
+        "main_bundle_native_references_5_of_5_recovered",
+        "main_bundle_import_reference_1_of_1_preserved",
+        "internal_bundle_import_reference_1_of_1_preserved",
+        "runtime_bootstrap_scripts_and_stylesheet_archived",
+        "game_main_internal_configs_and_index_scripts_saved"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -172,7 +177,7 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "Public ZIP endpoint re-downloaded and audited. It is the same previously known 95,206-byte ZIP (SHA-256 386741571fd8a670cac788cbfd7e1c3afc240f6f4cd8225f064ce4f2b2aef2a8), with 18 entries: 13 native + 5 import, 363,465 uncompressed bytes. Therefore the 126,944-character Base64 response is not a new larger ZIP; it is this same archive. Public Spine WASM separately verified at 205,175 bytes, SHA-256 b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2. Manifest has 345 native references and only 13 are represented in this ZIP; full native recovery remains pending. Binary files are not yet committed as raw GitHub assets; no gameplay test. Public browser session observed 129 additional HTTP 200 loaded native/import resource URLs (native 58, import 71), inventory saved at recovery/737/firecrawl-capture/NATIVE-IMPORT-LOADED-ASSET-INVENTORY-2026-12-26.json. These are observed loaded requests only; binary payloads are not yet mirrored and all 345 manifest native entries are not yet mapped. Successfully downloaded all 129 observed public trial assets (58 native + 71 import; 9,960,750 source bytes), all HTTP 200, calculated SHA-256 per file, and archived them into three ZIPs (43 files each). The ZIP archives are committed as Base64 text files under recovery/737/binaries/*.zip.b64; decode Base64 to restore the ZIPs. This is a substantial partial asset mirror, but it does not yet cover all 345 native manifest references, so package completeness and playability remain unverified. Cocos 3.8 UUID decoding applied to all 345 native manifest entries; 70 matched exactly against the original ZIP and loaded trial resources (ZIP 13, trial 57), leaving 275 native references not observed. Mapping saved at recovery/737/firecrawl-capture/NATIVE-345-REFERENCE-MAPPING-2026-12-26.json Import side now fully accounted: all 415 manifest import references mapped; 339 additional JSON responses downloaded and archived (1,163,925 bytes), 71 JSON files were already in the public-loaded mirror, and 5 references are represented as .bin import packs in the original ZIP. Native side remains 70/345 found, 275 not observed. Additional type-derived public native URL probing tested 1,259 candidate URLs and recovered 214 files representing 209 additional unique native manifest references (12,631,750 bytes), each SHA-256 verified and stored in five Base64 ZIP archives. Combined native manifest coverage is now 279/345; 66 remain unobserved. Final native extension resolution completed: import JSON metadata revealed exact .atlas and obfuscated native extensions for the 63 generic cc.Asset references; 65 new native files (including two font assets) were recovered and archived. A third nested font asset was already present in the loaded-trial mirror. All 345 game-bundle native manifest references are now accounted for (345/345). Main/internal shared bundle resources and complete runtime/playability verification still need separate checks.",
+        "notes": "Public ZIP endpoint re-downloaded and audited. It is the same previously known 95,206-byte ZIP (SHA-256 386741571fd8a670cac788cbfd7e1c3afc240f6f4cd8225f064ce4f2b2aef2a8), with 18 entries: 13 native + 5 import, 363,465 uncompressed bytes. Therefore the 126,944-character Base64 response is not a new larger ZIP; it is this same archive. Public Spine WASM separately verified at 205,175 bytes, SHA-256 b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2. Manifest has 345 native references and only 13 are represented in this ZIP; full native recovery remains pending. Binary files are not yet committed as raw GitHub assets; no gameplay test. Public browser session observed 129 additional HTTP 200 loaded native/import resource URLs (native 58, import 71), inventory saved at recovery/737/firecrawl-capture/NATIVE-IMPORT-LOADED-ASSET-INVENTORY-2026-12-26.json. These are observed loaded requests only; binary payloads are not yet mirrored and all 345 manifest native entries are not yet mapped. Successfully downloaded all 129 observed public trial assets (58 native + 71 import; 9,960,750 source bytes), all HTTP 200, calculated SHA-256 per file, and archived them into three ZIPs (43 files each). The ZIP archives are committed as Base64 text files under recovery/737/binaries/*.zip.b64; decode Base64 to restore the ZIPs. This is a substantial partial asset mirror, but it does not yet cover all 345 native manifest references, so package completeness and playability remain unverified. Cocos 3.8 UUID decoding applied to all 345 native manifest entries; 70 matched exactly against the original ZIP and loaded trial resources (ZIP 13, trial 57), leaving 275 native references not observed. Mapping saved at recovery/737/firecrawl-capture/NATIVE-345-REFERENCE-MAPPING-2026-12-26.json Import side now fully accounted: all 415 manifest import references mapped; 339 additional JSON responses downloaded and archived (1,163,925 bytes), 71 JSON files were already in the public-loaded mirror, and 5 references are represented as .bin import packs in the original ZIP. Native side remains 70/345 found, 275 not observed. Additional type-derived public native URL probing tested 1,259 candidate URLs and recovered 214 files representing 209 additional unique native manifest references (12,631,750 bytes), each SHA-256 verified and stored in five Base64 ZIP archives. Combined native manifest coverage is now 279/345; 66 remain unobserved. Final native extension resolution completed: import JSON metadata revealed exact .atlas and obfuscated native extensions for the 63 generic cc.Asset references; 65 new native files (including two font assets) were recovered and archived. A third nested font asset was already present in the loaded-trial mirror. All 345 game-bundle native manifest references are now accounted for (345/345). Main/internal shared bundle resources and complete runtime/playability verification still need separate checks. Shared bundle audit completed: main bundle native 5/5 and import 1/1; internal bundle import 1/1 and native 0/0. Config/index scripts, four bootstrap files, original game ZIP and Spine WASM have been preserved. Runtime smoke test still pending.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 415,
         "gameNativeResourcesPreserved": 345,
@@ -437,6 +442,24 @@
           "uniqueManifestReferences": 65,
           "totalBytes": 545715,
           "archiveSha256": "89018be728730b7186d12c16540343ad7edb02e67d42e7b83cc82e6d92ed6fdd"
+        },
+        "sharedBundleAudit": {
+          "path": "recovery/737/firecrawl-capture/SHARED-BUNDLE-AUDIT-2026-12-26.json",
+          "commit": "e69baec748b41a78dbf1e7853d657f908dc2c113",
+          "game": {
+            "native": "345/345",
+            "import": "415/415"
+          },
+          "main": {
+            "native": "5/5",
+            "import": "1/1"
+          },
+          "internal": {
+            "native": "0/0",
+            "import": "1/1"
+          },
+          "bootstrapFiles": 4,
+          "standalonePlayableVerified": false
         }
       }
     },
@@ -4550,6 +4573,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T23:10:00Z",
-  "auditNote": "JILI 737 game-bundle native recovery reached 345/345 manifest references: exact native extensions were extracted from public import JSON metadata; 65 additional native files archived, and the remaining font was matched in the loaded-trial mirror. Import coverage is 415/415. Shared main/internal bundle coverage and playable verification remain pending."
+  "auditUpdatedAt": "2026-12-26T23:40:00Z",
+  "auditNote": "Game 737 game bundle fully covered (345 native + 415 import), main bundle fully covered (5 native + 1 import), internal bundle fully covered (1 import, 0 native). Bootstrap/runtime scripts and original ZIP/WASM preserved; runtime smoke test pending."
 }
