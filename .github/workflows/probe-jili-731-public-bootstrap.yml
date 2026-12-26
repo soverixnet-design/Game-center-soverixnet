@@ -64,11 +64,23 @@ jobs:
               report["files"].append({"path":relative,"url":clean_url(url),"status":None,"saved":False,"error":str(e)})
               return None,b""
 
-          # Public trial redirect identifies the actual public game host. Never persist its query string.
+          # Public trial redirect identifies the actual host. Save only its static HTML shell;
+          # the redirected URL query (including any SSO/demo key) is never written to disk.
           try:
-            req=urllib.request.Request("https://jiligames.com/PlusTrial/731/en-US",headers={"User-Agent":UA})
+            trial_url="https://jiligames.com/PlusTrial/731/en-US"
+            req=urllib.request.Request(trial_url,headers={"User-Agent":UA})
             with urllib.request.urlopen(req,timeout=25) as res:
               final=urlsplit(res.geturl())
+              shell=res.read(5*1024*1024+1)
+              if len(shell)>5*1024*1024: raise RuntimeError("Trial HTML shell exceeds size limit")
+              shell_text=shell.decode("utf-8","replace")
+              shell_text=re.sub(r'(?i)([?&]ssoKey=)[^&"\\'\\s]+',r'\\1[REDACTED]',shell_text)
+              shell_bytes=shell_text.encode("utf-8")
+              shell_path=ROOT/"trial-shell.html"
+              shell_path.write_bytes(shell_bytes)
+              report["files"].append({"path":"trial-shell.html","url":clean_url(trial_url),"status":res.status,
+                "contentType":res.headers.get("Content-Type",""),"bytes":len(shell_bytes),
+                "sha256":hashlib.sha256(shell_bytes).hexdigest(),"saved":True})
               report["trialCheck"]={"status":res.status,"finalOrigin":f"{final.scheme}://{final.netloc}","finalPath":final.path}
           except Exception as e:
             report["trialCheck"]={"error":str(e)}
