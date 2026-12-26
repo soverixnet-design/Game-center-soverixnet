@@ -100,7 +100,7 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "The public trial reached the live Cocos canvas. The 95,206-byte game ZIP is preserved as a binary Git blob. Browser-side fflate inspection confirmed 19 archive entries (5 import binaries, 14 native binaries), including the missing 095e6da4e.68034 import payload as a .bin inside the ZIP. 44/45 standalone import JSON URLs were preserved; the 45th JSON URL returns 404 but its matching binary payload is present in the ZIP. ZIP contents have not yet been extracted into individual repo files; 345 native manifest references remain only partially reconciled. Runtime/launch integration and independent gameplay test remain outstanding.",
+        "notes": "The public trial reached the live Cocos canvas. The 95,206-byte game ZIP is preserved as a binary Git blob. Browser-side fflate inspection confirmed 18 archive entries (5 import binaries, 13 native binaries), including the missing 095e6da4e.68034 import payload as a .bin inside the ZIP. 44/45 standalone import JSON URLs were preserved; the 45th JSON URL returns 404 but its matching binary payload is present in the ZIP. ZIP contents have not yet been extracted into individual repo files; 345 native manifest references remain only partially reconciled. Runtime/launch integration and independent gameplay test remain outstanding.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
@@ -114,7 +114,7 @@
         "gameBundleZipBytes": 95206,
         "gameZipArchiveEntryCount": 18,
         "gameZipImportBinaryEntries": 5,
-        "gameZipNativeBinaryEntries": 14,
+        "gameZipNativeBinaryEntries": 13,
         "gameImportPackJson404": "095e6da4e.68034.json",
         "gameImportPackBinaryFoundInZip": "import/09/095e6da4e.68034.bin"
       }
