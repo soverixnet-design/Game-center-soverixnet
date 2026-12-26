@@ -120,6 +120,25 @@ jobs:
             for filename in (f"config.{ver}.json",f"index.{ver}.js"):
               fetch(BASE+f"plinkofootball/assets/{name}/{filename}",f"plinkofootball/assets/{name}/{filename}")
 
+          # Main/internal import packs and native textures observed in the official public-trial
+          # network trace. These are static public assets, not authenticated API calls.
+          extra_project_assets = [
+            ("plinkofootball/assets/main/import/0f/0f11bcdbf.84401.json",
+             "plinkofootball/assets/main/import/0f/0f11bcdbf.84401.json"),
+            ("plinkofootball/assets/internal/import/0c/0ca60d3e4.828c7.json",
+             "plinkofootball/assets/internal/import/0c/0ca60d3e4.828c7.json"),
+            ("plinkofootball/assets/main/native/4f/4f713c34-5c2b-4b85-a78a-6f056b14cebc.3848f.astc",
+             "plinkofootball/assets/main/native/4f/4f713c34-5c2b-4b85-a78a-6f056b14cebc.3848f.astc"),
+            ("plinkofootball/assets/main/native/30/308ed5ac-9f40-4dad-af0f-5b0dcbd6c440.a6184.astc",
+             "plinkofootball/assets/main/native/30/308ed5ac-9f40-4dad-af0f-5b0dcbd6c440.a6184.astc"),
+            ("plinkofootball/assets/main/native/2a/2a788cb0-1f64-457e-90ff-d459d1b44dba.ae13c.astc",
+             "plinkofootball/assets/main/native/2a/2a788cb0-1f64-457e-90ff-d459d1b44dba.ae13c.astc"),
+            ("plinkofootball/assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.18587.astc",
+             "plinkofootball/assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.18587.astc")
+          ]
+          for url_path,save_path in extra_project_assets:
+            fetch(BASE+url_path,save_path)
+
           # Project chunk version pinned in the preserved Cocos settings.
           fetch(BASE+"plinkofootball/src/chunks/bundle.9eeaa.js","plinkofootball/src/chunks/bundle.9eeaa.js")
 
