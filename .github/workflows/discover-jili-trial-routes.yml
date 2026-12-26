@@ -31,10 +31,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Playwright
-        run: |
-          python -m pip install playwright
-          python -m playwright install chromium
       - name: Discover public routes and capture assets
         env:
           JILI_DISCOVERY_SHARD: ${{ matrix.shard }}
