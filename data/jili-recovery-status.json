@@ -350,7 +350,10 @@
       "launchIntegration": null,
       "sandboxTest": "not_tested",
       "evidence": [
-        "public_trial_page_fetch_completed"
+        "public_trial_page_fetch_completed",
+        "public_spine_wasm_endpoint_checked_http404",
+        "binary_wasm_not_recovered",
+        "no_gameplay_test_performed"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -361,9 +364,15 @@
         "firecrawlNetworkCaptureCommit": "6019fb9884976893a5f59c6b145e5c17e7716df5",
         "packageComplete": false,
         "playableVerified": false,
-        "notes": [
-          "17 public initial-load text source/config responses saved in SOURCE-BUNDLE.json; binary payloads excluded pending byte-safe capture; no gameplay test."
-        ]
+        "notes": "17 public initial-load text source/config responses are preserved. Follow-up request to the referenced spine.wasm endpoint returned HTTP 404 (598-byte HTML error); binary WASM remains unavailable. No gameplay test; package completeness and playability remain unverified.",
+        "binaryFollowup": {
+          "checkedAt": "2026-12-26",
+          "url": "https://casino-wbgame.jiligames.com/spandarbahar/cocos-js/spine.wasm",
+          "httpStatus": 404,
+          "contentType": "text/html",
+          "bytes": 598,
+          "conclusion": "The referenced Spine WASM endpoint returned an HTML 404 page; no binary payload was recovered. Preserve the JS loader but do not mark package complete or playable."
+        }
       }
     },
     {
@@ -4260,6 +4269,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T15:27:46.600Z",
-  "auditNote": "Added partial public network source capture for JILI 652; no standalone package or gameplay verification claimed."
+  "auditUpdatedAt": "2026-12-26T19:00:00Z",
+  "auditNote": "Added a targeted JILI 652 Spine WASM endpoint check; public endpoint returned HTTP 404, so no binary asset recovery or playable verification is claimed."
 }
