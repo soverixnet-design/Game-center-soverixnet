@@ -94,13 +94,6 @@
     "Cocos runtime, game config, loader, import packs, large JSON import, browser bootstrap, project main/internal bundles and public aeon bootstrap files are included.",
     "Local reconstructed package browser boot was verified with the Cocos Game.scene load event, zero local HTTP 404s and zero page errors; no SSO key or provider session was used.",
     "The official public trial also emitted the Game.scene load event in a read-only browser smoke test.",
-    "This is not yet a standalone playable build; provider-authorized launch integration and actual gameplay remain unverified.",
-    "Latest public Cocos 3.8 UUID probe completed: 22/253 import files saved with SHA-256 verification; 231 remain unresolved. Gameplay remains unverified."
-  ],
-  "aeonImportProbeRun": 52009486985,
-  "aeonImportReferences": 253,
-  "aeonImportFilesRecovered": 22,
-  "aeonImportFilesUnresolved": 231,
-  "aeonImportBytesRecovered": 7878261,
-  "aeonImportProbeReport": "recovery/731/cocos-uuid-import-probe/COCOS-UUID-IMPORT-PROBE-REPORT.json"
+    "This is not yet a standalone playable build; provider-authorized launch integration and actual gameplay remain unverified."
+  ]
 }

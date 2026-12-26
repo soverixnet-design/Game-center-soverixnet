@@ -2,8 +2,8 @@
   "catalogueId": 731,
   "title": "Plinko Football",
   "generatedBy": "scripts/recovery/assemble_jili_731_package.py",
-  "filesBeforeManifest": 389,
-  "totalBytesBeforeManifest": 35315313,
+  "filesBeforeManifest": 390,
+  "totalBytesBeforeManifest": 35315645,
   "sha256PerFile": true,
   "files": [
     {
@@ -265,6 +265,11 @@
       "path": "aeon/3.8/web-mobile/assets/aeon-simple/config.0b242.json",
       "bytes": 328,
       "sha256": "dac4122917bf2d7d61ca935b775ef75bb39f77bbcd3b3d600216bd0fe9a7ae6e"
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-simple/import/88/88cc65bf-c3a2-4585-ba4c-b306ed7b9347.737da.json",
+      "bytes": 332,
+      "sha256": "535b20d12b8c0b686f26e69a2b17aa6c62d82b5dcbc61b068776f554ac3055f5"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon-simple/index.0b242.js",
