@@ -177,7 +177,9 @@
         "game_manifest_preserved",
         "game_loader_preserved",
         "large_import_pack_preserved",
-        "cocos_runtime_preserved"
+        "cocos_runtime_preserved",
+        "firecrawl_public_network_capture_saved",
+        "11_public_initial_load_source_files_committed"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -195,7 +197,10 @@
         "repositoryPath": "recovery/731/",
         "gameBundleZipPreserved": true,
         "gameBundleZipBytes": 279410,
-        "notes": "Public game ZIP, manifest, loader, Cocos runtime, Spine WASM, and first large import JSON are preserved. ZIP inventory contains 5 import binary packs and 25 native assets, accounting for all 6 import pack entries together with the large JSON import resource. 274 native versions are referenced; 25 ZIP native files inventoried. Full native reconciliation and standalone gameplay test remain outstanding."
+        "notes": "Public game ZIP, manifest, loader, Cocos runtime, Spine WASM, and first large import JSON are preserved. ZIP inventory contains 5 import binary packs and 25 native assets, accounting for all 6 import pack entries together with the large JSON import resource. 274 native versions are referenced; 25 ZIP native files inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional public initial-load network capture saved 11 source/config files under recovery/731/firecrawl-network/. This does not resolve all native assets or lazy-loaded resources; package completeness and gameplay verification remain false.",
+        "firecrawlNetworkCapturePath": "recovery/731/firecrawl-network/",
+        "firecrawlNetworkCapturedFiles": 11,
+        "firecrawlNetworkCaptureCommit": "998983c0741d4d42b101a2bdd72d5238ca58e89b"
       }
     },
     {
@@ -4233,5 +4238,5 @@
     }
   ],
   "auditUpdatedAt": "2026-12-26",
-  "auditNote": "Added verified partial public static network captures for JILI 709 Lucky Caramelo and 705 Storm of Seth 2; neither package is complete or gameplay verified."
+  "auditNote": "Added 11 public initial-load source files for JILI 731; completeness and gameplay verification remain false."
 }
