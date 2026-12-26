@@ -100,7 +100,13 @@
         "all_18_zip_entries_extracted_to_repository",
         "all_18_zip_entry_sizes_verified",
         "sha256_checksums_generated_for_all_zip_entries",
-        "zip_extraction_report_updated"
+        "zip_extraction_report_updated",
+        "firecrawl_public_network_capture_saved",
+        "11_public_client_source_and_asset_files_committed",
+        "cocos_engine_js_preserved",
+        "spine_wasm_preserved",
+        "main_import_json_preserved",
+        "network_capture_inventory_committed"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -119,7 +125,7 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "GitHub Actions run 51951669254 extracted all 18 entries from the 95,206-byte game ZIP into recovery/737/extracted/: 5 import binary packs and 13 native binary/plist files, totaling 363,465 bytes. Every extracted entry was size-checked and given a SHA-256 checksum. The 345 manifest native references are still unresolved as a set; the 13 ZIP native entries have not yet been mapped to those references. The 44/45 standalone JSON import packs remain preserved; the one standalone 404 payload is present as a ZIP .bin. Package completeness and independent gameplay verification remain false.",
+        "notes": "GitHub Actions run 51951669254 extracted all 18 entries from the 95,206-byte game ZIP into recovery/737/extracted/: 5 import binary packs and 13 native binary/plist files, totaling 363,465 bytes. Every extracted entry was size-checked and given a SHA-256 checksum. The 345 manifest native references are still unresolved as a set; the 13 ZIP native entries have not yet been mapped to those references. The 44/45 standalone JSON import packs remain preserved; the one standalone 404 payload is present as a ZIP .bin. Package completeness and independent gameplay verification remain false. Additional Firecrawl capture committed at recovery/737/firecrawl-capture/: index HTML, loader/application scripts, Cocos engine JS, settings, main manifest/import JSON, and Spine WASM. This is a separate initial-load network capture; package completeness remains false.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
@@ -141,7 +147,11 @@
         "gameZipExtractionVerified": true,
         "gameZipExtractedPath": "recovery/737/extracted/",
         "nativeAssetReferenceCount": 345,
-        "nativeManifestReferencesResolved": 0
+        "nativeManifestReferencesResolved": 0,
+        "firecrawlCapturePath": "recovery/737/firecrawl-capture/",
+        "firecrawlCapturedFiles": 11,
+        "firecrawlCaptureInventory": "recovery/737/firecrawl-capture/NETWORK-CAPTURE-INVENTORY.json",
+        "firecrawlCaptureSha256": "pending"
       }
     },
     {
@@ -4192,5 +4202,5 @@
     }
   ],
   "auditUpdatedAt": "2026-12-26",
-  "auditNote": "Summary counts reconciled against all 276 tracked catalogue records; no package or playable status was promoted."
+  "auditNote": "Added verified Firecrawl public network capture files for JILI 737 Jackpot Football; no package-complete or playable status promoted."
 }
