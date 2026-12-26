@@ -41,7 +41,10 @@
         "fresh_public_trial_loaded_asset_inventory_2026_12_26",
         "78_public_assets_observed_http200",
         "77_native_1_import_loaded",
-        "full_366_native_mapping_pending"
+        "full_366_native_mapping_pending",
+        "game_native_manifest_mapping_364_of_366",
+        "52_native_candidate_urls_tested_extra_exact_extension_recovery",
+        "two_ttf_font_resources_unresolved"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -66,7 +69,7 @@
         "gameZipImportBinaryEntries": 8,
         "gameZipNativeBinaryEntries": 21,
         "allImportPackPayloadsCovered": true,
-        "notes": "Public game ZIP, game manifest, game loader and Cocos runtime are preserved. ZIP inventory contains 8 import binary packs and 21 native assets. Together with the previously saved large JSON import pack, all 9 manifest import-pack entries are now accounted for. 366 native versions are referenced; only 21 ZIP native files are inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional anonymous public network capture saved eight initial-load client files under recovery/794/firecrawl-network/. This is partial source capture only; lazy assets, full native resources, checksum audit, and independent package completeness remain outstanding. Fresh public trial browser session inventory saved: 0 HTTP 200 resources (77 native + 1 import). Full 366 native manifest reconciliation and binary mirroring remain pending. Fresh public trial browser inventory saved: 78 HTTP 200 resources (77 native + 1 import). Full 366 native manifest reconciliation and binary mirroring remain pending.",
+        "notes": "Public game ZIP, game manifest, game loader and Cocos runtime are preserved. ZIP inventory contains 8 import binary packs and 21 native assets. Together with the previously saved large JSON import pack, all 9 manifest import-pack entries are now accounted for. 366 native versions are referenced; only 21 ZIP native files are inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional anonymous public network capture saved eight initial-load client files under recovery/794/firecrawl-network/. This is partial source capture only; lazy assets, full native resources, checksum audit, and independent package completeness remain outstanding. Fresh public trial browser session inventory saved: 0 HTTP 200 resources (77 native + 1 import). Full 366 native manifest reconciliation and binary mirroring remain pending. Fresh public trial browser inventory saved: 78 HTTP 200 resources (77 native + 1 import). Full 366 native manifest reconciliation and binary mirroring remain pending. Public Cocos manifest audit now maps 364 of 366 native references. 1,836 type-specific candidate URLs plus 52 exact-extension/extended probes were tested; 50 further assets resolved from exact extensions embedded in the public import JSON. Only two TTF font references remain unresolved (bahnschrift and MyriadProBold). Native binaries have not yet been mirrored from all 364 matches.",
         "firecrawlNetworkCapturePath": "recovery/794/firecrawl-network/",
         "firecrawlNetworkCapturedFiles": 8,
         "firecrawlNetworkCaptureCommit": "6c337e1c067162fe058867e53b1976807be8f5c0",
@@ -80,7 +83,33 @@
           },
           "binaryBodiesSaved": false,
           "all366NativeMapped": false
-        }
+        },
+        "nativeReferenceMapping": {
+          "path": "recovery/794/firecrawl-network/NATIVE-366-REFERENCE-MAPPING-2026-12-26.json",
+          "commit": "d1757d643df1a022349ba4c4da62c59aa7c27d29",
+          "total": 366,
+          "matched": 364,
+          "notObserved": 2,
+          "candidateUrlsTested": 1888,
+          "additionalSuccessfulCandidates": 50,
+          "exactExtensionsFromImportMetadata": 50,
+          "unresolved": [
+            {
+              "index": 71,
+              "path": "fastGameComm/font/bahnschrift",
+              "type": "cc.TTFFont"
+            },
+            {
+              "index": 140,
+              "path": "fastGameComm/font/MyriadProBold",
+              "type": "cc.TTFFont"
+            }
+          ]
+        },
+        "nativeAssetsReferenced": 366,
+        "nativeManifestReferencesResolved": 364,
+        "gameNativeResourcesMissing": 2,
+        "all366NativeAssetsMapped": false
       }
     },
     {
