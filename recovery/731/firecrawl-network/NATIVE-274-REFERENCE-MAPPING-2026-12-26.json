@@ -4369,9 +4369,9 @@
     }
   ],
   "supplementalVerifiedCaptureBytes": 2063703,
-  "uniqueResolved": 273,
+  "uniqueResolved": 274,
   "auditUpdatedAt": "2026-12-26T19:53:59.668Z",
-  "auditNote": "Final reconciliation 2026-12-26: 274/274 native references are UUID-mapped, downloaded, SHA-256 verified and format-validated; zero unresolved. The last 50 cc.Asset references used custom hashed extensions from the import JSON and decoded UUID paths from the Cocos loader. Four earlier supplemental captures (indices 286, 287, 300, 311) are included in the 274 entries. The 17,500-URL hashed-path, 22,200-URL short-name, 2,500 nested-name and 50 compressed-UUID custom-extension probes found no new assets; the decoded-UUID custom-extension variants recovered and validated the final 50. Gameplay and standalone package completeness remain unverified.",
+  "auditNote": "Final reconciliation 2026-12-26: 274/274 native references are UUID-mapped, downloaded, SHA-256 verified and format-validated; zero unresolved. The last 50 cc.Asset references used custom hashed extensions from the import JSON and decoded UUID paths from the Cocos loader. Four earlier supplemental captures (indices 286, 287, 300, 311) are included in the 274 entries. The 17,500-URL hashed-path, 22,200-URL short-name, 2,500 nested-name and 50 compressed-UUID custom-extension probes found no new assets; the decoded-UUID custom-extension variants recovered and validated the final 50. Gameplay and standalone package completeness remain unverified. Canonical uniqueness is calculated from decodedUuid (including the two font rows, whose original records store decodedUuid but omit compressed uuid).",
   "captureMappingVerified": {
     "verified": true,
     "configUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/config.a8fda.json",
