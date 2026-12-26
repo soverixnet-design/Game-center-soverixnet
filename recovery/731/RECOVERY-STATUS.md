@@ -67,3 +67,14 @@ Date: 2026-12-27
 - Actual in-game interaction, round execution, audio playback, and gameplay: **not verified**.
 
 The local boot test proves that the reconstructed static client reaches the Cocos Game.scene without a provider session. It does not prove that the game can start or complete a round. Any gameplay test must use a legitimate provider-issued demo/launch context; do not fabricate or reuse SSO tokens.
+
+## Passive lazy-asset observation — 2026-12-27
+
+- Workflow run: `52004223002` — success.
+- Audit report: `lazy-asset-audit/PASSIVE-AUDIT-2026-12-27.json`.
+- Reopened the reconstructed package locally and observed it pass `LoadScene db://assets/Game.scene` after 1.184 seconds.
+- During a 60-second passive observation, 29 local responses returned HTTP 200; 0 local HTTP 404; 0 page errors; 0 external successful responses.
+- No additional delayed/lazy asset requests were observed in that window.
+- The only failed request and console error was the intentionally blocked external Google Analytics script; it is nonessential to the local client.
+- This audit found no missing local asset in the observed startup/scene path. It does not establish that every in-game screen or interaction has all required assets.
+- No clicks, login, SSO, bets, payments, forms, or provider API actions were performed. Gameplay remains unverified.
