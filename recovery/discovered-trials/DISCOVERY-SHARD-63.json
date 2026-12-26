@@ -1,0 +1,20 @@
+{
+  "catalogue_total": 276,
+  "candidates_in_shard": 1,
+  "shard": 63,
+  "shards": 241,
+  "new_game_routes_found": 1,
+  "total_bytes": 357886,
+  "results": [
+    {
+      "id": 301,
+      "title": "Jackpot Joker",
+      "status": 200,
+      "files": 6,
+      "bytes": 357886,
+      "result": "public_shell_assets_captured"
+    }
+  ],
+  "complete_packages_verified": 0,
+  "gameplay_verified": 0
+}
