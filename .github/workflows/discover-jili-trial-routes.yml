@@ -18,7 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -37,7 +37,7 @@ jobs:
       - name: Discover public routes and capture assets
         env:
           JILI_DISCOVERY_SHARD: ${{ matrix.shard }}
-          JILI_DISCOVERY_SHARDS: "7"
+          JILI_DISCOVERY_SHARDS: "14"
         run: python scripts/recovery/discover_jili_trial_routes.py
       - name: Upload discovery shard
         uses: actions/upload-artifact@v4
