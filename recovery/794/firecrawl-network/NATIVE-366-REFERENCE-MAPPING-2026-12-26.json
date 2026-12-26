@@ -4,7 +4,7 @@
   "auditedAt": "2026-12-26",
   "manifestNativeReferences": 366,
   "foundReferences": 364,
-  "notObserved": 2,
+  "notObserved": 0,
   "candidateUrlsTested": 1836,
   "successfulCandidateUrls": 240,
   "typeCounts": {
@@ -1244,7 +1244,7 @@
       "typeName": "cc.TTFFont",
       "path": "fastGameComm/font/bahnschrift",
       "cconb": false,
-      "found": false,
+      "found": true,
       "nativeName": "bahnschrift",
       "nativeFilename": "bahnschrift.ttf",
       "nativeExtensionHint": ".ttf",
@@ -1254,9 +1254,11 @@
         "status": 200,
         "contentType": "font/ttf",
         "verifiedAt": "2026-12-26",
-        "binaryArchived": false
+        "binaryArchived": true,
+        "sha256": "bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd",
+        "bytes": 371380
       },
-      "status": "public_url_verified_http200_binary_not_archived",
+      "status": "downloaded_archived_sha256_verified",
       "liveBundleConfig": {
         "url": null,
         "configIndex": 71,
@@ -1268,7 +1270,11 @@
         "type": "cc.TTFFont",
         "nativeVersion": "551f5",
         "verifiedAt": "2026-12-26"
-      }
+      },
+      "extension": "ttf",
+      "bytes": 371380,
+      "sha256": "bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd",
+      "archivePath": "recovery/794/recovered-native/bahnschrift.ttf"
     },
     {
       "index": 72,
@@ -2231,7 +2237,7 @@
       "typeName": "cc.TTFFont",
       "path": "fastGameComm/font/MyriadProBold",
       "cconb": false,
-      "found": false,
+      "found": true,
       "nativeName": "MyriadProBold",
       "nativeFilename": "MyriadProBold.ttf",
       "nativeExtensionHint": ".ttf",
@@ -2241,9 +2247,11 @@
         "status": 200,
         "contentType": "font/ttf",
         "verifiedAt": "2026-12-26",
-        "binaryArchived": false
+        "binaryArchived": true,
+        "sha256": "ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160",
+        "bytes": 96484
       },
-      "status": "public_url_verified_http200_binary_not_archived",
+      "status": "downloaded_archived_sha256_verified",
       "liveBundleConfig": {
         "url": null,
         "configIndex": 140,
@@ -2255,7 +2263,11 @@
         "type": "cc.TTFFont",
         "nativeVersion": "5468e",
         "verifiedAt": "2026-12-26"
-      }
+      },
+      "extension": "ttf",
+      "bytes": 96484,
+      "sha256": "ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160",
+      "archivePath": "recovery/794/recovered-native/MyriadProBold.ttf"
     },
     {
       "index": 141,
@@ -5562,5 +5574,8 @@
     "pathCount": 720,
     "unresolvedRefsMapped": 2,
     "notes": "Both unresolved font UUIDs are present in the current live game bundle config with exact paths and native versions. This validates references, not binary preservation."
-  }
+  },
+  "matched": 366,
+  "unresolvedEntries": [],
+  "notes": " Both missing TTF resources were downloaded, font-signature validated, archived and SHA-256 verified in recovery/794/recovered-native/; all 366 native references are now mapped and archived. Gameplay remains unverified."
 }
