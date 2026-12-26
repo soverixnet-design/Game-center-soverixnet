@@ -32,3 +32,14 @@ Sample native-asset paths derived from the manifest also returned HTTP 404. Ther
 
 ## Security
 No temporary SSO key was stored in this repository. No session-protected APIs were bypassed.
+
+
+## Expanded public client recovery — 2026-12-26
+
+Preserved in addition to the earlier files:
+- `assets/game/game.ab553.zip` — binary game bundle, 152,899 bytes.
+- `assets/game/index.ab553.js` — game bundle loader.
+- `cocos-js/cc.5729c.js` — Cocos runtime.
+- `cocos-js/assets/spine-CC34fKUR.wasm` — Spine WASM runtime.
+
+The ZIP was opened with the game's loaded `fflate` library. It contains 29 entries: 8 import `.bin` packs and 21 native `.bin`/`.plist` resources. The 8 import payloads whose standalone JSON endpoints had returned 404 are present in the ZIP; with the previously preserved large JSON import pack, all 9 manifest import-pack entries are accounted for. The manifest references 366 native versions, so the 21 ZIP native resources are only a partial native recovery. No standalone gameplay test has been performed.
