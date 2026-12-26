@@ -74,9 +74,9 @@ jobs:
             });
             try {
               const response = await page.goto('https://jiligames.com/PlusTrial/731/en-US',
-                {waitUntil:'domcontentloaded', timeout:60000});
+                {waitUntil:'domcontentloaded', timeout:30000});
               report.navigationStatus = response?.status() ?? null;
-              await page.waitForTimeout(45000);
+              await page.waitForTimeout(12000);
               report.title = await page.title();
               report.finalOrigin = await page.evaluate(() => location.origin);
               report.finalPath = await page.evaluate(() => location.pathname);
