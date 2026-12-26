@@ -1,0 +1,3117 @@
+{
+  "catalogueId": 737,
+  "title": "Jackpot Football",
+  "sourceManifest": "assets/game/config.2f8ed.json",
+  "nativeReferenceCount": 345,
+  "uniqueNativeReferenceCount": 345,
+  "generatedFromManifest": true,
+  "extensionRule": "Not inferred. Cocos native resource extensions depend on resource type and must be confirmed from bundle runtime mapping or successful HTTP response.",
+  "retrievalStatus": "Pending; Firecrawl connected-app credit quota exhausted during this run.",
+  "assets": [
+    {
+      "assetIndex": 0,
+      "uuid": "00cZChNQhClYrLNLqRmyvh",
+      "version": "13e5a",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_3_small",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/00/00cZChNQhClYrLNLqRmyvh.13e5a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 1,
+      "uuid": "00hJgywyxH+rHl2BWIunG0",
+      "version": "c646c",
+      "resourcePath": "fastGameComm/particle/awardUp/PP_Turntable_Track",
+      "resourceType": 11,
+      "publicFilePath": "assets/game/native/00/00hJgywyxH+rHl2BWIunG0.c646c.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 2,
+      "uuid": "00vZW3+oZAqKl721wOYO9A",
+      "version": "66d23",
+      "resourcePath": "res/spine/Cutin",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/00/00vZW3+oZAqKl721wOYO9A.66d23.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 3,
+      "uuid": "01RQ0FkllKjJ5rkgz/QEgA",
+      "version": "5cc32",
+      "resourcePath": "res/Text/gr-GR/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/01/01RQ0FkllKjJ5rkgz/QEgA.5cc32.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 4,
+      "uuid": "01erwQd0tJnr6Dy1MLuA5Y",
+      "version": "c5598",
+      "resourcePath": "res/Text/my-MM/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/01/01erwQd0tJnr6Dy1MLuA5Y.c5598.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 5,
+      "uuid": "01vcNPdxdL4qAYCKSyPCDz",
+      "version": "b0e60",
+      "resourcePath": "res/spine/FlyItem",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/01/01vcNPdxdL4qAYCKSyPCDz.b0e60.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 6,
+      "uuid": "02Bl7EwNZFxJHW6Bjn7qJ2",
+      "version": "d51a8",
+      "resourcePath": "res/spine/Football",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/02/02Bl7EwNZFxJHW6Bjn7qJ2.d51a8.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 7,
+      "uuid": "024v1UGTpFrYVehkRs6egq",
+      "version": "f63c7",
+      "resourcePath": "res/spine/Goal",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/02/024v1UGTpFrYVehkRs6egq.f63c7.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 8,
+      "uuid": "03hcIpr0pCnK0KbF/0LLfM",
+      "version": "d4be9",
+      "resourcePath": "fastGameComm/plist/AutoUI/Mg_Btn_Multiplier_Open_SetNum02",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/03/03hcIpr0pCnK0KbF/0LLfM.d4be9.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 10,
+      "uuid": "07K2YPg4lL54j+SBe0c3fO",
+      "version": "fe92b",
+      "resourcePath": "fastGameComm/spine/itemCard/PropCard_Compliment",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/07/07K2YPg4lL54j+SBe0c3fO.fe92b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 11,
+      "uuid": "07jlM41ddC07MGT1m6sdoK",
+      "version": "62af9",
+      "resourcePath": "res/plist/football/game/Button_02",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/07/07jlM41ddC07MGT1m6sdoK.62af9.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 12,
+      "uuid": "09hxYASZ1BW5HNMaZV4kGD",
+      "version": "e7e84",
+      "resourcePath": "s5685zlvpol",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/09/09hxYASZ1BW5HNMaZV4kGD.e7e84.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 13,
+      "uuid": "0bl8sgXGFDUr9MdMDlx9PW",
+      "version": "2d316",
+      "resourcePath": "fastGameComm/plist/Btn_Icon/MG_07_button_auto",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/0b/0bl8sgXGFDUr9MdMDlx9PW.2d316.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 14,
+      "uuid": "0boUDIQc9MM4vn7c24lURo",
+      "version": "fa3e4",
+      "resourcePath": "res/plist/football/game/Btn_Cashout",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/0b/0boUDIQc9MM4vn7c24lURo.fa3e4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 15,
+      "uuid": "0c5GNLpWJCca8XvPJYm2EB",
+      "version": "28584",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_3",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/0c/0c5GNLpWJCca8XvPJYm2EB.28584.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 16,
+      "uuid": "0dSKBmqFBAG5/inbpISTMW",
+      "version": "6abca",
+      "resourcePath": "res/spine/Gate",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/0d/0dSKBmqFBAG5/inbpISTMW.6abca.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 17,
+      "uuid": "0dm0IIGkZDE6im13L/5x9s",
+      "version": "9a280",
+      "resourcePath": "fastGameComm/mp3/Active",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/0d/0dm0IIGkZDE6im13L/5x9s.9a280.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 18,
+      "uuid": "0d8PM6zSpKYrIU7hphjiXo",
+      "version": "f903b",
+      "resourcePath": "fastGameComm/plist/AutoUI/WheelPac/Automatic_ColorBlock_Sapphire",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/0d/0d8PM6zSpKYrIU7hphjiXo.f903b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 19,
+      "uuid": "0eGJqLPx9KV6T6JpbB+X29",
+      "version": "4cd46",
+      "resourcePath": "res/plist/football/game/Cloth_04",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/0e/0eGJqLPx9KV6T6JpbB+X29.4cd46.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 20,
+      "uuid": "10MhkkGP5A/J7KOVZIlUrG",
+      "version": "c25df",
+      "resourcePath": "res/plist/football/game/Cloth_08",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/10/10MhkkGP5A/J7KOVZIlUrG.c25df.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 21,
+      "uuid": "10sfoxWYBKB6kjZYUjlqHH",
+      "version": "dab02",
+      "resourcePath": "res/Text/ja-JP/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/10/10sfoxWYBKB6kjZYUjlqHH.dab02.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 340,
+      "uuid": "1107bb28d",
+      "version": "4a7d2",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/11/1107bb28d.4a7d2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 22,
+      "uuid": "11EHgmqYdGC7apFw5fXN+v",
+      "version": "b6091",
+      "resourcePath": "res/plist/football/game/Bottom",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/11/11EHgmqYdGC7apFw5fXN+v.b6091.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 342,
+      "uuid": "112090452",
+      "version": "76b5a",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/11/112090452.76b5a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 23,
+      "uuid": "11SvIvK/dLuYAuNDVyVOk5",
+      "version": "d463d",
+      "resourcePath": "fastGameComm/plist/awardUp/FingerTips_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/11/11SvIvK/dLuYAuNDVyVOk5.d463d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 24,
+      "uuid": "11f+fHjFxI4ogP9HbN2ri5",
+      "version": "24e8b",
+      "resourcePath": "fastGameComm/plist/awardUp/Block",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/11/11f+fHjFxI4ogP9HbN2ri5.24e8b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 345,
+      "uuid": "1205f7aee",
+      "version": "d0f42",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/12/1205f7aee.d0f42.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 26,
+      "uuid": "12JNk+cFNJbLNNZc7huME7",
+      "version": "7dbb1",
+      "resourcePath": "res/spine/Goalkeeper",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/12/12JNk+cFNJbLNNZc7huME7.7dbb1.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 27,
+      "uuid": "12eCrq/8RJlaw40QmIgkPn",
+      "version": "4a7dc",
+      "resourcePath": "res/spine/Goal",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/12/12eCrq/8RJlaw40QmIgkPn.4a7dc.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 29,
+      "uuid": "13CbTIZiRJ8bPaW1sdyQBn",
+      "version": "ae28e",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_1",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/13/13CbTIZiRJ8bPaW1sdyQBn.ae28e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 349,
+      "uuid": "131b3b7d5",
+      "version": "fc23e",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/13/131b3b7d5.fc23e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 350,
+      "uuid": "131cc1104",
+      "version": "f96e9",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/13/131cc1104.f96e9.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 351,
+      "uuid": "138b05599",
+      "version": "ddcd2",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/13/138b05599.ddcd2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 352,
+      "uuid": "1396a730f",
+      "version": "7b597",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/13/1396a730f.7b597.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 30,
+      "uuid": "13sb+nEApN5KB5WatKRK6x",
+      "version": "e32ce",
+      "resourcePath": "fastGameComm/mp3/PleaseBetNow_EN",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/13/13sb+nEApN5KB5WatKRK6x.e32ce.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 353,
+      "uuid": "13c7993ab",
+      "version": "71c5d",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/13/13c7993ab.71c5d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 354,
+      "uuid": "13ded947f",
+      "version": "5be4c",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/13/13ded947f.5be4c.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 355,
+      "uuid": "13fe09548",
+      "version": "106e4",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/13/13fe09548.106e4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 31,
+      "uuid": "14ApbktptEeqr/zxco/pB5",
+      "version": "fe92b",
+      "resourcePath": "fastGameComm/spine/itemCard/PropCard",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/14/14ApbktptEeqr/zxco/pB5.fe92b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 356,
+      "uuid": "144b39dfa",
+      "version": "3bf36",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/14/144b39dfa.3bf36.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 32,
+      "uuid": "14Uo5KzzZAaJUBc9VCDJ9g",
+      "version": "725d5",
+      "resourcePath": "res/Text/es-AR/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/14/14Uo5KzzZAaJUBc9VCDJ9g.725d5.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 33,
+      "uuid": "14fBobs/BBD7zS/Tkm9AYB",
+      "version": "28006",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_0_small",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/14/14fBobs/BBD7zS/Tkm9AYB.28006.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 360,
+      "uuid": "1508ad07e",
+      "version": "50fbe",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/15/1508ad07e.50fbe.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 362,
+      "uuid": "168099dc0",
+      "version": "5a479",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/16/168099dc0.5a479.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 363,
+      "uuid": "16b3cdbfa",
+      "version": "6c098",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/16/16b3cdbfa.6c098.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 34,
+      "uuid": "16uPXjVihKJoWhr8N66SSe",
+      "version": "61d1e",
+      "resourcePath": "res/spine/Goalkeeper",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/16/16uPXjVihKJoWhr8N66SSe.61d1e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 365,
+      "uuid": "16e161077",
+      "version": "acf2a",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/16/16e161077.acf2a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 35,
+      "uuid": "17kQmZ6gZP6b9hdwMHG8ee",
+      "version": "62139",
+      "resourcePath": "fastGameComm/plist/awardUp/pic_circle",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/17/17kQmZ6gZP6b9hdwMHG8ee.62139.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 369,
+      "uuid": "1818bb6ac",
+      "version": "95a71",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/18/1818bb6ac.95a71.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 371,
+      "uuid": "18ded9586",
+      "version": "2f9fa",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/18/18ded9586.2f9fa.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 372,
+      "uuid": "190aff5c9",
+      "version": "37f85",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/19/190aff5c9.37f85.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 37,
+      "uuid": "19V1gBKdhP74bsMH9hS8j4",
+      "version": "b85af",
+      "resourcePath": "fastGameComm/plist/awardUp/Enter_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/19/19V1gBKdhP74bsMH9hS8j4.b85af.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 374,
+      "uuid": "195815f5b",
+      "version": "2adef",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/19/195815f5b.2adef.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 375,
+      "uuid": "19955d91c",
+      "version": "c0153",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/19/19955d91c.c0153.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 38,
+      "uuid": "195ByDgWtHsKTagV+TT+Rx",
+      "version": "848f4",
+      "resourcePath": "fastGameComm/plist/awardUp/Award_UP",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/19/195ByDgWtHsKTagV+TT+Rx.848f4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 377,
+      "uuid": "1a2243137",
+      "version": "66022",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1a/1a2243137.66022.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 378,
+      "uuid": "1a30b6f50",
+      "version": "d01a2",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1a/1a30b6f50.d01a2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 379,
+      "uuid": "1a321f4dc",
+      "version": "67ac2",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1a/1a321f4dc.67ac2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 380,
+      "uuid": "1a896a829",
+      "version": "0c4c2",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1a/1a896a829.0c4c2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 39,
+      "uuid": "1a71i1w2FPtY67hsI02zOp",
+      "version": "24b8b",
+      "resourcePath": "fastGameComm/plist/awardUp/FingerTips_02",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/1a/1a71i1w2FPtY67hsI02zOp.24b8b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 383,
+      "uuid": "1b2c1edac",
+      "version": "38047",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1b/1b2c1edac.38047.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 384,
+      "uuid": "1b37bed32",
+      "version": "b632a",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1b/1b37bed32.b632a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 386,
+      "uuid": "1bc0c4256",
+      "version": "0a2e2",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1b/1bc0c4256.0a2e2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 387,
+      "uuid": "1bc9dabbf",
+      "version": "9ebb4",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1b/1bc9dabbf.9ebb4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 40,
+      "uuid": "1cD+IdFJZFpIQ7kBH8a11M",
+      "version": "a38c5",
+      "resourcePath": "res/plist/football/game/Cloth_sel",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/1c/1cD+IdFJZFpIQ7kBH8a11M.a38c5.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 41,
+      "uuid": "1cN8fD5ehLmaogQGPj1iAV",
+      "version": "54272",
+      "resourcePath": "res/plist/football/font/FNT_Compliment",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/1c/1cN8fD5ehLmaogQGPj1iAV.54272.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 42,
+      "uuid": "1dbCNWPdpOB4HnOUNFCQ1U",
+      "version": "89f0b",
+      "resourcePath": "b3rau5u9udn",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/1d/1dbCNWPdpOB4HnOUNFCQ1U.89f0b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 391,
+      "uuid": "1d7f6bfac",
+      "version": "16adc",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1d/1d7f6bfac.16adc.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 392,
+      "uuid": "1d82b8bd7",
+      "version": "30a30",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1d/1d82b8bd7.30a30.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 43,
+      "uuid": "1djNlcwZ9KZq4DqyyRMmiQ",
+      "version": "445ab",
+      "resourcePath": "fastGameComm/plist/awardUp/Broadcast_Open_Btn",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/1d/1djNlcwZ9KZq4DqyyRMmiQ.445ab.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 394,
+      "uuid": "1dbcf0757",
+      "version": "47ab0",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1d/1dbcf0757.47ab0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 395,
+      "uuid": "1dyxVxy89Pg5ai7atj/DU2",
+      "version": "3d48f",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1d/1dyxVxy89Pg5ai7atj/DU2.3d48f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 396,
+      "uuid": "1dfe9860c",
+      "version": "616ae",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1d/1dfe9860c.616ae.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 397,
+      "uuid": "1f4f74edc",
+      "version": "a7182",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1f/1f4f74edc.a7182.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 398,
+      "uuid": "1f5494e7a",
+      "version": "d5895",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/1f/1f5494e7a.d5895.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 44,
+      "uuid": "1f4CJEXu5HQY9crPlXEqnu",
+      "version": "1e3d4",
+      "resourcePath": "fastGameComm/mp3/roulette_end",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/1f/1f4CJEXu5HQY9crPlXEqnu.1e3d4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 45,
+      "uuid": "213AhG3YFFE75S5+RldpZ8",
+      "version": "23268",
+      "resourcePath": "fastGameComm/plist/awardUp/Fairness_Close",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/21/213AhG3YFFE75S5+RldpZ8.23268.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 46,
+      "uuid": "2159voEGxPRI/E3hNrGAMD",
+      "version": "3a4ed",
+      "resourcePath": "res/plist/football/game/Btn_Change_Icon",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/21/2159voEGxPRI/E3hNrGAMD.3a4ed.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 47,
+      "uuid": "23yhl5IPhFMZYBNNM/9xZ5",
+      "version": "19372",
+      "resourcePath": "fastGameComm/mp3/FastWin",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/23/23yhl5IPhFMZYBNNM/9xZ5.19372.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 48,
+      "uuid": "23+PEdrZJPk5SPe92/kjxp",
+      "version": "1a012",
+      "resourcePath": "res/plist/football/game/Btn_Turbo_Icon_On",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/23/23+PEdrZJPk5SPe92/kjxp.1a012.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 49,
+      "uuid": "24V8xqbTRHxo2J+z17BuLH",
+      "version": "4416b",
+      "resourcePath": "fastGameComm/plist/awardUp/a_effect_03",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/24/24V8xqbTRHxo2J+z17BuLH.4416b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 50,
+      "uuid": "25vMw17iNPabDk1LWO0cao",
+      "version": "009c3",
+      "resourcePath": "918jwzdwsxg",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/25/25vMw17iNPabDk1LWO0cao.009c3.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 51,
+      "uuid": "26HcAjdehCIqVf6ZlMwV46",
+      "version": "61f44",
+      "resourcePath": "fastGameComm/plist/AutoUI/Autoplay_Coin_Tails",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/26/26HcAjdehCIqVf6ZlMwV46.61f44.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 52,
+      "uuid": "265jvgoCFEzJrSk0IQMyFt",
+      "version": "19042",
+      "resourcePath": "otvapm8ukmj",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/26/265jvgoCFEzJrSk0IQMyFt.19042.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 53,
+      "uuid": "273kTv2CJHCqPOI1FF1RIQ",
+      "version": "8d209",
+      "resourcePath": "m82g19nln4m",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/27/273kTv2CJHCqPOI1FF1RIQ.8d209.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 54,
+      "uuid": "28MtIsFGJOS74Grh7HECed",
+      "version": "309d2",
+      "resourcePath": "res/plist/football/game/Cloth_02",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/28/28MtIsFGJOS74Grh7HECed.309d2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 55,
+      "uuid": "29InavbKpPwq4/LOhOLpiC",
+      "version": "bb7ff",
+      "resourcePath": "fastGameComm/plist/Btn_Icon/MG_07_button_clear",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/29/29InavbKpPwq4/LOhOLpiC.bb7ff.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 57,
+      "uuid": "2aOzZwb2FHqZkPpZnEMrnM",
+      "version": "b6f10",
+      "resourcePath": "res/spine/Kickaway",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/2a/2aOzZwb2FHqZkPpZnEMrnM.b6f10.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 58,
+      "uuid": "2asa63HcFLsqlbr+VyRQCq",
+      "version": "15473",
+      "resourcePath": "fastGameComm/plist/AutoUI/WheelPac/Automatic_ColorBlock_Box",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/2a/2asa63HcFLsqlbr+VyRQCq.15473.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 59,
+      "uuid": "2dPSaL0fBHfY6LPvkp6bDX",
+      "version": "31706",
+      "resourcePath": "fastGameComm/plist/awardUp/Broadcast_Open_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/2d/2dPSaL0fBHfY6LPvkp6bDX.31706.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 60,
+      "uuid": "2dU8dQ8EpLSJ010DQcXOvb",
+      "version": "914d2",
+      "resourcePath": "res/plist/main/Auto/AutoPlay_check_board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/2d/2dU8dQ8EpLSJ010DQcXOvb.914d2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 61,
+      "uuid": "2ecJyH1etBM77l8175A2Ot",
+      "version": "6ebff",
+      "resourcePath": "fastGameComm/plist/AutoUI/AutoPlay_num_buttom",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/2e/2ecJyH1etBM77l8175A2Ot.6ebff.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 62,
+      "uuid": "2en/Dyf+RArrc6I0c1Veej",
+      "version": "6e8b0",
+      "resourcePath": "fastGameComm/plist/AutoUI/mines_choose",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/2e/2en/Dyf+RArrc6I0c1Veej.6e8b0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 63,
+      "uuid": "2fDWtW13lCTLkLBg6vKvzk",
+      "version": "551f5",
+      "resourcePath": "fastGameComm/font/bahnschrift",
+      "resourceType": 6,
+      "publicFilePath": "assets/game/native/2f/2fDWtW13lCTLkLBg6vKvzk.551f5.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 64,
+      "uuid": "2fJaOeGS1BiLYuOfpIVrSG",
+      "version": "ce4a2",
+      "resourcePath": "fastGameComm/plist/AutoUI/AutoPlay_Choose_Mark",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/2f/2fJaOeGS1BiLYuOfpIVrSG.ce4a2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 65,
+      "uuid": "2fkHrvgclAOadiMLAx97Fg",
+      "version": "fc7dd",
+      "resourcePath": "i4c7lbbpkoc",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/2f/2fkHrvgclAOadiMLAx97Fg.fc7dd.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 66,
+      "uuid": "30Z3yzApBFz6N+X+tQfiw7",
+      "version": "d1afa",
+      "resourcePath": "res/Text/da-DK/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/30/30Z3yzApBFz6N+X+tQfiw7.d1afa.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 67,
+      "uuid": "31sdC+GiRJkJyVNMuu+/lr",
+      "version": "06c00",
+      "resourcePath": "res/plist/main/Auto/AutoPlay_auto",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/31/31sdC+GiRJkJyVNMuu+/lr.06c00.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 68,
+      "uuid": "34ar1mv/xGK79QKQtsho+7",
+      "version": "ed837",
+      "resourcePath": "res/mp3/Goal_02",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/34/34ar1mv/xGK79QKQtsho+7.ed837.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 69,
+      "uuid": "34hfWmD1VOe54Lqookia2U",
+      "version": "96c33",
+      "resourcePath": "res/Text/fr-FR/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/34/34hfWmD1VOe54Lqookia2U.96c33.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 70,
+      "uuid": "35SFADQ+1NFL8u6NFaEeGZ",
+      "version": "cb02b",
+      "resourcePath": "res/prefab/loopText/Img/BottomBar_LT_04",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/35/35SFADQ+1NFL8u6NFaEeGZ.cb02b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 71,
+      "uuid": "354v2hywRK+4PUz7SvHrQl",
+      "version": "42c81",
+      "resourcePath": "res/plist/football/game/Btn_Turbo_Bg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/35/354v2hywRK+4PUz7SvHrQl.42c81.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 72,
+      "uuid": "36ZjYE6+RAPZTQG0uPf/Sr",
+      "version": "1fcf0",
+      "resourcePath": "fastGameComm/font/itemCard/FNT_Compliment_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/36/36ZjYE6+RAPZTQG0uPf/Sr.1fcf0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 73,
+      "uuid": "36u5ySreNH5aD/qWpKUkHH",
+      "version": "84ec2",
+      "resourcePath": "fastGameComm/mp3/BetLocked",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/36/36u5ySreNH5aD/qWpKUkHH.84ec2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 74,
+      "uuid": "367xsRUnZOV4jU9v1fiNMu",
+      "version": "05c98",
+      "resourcePath": "res/mp3/JP_03_STOP",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/36/367xsRUnZOV4jU9v1fiNMu.05c98.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 75,
+      "uuid": "37xCiv1KhIIpYI0mcd6VkS",
+      "version": "0c3c0",
+      "resourcePath": "nagcfm81usm",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/37/37xCiv1KhIIpYI0mcd6VkS.0c3c0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 76,
+      "uuid": "3ctv78hpNMPbTqA1s+8gp7",
+      "version": "18f25",
+      "resourcePath": "fastGameComm/plist/awardUp/Broadcast_Bar",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/3c/3ctv78hpNMPbTqA1s+8gp7.18f25.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 77,
+      "uuid": "3d/NNkS5lFjYF6YbOERZP6",
+      "version": "987fb",
+      "resourcePath": "7bjn46aqnye",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/3d/3d/NNkS5lFjYF6YbOERZP6.987fb.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 78,
+      "uuid": "3eyvE1zrRMiZ4de6tX0TU/",
+      "version": "44ce4",
+      "resourcePath": "res/plist/football/font/FNT_SmallWin",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/3e/3eyvE1zrRMiZ4de6tX0TU/.44ce4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 79,
+      "uuid": "3fG73w0DhBLYQx44wOJIwg",
+      "version": "cd46b",
+      "resourcePath": "res/mp3/Cash out",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/3f/3fG73w0DhBLYQx44wOJIwg.cd46b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 80,
+      "uuid": "3fn0EuGQJB4pQ6/R52g4DM",
+      "version": "0f27a",
+      "resourcePath": "res/mp3/Kick",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/3f/3fn0EuGQJB4pQ6/R52g4DM.0f27a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 81,
+      "uuid": "40v/UCIPVJlrAtmTwUg0kq",
+      "version": "c210b",
+      "resourcePath": "fastGameComm/plist/AutoUI/Mg_Btn_Multiplier_Open_SetNum03",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/40/40v/UCIPVJlrAtmTwUg0kq.c210b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 82,
+      "uuid": "42UlbYniZLvqksEYl3CvFu",
+      "version": "8e69d",
+      "resourcePath": "res/Text/hi-IN/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/42/42UlbYniZLvqksEYl3CvFu.8e69d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 83,
+      "uuid": "431iI3RGVPGbTdSSzwpvaL",
+      "version": "0daa6",
+      "resourcePath": "whqkhrm61",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/43/431iI3RGVPGbTdSSzwpvaL.0daa6.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 84,
+      "uuid": "46lmNTeqxG/ZP/iynTawK/",
+      "version": "5e292",
+      "resourcePath": "fastGameComm/plist/awardUp/Broadcast_Bar_Btn02",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/46/46lmNTeqxG/ZP/iynTawK/.5e292.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 85,
+      "uuid": "48LMfgDrxMbaa+uVoHZ6PX",
+      "version": "cff01",
+      "resourcePath": "res/Text/ms-MY/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/48/48LMfgDrxMbaa+uVoHZ6PX.cff01.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 86,
+      "uuid": "48pj5rdfBH2pzHvXPEbB6Q",
+      "version": "0c59c",
+      "resourcePath": "fastGameComm/plist/Btn_Icon/MG_07_button_bg_on",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/48/48pj5rdfBH2pzHvXPEbB6Q.0c59c.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 87,
+      "uuid": "49M8KKQW1Dt5QOaxlgft4s",
+      "version": "95a9b",
+      "resourcePath": "diczdu7s5w",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/49/49M8KKQW1Dt5QOaxlgft4s.95a9b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 88,
+      "uuid": "4aEKBtjplPrr8f0C8Z1nnj",
+      "version": "14ccd",
+      "resourcePath": "res/spine/Goal",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/4a/4aEKBtjplPrr8f0C8Z1nnj.14ccd.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 89,
+      "uuid": "4acNkDmd1HC7r+Hr0hYep2",
+      "version": "3197f",
+      "resourcePath": "res/plist/football/game/Cloth_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/4a/4acNkDmd1HC7r+Hr0hYep2.3197f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 90,
+      "uuid": "4afdXuUnlPD6yKOZvqhGgY",
+      "version": "58bb6",
+      "resourcePath": "fastGameComm/plist/AutoUI/AutoPlay_check_board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/4a/4afdXuUnlPD6yKOZvqhGgY.58bb6.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 91,
+      "uuid": "4a/DFdxJdIO7ZUOlfbDbFI",
+      "version": "9d27d",
+      "resourcePath": "res/plist/main/Auto/AutoPlay_cancel",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/4a/4a/DFdxJdIO7ZUOlfbDbFI.9d27d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 92,
+      "uuid": "4bZgZsuUhAY42l6ljcT/eG",
+      "version": "e4046",
+      "resourcePath": "res/plist/football/game/Btn_Auto_Off",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/4b/4bZgZsuUhAY42l6ljcT/eG.e4046.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 93,
+      "uuid": "4fF+KEVp9FSIK2P9eccLnO",
+      "version": "0b5d0",
+      "resourcePath": "res/Text/vi-VN/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/4f/4fF+KEVp9FSIK2P9eccLnO.0b5d0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 94,
+      "uuid": "4fLzqh3pdLQ6yyI3HFGqmi",
+      "version": "13774",
+      "resourcePath": "res/plist/football/game/Btn_Turbo_Icon_On_Arrow",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/4f/4fLzqh3pdLQ6yyI3HFGqmi.13774.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 95,
+      "uuid": "515msyqT5HDrjVRborzyBI",
+      "version": "b1bb0",
+      "resourcePath": "res/plist/football/game/Btn_Spin_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/51/515msyqT5HDrjVRborzyBI.b1bb0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 96,
+      "uuid": "517WmpeFNFnYrpn5m0JpIK",
+      "version": "638c4",
+      "resourcePath": "fastGameComm/plist/AutoUI/AutoPlayUpBg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/51/517WmpeFNFnYrpn5m0JpIK.638c4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 97,
+      "uuid": "52RfwozvJEk5Ej8GYRecMy",
+      "version": "baf40",
+      "resourcePath": "res/Text/it-IT/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/52/52RfwozvJEk5Ej8GYRecMy.baf40.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 98,
+      "uuid": "52fKOWGEJN7pQSIDOKOaAg",
+      "version": "ed12e",
+      "resourcePath": "fastGameComm/plist/AutoUI/Tower_NoChoose_Black",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/52/52fKOWGEJN7pQSIDOKOaAg.ed12e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 99,
+      "uuid": "54UDkHnL5IvqTMSSXXEge6",
+      "version": "832c0",
+      "resourcePath": "fastGameComm/plist/AutoUI/Bet_AutoCashOut_SetNum_bg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/54/54UDkHnL5IvqTMSSXXEge6.832c0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 101,
+      "uuid": "56i/HAIOhIN4J/i2MyEwLf",
+      "version": "764f7",
+      "resourcePath": "axlw7h74j8",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/56/56i/HAIOhIN4J/i2MyEwLf.764f7.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 102,
+      "uuid": "56l08oAG5GT5xOXHNm545w",
+      "version": "5f4fb",
+      "resourcePath": "3ykgrdvxmn4",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/56/56l08oAG5GT5xOXHNm545w.5f4fb.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 103,
+      "uuid": "57v6T6CatNTbKYi/mUovZO",
+      "version": "8f895",
+      "resourcePath": "res/mp3/JP_03",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/57/57v6T6CatNTbKYi/mUovZO.8f895.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 104,
+      "uuid": "5aJUsU3v9M74AEpAgt+2ix",
+      "version": "0a0ea",
+      "resourcePath": "fastGameComm/spine/itemCard/PropCard_Compliment",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/5a/5aJUsU3v9M74AEpAgt+2ix.0a0ea.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 105,
+      "uuid": "5azao2RTlKvKGdJXcikKzR",
+      "version": "486d2",
+      "resourcePath": "fastGameComm/plist/awardUp/Fairness_Bg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/5a/5azao2RTlKvKGdJXcikKzR.486d2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 106,
+      "uuid": "5basEnFltPoYbbgIzB4LUF",
+      "version": "ea00c",
+      "resourcePath": "fastGameComm/plist/AutoUI/Tower_NoChoose",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/5b/5basEnFltPoYbbgIzB4LUF.ea00c.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 107,
+      "uuid": "5cSm9ab5xANbgyWyTcwcEx",
+      "version": "6bf7f",
+      "resourcePath": "res/mp3/JP_02_STOP",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/5c/5cSm9ab5xANbgyWyTcwcEx.6bf7f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 108,
+      "uuid": "5d5c4wsIxPdL/aiU5pBVAc",
+      "version": "cc68c",
+      "resourcePath": "res/plist/football/game/Bet_Btn-2",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/5d/5d5c4wsIxPdL/aiU5pBVAc.cc68c.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 109,
+      "uuid": "5eEt/ywdlBdI7lX++iGfRb",
+      "version": "63ce1",
+      "resourcePath": "res/Text/de-DE/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/5e/5eEt/ywdlBdI7lX++iGfRb.63ce1.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 110,
+      "uuid": "5eKh+MJjJPVKGaNzf3z/H/",
+      "version": "f86fe",
+      "resourcePath": "fastGameComm/plist/Btn_Icon/MG_07_button_stop",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/5e/5eKh+MJjJPVKGaNzf3z/H/.f86fe.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 111,
+      "uuid": "5foNYDQSlO7qAJwHhX1rLl",
+      "version": "fe92b",
+      "resourcePath": "fastGameComm/spine/itemCard/PropCard_Wheel",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/5f/5foNYDQSlO7qAJwHhX1rLl.fe92b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 112,
+      "uuid": "60CVHx1plJmJFc8iE2pAPk",
+      "version": "ac5df",
+      "resourcePath": "res/plist/football/game/Bet_Btn",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/60/60CVHx1plJmJFc8iE2pAPk.ac5df.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 114,
+      "uuid": "60RMRWna1EnYnLb6CukhoZ",
+      "version": "8cef6",
+      "resourcePath": "esyf1640pqm",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/60/60RMRWna1EnYnLb6CukhoZ.8cef6.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 115,
+      "uuid": "60cws0mxlKs41xPioGOxSe",
+      "version": "1ce84",
+      "resourcePath": "jah9dp5gi8",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/60/60cws0mxlKs41xPioGOxSe.1ce84.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 116,
+      "uuid": "60yftrKIZNp403olJAhwNa",
+      "version": "c0635",
+      "resourcePath": "fastGameComm/mp3/roulette_lock",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/60/60yftrKIZNp403olJAhwNa.c0635.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 117,
+      "uuid": "61gON197VP04pej0IKVto8",
+      "version": "bcc5d",
+      "resourcePath": "res/plist/football/game/Btn_Turbo_Icon2_On",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/61/61gON197VP04pej0IKVto8.bcc5d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 118,
+      "uuid": "629dLLiiNLDrb3J1R35kyM",
+      "version": "5468e",
+      "resourcePath": "fastGameComm/font/MyriadProBold",
+      "resourceType": 6,
+      "publicFilePath": "assets/game/native/62/629dLLiiNLDrb3J1R35kyM.5468e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 119,
+      "uuid": "63XW/wchBFuK4qOEu4walx",
+      "version": "b7f54",
+      "resourcePath": "res/Text/en-US/Txt_Settlement_JP",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/63/63XW/wchBFuK4qOEu4walx.b7f54.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 120,
+      "uuid": "65wheftwFKIIXgG5p283N+",
+      "version": "bc6d0",
+      "resourcePath": "fastGameComm/plist/awardUp/Award_Arrow",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/65/65wheftwFKIIXgG5p283N+.bc6d0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 121,
+      "uuid": "656gJUP49BC430z0wk2qo9",
+      "version": "85883",
+      "resourcePath": "ocipltv4l4o",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/65/656gJUP49BC430z0wk2qo9.85883.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 122,
+      "uuid": "66ArC40JxO9bHj+aMtXiVQ",
+      "version": "8f067",
+      "resourcePath": "fastGameComm/plist/AutoUI/Autoplay_HeadBg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/66/66ArC40JxO9bHj+aMtXiVQ.8f067.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 123,
+      "uuid": "66J4B71YROtrFnW3N+NCeB",
+      "version": "4784d",
+      "resourcePath": "res/mp3/JP_02",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/66/66J4B71YROtrFnW3N+NCeB.4784d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 124,
+      "uuid": "66j/o3aNBL/L3lxibIG4I5",
+      "version": "75256",
+      "resourcePath": "res/spine/Goalkeeper",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/66/66j/o3aNBL/L3lxibIG4I5.75256.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 125,
+      "uuid": "66vXtCxLBC65HDszH37Bpi",
+      "version": "1982b",
+      "resourcePath": "res/Text/en-US/Txt_Settlement_Win",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/66/66vXtCxLBC65HDszH37Bpi.1982b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 126,
+      "uuid": "6652Luty9LJazipjwfyQXd",
+      "version": "9a7a2",
+      "resourcePath": "res/Text/zh-CN/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/66/6652Luty9LJazipjwfyQXd.9a7a2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 502,
+      "uuid": "6a3/I2petIubZA7ke+J0q3",
+      "version": "f2e40",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/6a/6a3/I2petIubZA7ke+J0q3.f2e40.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 127,
+      "uuid": "6bw399VVZPir1oxanwt2KW",
+      "version": "3d5c9",
+      "resourcePath": "r0tzf42w8c",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/6b/6bw399VVZPir1oxanwt2KW.3d5c9.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 128,
+      "uuid": "6cNgHxgq1DRJeZinM+8yp1",
+      "version": "c1b49",
+      "resourcePath": "res/plist/football/game/Btn_Cashout_Icon",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/6c/6cNgHxgq1DRJeZinM+8yp1.c1b49.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 129,
+      "uuid": "6dTc1QqOpAd41EqjhpqynD",
+      "version": "83415",
+      "resourcePath": "fastGameComm/plist/awardUp/pic_round",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/6d/6dTc1QqOpAd41EqjhpqynD.83415.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 130,
+      "uuid": "6dYYdVCLJKOrFORtlw8JLs",
+      "version": "aa50a",
+      "resourcePath": "fastGameComm/plist/awardUp/Award_Arrow_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/6d/6dYYdVCLJKOrFORtlw8JLs.aa50a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 131,
+      "uuid": "6eLyIoxDNB8bCqZ8DX8R5T",
+      "version": "97efd",
+      "resourcePath": "res/spine/FlyItem",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/6e/6eLyIoxDNB8bCqZ8DX8R5T.97efd.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 132,
+      "uuid": "70xrOI4V1BD6T9qlnVuYs8",
+      "version": "37a65",
+      "resourcePath": "fastGameComm/font/itemCard/FNT_Wheel_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/70/70xrOI4V1BD6T9qlnVuYs8.37a65.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 134,
+      "uuid": "71TY8Xm0FA6reYlzOAZpsB",
+      "version": "929f9",
+      "resourcePath": "fastGameComm/plist/AutoUI/Autoplay_TailsBg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/71/71TY8Xm0FA6reYlzOAZpsB.929f9.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 135,
+      "uuid": "72UUW+zbhCMK1o+xnd3E/P",
+      "version": "a58e8",
+      "resourcePath": "res/spine/Cutin",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/72/72UUW+zbhCMK1o+xnd3E/P.a58e8.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 136,
+      "uuid": "72UdiNOQxIbLzGzjOSJO8V",
+      "version": "d2117",
+      "resourcePath": "h4asevx878r",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/72/72UdiNOQxIbLzGzjOSJO8V.d2117.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 137,
+      "uuid": "76bQDzzStJepyDGGzgWZ8o",
+      "version": "6350d",
+      "resourcePath": "fastGameComm/mp3/Button_Slide",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/76/76bQDzzStJepyDGGzgWZ8o.6350d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 139,
+      "uuid": "77FNE68sdCDr0brp5OuZPw",
+      "version": "5a6d1",
+      "resourcePath": "res/plist/football/game/Btn_Turbo_Icon2_Off",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/77/77FNE68sdCDr0brp5OuZPw.5a6d1.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 140,
+      "uuid": "78EDua5EVF8JsXXbon8On0",
+      "version": "aec54",
+      "resourcePath": "9yt2q53fdq8",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/78/78EDua5EVF8JsXXbon8On0.aec54.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 141,
+      "uuid": "7asJYfFp5FoJwRAPZee2Pc",
+      "version": "6571d",
+      "resourcePath": "res/mp3/Goal_03",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/7a/7asJYfFp5FoJwRAPZee2Pc.6571d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 142,
+      "uuid": "7avg3yUDNH4ZcbAuQY1sDB",
+      "version": "4ec4a",
+      "resourcePath": "res/plist/football/game/Bet_Open_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/7a/7avg3yUDNH4ZcbAuQY1sDB.4ec4a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 143,
+      "uuid": "7bb4GozClOMZSua0FmDUzb",
+      "version": "d5011",
+      "resourcePath": "res/plist/football/game/Bet_Open_Select",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/7b/7bb4GozClOMZSua0FmDUzb.d5011.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 144,
+      "uuid": "7cRB0y/DhFGYaHJVL9fykZ",
+      "version": "ebaa5",
+      "resourcePath": "fastGameComm/plist/awardUp/Fairness_Up_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/7c/7cRB0y/DhFGYaHJVL9fykZ.ebaa5.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 145,
+      "uuid": "7dD41QzZNJLLZIQuXkYf6h",
+      "version": "4e128",
+      "resourcePath": "sozht9lkte7",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/7d/7dD41QzZNJLLZIQuXkYf6h.4e128.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 520,
+      "uuid": "7dj5uJT9FMn6OrOOx83tfK",
+      "version": "cea68",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/7d/7dj5uJT9FMn6OrOOx83tfK.cea68.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 146,
+      "uuid": "7dpm8bIlpGKLjiTbtNlWBy",
+      "version": "ce943",
+      "resourcePath": "res/Text/id-ID/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/7d/7dpm8bIlpGKLjiTbtNlWBy.ce943.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 147,
+      "uuid": "7eeuaGSS1BGY/jn8FFO15s",
+      "version": "10813",
+      "resourcePath": "res/plist/football/game/Cloth_06",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/7e/7eeuaGSS1BGY/jn8FFO15s.10813.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 148,
+      "uuid": "7fTdjV0ANOQqGLIA0vx5k1",
+      "version": "ee95d",
+      "resourcePath": "kd6710mtcu",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/7f/7fTdjV0ANOQqGLIA0vx5k1.ee95d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 149,
+      "uuid": "7f6XJtoJ1Ln6mwPfz9UnUV",
+      "version": "217da",
+      "resourcePath": "res/plist/football/game/Cloth_07",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/7f/7f6XJtoJ1Ln6mwPfz9UnUV.217da.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 150,
+      "uuid": "7f8P0rPJNJX4bdEDMmArDS",
+      "version": "809e3",
+      "resourcePath": "zqbuzehgs7",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/7f/7f8P0rPJNJX4bdEDMmArDS.809e3.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 151,
+      "uuid": "81ZKziM29Ou7puRIrt7b2S",
+      "version": "7b09f",
+      "resourcePath": "bhn0otkrov",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/81/81ZKziM29Ou7puRIrt7b2S.7b09f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 152,
+      "uuid": "81d+V4JydGrIeAXmmMWzHJ",
+      "version": "1d447",
+      "resourcePath": "tp1p9umpt9d",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/81/81d+V4JydGrIeAXmmMWzHJ.1d447.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 153,
+      "uuid": "827qMZ8fRITaZf1pf8e4i1",
+      "version": "80d99",
+      "resourcePath": "tba3eonn4g9",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/82/827qMZ8fRITaZf1pf8e4i1.80d99.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 154,
+      "uuid": "8281D7ha9OWb6Ss0TJ6AU9",
+      "version": "b9a63",
+      "resourcePath": "fastGameComm/plist/BetSelect/MG_Btn_Bet_Select",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/82/8281D7ha9OWb6Ss0TJ6AU9.b9a63.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 155,
+      "uuid": "84yZdX5TtIC7xmZLUahZ+g",
+      "version": "6d79c",
+      "resourcePath": "res/plist/football/game/Cloth_main",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/84/84yZdX5TtIC7xmZLUahZ+g.6d79c.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 156,
+      "uuid": "8494+dLFpHlJMvpR0KuPQF",
+      "version": "873ff",
+      "resourcePath": "fastGameComm/plist/Btn_Icon/MG_07_button_doble",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/84/8494+dLFpHlJMvpR0KuPQF.873ff.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 157,
+      "uuid": "85KTDHcCVMbq1yRI2CIQyy",
+      "version": "04657",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_4",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/85/85KTDHcCVMbq1yRI2CIQyy.04657.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 158,
+      "uuid": "86yIxQIshE27eW8hwTYAeQ",
+      "version": "2540f",
+      "resourcePath": "res/plist/main/Auto/AutoPlay_num_buttom",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/86/86yIxQIshE27eW8hwTYAeQ.2540f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 159,
+      "uuid": "86+9a+xGtJcrbhlCC96WwM",
+      "version": "61d58",
+      "resourcePath": "fastGameComm/plist/BetSelect/MG_button_chip",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/86/86+9a+xGtJcrbhlCC96WwM.61d58.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 160,
+      "uuid": "8a/JG/9UVNwb2GfT325Ugw",
+      "version": "a9f13",
+      "resourcePath": "res/plist/football/game/Cloth_05",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/8a/8a/JG/9UVNwb2GfT325Ugw.a9f13.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 161,
+      "uuid": "8bfltznflKZbX9KnuzNgGi",
+      "version": "324ed",
+      "resourcePath": "res/spine/Football",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/8b/8bfltznflKZbX9KnuzNgGi.324ed.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 162,
+      "uuid": "8ck4KHy0tM95/1W8sWZmTx",
+      "version": "2cfbd",
+      "resourcePath": "res/plist/football/game/Btn_Auto_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/8c/8ck4KHy0tM95/1W8sWZmTx.2cfbd.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 163,
+      "uuid": "8dLIUm3CNLOJNss0rPFGBm",
+      "version": "0e919",
+      "resourcePath": "res/mp3/JP_01_STOP",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/8d/8dLIUm3CNLOJNss0rPFGBm.0e919.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 164,
+      "uuid": "8eLLE+jPBKd5mnP6kRsvNF",
+      "version": "310c3",
+      "resourcePath": "fastGameComm/plist/AutoUI/Mg_Btn_Multiplier_Open_SetNum",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/8e/8eLLE+jPBKd5mnP6kRsvNF.310c3.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 166,
+      "uuid": "8f6bVyVQ5Gz5anRhdEPpnt",
+      "version": "c96dc",
+      "resourcePath": "qatebkznevf",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/8f/8f6bVyVQ5Gz5anRhdEPpnt.c96dc.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 167,
+      "uuid": "90nohVOCVE4KDVkb6mPdFI",
+      "version": "34e72",
+      "resourcePath": "res/plist/football/game/Cloth_bg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/90/90nohVOCVE4KDVkb6mPdFI.34e72.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 168,
+      "uuid": "90xGA11oVJxJ6VSnG09FI2",
+      "version": "c9eff",
+      "resourcePath": "fastGameComm/font/FNT_Mg_Multiplier_SetNum_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/90/90xGA11oVJxJ6VSnG09FI2.c9eff.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 169,
+      "uuid": "91OadupqBLsLNP1fVMPMdF",
+      "version": "5da68",
+      "resourcePath": "qw9f2n6mm4j",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/91/91OadupqBLsLNP1fVMPMdF.5da68.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 170,
+      "uuid": "91Qg7bl15LqaTd+Qdg+GRK",
+      "version": "4d1b0",
+      "resourcePath": "fastGameComm/plist/AutoUI/AutoPlay_check",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/91/91Qg7bl15LqaTd+Qdg+GRK.4d1b0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 171,
+      "uuid": "91v6Kfw4FI7KRDgjw7f1I3",
+      "version": "f2e40",
+      "resourcePath": "fastGameComm/plist/BetSelect/Default",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/91/91v6Kfw4FI7KRDgjw7f1I3.f2e40.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 172,
+      "uuid": "92sehFGZBFOYHxSmL2Quw1",
+      "version": "f9c89",
+      "resourcePath": "fastGameComm/spine/itemCard/PropCard",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/92/92sehFGZBFOYHxSmL2Quw1.f9c89.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 173,
+      "uuid": "935SgzvMhFuKUmKqjvBlKl",
+      "version": "dc11a",
+      "resourcePath": "gnoobsjverq",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/93/935SgzvMhFuKUmKqjvBlKl.dc11a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 174,
+      "uuid": "94xx5kLT5P+KY/usH9u7G+",
+      "version": "bb729",
+      "resourcePath": "res/spine/Billboard",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/94/94xx5kLT5P+KY/usH9u7G+.bb729.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 175,
+      "uuid": "9474nO+MVOmbpb9fYz/Ozs",
+      "version": "5b083",
+      "resourcePath": "fastGameComm/plist/AutoUI/WheelPac/Wheel_Blue",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/94/9474nO+MVOmbpb9fYz/Ozs.5b083.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 176,
+      "uuid": "95GBU2tzhJhqxoBPa6AOsa",
+      "version": "dda45",
+      "resourcePath": "fastGameComm/plist/awardUp/Broadcast_Bar_Coin",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/95/95GBU2tzhJhqxoBPa6AOsa.dda45.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 178,
+      "uuid": "96Ols7PB9LaY+2gsT/HM2Y",
+      "version": "22a1c",
+      "resourcePath": "fastGameComm/font/ChipNum_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/96/96Ols7PB9LaY+2gsT/HM2Y.22a1c.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 179,
+      "uuid": "96+6nVOdxLm7/HPDAQxUCq",
+      "version": "ccb14",
+      "resourcePath": "res/plist/main/Auto/choose_lightboard",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/96/96+6nVOdxLm7/HPDAQxUCq.ccb14.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 180,
+      "uuid": "976yps0JNA3YNaYLAUNRid",
+      "version": "cd436",
+      "resourcePath": "res/plist/football/game/Btn_Turbo_Icon2_On_Arrow",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/97/976yps0JNA3YNaYLAUNRid.cd436.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 181,
+      "uuid": "98BUNKRH1BLaBelJgUb8tZ",
+      "version": "b94a7",
+      "resourcePath": "fastGameComm/plist/AutoUI/choose_lightboard",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/98/98BUNKRH1BLaBelJgUb8tZ.b94a7.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 182,
+      "uuid": "98JySWDhtASrAUlWsW/dRI",
+      "version": "ed5ba",
+      "resourcePath": "res/mp3/Golden Ball",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/98/98JySWDhtASrAUlWsW/dRI.ed5ba.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 183,
+      "uuid": "9aE/YjBB5CNrxLtZLDhNhn",
+      "version": "b52fa",
+      "resourcePath": "tblrop3hdqo",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/9a/9aE/YjBB5CNrxLtZLDhNhn.b52fa.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 184,
+      "uuid": "9aTTcqkBRBFojPtpenjq2n",
+      "version": "72b31",
+      "resourcePath": "res/mp3/JP_04",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/9a/9aTTcqkBRBFojPtpenjq2n.72b31.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 185,
+      "uuid": "9bDERAn9BHCZ+6zTxj6vXt",
+      "version": "3bb25",
+      "resourcePath": "res/plist/main/Auto/Fairness_Bg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/9b/9bDERAn9BHCZ+6zTxj6vXt.3bb25.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 186,
+      "uuid": "9bVmpf4hdB9rcceJadLTcw",
+      "version": "3fd14",
+      "resourcePath": "res/Text/ru-RU/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/9b/9bVmpf4hdB9rcceJadLTcw.3fd14.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 187,
+      "uuid": "9cKkNxAgZBu7J/w259hwhC",
+      "version": "d3557",
+      "resourcePath": "fastGameComm/plist/AutoUI/Mg_Btn_Multiplier_Open_Btn02",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/9c/9cKkNxAgZBu7J/w259hwhC.d3557.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 188,
+      "uuid": "9dGkVE7j5K8Z160JGALkMr",
+      "version": "c2848",
+      "resourcePath": "fastGameComm/plist/awardUp/Fairness_Btn",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/9d/9dGkVE7j5K8Z160JGALkMr.c2848.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 189,
+      "uuid": "9d9teSOcxE3qApls++cRLK",
+      "version": "63241",
+      "resourcePath": "res/spine/Kickaway",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/9d/9d9teSOcxE3qApls++cRLK.63241.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 190,
+      "uuid": "9fFY60IOdOTZ3wAFyAKgdC",
+      "version": "2e72c",
+      "resourcePath": "res/Text/th-TH/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/9f/9fFY60IOdOTZ3wAFyAKgdC.2e72c.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 191,
+      "uuid": "9fIDgeAe1A87XR4vKYhn4I",
+      "version": "0415f",
+      "resourcePath": "res/plist/football/game/preview",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/9f/9fIDgeAe1A87XR4vKYhn4I.0415f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 192,
+      "uuid": "9fSrsB2CNN0avlamW19y3i",
+      "version": "317cc",
+      "resourcePath": "fastGameComm/mp3/roulette_start",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/9f/9fSrsB2CNN0avlamW19y3i.317cc.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 193,
+      "uuid": "a1OSyeSqFAYpQyk5QbWtAy",
+      "version": "e6a7f",
+      "resourcePath": "fastGameComm/mp3/BetLocked_EN",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/a1/a1OSyeSqFAYpQyk5QbWtAy.e6a7f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 194,
+      "uuid": "a1cip2/ptNz5/sbQFTO2QB",
+      "version": "d8e86",
+      "resourcePath": "fastGameComm/mp3/roulette_loop",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/a1/a1cip2/ptNz5/sbQFTO2QB.d8e86.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 195,
+      "uuid": "a1+45N1A5DOLlGgV3v79fb",
+      "version": "65d43",
+      "resourcePath": "res/spine/Settlement",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/a1/a1+45N1A5DOLlGgV3v79fb.65d43.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 196,
+      "uuid": "a2Scup3LVKEbNrNDplPOSV",
+      "version": "a0ce0",
+      "resourcePath": "fastGameComm/plist/StepDeclareUI/ShineLight",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/a2/a2Scup3LVKEbNrNDplPOSV.a0ce0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 197,
+      "uuid": "a2X2305g5E/ZKZBsO5Ry5t",
+      "version": "ba6a3",
+      "resourcePath": "res/plist/football/game/Bg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/a2/a2X2305g5E/ZKZBsO5Ry5t.ba6a3.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 198,
+      "uuid": "a3unpHabhBvreIbWZg275M",
+      "version": "9baa6",
+      "resourcePath": "res/mp3/Light",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/a3/a3unpHabhBvreIbWZg275M.9baa6.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 199,
+      "uuid": "a4lnwHRn1F3JKTr6gAhcbM",
+      "version": "18411",
+      "resourcePath": "res/plist/main/Auto/AutoPlay_num_bourd",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/a4/a4lnwHRn1F3JKTr6gAhcbM.18411.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 200,
+      "uuid": "a5vFB00Z5CPLiRMo5ButrP",
+      "version": "cdd93",
+      "resourcePath": "res/Text/sv-SE/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/a5/a5vFB00Z5CPLiRMo5ButrP.cdd93.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 201,
+      "uuid": "a6yPLPC5lDN6Jsop09h8n7",
+      "version": "213df",
+      "resourcePath": "fastGameComm/plist/BetSelect/MG_Btn_Bet_Open_Sliced",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/a6/a6yPLPC5lDN6Jsop09h8n7.213df.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 202,
+      "uuid": "a7QTcu0hVNZ65oaesZya0z",
+      "version": "ba610",
+      "resourcePath": "res/Text/ta-IN/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/a7/a7QTcu0hVNZ65oaesZya0z.ba610.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 203,
+      "uuid": "a80eDSaqlEIb3o+GE+yKb4",
+      "version": "ed649",
+      "resourcePath": "5cxhy2925q",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/a8/a80eDSaqlEIb3o+GE+yKb4.ed649.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 204,
+      "uuid": "a96Yi2H/FD85SaqKwGZsDY",
+      "version": "f8e58",
+      "resourcePath": "res/mp3/Miss",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/a9/a96Yi2H/FD85SaqKwGZsDY.f8e58.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 589,
+      "uuid": "aaZEvSZ7NNlpeyzo19UyDW",
+      "version": "2441f",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/aa/aaZEvSZ7NNlpeyzo19UyDW.2441f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 205,
+      "uuid": "abpJme5S1AEK5ZTHNhXKNS",
+      "version": "6dea8",
+      "resourcePath": "res/spine/Gate",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ab/abpJme5S1AEK5ZTHNhXKNS.6dea8.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 206,
+      "uuid": "acmTeBk6FDiYgkVnO/GiCD",
+      "version": "53d4d",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_1_small",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ac/acmTeBk6FDiYgkVnO/GiCD.53d4d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 207,
+      "uuid": "ac4x3UzKhBj4q/ns7GP9/z",
+      "version": "69e19",
+      "resourcePath": "fastGameComm/plist/awardUp/Broadcast_Bar_Btn",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ac/ac4x3UzKhBj4q/ns7GP9/z.69e19.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 208,
+      "uuid": "afDkfc4HxNNoMt7zQwzSQv",
+      "version": "5ca16",
+      "resourcePath": "fastGameComm/plist/awardUp/Award_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/af/afDkfc4HxNNoMt7zQwzSQv.5ca16.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 595,
+      "uuid": "afxHkx8GZGsJC+n+YfITQo",
+      "version": "d55c2",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/af/afxHkx8GZGsJC+n+YfITQo.d55c2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 211,
+      "uuid": "b0atC4MmhJlYo/WnrBiBj6",
+      "version": "f52ba",
+      "resourcePath": "tdzxkyj3wrr",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/b0/b0atC4MmhJlYo/WnrBiBj6.f52ba.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 212,
+      "uuid": "b1uNDw/VlMpqve37NosCv4",
+      "version": "26c2b",
+      "resourcePath": "vc5fq5fniqe",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/b1/b1uNDw/VlMpqve37NosCv4.26c2b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 214,
+      "uuid": "b3A9VECm5AR4CNseC9//5x",
+      "version": "c4f9d",
+      "resourcePath": "fastGameComm/plist/Btn_Icon/MG_07_button_again",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/b3/b3A9VECm5AR4CNseC9//5x.c4f9d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 215,
+      "uuid": "b3QCZrejlG17zvc1RqUGIS",
+      "version": "551f5",
+      "resourcePath": "res/plist/football/font/bahnschrift-001",
+      "resourceType": 6,
+      "publicFilePath": "assets/game/native/b3/b3QCZrejlG17zvc1RqUGIS.551f5.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 216,
+      "uuid": "b4plROaWZM3Y5YO70Nfp40",
+      "version": "4d1c5",
+      "resourcePath": "res/spine/Settlement",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/b4/b4plROaWZM3Y5YO70Nfp40.4d1c5.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 217,
+      "uuid": "b55VSYJEpN/qiUKnH9npqi",
+      "version": "41741",
+      "resourcePath": "msvhyf3nme",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/b5/b55VSYJEpN/qiUKnH9npqi.41741.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 218,
+      "uuid": "b6BNjNOr5JyYGJiEwukTcU",
+      "version": "9cf08",
+      "resourcePath": "fastGameComm/plist/awardUp/Award_Upgrade_Frame",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/b6/b6BNjNOr5JyYGJiEwukTcU.9cf08.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 219,
+      "uuid": "b6Z8N56+dO953ULUxe1JtL",
+      "version": "c5f46",
+      "resourcePath": "fastGameComm/mp3/item_card_use",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/b6/b6Z8N56+dO953ULUxe1JtL.c5f46.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 220,
+      "uuid": "b6iFIf8pRKCo386uhK6ns0",
+      "version": "1d13d",
+      "resourcePath": "res/Text/tr-TR/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/b6/b6iFIf8pRKCo386uhK6ns0.1d13d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 221,
+      "uuid": "b6tYRk72BBC5N/Tr3JXjlF",
+      "version": "b0462",
+      "resourcePath": "fastGameComm/particle/awardUp/02",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/b6/b6tYRk72BBC5N/Tr3JXjlF.b0462.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 222,
+      "uuid": "b68CalR2JDEKY4QcVBm/VT",
+      "version": "c3cff",
+      "resourcePath": "res/plist/football/game/Btn_Spin_Board_Gold",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/b6/b68CalR2JDEKY4QcVBm/VT.c3cff.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 607,
+      "uuid": "b7MFJ8MjNBwqr3fNq1j5dJ",
+      "version": "cdbc9",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/b7/b7MFJ8MjNBwqr3fNq1j5dJ.cdbc9.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 612,
+      "uuid": "b9p0BpqV9MHp1xkqk+5z7d",
+      "version": "d177a",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/b9/b9p0BpqV9MHp1xkqk+5z7d.d177a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 223,
+      "uuid": "bbEsdl1FdPZLhfV3O6XrLJ",
+      "version": "4a243",
+      "resourcePath": "res/plist/football/game/BTN",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/bb/bbEsdl1FdPZLhfV3O6XrLJ.4a243.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 224,
+      "uuid": "bbO6vZ+e5E86Cuc0l+WdCn",
+      "version": "30d7b",
+      "resourcePath": "fastGameComm/plist/BetSelect/MG_Btn_Open_Choose",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/bb/bbO6vZ+e5E86Cuc0l+WdCn.30d7b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 225,
+      "uuid": "bcW88i4YFKw5RdhGzwIKl7",
+      "version": "43137",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_5",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/bc/bcW88i4YFKw5RdhGzwIKl7.43137.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 226,
+      "uuid": "bdMZGQR/9KuYLLH8CNLiaB",
+      "version": "b1f8b",
+      "resourcePath": "res/plist/football/game/Btn_Turbo_Icon_Off",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/bd/bdMZGQR/9KuYLLH8CNLiaB.b1f8b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 227,
+      "uuid": "bdUDizC7ZJ67ckfRo6yBRS",
+      "version": "ac7aa",
+      "resourcePath": "nee5hv16osq",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/bd/bdUDizC7ZJ67ckfRo6yBRS.ac7aa.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 228,
+      "uuid": "beDhLae3FI17QRJ/mTnx2W",
+      "version": "e0a77",
+      "resourcePath": "res/mp3/Goal_01",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/be/beDhLae3FI17QRJ/mTnx2W.e0a77.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 229,
+      "uuid": "be7Hf2xQ5KsIRJqzW6IkWI",
+      "version": "29102",
+      "resourcePath": "fastGameComm/particle/awardUp/PP_Turntable_Track",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/be/be7Hf2xQ5KsIRJqzW6IkWI.29102.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 230,
+      "uuid": "c0pSzmY/hLB7lzBfIV7b1w",
+      "version": "319c9",
+      "resourcePath": "fastGameComm/spine/itemCard/PropCard_Wheel",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/c0/c0pSzmY/hLB7lzBfIV7b1w.319c9.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 231,
+      "uuid": "c05QohNp1KFZXyR5eMqREx",
+      "version": "5c3d7",
+      "resourcePath": "res/spine/Cutin",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/c0/c05QohNp1KFZXyR5eMqREx.5c3d7.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 232,
+      "uuid": "c1CD3QVKNAwIxeeXjBDjVq",
+      "version": "1dfc9",
+      "resourcePath": "res/plist/football/font/FNT_Multiply_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/c1/c1CD3QVKNAwIxeeXjBDjVq.1dfc9.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 624,
+      "uuid": "c1TtyUC2hBa7fk9/SIqugS",
+      "version": "ae5a7",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/c1/c1TtyUC2hBa7fk9/SIqugS.ae5a7.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 233,
+      "uuid": "c2wlsrcMZGA4+vuCUgVAZN",
+      "version": "97b1e",
+      "resourcePath": "fastGameComm/plist/awardUp/Award_Energy",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/c2/c2wlsrcMZGA4+vuCUgVAZN.97b1e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 234,
+      "uuid": "c3Y7mltD1P57wZpGrIwN3D",
+      "version": "7810f",
+      "resourcePath": "3bdzjrzik08",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/c3/c3Y7mltD1P57wZpGrIwN3D.7810f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 236,
+      "uuid": "c6WFEEFUJFwoXFvB2GnqSN",
+      "version": "38d5f",
+      "resourcePath": "kuh80322119",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/c6/c6WFEEFUJFwoXFvB2GnqSN.38d5f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 237,
+      "uuid": "c6/M3tFvVGZ6oYKlaQ3ipJ",
+      "version": "2f53e",
+      "resourcePath": "res/plist/football/game/Btn_Auto_On",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/c6/c6/M3tFvVGZ6oYKlaQ3ipJ.2f53e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 238,
+      "uuid": "c7BAxSt0pDF7H1QXy6tylw",
+      "version": "1834e",
+      "resourcePath": "res/plist/football/game/Bet_Btn_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/c7/c7BAxSt0pDF7H1QXy6tylw.1834e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 239,
+      "uuid": "c87/5GAuBOQ4PRpP4N6WZB",
+      "version": "a24fc",
+      "resourcePath": "res/mp3/Catch",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/c8/c87/5GAuBOQ4PRpP4N6WZB.a24fc.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 240,
+      "uuid": "caCkSPfxJNZoAt62/sBKVf",
+      "version": "2a5f3",
+      "resourcePath": "res/mp3/BGM_01",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/ca/caCkSPfxJNZoAt62/sBKVf.2a5f3.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 241,
+      "uuid": "cbXPgg3jZBrIiMUL01Jiq9",
+      "version": "c137d",
+      "resourcePath": "res/Text/en-US/Txt_Settlement_DirectWin",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/cb/cbXPgg3jZBrIiMUL01Jiq9.c137d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 242,
+      "uuid": "cboDTfHq5C75ZUZkgC1Pyb",
+      "version": "49c44",
+      "resourcePath": "5u8p0zvmgfl",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/cb/cboDTfHq5C75ZUZkgC1Pyb.49c44.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 243,
+      "uuid": "cb69MdMOVFsLmhsvKmDsZz",
+      "version": "5674f",
+      "resourcePath": "fastGameComm/spine/awardUp/Bonus_Compliment",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/cb/cb69MdMOVFsLmhsvKmDsZz.5674f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 246,
+      "uuid": "ceAfUkJxxCc5puXJ2EQng9",
+      "version": "3268b",
+      "resourcePath": "res/Text/bn-IN/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ce/ceAfUkJxxCc5puXJ2EQng9.3268b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 247,
+      "uuid": "cfHSCnmYpApIi+FjWsG9DH",
+      "version": "62bc8",
+      "resourcePath": "xit1yvgimwk",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/cf/cfHSCnmYpApIi+FjWsG9DH.62bc8.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 248,
+      "uuid": "cfQM5JA99MOJfsLk/MHoVW",
+      "version": "ef02b",
+      "resourcePath": "res/spine/FlyItem",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/cf/cfQM5JA99MOJfsLk/MHoVW.ef02b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 250,
+      "uuid": "d0mE+CkeRLbrkIuMfHTJOz",
+      "version": "fb04a",
+      "resourcePath": "uleqmot6bmm",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/d0/d0mE+CkeRLbrkIuMfHTJOz.fb04a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 251,
+      "uuid": "d1CGF/icJPsLxkNM4AlGAz",
+      "version": "c7a21",
+      "resourcePath": "res/plist/football/game/Btn_Spin_Frame",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d1/d1CGF/icJPsLxkNM4AlGAz.c7a21.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 252,
+      "uuid": "d1Ol0KUjFI/66EPmVVNGM5",
+      "version": "f2f14",
+      "resourcePath": "fastGameComm/plist/AutoUI/Tower_Choose",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d1/d1Ol0KUjFI/66EPmVVNGM5.f2f14.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 253,
+      "uuid": "d1hW9OQ9ZP86tEE/i3YDSQ",
+      "version": "60fe3",
+      "resourcePath": "fastGameComm/plist/AutoUI/WheelPac/Automatic_ColorBlock_Ruby",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d1/d1hW9OQ9ZP86tEE/i3YDSQ.60fe3.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 254,
+      "uuid": "d2fcqCjYtGTYgTs1HT/uJt",
+      "version": "dd70b",
+      "resourcePath": "res/plist/football/game/Cloth_00",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d2/d2fcqCjYtGTYgTs1HT/uJt.dd70b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 255,
+      "uuid": "d2hfb0A6tKZJLCiHTGbSxE",
+      "version": "4f136",
+      "resourcePath": "res/plist/main/Auto/Fairness_Up_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d2/d2hfb0A6tKZJLCiHTGbSxE.4f136.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 256,
+      "uuid": "d26w+9YjRJLJvFLEhThsEi",
+      "version": "bb6ea",
+      "resourcePath": "bepd67wfhw6",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/d2/d26w+9YjRJLJvFLEhThsEi.bb6ea.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 257,
+      "uuid": "d3Vr0TdpNOFY1xWaOw6Xrb",
+      "version": "7279f",
+      "resourcePath": "0yvgfic9mz3",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/d3/d3Vr0TdpNOFY1xWaOw6Xrb.7279f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 258,
+      "uuid": "d3XCkjHipCzqwxLEeRKLGX",
+      "version": "89f3a",
+      "resourcePath": "fastGameComm/plist/AutoUI/WheelPac/Wheel_Box",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d3/d3XCkjHipCzqwxLEeRKLGX.89f3a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 259,
+      "uuid": "d4X6tPdAZCCpAz3JG8F/WA",
+      "version": "96bb0",
+      "resourcePath": "res/plist/football/game/Bet_Btn_Mid",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d4/d4X6tPdAZCCpAz3JG8F/WA.96bb0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 260,
+      "uuid": "d5AZNmu5RBF4PoOc5uSMGh",
+      "version": "70118",
+      "resourcePath": "40d8eq85vqy",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/d5/d5AZNmu5RBF4PoOc5uSMGh.70118.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 261,
+      "uuid": "d5iBdC7hpM17jHreuCITH2",
+      "version": "bf187",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_2_small",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d5/d5iBdC7hpM17jHreuCITH2.bf187.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 262,
+      "uuid": "d6ZfTlX5VII51jhWxDkBFu",
+      "version": "842ba",
+      "resourcePath": "res/Text/nl-NL/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d6/d6ZfTlX5VII51jhWxDkBFu.842ba.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 263,
+      "uuid": "d7cd216mNLKamd8FHdl2rJ",
+      "version": "8fea3",
+      "resourcePath": "fastGameComm/plist/BetSelect/MG_Btn_Bet_Open",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d7/d7cd216mNLKamd8FHdl2rJ.8fea3.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 265,
+      "uuid": "d7urzRL41FWbwVgbzAPSp7",
+      "version": "90e2f",
+      "resourcePath": "fastGameComm/spine/itemCard/PropCard",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/d7/d7urzRL41FWbwVgbzAPSp7.90e2f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 266,
+      "uuid": "d7wwSWETtO/pXXqRgQmkuD",
+      "version": "07398",
+      "resourcePath": "fastGameComm/plist/AutoUI/AutoPlay_cancel",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d7/d7wwSWETtO/pXXqRgQmkuD.07398.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 267,
+      "uuid": "d9KbJAWgdB8qQ8pqYb0p8R",
+      "version": "09827",
+      "resourcePath": "res/plist/football/game/Btn_Cashout_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d9/d9KbJAWgdB8qQ8pqYb0p8R.09827.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 268,
+      "uuid": "d9Pd1aI7JIH6z/JZopEebc",
+      "version": "6f19e",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_2",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/d9/d9Pd1aI7JIH6z/JZopEebc.6f19e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 269,
+      "uuid": "d9YtgWyAhB/KaxnEe6qFE2",
+      "version": "14239",
+      "resourcePath": "res/spine/Billboard",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/d9/d9YtgWyAhB/KaxnEe6qFE2.14239.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 270,
+      "uuid": "daXngyoNNBUYqj6tH6Bbae",
+      "version": "da6d4",
+      "resourcePath": "fastGameComm/plist/Btn_Icon/MG_07_button_undo",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/da/daXngyoNNBUYqj6tH6Bbae.da6d4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 661,
+      "uuid": "dakxZhQrhLM4r+bkPl4WhJ",
+      "version": "5ad2e",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/da/dakxZhQrhLM4r+bkPl4WhJ.5ad2e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 271,
+      "uuid": "dbTu7eILRMHrpMF4nE6hLA",
+      "version": "34b26",
+      "resourcePath": "fastGameComm/particle/awardUp/01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/db/dbTu7eILRMHrpMF4nE6hLA.34b26.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 272,
+      "uuid": "dc725VmeZGyIr5xjV05MDW",
+      "version": "8f1c3",
+      "resourcePath": "res/plist/football/game/Button_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/dc/dc725VmeZGyIr5xjV05MDW.8f1c3.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 273,
+      "uuid": "deJqzpjLZKvopCl/soN3rT",
+      "version": "b39f1",
+      "resourcePath": "res/spine/Settlement",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/de/deJqzpjLZKvopCl/soN3rT.b39f1.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 274,
+      "uuid": "deaFPkh5xDTZRDLCp616+n",
+      "version": "fe7bb",
+      "resourcePath": "fastGameComm/plist/AutoUI/AutoPlay_auto",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/de/deaFPkh5xDTZRDLCp616+n.fe7bb.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 275,
+      "uuid": "de9/0laThMzbNGxX/oEuUG",
+      "version": "28e85",
+      "resourcePath": "res/plist/football/game/Cloth_03",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/de/de9/0laThMzbNGxX/oEuUG.28e85.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 276,
+      "uuid": "e1fpGW68lCDrOJQSAQwZlo",
+      "version": "df737",
+      "resourcePath": "fastGameComm/plist/StepDeclareUI/MG_bet_now_bg",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/e1/e1fpGW68lCDrOJQSAQwZlo.df737.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 277,
+      "uuid": "e1pQYL7zhDbLwWRhbm85z+",
+      "version": "87286",
+      "resourcePath": "wz4cym1n3s",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/e1/e1pQYL7zhDbLwWRhbm85z+.87286.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 278,
+      "uuid": "e2Yv86wrdCWI9jiFuOtVN9",
+      "version": "5d5fc",
+      "resourcePath": "fastGameComm/spine/awardUp/Bonus_Compliment",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/e2/e2Yv86wrdCWI9jiFuOtVN9.5d5fc.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 279,
+      "uuid": "e2nUX7XHJENrvRX5GbYjZD",
+      "version": "abfb0",
+      "resourcePath": "fastGameComm/plist/awardUp/Fairness_Bg_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/e2/e2nUX7XHJENrvRX5GbYjZD.abfb0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 280,
+      "uuid": "e3Y6e8G11AEbt6mknGvVYa",
+      "version": "22f9f",
+      "resourcePath": "nhbq557zdlk",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/e3/e3Y6e8G11AEbt6mknGvVYa.22f9f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 281,
+      "uuid": "e4GrbOi8pKOom4+llTaJwh",
+      "version": "8910d",
+      "resourcePath": "res/plist/football/font/FNT_GrandPrize_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/e4/e4GrbOi8pKOom4+llTaJwh.8910d.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 282,
+      "uuid": "e4JNKApjJJvapatgKrWjcD",
+      "version": "51320",
+      "resourcePath": "res/spine/Billboard",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/e4/e4JNKApjJJvapatgKrWjcD.51320.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 283,
+      "uuid": "e5VEPEy45KFZHWaHKuLBsW",
+      "version": "b3e6e",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/e5/e5VEPEy45KFZHWaHKuLBsW.b3e6e.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 284,
+      "uuid": "e5uQXHsWJGHqQSKmDxwF+w",
+      "version": "9ebe9",
+      "resourcePath": "fastGameComm/font/awardUp/FNT_MG_Compliment_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/e5/e5uQXHsWJGHqQSKmDxwF+w.9ebe9.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 285,
+      "uuid": "e6eG8j2f5EiYHs8wRp7EmU",
+      "version": "f1894",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_4_small",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/e6/e6eG8j2f5EiYHs8wRp7EmU.f1894.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 286,
+      "uuid": "e6uIIuTNhKVrXnQnvedbEj",
+      "version": "f33be",
+      "resourcePath": "fastGameComm/mp3/item_card_win",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/e6/e6uIIuTNhKVrXnQnvedbEj.f33be.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 287,
+      "uuid": "e7ohKZmzFHnZ17JIiYuwRX",
+      "version": "95971",
+      "resourcePath": "nepfzm1qif",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/e7/e7ohKZmzFHnZ17JIiYuwRX.95971.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 289,
+      "uuid": "e7xfasps5DBoNFyHbp41vh",
+      "version": "1770f",
+      "resourcePath": "res/spine/Football",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/e7/e7xfasps5DBoNFyHbp41vh.1770f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 290,
+      "uuid": "e77VrMWLtL85nZ29ouK5X7",
+      "version": "e9021",
+      "resourcePath": "fastGameComm/plist/chip/Chip_Base_5_small",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/e7/e77VrMWLtL85nZ29ouK5X7.e9021.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 291,
+      "uuid": "e9BvJNawFGD687M3wPSj3O",
+      "version": "1123a",
+      "resourcePath": "fastGameComm/plist/AutoUI/WheelPac/Automatic_ColorBlock_hide",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/e9/e9BvJNawFGD687M3wPSj3O.1123a.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 292,
+      "uuid": "e9OerHswRHBrqNGvt+7Hcr",
+      "version": "8ef90",
+      "resourcePath": "res/Text/ro-RO/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/e9/e9OerHswRHBrqNGvt+7Hcr.8ef90.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 293,
+      "uuid": "eay9KqJKdPjpKFfq6qj1VJ",
+      "version": "d9b28",
+      "resourcePath": "fastGameComm/plist/awardUp/Btn_Start",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ea/eay9KqJKdPjpKFfq6qj1VJ.d9b28.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 294,
+      "uuid": "ecIh2gLoNPTYTuHq9Q3Xoh",
+      "version": "3ad9c",
+      "resourcePath": "ptcspo8dv3",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/ec/ecIh2gLoNPTYTuHq9Q3Xoh.3ad9c.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 295,
+      "uuid": "ecJOnp6ttF+I9PJzfKJ4tm",
+      "version": "60acc",
+      "resourcePath": "7ho9qufwzq6",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/ec/ecJOnp6ttF+I9PJzfKJ4tm.60acc.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 296,
+      "uuid": "ecScOYR+xJAqkewpbM7cTD",
+      "version": "57050",
+      "resourcePath": "res/Text/logo/logo",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ec/ecScOYR+xJAqkewpbM7cTD.57050.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 297,
+      "uuid": "ecZ44J7U5ALInTzhFnb3R6",
+      "version": "8bf93",
+      "resourcePath": "fastGameComm/plist/AutoUI/Autoplay_Coin_Head",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ec/ecZ44J7U5ALInTzhFnb3R6.8bf93.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 298,
+      "uuid": "ecnt61p6RHaoWVJ6M2bL92",
+      "version": "c45ad",
+      "resourcePath": "fastGameComm/font/awardUp/FNT_MoreGame_People_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ec/ecnt61p6RHaoWVJ6M2bL92.c45ad.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 299,
+      "uuid": "edtjHUsstFiqx9dUcryqBj",
+      "version": "205de",
+      "resourcePath": "fastGameComm/plist/AutoUI/mines_NoChoose",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ed/edtjHUsstFiqx9dUcryqBj.205de.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 300,
+      "uuid": "edyQs+Ic5Lwqq5XVaHk9PM",
+      "version": "963ad",
+      "resourcePath": "res/Text/ko-KR/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ed/edyQs+Ic5Lwqq5XVaHk9PM.963ad.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 301,
+      "uuid": "eeLi9MgQ1JbIlSPqW4v1Ex",
+      "version": "306bb",
+      "resourcePath": "res/Text/en-US/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ee/eeLi9MgQ1JbIlSPqW4v1Ex.306bb.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 302,
+      "uuid": "efBpRP9TBGRK5nL3k83G98",
+      "version": "e036f",
+      "resourcePath": "res/spine/Kickaway",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ef/efBpRP9TBGRK5nL3k83G98.e036f.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 303,
+      "uuid": "efx0k/SLtKqbUrOcODR1Rk",
+      "version": "d7035",
+      "resourcePath": "fastGameComm/plist/AutoUI/AutoPlay_Num_Buttom_Triangle",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/ef/efx0k/SLtKqbUrOcODR1Rk.d7035.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 304,
+      "uuid": "f0MgCKFxVP3I95gcmct73U",
+      "version": "58911",
+      "resourcePath": "fastGameComm/plist/AutoUI/WheelPac/Wheel_Ruby",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/f0/f0MgCKFxVP3I95gcmct73U.58911.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 306,
+      "uuid": "f1OBR3F75Hm6msCS9rC3VJ",
+      "version": "18816",
+      "resourcePath": "res/spine/Gate",
+      "resourceType": 10,
+      "publicFilePath": "assets/game/native/f1/f1OBR3F75Hm6msCS9rC3VJ.18816.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 307,
+      "uuid": "f1gS4DSCJM8IvXcz80zwBN",
+      "version": "5eb47",
+      "resourcePath": "eu3oavcsazw",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/f1/f1gS4DSCJM8IvXcz80zwBN.5eb47.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 308,
+      "uuid": "f2p1AM58NMYp6fR+RE/4zE",
+      "version": "080d5",
+      "resourcePath": "fastGameComm/spine/awardUp/Bonus_Compliment",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/f2/f2p1AM58NMYp6fR+RE/4zE.080d5.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 309,
+      "uuid": "f4lqmXGBtKfbwzKTPWoZpv",
+      "version": "b7723",
+      "resourcePath": "res/plist/football/game/Tip",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/f4/f4lqmXGBtKfbwzKTPWoZpv.b7723.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 310,
+      "uuid": "f6e2ik5xZEZ4mAb7gnYNqA",
+      "version": "25ef2",
+      "resourcePath": "res/mp3/JP_04_STOP",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/f6/f6e2ik5xZEZ4mAb7gnYNqA.25ef2.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 311,
+      "uuid": "f7Du5DSIRGHqbVE4s+muEN",
+      "version": "97345",
+      "resourcePath": "9vp53pvy4i4",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/f7/f7Du5DSIRGHqbVE4s+muEN.97345.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 707,
+      "uuid": "f7iJfCyHxIVqcXcSVJiRfR",
+      "version": "ca979",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/f7/f7iJfCyHxIVqcXcSVJiRfR.ca979.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 312,
+      "uuid": "f735K8ifBKGpXgZspeCOEf",
+      "version": "f22b0",
+      "resourcePath": "nb4siycvlt",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/f7/f735K8ifBKGpXgZspeCOEf.f22b0.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 313,
+      "uuid": "f9oznOLM1A3bGLrYLEyb/S",
+      "version": "ad4d4",
+      "resourcePath": "res/plist/main/Auto/AutoPlay_check",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/f9/f9oznOLM1A3bGLrYLEyb/S.ad4d4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 314,
+      "uuid": "fcPBnhoCZM/5L+Roz1cwYF",
+      "version": "13a73",
+      "resourcePath": "fastGameComm/plist/AutoUI/AutoPlay_num_bourd",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/fc/fcPBnhoCZM/5L+Roz1cwYF.13a73.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 315,
+      "uuid": "fdpHT/RwNJUphdwYdkeSSD",
+      "version": "b696b",
+      "resourcePath": "res/prefab/loopText/Img/BottomBar_LT_Spark",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/fd/fdpHT/RwNJUphdwYdkeSSD.b696b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 316,
+      "uuid": "fdxSdYy6dP07DttSu1JIJp",
+      "version": "0be36",
+      "resourcePath": "fastGameComm/plist/awardUp/Award_Upgrade_Board",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/fd/fdxSdYy6dP07DttSu1JIJp.0be36.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 317,
+      "uuid": "fd6R1+Ow9BKJ7V0I1yR3I3",
+      "version": "b94c8",
+      "resourcePath": "fastGameComm/font/awardUp/FNT_Award_0",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/fd/fd6R1+Ow9BKJ7V0I1yR3I3.b94c8.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 318,
+      "uuid": "feudOqBelD470TSIXL5FBN",
+      "version": "96862",
+      "resourcePath": "k3847ljnl3",
+      "resourceType": 8,
+      "publicFilePath": "assets/game/native/fe/feudOqBelD470TSIXL5FBN.96862.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 319,
+      "uuid": "few+axdfZDjIrgT2uHv+8b",
+      "version": "a783b",
+      "resourcePath": "res/Text/pt-BR/String_01",
+      "resourceType": 4,
+      "publicFilePath": "assets/game/native/fe/few+axdfZDjIrgT2uHv+8b.a783b.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 320,
+      "uuid": "ffIEe37xFDrqNjDmkWerwu",
+      "version": "e48f4",
+      "resourcePath": "res/mp3/JP_01",
+      "resourceType": 7,
+      "publicFilePath": "assets/game/native/ff/ffIEe37xFDrqNjDmkWerwu.e48f4.[extension-to-verify]",
+      "status": "not_retrieved"
+    },
+    {
+      "assetIndex": 718,
+      "uuid": "ffuIqPr2JI9I8dPLYGRDpD",
+      "version": "6d707",
+      "resourcePath": null,
+      "resourceType": null,
+      "publicFilePath": "assets/game/native/ff/ffuIqPr2JI9I8dPLYGRDpD.6d707.[extension-to-verify]",
+      "status": "not_retrieved"
+    }
+  ]
+}
