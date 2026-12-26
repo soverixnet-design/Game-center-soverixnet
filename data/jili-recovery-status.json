@@ -859,18 +859,54 @@
           "sha256ManifestEntries": 286,
           "sha256ManifestVerified": true
         },
-        "packageAssemblyCommit": "5636faab99243c9699379827f2083252869cdee1"
+        "packageAssemblyCommit": "5636faab99243c9699379827f2083252869cdee1",
+        "launchReadiness": {
+          "status": "blocked_missing_bootstrap_assets_and_authorized_launch_context",
+          "checkedAt": "2026-12-27",
+          "capturedBootstrapFiles": [
+            "firecrawl-network/plinkofootball/index.9244b.js",
+            "firecrawl-network/plinkofootball/application.d5966.js",
+            "firecrawl-network/plinkofootball/src/system.bundle.543e6.js",
+            "firecrawl-network/plinkofootball/src/settings.2f893.json",
+            "firecrawl-network/plinkofootball/src/import-map.5f72e.json",
+            "firecrawl-network/plinkofootball/cocos-js/spine-BGFFnNyc.js",
+            "firecrawl-network/plinkofootball/cocos-js/spine.wasm-CwfEpiCe.js"
+          ],
+          "missingLocalProjectBundles": [
+            "main",
+            "internal"
+          ],
+          "missingRemoteBootstrapDependencies": [
+            "aeon/3.8/web-mobile/assets/versions.json",
+            "versioned chunks/bundle.<hash>.js",
+            "aeon-script config/index",
+            "aeon-loading config/index"
+          ],
+          "packageIncludesOnly": [
+            "assets/game",
+            "cocos-js"
+          ],
+          "localHarnessCreated": false,
+          "reason": "The captured Cocos settings require main/internal/game project bundles and application startup dynamically preloads versioned remote aeon chunks and script/loading bundles. The preserved package contains only game assets plus Cocos runtime; the missing project/bootstrap dependencies and a legitimate provider launch context prevent a truthful local runtime test. No session token or access-control bypass was fabricated.",
+          "gameplayVerified": false,
+          "standalonePackageVerified": false,
+          "authorizedLaunchIntegrationVerified": false,
+          "reportPath": "recovery/731/LAUNCH-READINESS-2026-12-27.md"
+        }
       },
       "nativeManifestReferencesResolved": 274,
       "gameNativeResourcesMissing": 0,
       "all274NativeAssetsMapped": true,
       "nativeReferenceMapping": {
         "total": 274,
-        "matched": 224,
-        "notObserved": 50,
-        "uniqueResolved": 224,
-        "candidateUrlsTested": 2080,
-        "successfulCandidateUrls": 260,
+        "matched": 274,
+        "notObserved": 0,
+        "uniqueResolved": 274,
+        "candidateUrlsTested": 2330,
+        "successfulCandidateUrls": 310,
+        "customExtensionCandidateUrlsTested": 250,
+        "customExtensionHttp200": 50,
+        "customExtensionValidMp3Assets": 50,
         "path": "recovery/731/firecrawl-network/NATIVE-274-REFERENCE-MAPPING-2026-12-26.json"
       },
       "accessibleImportPacks": 6,
