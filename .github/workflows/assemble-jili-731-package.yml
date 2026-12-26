@@ -5,6 +5,8 @@ on:
     paths:
       - ".github/workflows/assemble-jili-731-package.yml"
       - "scripts/recovery/assemble_jili_731_package.py"
+      - "recovery/731/package/PACKAGE-STATUS.json"
+      - "recovery/731/lazy-asset-audit/**"
   workflow_dispatch:
 permissions:
   contents: write
