@@ -3,8 +3,8 @@
   "title": "Plinko Football",
   "generatedAt": "2026-12-26",
   "manifestNativeReferences": 274,
-  "resolved": 222,
-  "unresolved": 52,
+  "resolved": 224,
+  "unresolved": 50,
   "candidateUrlsTested": 2080,
   "successfulCandidateUrls": 260,
   "entries": [
@@ -3491,6 +3491,30 @@
       "path": "native/ff/ffdedc0d-13be-4512-a71d-b6dc255ed88b.a8693.png",
       "bytes": 3561,
       "sha256": "8c4d9723733c2a131a5c82143c522c546f3fcf31518fb54dbd1ee6bc97a136d6"
+    },
+    {
+      "index": 57,
+      "decodedUuid": "2f0d6b56-d779-424c-b90b-060eaf2afce4",
+      "version": "551f5",
+      "typeName": "cc.TTFFont",
+      "extension": "ttf",
+      "path": "native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5.ttf",
+      "bytes": 371380,
+      "sha256": "bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5/bahnschrift.ttf",
+      "archivePath": "recovery/731/recovered-native/bahnschrift.ttf"
+    },
+    {
+      "index": 101,
+      "decodedUuid": "62f5d2cb-8a23-4b0e-b6f7-275477e64c8c",
+      "version": "5468e",
+      "typeName": "cc.TTFFont",
+      "extension": "ttf",
+      "path": "native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e.ttf",
+      "bytes": 96484,
+      "sha256": "ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf",
+      "archivePath": "recovery/731/recovered-native/MyriadProBold.ttf"
     }
   ],
   "unresolvedEntries": [
@@ -3846,42 +3870,6 @@
       }
     },
     {
-      "index": 57,
-      "uuid": "2fDWtW13lCTLkLBg6vKvzk",
-      "decodedUuid": "2f0d6b56-d779-424c-b90b-060eaf2afce4",
-      "version": "551f5",
-      "typeName": "cc.TTFFont",
-      "assetPath": [
-        "fastGameComm/font/bahnschrift",
-        5,
-        1
-      ],
-      "extensionsProbed": [
-        "ttf",
-        "otf"
-      ],
-      "status": "public_url_verified_http200_binary_not_archived",
-      "candidateUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5/bahnschrift.ttf",
-      "urlProbe": {
-        "status": 200,
-        "contentType": "font/ttf",
-        "verifiedAt": "2026-12-26",
-        "binaryArchived": false
-      },
-      "liveBundleConfig": {
-        "url": null,
-        "configIndex": 57,
-        "path": [
-          "fastGameComm/font/bahnschrift",
-          5,
-          1
-        ],
-        "type": "cc.TTFFont",
-        "nativeVersion": "551f5",
-        "verifiedAt": "2026-12-26"
-      }
-    },
-    {
       "index": 69,
       "uuid": "42x7T8XvtIp5wwVS/JqGuf",
       "decodedUuid": "42c7b4fc-5efb-48a7-9c30-552fc9a86b9f",
@@ -4112,42 +4100,6 @@
         ],
         "type": "cc.Asset",
         "nativeVersion": "1c621",
-        "verifiedAt": "2026-12-26"
-      }
-    },
-    {
-      "index": 101,
-      "uuid": "629dLLiiNLDrb3J1R35kyM",
-      "decodedUuid": "62f5d2cb-8a23-4b0e-b6f7-275477e64c8c",
-      "version": "5468e",
-      "typeName": "cc.TTFFont",
-      "assetPath": [
-        "fastGameComm/font/MyriadProBold",
-        5,
-        1
-      ],
-      "extensionsProbed": [
-        "ttf",
-        "otf"
-      ],
-      "status": "public_url_verified_http200_binary_not_archived",
-      "candidateUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf",
-      "urlProbe": {
-        "status": 200,
-        "contentType": "font/ttf",
-        "verifiedAt": "2026-12-26",
-        "binaryArchived": false
-      },
-      "liveBundleConfig": {
-        "url": null,
-        "configIndex": 101,
-        "path": [
-          "fastGameComm/font/MyriadProBold",
-          5,
-          1
-        ],
-        "type": "cc.TTFFont",
-        "nativeVersion": "5468e",
         "verifiedAt": "2026-12-26"
       }
     },
@@ -5522,9 +5474,7 @@
     "Unresolved references may use additional extension formats or may be unavailable from the public origin.",
     "No authenticated provider launch or gameplay verification was performed."
   ],
-  "notes": [
-    "Read-only live URL verification found HTTP 200 font/ttf responses for both unresolved font references (bahnschrift.ttf and MyriadProBold.ttf) on the Plinko Football public trial origin. Binary payloads are not yet archived or SHA-256 verified; these remain counted unresolved until preservation is completed."
-  ],
+  "notes": "Read-only live URL verification found HTTP 200 font/ttf responses for both unresolved font references (bahnschrift.ttf and MyriadProBold.ttf) on the Plinko Football public trial origin. Binary payloads are not yet archived or SHA-256 verified; these remain counted unresolved until preservation is completed. Two TTF resources (indices 57 and 101) were subsequently downloaded, signature-validated, archived and SHA-256 verified; remaining 50 unresolved references are cc.Asset.",
   "liveConfigVerification": {
     "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/config.a8fda.json",
     "httpStatus": 200,
