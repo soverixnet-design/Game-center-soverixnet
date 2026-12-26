@@ -719,7 +719,7 @@
         "all274NativeAssetsMapped": true,
         "nativeReferenceMapping": {
           "path": "recovery/731/firecrawl-network/NATIVE-274-REFERENCE-MAPPING-2026-12-26.json",
-          "commit": "adf5dcea2a3fee1225a962f3f7fbfaf1bf46903c",
+          "commit": "548c5e2740feefad860b7d756df3f62b7207e98e",
           "total": 274,
           "matched": 274,
           "notObserved": 0,
@@ -831,7 +831,8 @@
           "sampleRate": 44100,
           "channels": 1,
           "bitRate": 32000,
-          "gameplayVerified": false
+          "gameplayVerified": false,
+          "validationReportBlobSha": "d549bb23ca547365dc2e28b811e044dd27dc6fd7"
         }
       },
       "nativeManifestReferencesResolved": 274,
