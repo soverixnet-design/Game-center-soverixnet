@@ -138,6 +138,7 @@ def main():
             raise SystemExit(f"Public bootstrap SHA/size mismatch: {item['path']}")
     shutil.copytree(public_bootstrap / "aeon", OUT / "aeon", dirs_exist_ok=True)
     shutil.copytree(public_bootstrap / "plinkofootball", OUT / "plinkofootball", dirs_exist_ok=True)
+    shutil.copytree(public_bootstrap / "logo", OUT / "logo", dirs_exist_ok=True)
 
     # Put the exact project bundles where the Cocos runtime resolves them at the package root.
     for bundle in ("main", "internal"):
@@ -186,6 +187,8 @@ def main():
         "projectImportPacksPresent": (OUT / "assets/main/import/0f/0f11bcdbf.84401.json").is_file() and (OUT / "assets/internal/import/0c/0ca60d3e4.828c7.json").is_file(),
         "projectMainNativeAssetsPresent": len(list((OUT / "assets/main/native").rglob("*.astc"))) == 4,
         "officialHtmlShellPresent": (OUT / "index.html").is_file(),
+        "localLogoAssetPresent": (OUT / "logo/ld_7c41e9a2.webp").is_file(),
+        "fflatePluginPresent": (OUT / "src/aeon-framework/scripts/utils/fflate.min.5fd4f.js").is_file(),
         "aeonBootstrapPresent": (OUT / "aeon/3.8/web-mobile/assets/versions.json").is_file(),
         "browserBootstrapPresent": (OUT / "application.d5966.js").is_file() and (OUT / "index.9244b.js").is_file(),
         "spineWasmPresent": (OUT / "cocos-js/assets/spine-CC34fKUR.wasm").is_file(),
