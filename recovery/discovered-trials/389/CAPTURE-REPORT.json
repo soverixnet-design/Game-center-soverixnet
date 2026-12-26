@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 389,
+  "title": "Fish Prawn Crab",
+  "trial_url": "https://jiligames.com/PlusTrial/389/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/fishprawncrab/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36737,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fishprawncrab/",
+      "content_type": "text/html",
+      "bytes": 23210,
+      "sha256": "92804731444ea11c68d07ac54e0d9567e369a1ab5c3f5ea3fa560117d8209b18",
+      "repository_path": "recovery/discovered-trials/389/casino-wbgame.jiligames.com/fishprawncrab/.html.__q_49223a20"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fishprawncrab/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/389/casino-wbgame.jiligames.com/fishprawncrab/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fishprawncrab/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/389/casino-wbgame.jiligames.com/fishprawncrab/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fishprawncrab/src/import-map.b0729.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "4d468eb008a46a31b4c7eb9d2535d5cb53eb911fe87e25c231e4ea6d47e12748",
+      "repository_path": "recovery/discovered-trials/389/casino-wbgame.jiligames.com/fishprawncrab/src/import-map.b0729.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

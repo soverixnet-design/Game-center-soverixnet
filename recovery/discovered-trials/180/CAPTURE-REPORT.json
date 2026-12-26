@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 180,
+  "title": "Legacy of Egypt",
+  "trial_url": "https://jiligames.com/PlusTrial/180/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/loe/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 46243,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/loe/",
+      "content_type": "text/html",
+      "bytes": 17966,
+      "sha256": "dae71086cf41d15eef39d0d0737a72ce563df738a8fe808c19d1d96e22ebd46c",
+      "repository_path": "recovery/discovered-trials/180/casino-wbgame.jiligames.com/loe/.html.__q_c7afe3a1"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/loe/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/180/casino-wbgame.jiligames.com/loe/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/loe/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/180/casino-wbgame.jiligames.com/loe/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/loe/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/180/casino-wbgame.jiligames.com/loe/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/loe/src/import-map.b8e49.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "98c9a782027f74c9f260839356b368b5c0c35c013d0a9c14fca8eeeb603b0b7d",
+      "repository_path": "recovery/discovered-trials/180/casino-wbgame.jiligames.com/loe/src/import-map.b8e49.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

@@ -1,0 +1,20 @@
+{
+  "catalogue_total": 276,
+  "candidates_in_shard": 1,
+  "shard": 54,
+  "shards": 241,
+  "new_game_routes_found": 1,
+  "total_bytes": 39400,
+  "results": [
+    {
+      "id": 302,
+      "title": "Money Coming Expand Bets",
+      "status": 200,
+      "files": 5,
+      "bytes": 39400,
+      "result": "public_shell_assets_captured"
+    }
+  ],
+  "complete_packages_verified": 0,
+  "gameplay_verified": 0
+}
