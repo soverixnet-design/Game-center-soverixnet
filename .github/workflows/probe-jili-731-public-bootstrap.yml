@@ -1,4 +1,5 @@
 name: Probe JILI 731 public bootstrap assets
+# Retry after a concurrent package commit rejected the previous push.
 
 on:
   push:
