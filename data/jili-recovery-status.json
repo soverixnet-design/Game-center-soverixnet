@@ -95,7 +95,12 @@
         "game_zip_archive_unzipped_in_browser",
         "zip_contains_5_import_and_14_native_entries",
         "missing_import_json_payload_found_in_zip",
-        "live_trial_canvas_loaded"
+        "live_trial_canvas_loaded",
+        "game_zip_extracted_by_github_actions",
+        "all_18_zip_entries_extracted_to_repository",
+        "all_18_zip_entry_sizes_verified",
+        "sha256_checksums_generated_for_all_zip_entries",
+        "zip_extraction_report_updated"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -114,7 +119,7 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "The public trial reached the live Cocos canvas. The 95,206-byte game ZIP is preserved as a binary Git blob. Browser-side fflate inspection confirmed 18 archive entries (5 import binaries, 13 native binaries), including the missing 095e6da4e.68034 import payload as a .bin inside the ZIP. 44/45 standalone import JSON URLs were preserved; the 45th JSON URL returns 404 but its matching binary payload is present in the ZIP. ZIP contents have not yet been extracted into individual repo files; 345 native manifest references remain only partially reconciled. Runtime/launch integration and independent gameplay test remain outstanding.",
+        "notes": "GitHub Actions run 51951669254 extracted all 18 entries from the 95,206-byte game ZIP into recovery/737/extracted/: 5 import binary packs and 13 native binary/plist files, totaling 363,465 bytes. Every extracted entry was size-checked and given a SHA-256 checksum. The 345 manifest native references are still unresolved as a set; the 13 ZIP native entries have not yet been mapped to those references. The 44/45 standalone JSON import packs remain preserved; the one standalone 404 payload is present as a ZIP .bin. Package completeness and independent gameplay verification remain false.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
@@ -130,7 +135,13 @@
         "gameZipImportBinaryEntries": 5,
         "gameZipNativeBinaryEntries": 13,
         "gameImportPackJson404": "095e6da4e.68034.json",
-        "gameImportPackBinaryFoundInZip": "import/09/095e6da4e.68034.bin"
+        "gameImportPackBinaryFoundInZip": "import/09/095e6da4e.68034.bin",
+        "gameZipExtractedEntryCount": 18,
+        "gameZipExtractedBytes": 363465,
+        "gameZipExtractionVerified": true,
+        "gameZipExtractedPath": "recovery/737/extracted/",
+        "nativeAssetReferenceCount": 345,
+        "nativeManifestReferencesResolved": 0
       }
     },
     {
