@@ -1,0 +1,320 @@
+{
+  "catalogueId": 731,
+  "title": "Plinko Football",
+  "capturedAtUtc": "2026-12-26T19:49:50Z",
+  "method": "anonymous_public_exact_cocos_native_extension_probe",
+  "unresolvedInputCount": 50,
+  "candidateRequests": 50,
+  "extensionSource": "recovery/731/assets/game/import/09/09642f7c3.7ae65.json",
+  "loaderSource": "recovery/731/cocos-js/cc.25ce2.js",
+  "loaderRule": "native/{uuid[:2]}/{uuid}.{nativeVersion}{nativeExt}",
+  "savedCandidates": 0,
+  "assets": [
+    {
+      "index": 7,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/08/08CkLSEllNBaSvYKX1t3vU.bccfa.fxw84fywxw6",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 9,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0a/0aJTfVHMxFb7xQGmNboA11.9885d.p4e2694z2ur",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 12,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/0d/0dBIIKdaBCw6t/h3E5wIj2.5ebcb.akqw584gjhv",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 24,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/13/13uZLIUk5Mhp1VwJht1WBV.6d345.g8fqkh6jypd",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 33,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1c/1cNW8VXDpAIp/A9Q9b2Sve.a8f62.lk47nqd4rq",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 35,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/1e/1eI9e8VCxC85X4gx5YYU6t.90e18.3b4rqskz4ra",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 42,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/24/248+XfOVZOlb1wge9L5vQz.e8c9a.4rv6uck70gq",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 49,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2c/2cYgyjy+RFjLl2ojdmDjgd.90c08.lbgc7nxnv1",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 53,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2d/2d0HuMqixCe5PMgpt4m/iA.883dc.8dum5nmlarf",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 69,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/42/42x7T8XvtIp5wwVS/JqGuf.ea7dd.uhjnltuar7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 75,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4a/4a76rlUpBEbI/zSKdlNd78.49e82.665ug4yfo4i",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 76,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/4c/4c6gPBXG5DWY9QyhJpfgIH.ffb1c.igqrwazgg8",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 91,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/5d/5dZjdvcfVBsbCjLGVetd5i.10b3b.fahyru727d8",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 92,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/5e/5eATArs4pJkJ7jjBdmSxk4.2b76f.k17s1umcl9c",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 99,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/60/607zZrzkpBHIsuiDnSBQS/.1c621.12nuqruwjzhp",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 107,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/66/66w/vCmYpNApwvKBivT189.61207.t335slw1z3e",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 108,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/68/689g/SgidECKQ9uTJKEcoO.96a14.kfwamrr53b",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 112,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/6e/6eWUPkBoRKiJ2qMoB1oBmy.c83f9.anhsl88ml4",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 116,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/71/71eEGbw/1GE5y0dH/uFBWB.4f61e.8g4tll5yfie",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 117,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/74/74kTYhKkJMuqCpwtEgZmm+.bcb00.ubnajpeydyh",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 127,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/85/85n2hCtMtJ8qRwMDsmZYLD.58d02.kzxb6uzfeos",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 135,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/8f/8fjpmEDpxPmIpjT5l2dGj5.3da00.vy9bup6rw5",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 140,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/91/91wwALZmdJMaNT8LuM0hVk.62010.l3msn42g00s",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 143,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/94/94s3/3WxVEbJkLOuJ/RJrk.d4df2.ol9yteobk0g",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 150,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/9a/9a7iKHNz1PupTi03Q0R8pu.0760f.ayqofdlw3f",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 158,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a0/a0YVnf+JFGz56xDnftAgx0.b0216.em2910zwnxo",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 166,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a4/a4U+/BEr9I0Z+nD+0h7Ibr.e8bf0.xi1ef6yh0ba",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 167,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a6/a6QARVhEdF+agXeh4rIi2B.2d512.bhuxhqc6xbm",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 170,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/a7/a7DZlLd1JKuoh2vcJLqNCE.6314a.i4ryplwohu",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 185,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b7/b7E/lamApJBLvJYyPi+wTx.30e67.hfyj0qj7u34",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 186,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b8/b8ypawEzxIYaCl8Tb2fUaC.68261.ng5cdsr81b",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 187,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/b9/b9h7J2d6dJwZ4Mgn3XFHU4.70d37.rqk5se2yfrc",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 194,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c1Zw/94qtABZYLf1jlztL9.04c0d.7at3yubfygi",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 195,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c1/c14JRV3cJNf71g0tURpk3x.87482.gdvrkhuspjc",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 199,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c3/c3Z7Rs6EJD4LtJ6RMfALmw.bdbdb.xwv9noq2fle",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 202,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/c6/c6TfWfY4lIbpAR2D4Z2JBF.be96c.4iu2nty4uns",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 205,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ca/caygAjdZhP6IeCNXKlKptn.a0d4c.uov8bmvd82j",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 206,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cb/cb34DTMOVA/Ka7CuhNHF6w.4f498.0g9dkziju0f",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 208,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cc/ccEx8iSnlGF6KsKp//w+nZ.d4b2f.h7yygb414j7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 209,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/cc/ccSVuJXqpAY4Q4QBhdhcPE.bc6ce.pu7cjdxih9",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 213,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ce/ce0eZrmnJKLY5CikD8ujgE.daa67.tixtm17zmxf",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 216,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/d0/d07Z3Mkq9LJJd6UPMzJ+RA.c7ad1.v21wpwy1tdd",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 221,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/d2/d2kUX0oSNLRo2HimwuNyOK.1fc0e.tjyb4jp2x7",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 236,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/dd/ddVdS2bOVGBrNfc/mpC72U.54555.111yigtswph",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 244,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/e2/e2tCebrHBJHJjicv6nN4A/.094f0.slfw5t49gyn",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 259,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f0/f0FUacJ11P6pXlyGSckxAR.3ad39.jro9zz7bwqp",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 265,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/f9/f9VmJ55AlBUJQoTHDKSMtv.b5c5f.l9h0uhynma",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 266,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fa/faQHJleORN0bn5d9SYGrVZ.6e22b.0jari9geq4t",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 267,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/fb/fbJ1u7nnBPg4NbM4KLH2WY.fda89.e3j1ea43w9s",
+      "httpStatus": 404,
+      "status": "http_error"
+    },
+    {
+      "index": 271,
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/ff/ffC3dqIxtEkbJLeSy4d4g1.99c3c.s1gr7hd5x8o",
+      "httpStatus": 404,
+      "status": "http_error"
+    }
+  ],
+  "limitations": [
+    "HTTP 200 and a non-HTML body do not by themselves prove the payload is a valid game asset.",
+    "Every candidate must be checked for file format and exact UUID/version/extension correspondence before updating recovery counts.",
+    "Only anonymous public GET requests were made; no access controls were bypassed.",
+    "Gameplay remains unverified."
+  ]
+}
