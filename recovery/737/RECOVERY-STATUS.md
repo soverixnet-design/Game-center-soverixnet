@@ -1,0 +1,49 @@
+# JILI Game 737 — partial public client recovery
+
+Checked: 2026-12-26  
+Catalogue title: Jackpot Football  
+Catalogue ID: 737  
+Trial page: `https://jiligames.com/PlusTrial/737/en-US`
+
+## Preserved files
+
+- `recovery/737/assets/main/config.9dcb0.json` — HTTP 200; main bundle manifest; 20 UUID entries; one import pack.
+- `recovery/737/assets/main/import/01/01136d8b1.2aef7.json` — HTTP 200; main import pack; 9,080 bytes.
+- `recovery/737/assets/internal/config.58359.json` — HTTP 200; internal manifest; 19 UUID entries; one import pack.
+
+## Publicly observed client resources
+
+All listed resources returned HTTP 200 during the public trial-page inspection. Sizes are captured response-body lengths.
+
+| Resource | Bytes |
+|---|---:|
+| `style.02f4a.css` | 1,222 |
+| `src/system.bundle.543e6.js` | 12,259 |
+| `src/import-map.5f72e.json` | 46 |
+| `index.dc053.js` | 2,159 |
+| `application.4b736.js` | 11,104 |
+| `cocos-js/cc.25ce2.js` | 1,592,005 |
+| `src/settings.3e694.json` | 21,404 |
+| `cocos-js/spine-BGFFnNyc.js` | 119 |
+| `cocos-js/spine.wasm-CwfEpiCe.js` | 21,782 |
+| `cocos-js/assets/spine-CC34fKUR.wasm` | 273,568 (base64 response representation) |
+| `src/chunks/bundle.18d0b.js` | 110,915 |
+| `assets/internal/index.58359.js` | 7,773 |
+| `assets/internal/config.58359.json` | 1,932 |
+| `assets/internal/import/0c/0ca60d3e4.828c7.json` | 158,889 |
+| `src/aeon-framework/scripts/utils/fflate.min.5fd4f.js` | 33,382 |
+| `assets/main/config.9dcb0.json` | 1,113 |
+| `assets/main/index.9dcb0.js` | 476,211 |
+| `assets/main/import/01/01136d8b1.2aef7.json` | 9,080 |
+| `assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.47bbc.webp` | 92 |
+
+## Completeness
+
+- Cocos runtime and client bootstrap scripts were publicly served.
+- Main manifest and its single declared import pack were preserved.
+- Internal manifest is preserved, but its import pack has not yet been copied into the repository.
+- Native asset references remain incomplete.
+- The game-specific launch configuration references a separate game bundle; that bundle was not recovered in this pass.
+- No gameplay test was performed; this is **not** a complete or playable package.
+
+Transient SSO query strings were intentionally not stored or reused. No authentication or access controls were bypassed.
