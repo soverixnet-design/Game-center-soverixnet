@@ -10,7 +10,7 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: jili-public-asset-capture
+  group: jili-public-asset-capture-sequential
   cancel-in-progress: false
 jobs:
   capture:
