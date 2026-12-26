@@ -1,0 +1,71 @@
+{
+  "catalogueId": 731,
+  "title": "Plinko Football",
+  "auditDate": "2026-12-27",
+  "auditType": "static project bundle and Cocos configuration inspection",
+  "branch": "jili-catalog-inventory",
+  "packageAssemblyWorkflowRun": 52004608122,
+  "packageAssemblyConclusion": "success",
+  "packageManifest": {
+    "filesBeforeManifest": 368,
+    "totalBytesBeforeManifest": 27437384,
+    "sha256PerFile": true
+  },
+  "inspectedFiles": [
+    "recovery/731/package/assets/game/config.a8fda.json",
+    "recovery/731/package/assets/main/config.22c3d.json",
+    "recovery/731/package/assets/internal/config.58359.json",
+    "recovery/731/package/src/settings.2f893.json",
+    "recovery/731/package/plinkofootball/src/chunks/bundle.9eeaa.js",
+    "recovery/731/package/plinkofootball/assets/main/index.22c3d.js",
+    "recovery/731/package/plinkofootball/assets/internal/index.58359.js",
+    "recovery/731/package/assets/game/index.a8fda.js"
+  ],
+  "findings": {
+    "cocosEngineVersion": "3.8.8",
+    "platform": "web-mobile",
+    "launchScene": "db://assets/Game.scene",
+    "preloadBundles": [
+      "main"
+    ],
+    "projectBundles": [
+      "internal",
+      "main",
+      "game"
+    ],
+    "projectMainSceneBundle": "main",
+    "gameBundleDependencies": [
+      "internal",
+      "main"
+    ],
+    "mainBundleScene": "db://assets/Game.scene",
+    "mainBundleImportPack": "0f11bcdbf",
+    "mainBundleNativeAssetVersionEntries": 4,
+    "internalBundleImportPack": "0ca60d3e4",
+    "plugin": "aeon-framework/scripts/utils/fflate.min.5fd4f.js",
+    "scriptChunk": "../src/chunks/bundle.9eeaa.js",
+    "externalEndpointLiteralObservedInMainBundle": "https://test-wbgame.jlfafafa1.com/",
+    "endpointInterpretation": "A literal URL string is present in the recovered main JavaScript bundle; its role and live availability have not been verified.",
+    "websocketLiteralSearch": {
+      "filesExamined": [
+        "plinkofootball/assets/main/index.22c3d.js",
+        "plinkofootball/assets/internal/index.58359.js",
+        "plinkofootball/src/chunks/bundle.9eeaa.js",
+        "assets/game/index.a8fda.js"
+      ],
+      "matchesForWssOrWebsocketTerms": 0,
+      "limitation": "No matching literal was found in these four inspected files; this does not prove that runtime code cannot construct or load a WebSocket endpoint dynamically."
+    }
+  },
+  "verificationBoundary": {
+    "staticConfigurationInspection": true,
+    "localCocosBootAndGameSceneLoad": true,
+    "passiveLazyAssetObservationSeconds": 60,
+    "passiveLazyAssetRequestsObserved": 0,
+    "standalonePlayablePackage": false,
+    "providerAuthorizedLaunch": false,
+    "actualGameplayOrRoundExecution": false,
+    "ssoOrAuthenticationBypass": false
+  },
+  "nextStep": "Continue static dependency and bundle inspection to identify any remaining referenced resources and determine what provider-authorized launch context is required; do not fabricate or reuse launch credentials."
+}
