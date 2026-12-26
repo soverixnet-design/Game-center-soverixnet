@@ -5,6 +5,8 @@ on:
     branches: [jili-catalog-inventory]
     paths:
       - ".github/workflows/test-jili-731-lazy-assets.yml"
+      - "recovery/731/package/PACKAGE-MANIFEST.json"
+      - "recovery/731/package/PACKAGE-STATUS.json"
   workflow_dispatch:
 
 permissions:
