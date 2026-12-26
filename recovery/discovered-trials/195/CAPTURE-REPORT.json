@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 195,
+  "title": "Pearls of Bingo",
+  "trial_url": "https://jiligames.com/PlusTrial/195/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/195/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36737,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/195/index.html",
+      "content_type": "text/html",
+      "bytes": 23210,
+      "sha256": "36077846fea6887d861ab132a29e05309fba8715e981126fd9f26acf5b28faf1",
+      "repository_path": "recovery/discovered-trials/195/casino-wbgame.jiligames.com/195/index.html.__q_7852e65a"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/195/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/195/casino-wbgame.jiligames.com/195/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/195/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/195/casino-wbgame.jiligames.com/195/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/195/src/import-map.cfe54.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "4c774e97ce28f588a0c6ef6433107ae86511c0f3807229ff8cdda59d7fde719b",
+      "repository_path": "recovery/discovered-trials/195/casino-wbgame.jiligames.com/195/src/import-map.cfe54.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

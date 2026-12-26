@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+
+  <title>
+    JourneyWestM
+  </title>
+
+  <!--http://www.html5rocks.com/en/mobile/mobifying/-->
+  <meta name="viewport"
+    content="width=device-width,user-scalable=no,initial-scale=1, minimum-scale=1,maximum-scale=1" />
+
+  <!--https://developer.apple.com/library/safari/documentation/AppleApplications/Reference/SafariHTMLRef/Articles/MetaTags.html-->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+
+  <!-- force webkit on 360 -->
+  <meta name="renderer" content="webkit" />
+  <meta name="force-rendering" content="webkit" />
+  <!-- force edge on IE -->
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+  <meta name="msapplication-tap-highlight" content="no">
+
+  <!-- force full screen on some browser -->
+  <meta name="full-screen" content="yes" />
+  <meta name="x5-fullscreen" content="true" />
+  <meta name="360-fullscreen" content="true" />
+
+  <!-- force screen orientation on some browser -->
+  <meta name="screen-orientation" content="" />
+  <meta name="x5-orientation" content="">
+
+  <!--fix fireball/issues/3568 -->
+  <!--<meta name="browsermode" content="application">-->
+  <meta name="x5-page-mode" content="app">
+  <!--no cache-->
+  <META HTTP-EQUIV="PRAGMA" CONTENT="NO-CACHE">
+  <META HTTP-EQUIV="EXPIRES" CONTENT="0">
+  <META HTTP-EQUIV="CACHE-CONTROL" CONTENT="NO-CACHE">
+
+  <!--<link rel="apple-touch-icon" href=".png" />-->
+  <!--<link rel="apple-touch-icon-precomposed" href=".png" />-->
+  <link rel="stylesheet" type="text/css" href="style-mobile.a082a.css" />
+  <!--<link rel="stylesheet" href='https://mmwebfonts.comquas.com/fonts/?font=zawgyi' />
+  <style type="text/css">
+    .zawgyi {
+      font-family: Zawgyi-One;
+    }
+  </style>>-->
+  <script>
+    function GetLinkParameterByName(name) {
+      var url = window.location.href;
+      name = name.replace(/[\[\]]/g, '\\$&');
+      var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+        results = regex.exec(url);
+      if (!results) return null;
+      if (!results[2]) return '';
+      return decodeURIComponent(results[2].replace(/\+/g, ' '));
+    }
+
+    function Log(eventId) {
+      var title = document.title;
+      var search = location.search.split(/(?:\?|&)/g);
+      for (var i = 0; i < search.length; i++) {
+        var gameId = search[i].split("gameId=")[1];
+        if (gameId) {
+          break;
+        }
+      }
+      if (gameId === null || gameId === undefined) {
+        return;
+      }
+      let SSOKey = GetLinkParameterByName("ssoKey");
+      let apiId = GetLinkParameterByName('apiId');
+      let gs = (GetLinkParameterByName("domain_platform") || GetLinkParameterByName("gs") || "gnidnawcs")
+        .split("").reverse().join("");
+        let url = "https://" + gs + "/webservice/event/trigger?";
+      url += "AccountID=-1&BrowserSystem=-1&DeviceSystem=-1&GameID=" + gameId + "&GameVersion=" + new Date().getTime() + "&EventID=" + eventId +
+        "&EventStatus=0&SSOKey=" + SSOKey + "&CreateTime=" + new Date().toISOString() + "&ApiId="+apiId;
+      Send(url);
+    }
+
+    function Send(url) {
+      var headers = {
+        Accept: 'application/json, text/javascript, text/plain',
+      };
+      var xhr = new XMLHttpRequest();
+      xhr.open("GET", url, true);
+
+      if (headers) {
+        Object.keys(headers).forEach(key => xhr.setRequestHeader(key, headers[key]));
+      }
+
+      xhr.timeout = 5000;
+
+      xhr.onload = evt => { };
+
+      xhr.onerror = evt => {
+        Send(url);
+      };
+
+      xhr.ontimeout = evt => {
+        Send(url);
+      };
+      xhr.send();
+    }
+
+    function OnResize() {
+      var isLandscape = document.body.clientWidth > document.body.clientHeight;
+      var loadingBlock = document.getElementById("loadingBlock");
+      var iframe = document.getElementsByTagName("iframe");
+      for (let i = 0; i < iframe.length; i++) {
+        var src = iframe[i].src;
+        var re = /\/ingame(\/\w+)*\/index.aspx/g;
+        var re1 = /\/ingame\//g;
+        var re2 = /\/ingame(\/\w+)*\?/g;
+        var re3 = /\/eosauthority.com(\/\w+)*\/block/g;
+        var re4 = /\/intro\//g;
+        if (src.search(re) !== -1 || src.search(re1) !== -1 || src.search(re2) !== -1 || src.search(re3) !== -1 || src.search(re4) !== -1) {
+          loadingBlock.style.width = iframe[i].style.width;
+          loadingBlock.style.height = iframe[i].style.height;
+          loadingBlock.style.transform = iframe[i].style.transform;
+          loadingBlock.style.transformOrigin = iframe[i].style.transformOrigin;
+          loadingBlock.style.bottom = iframe[i].style.bottom;
+          loadingBlock.style.left = iframe[i].style.left;
+          loadingBlock.style.position = iframe[i].style.position;
+          loadingBlock.style.border = iframe[i].style.border;
+        }
+      }
+
+      let logoDiv = document.getElementById('Logo');
+      let jiliElement = document.getElementById('JiliNewElementBlock');
+      let tadaElement = document.getElementById('TaDaElementBlock');
+      if (isLandscape) {
+        if (isMobile) {
+          logoImg.style.maxWidth = 20 + "%";
+        }
+        // jiliElement.style.width = 37.1875 + "vh";
+        // jiliElement.style.height = 13.125 + "vh";
+        // tadaElement.style.width = 37.1875 + "vh";
+        // tadaElement.style.height = 13.125 + "vh";
+        ElementBlock.style.flexDirection = "row";
+        ElementBlock.style.flexWrap = "wrap";
+        ElementBlock.style.width = 100 + "%";
+        logo.style.width = 100 + "%";
+        left.style.width = 45 + "%";
+        right.style.width = 45 + "%";
+        logoDiv.style.marginTop = 2 + "%";
+        jiliImg.style.width = 15 + "%";
+      } else {
+        if (isMobile) {
+          logoImg.style.maxWidth = 280 + "px";
+        }
+        // jiliElement.style.width = 37.1875 + "vw";
+        // jiliElement.style.height = 13.125 + "vw";
+        // tadaElement.style.width = 37.1875 + "vw";
+        // tadaElement.style.height = 13.125 + "vw";
+        ElementBlock.style.flexDirection = "column";
+        ElementBlock.style.flexWrap = "nowrap";
+        ElementBlock.style.width = 100 + "%";
+        logo.style.width = 60 + "%";
+        left.style.width = 100 + "%";
+        right.style.width = 100 + "%";
+        logoDiv.style.marginTop = 10 + "%";
+        jiliImg.style.width = 20 + "%";
+
+        // let divsHeight = logo.clientHeight + left.clientHeight + right.clientHeight + progressBar.clientHeight + LoadingTextBlock.clientHeight;
+        if (ElementBlock.clientHeight > window.innerHeight) {
+          ElementBlock.style.width = 60 + "%";
+        }
+      }
+    }
+
+    window.addEventListener('load', () => {
+      OnResize();
+    });
+  </script>
+  <!--<script disable-devtool-auto src='https://cdn.jsdelivr.net/npm/disable-devtool@latest'></script>-->
+</head>
+
+<body onload="Log(95)" style="background-color: black;" onresize="OnResize()">
+
+  <canvas id="GameCanvas" oncontextmenu="event.preventDefault()" tabindex="0" onresize="OnResize()"></canvas>
+
+  <div id="splash">
+    <div id="Jili" style="display: none;">
+      <div id="ElementBlock">
+        <!-- logo -->
+        <div id="logo" style="margin-bottom: -2%;">
+          <img id="logoImg">
+        </div>
+        <div id="leftBlock">
+          <!-- 左特色圖 -->
+          <div>
+            <img id="leftImg" src="left.5c5fa.png">
+          </div>
+          <!-- 左特色圖說明 -->
+          <div>
+            <img id="leftTxt">
+          </div>
+        </div>
+        <div id="rightBlock">
+          <!-- 右特色圖 -->
+          <div>
+            <img id="rightImg" src="right.1be34.png">
+          </div>
+          <!-- 右特色圖說明 -->
+          <div>
+            <img id="rightTxt">
+          </div>
+        </div>
+        <!-- Logo -->
+        <div id="Logo">
+          <img id="jiliImg" style="display: none;width: 15%;" src="logo.32469.png">
+          <img style="display: none;" src="777APEX.d7c52.png">
+        </div>
+        <!-- 進度條 -->
+        <div id="progressBar" class="progress-bar stripes">
+          <span id="progressBar_span" style="width: 0%"></span>
+        </div>
+        <!-- 數字進度條 -->
+        <div id="LoadingTextBlock">
+          <div id="LoadingText" class="progress-bar-label" style="width: 100%">
+            Loading...0%
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- JiliNew頁面 -->
+    <div id="JiliNew" style="display: none;">
+      <div id="JiliNewElementBlock">
+        <!-- <div id="JiliNewLogo"> -->
+          <img id="JiliNew_gif" src="JILI_NEW.2dc5d.png">
+          <div id="progressBar_JiliNew" style="background-image: url(Intro_ProgressBar_Bottom_JILI.f4db4.png);">
+            <div id="progressBar_JiliNew_IN" style="background-image: url(Intro_ProgressBar_JILI.df4ea.png);"></div>
+          </div>
+        <!-- </div> -->
+      </div>
+    </div>
+    <!-- Tada頁面 -->
+    <div id="TaDa" style="display: none;">
+      <div id="TaDaElementBlock">
+        <!-- <div id="TaDaLogo"> -->
+          <img id="TaDa_gif" src="TaDa_Logo_APNG_s.1673f.png">
+          <div id="progressBar_TaDa" style="background-image: url(Intro_ProgressBar_Bottom.3b3e8.png);">
+            <div id="progressBar_TaDa_IN" style="background-image: url(Intro_ProgressBar.22ae1.png);"></div>
+          </div>
+        <!-- </div> -->
+      </div>
+    </div>
+    <!-- 訊息提示 JILI-->
+    <div id="MsgBox_JILI">
+      <div id="MsgCenter_JILI">
+        <div id="MsgBoard_JILI">
+          <div id="MsgTitle_JILI">
+            System
+          </div>
+          <div id="MsgContent_JILI">
+            <div id="MsgText_JILI">
+              111<br>111<br>111<br>
+            </div>
+            <div id="MsgError_JILI">
+              (ErrorCode 999)
+            </div>
+          </div>
+          <div id="OkBtn_JILI">
+            <p>Confirm</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- 訊息提示 Tada-->
+    <div id="MsgBox_Tada">
+      <div id="MsgCenter_Tada">
+        <div id="MsgBoard_Tada">
+          <div id="MsgTitle_Tada">
+            System
+          </div>
+          <div id="MsgContent_Tada">
+            <div id="MsgText_Tada">
+              111<br>111<br>111<br>
+            </div>
+            <div id="MsgError_Tada">
+              (ErrorCode 999)
+            </div>
+          </div>
+          <div id="OkBtn_Tada">
+            <p>Confirm</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WebViewLoadingMask -->
+  <div id="loadingBlock">
+    <img id="loadingMask" src="loading.a2174.gif">
+  </div>
+  <button id="OpenWeb" onclick="OpenCb()" style="visibility:hidden"></button>
+  <button id="SendLog" style="visibility:hidden"></button>
+
+  <script src="src/settings.f3cd8.js" charset="utf-8"></script>
+  <script src="main.1f65c.js" charset="utf-8"></script>
+  <script type="text/javascript">
+    function CloseWebViewLoading() {
+      let loadingMask = document.getElementById("loadingBlock");
+
+      if (loadingMask && loadingMask.style.visibility == "visible") {
+        loadingMask.style.visibility = "hidden";
+      }
+    }
+
+    document.domain = location.hostname.substring(location.hostname.indexOf(".") + 1);
+  </script>
+
+  <script type="text/javascript">
+    function OpenCb() {
+      var loadingBlock = document.getElementById("loadingBlock");
+      var iframe = document.getElementsByTagName("iframe");
+      for (let i = 0; i < iframe.length; i++) {
+        var src = iframe[i].src;
+        var re = /\/ingame(\/\w+)*\/index.aspx/g;
+        var re1 = /\/ingame\//g;
+        var re2 = /\/ingame(\/\w+)*\?/g;
+        var re3 = /\/eosauthority.com(\/\w+)*\/block/g;
+        var re4 = /\/intro\//g;
+        if (src.search(re) !== -1 || src.search(re1) !== -1 || src.search(re2) !== -1 || src.search(re3) !== -1 || src.search(re4) !== -1) {
+          loadingBlock.style.width = iframe[i].style.width;
+          loadingBlock.style.height = iframe[i].style.height;
+          loadingBlock.style.transform = iframe[i].style.transform;
+          loadingBlock.style.transformOrigin = iframe[i].style.transformOrigin;
+          loadingBlock.style.bottom = iframe[i].style.bottom;
+          loadingBlock.style.left = iframe[i].style.left;
+          loadingBlock.style.position = iframe[i].style.position;
+          loadingBlock.style.border = iframe[i].style.border;
+        }
+      }
+    }
+  </script>
+
+  <script type="text/javascript">
+    let logo = document.getElementById('logo');
+    let left = document.getElementById('leftBlock');
+    let leftImg = document.getElementById('leftImg');
+    let leftTxt = document.getElementById('leftTxt');
+    let right = document.getElementById('rightBlock');
+    let rightImg = document.getElementById('rightImg');
+    let rightTxt = document.getElementById('rightTxt');
+    let logoImg = document.getElementById('logoImg');
+    let progressBar = document.getElementById('progressBar');
+    let loadingBlock = document.getElementById('loadingBlock');
+    let loadingMask = document.getElementById('loadingMask');
+    var bodyTag = document.getElementsByTagName('body')[0];
+    var jiliImg = document.getElementById('jiliImg');
+    let tadaImg = document.getElementById('TaDa_gif');
+    let LoadingTextBlock = document.getElementById('LoadingTextBlock');
+    let ElementBlock = document.getElementById('ElementBlock');
+    let JiliNew_gif = document.getElementById('JiliNew_gif');
+
+    let img = {
+      logo_cn: "logo_cn.770b8.png",
+      logo_en: "logo_en.64325.png",
+      logo_tw: "logo_tw.770b8.png",
+      logo_th: "logo_th.64325.png",
+      logo_id: "logo_id.64325.png",
+      logo_vn: "logo_vn.7852f.png",
+      logo_mm: "logo_mm.64325.png",
+      logo_jp: "logo_jp.64325.png",
+      logo_hi: "logo_hi.64325.png",
+      logo_ta: "logo_ta.64325.png",
+      logo_ms: "logo_ms.64325.png",
+      logo_ko: "logo_ko.64325.png",
+      logo_bn: "logo_bn.7852f.png",
+      logo_es: "logo_es.64325.png",
+      logo_pt: "logo_pt.64325.png",
+      logo_it: "logo_it.png",
+      logo_se: "logo_se.png",
+      logo_de: "logo_de.png",
+
+      txt1_cn: "txt1_cn.fdafd.png",
+      txt1_en: "txt1_en.ecce9.png",
+      txt1_tw: "txt1_tw.3a5d2.png",
+      txt1_th: "txt1_th.ed2be.png",
+      txt1_id: "txt1_id.428d9.png",
+      txt1_vn: "txt1_vn.44334.png",
+      txt1_mm: "txt1_mm.89e53.png",
+      txt1_jp: "txt1_jp.1240a.png",
+      txt1_hi: "txt1_hi.ecce9.png",
+      txt1_ta: "txt1_ta.ecce9.png",
+      txt1_ms: "txt1_ms.ecce9.png",
+      txt1_ko: "txt1_ko.ecce9.png",
+      txt1_bn: "txt1_bn.ecce9.png",
+      txt1_es: "txt1_es.ecce9.png",
+      txt1_pt: "txt1_pt.ecce9.png",
+      txt1_it: "txt1_it.png",
+      txt1_se: "txt1_se.png",
+      txt1_de: "txt1_de.png",
+
+      txt2_cn: "txt2_cn.8c2f0.png",
+      txt2_en: "txt2_en.314e8.png",
+      txt2_tw: "txt2_tw.2ef78.png",
+      txt2_th: "txt2_th.e4664.png",
+      txt2_id: "txt2_id.b119b.png",
+      txt2_vn: "txt2_vn.e81ed.png",
+      txt2_mm: "txt2_mm.7cfcd.png",
+      txt2_jp: "txt2_jp.19dba.png",
+      txt2_hi: "txt2_hi.314e8.png",
+      txt2_ta: "txt2_ta.314e8.png",
+      txt2_ms: "txt2_ms.314e8.png",
+      txt2_ko: "txt2_ko.314e8.png",
+      txt2_bn: "txt2_bn.314e8.png",
+      txt2_es: "txt2_es.314e8.png",
+      txt2_pt: "txt2_pt.314e8.png",
+      txt2_it: "txt2_it.png",
+      txt2_se: "txt2_se.png",
+      txt2_de: "txt2_de.png",
+    };
+    let SkinType = {
+        JILI: 0,
+        TADA: 1,
+        ACE_ROYALE: 2,
+        JILI_START: 3,
+        TADA_CASINO: 4,
+        NONE: 5,
+        UFA: 6,
+    };
+
+    function CheckUFALogo() {
+      var url = window.location.href;
+
+      if ((url.search(/\/fg2\//g) != -1) ||
+        (url.search(/\/rsx2\//g) != -1) ||
+        (url.search(/\/mc2\//g) != -1) ||
+        (url.search(/\/c72\//g) != -1) ||
+        (url.search(/\/fb\//g) != -1) ||
+        (url.search(/\/fullhouse2\//g) != -1)) {
+        return true;
+      }
+      else {
+        return false;
+      }
+    }
+
+    function CheckJiliNew() {
+      var url = window.location.href;
+
+      if ((url.search(/\/rsx2\//g) != -1) ||
+        (url.search(/\/mc2\//g) != -1) ||
+        (url.search(/\/c72\//g) != -1) ||
+        (url.search(/\/fg2\//g) != -1) ||
+        (url.search(/\/fullhouse2\//g) != -1) ||
+        (url.search(/\/csh\//g) != -1) ||
+        (url.search(/\/bk\//g) != -1) ||
+        (url.search(/\/rs2\//g) != -1) ||
+        (url.search(/\/mc\//g) != -1) ||
+        (url.search(/\/bs\//g) != -1) ||
+        (url.search(/\/fg\//g) != -1) ) {
+        return true;
+      }
+      else {
+        return false;
+      }
+    }
+
+    let splash = document.getElementById("splash");
+    let jiliBlock = document.getElementById('Jili');
+    let jiliNewBlock = document.getElementById('JiliNew');
+    let tadaBlock = document.getElementById('TaDa');
+    jiliBlock.style.display = "none";
+    jiliNewBlock.style.display = "none";
+    tadaBlock.style.display = "none";
+
+    logo.style.visibility = "visible";
+    let rand = Math.floor(Math.random() * 3);
+    let api = GetLinkParameterByName('apiId');
+    let gs = GetLinkParameterByName('gs').split("").reverse().join("");
+    let tadaSkin = GetLinkParameterByName("tadaSkin");
+    let skin = GetLinkParameterByName( "skin" );
+
+    function GetLanguage() {
+      let locale;
+      var search = location.search.split(/(?:\?|&)/g);
+      for (var i = 0; i < search.length; i++) {
+        var ln = search[i].split("ln=")[1];
+        if (ln) {
+          locale = ln.toLowerCase();
+          break;
+        }
+        var lang = search[i].split("lang=")[1];
+        if (lang) {
+          locale = lang.toLowerCase();
+          break;
+        }
+      }
+      if (locale) {
+        let str = FormatLang(locale);
+        if (str !== "") {
+          return str;
+        }
+      }
+      let str = FormatLang(navigator.language);
+      if (str !== "") {
+        return str;
+      }
+      return Default_Language;
+    }
+
+    let locale = GetLanguage();
+
+    var setting = [691, 1003];
+    let isShow = true;
+    for (var i = 0; i < setting.length; i++) {
+      if (api == setting[i]) {
+        isShow = false;
+        break;
+      }
+    }
+    // if (isShow) {
+      jiliImg.style.display = '';
+      jiliBlock.style.display = "none";
+      jiliNewBlock.style.display = "flex";
+      splash.style.backgroundColor = "black";
+      splash.style.backgroundImage = "";
+    // }
+    // else{
+    //   jiliBlock.style.display = "flex";
+    //   jiliNewBlock.style.display = "none";
+    //   splash.style.backgroundImage = "url(gameViewbg_J03.aa9fd.png), url(gameViewbg_J02.1f404.png)";
+    // }
+    
+    tadaBlock.style.display = "none";
+
+    if (api == 4) { // api = 1006 已轉給BMM使用
+      jiliImg.src = "777APEX.d7c52.png";
+      rand = 2;
+    }
+    else if (api == 200 || api == 201 || ( skin && skin == SkinType.ACE_ROYALE.toString() )) {
+      jiliImg.src = "ACE_ROYALE.b2741.png";
+    }
+    else if (api == 202 || ( skin && skin == SkinType.JILI_START.toString() )) {
+      jiliImg.src = "JILI_START.d37e6.png";
+    }
+    else if (api == 301 || ( skin && skin == SkinType.TADA_CASINO.toString() )) {
+      tadaImg.src = "TaDa_APP.c4daf.png";
+      jiliBlock.style.display = "none";
+      jiliNewBlock.style.display = "none";
+      tadaBlock.style.display = "flex";
+      splash.style.backgroundColor = "black";
+      splash.style.backgroundImage = "";
+    }
+    else if (( (api == 1072 || api == 1003) && CheckUFALogo() ) || ( skin && skin == SkinType.UFA.toString() )) {
+      jiliImg.src = "ug-jl-collab.27f5b.png";
+    }
+    else if (api == 691 || api == 1003) {
+      JiliNew_gif.src = img["logo_" + locale];
+    }
+    else if (api == 3 || gs.search('tada') !== -1 || (tadaSkin && tadaSkin === "1") || ( skin && ( skin == SkinType.TADA.toString() || skin == SkinType.TADA_CASINO.toString() ) )) {
+      tadaImg.src = "TaDa.930dc.png";
+      rand = 2;
+      jiliBlock.style.display = "none";
+      jiliNewBlock.style.display = "none";
+      tadaBlock.style.display = "flex";
+      splash.style.backgroundColor = "black";
+      splash.style.backgroundImage = "";
+    }
+    else {
+    }
+    // if ( rand === 0 )
+    // {
+    //   mission.style.display = "block";
+    //   same.style.display = "block";
+    //   progressBar.style.marginTop = -1 + "%";
+    // }
+    // else if ( rand === 1 )
+    // {
+    //   signUp.style.display = "block";
+    //   same.style.display = "block";
+    //   progressBar.style.marginTop = -1 + "%";
+    // }
+    // else
+    // {
+    left.style.display = "block";
+    right.style.display = "block";
+    progressBar.style.marginTop = 1.5 + "%";
+    // }
+
+    var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+    var isMobile = navigator.userAgent.match(/(iPad)|(iPhone)|(iPod)|(android)|(webOS)/i) != null;
+    var Default_Language = "cn";
+
+    function FormatLang(str) {
+      str = str.toLocaleLowerCase();
+      if (str == "en-us" || str == "en") {
+        return "en";
+      } else if (str == "zh-tw" || str == "tw") {
+        return "tw";
+      } else if (str == "zh-cn" || str == "cn") {
+        return "cn";
+      } else if (str == "th-th" || str == "th") {
+        return "th";
+      } else if (str == "vi-vn" || str == "vn") {
+        return "vn";
+      } else if (str == "id-id" || str == "id") {
+        return "id";
+      } else if (str == "my-mm" || str == "mm") {
+        return "mm";
+      } else if (str == "ja-jp" || str == "jp") {
+        return "jp";
+      } else if (str == "hi-in" || str == "hi") {
+        return "hi";
+      } else if (str == "ta-mi" || str == "ta-in" || str == "ta") {
+        return "ta";
+      } else if (str == "ms-my" || str == "ms") {
+        return "ms";
+      } else if (str == "ko-kr" || str == "ko") {
+        return "ko";
+      } else if (str == "bn-in" || str == "bn") {
+        return "bn";
+      } else if (str == "es-ar" || str == "es") {
+        return "es";
+      } else if (str == "pt-br" || str == "pt") {
+        return "pt";
+      } else if (str == "it-it" || str == "it") {
+        return "it";
+      } else if (str == "sv-se" || str == "se") {
+        return "se";
+      } else if (str == "de-de" || str == "de") {
+        return "de";
+      } else {
+        return "";
+      }
+    }
+
+    logoImg.src = img["logo_" + locale];
+    leftTxt.src = img["txt1_" + locale];
+    rightTxt.src = img["txt2_" + locale];
+
+    if (!isMobile) {
+      var txt = document.getElementById('LoadingText');
+      txt.style.fontSize = 20 + "px";
+      progressBar.style.height = 15 + "px";
+      loadingMask.style.marginLeft = -45 + "px";
+      loadingMask.style.marginTop = -45 + "px";
+      loadingMask.style.height = 90 + "px";
+      loadingMask.style.width = 90 + "px";
+    }
+
+    loadingBlock.addEventListener('touchmove', (e) => {
+      e.preventDefault();
+    }, false);
+  </script>
+
+  <script type="text/javascript">
+    (function () {
+      // open web debugger console
+      if (typeof VConsole !== 'undefined') {
+        window.vConsole = new VConsole();
+      }
+
+      var debug = window._CCSettings.debug;
+
+      function loadScript(moduleName, cb) {
+        function scriptLoaded() {
+          document.body.removeChild(domScript);
+          domScript.removeEventListener('load', scriptLoaded, false);
+          cb && cb();
+        };
+        var domScript = document.createElement('script');
+        domScript.async = true;
+        domScript.src = moduleName;
+        domScript.addEventListener('load', scriptLoaded, false);
+        document.body.appendChild(domScript);
+      }
+
+      loadScript(debug ? 'cocos2d-js.js' : 'cocos2d-js-min.1471b.js', function () {
+        if (CC_PHYSICS_BUILTIN || CC_PHYSICS_CANNON) {
+          loadScript(debug ? 'physics.js' : 'physics-min.js', window.boot);
+        }
+        else {
+          window.boot();
+        }
+      });
+    })();
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+{
+  "catalogue_id": 118,
+  "title": "Big Small",
+  "trial_url": "https://jiligames.com/PlusTrial/118/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/tx/index.html",
+  "http_status": 200,
+  "page_title": "TaiXiu",
+  "browser_canvas_verified": false,
+  "captured_count": 11,
+  "captured_bytes": 608863,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/index.html",
+      "content_type": "text/html",
+      "bytes": 23768,
+      "sha256": "75470e1592811cb25fa9087a4db4a38c313ebcba50e522fd07a5c8483aae75af",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/index.html.__q_f2a27d40"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/style-mobile.aca13.css",
+      "content_type": "text/css",
+      "bytes": 9634,
+      "sha256": "d5cde949b3896f00fec372266bf32e7fe67c6069389cb8586fba8d9ebe2bc8a0",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/style-mobile.aca13.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/left.c1ada.png",
+      "content_type": "image/png",
+      "bytes": 34574,
+      "sha256": "31ef1d2303e3410186cf84165f06defdbf2fe546266ea239d9ba07de0787b008",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/left.c1ada.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/right.b8b33.png",
+      "content_type": "image/png",
+      "bytes": 47757,
+      "sha256": "54d00f412cc97737c6584813e01c377118033295c213d0df9b772582e6ed1f77",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/right.b8b33.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/logo.32469.png",
+      "content_type": "image/png",
+      "bytes": 15336,
+      "sha256": "33db4196513c75795579874fdb81342ec78f140bbe3b8969ed8b1918e9c8f2a0",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/logo.32469.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/777APEX.d7c52.png",
+      "content_type": "image/png",
+      "bytes": 33184,
+      "sha256": "796db1af404195a937ba4fd1670ece8c5eb286273b3307453d1b4ff3ce72f2b2",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/777APEX.d7c52.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/JILI_NEW.2dc5d.png",
+      "content_type": "image/png",
+      "bytes": 242584,
+      "sha256": "34a9831751ff2e865bab71b2a0587a30f452b2fd0bf89aa1367e607d93d592a6",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/JILI_NEW.2dc5d.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/TaDa_Logo_APNG_s.1673f.png",
+      "content_type": "image/png",
+      "bytes": 121586,
+      "sha256": "ba90c2f72443aa4b35e516c55122fecd50c084bffd58b3eadb5352e4963560c5",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/TaDa_Logo_APNG_s.1673f.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/loading.a2174.gif",
+      "content_type": "image/gif",
+      "bytes": 72191,
+      "sha256": "82076465fd400fbad2c08a522707e222a00d826555d561e5c46b8ac502afeee6",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/loading.a2174.gif"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/src/settings.65830.js",
+      "content_type": "application/javascript",
+      "bytes": 300,
+      "sha256": "836a4988bbf50f1aa8740f43133b02e9adcb95444aee8740828605063dc636c8",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/src/settings.65830.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tx/main.02478.js",
+      "content_type": "application/javascript",
+      "bytes": 7949,
+      "sha256": "28fd5958a577e821dc1b8884cd102e1c4d321a6125503cf9f3ad1025629021d3",
+      "repository_path": "recovery/discovered-trials/118/casino-wbgame.jiligames.com/tx/main.02478.js"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
