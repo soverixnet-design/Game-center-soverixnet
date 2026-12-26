@@ -234,6 +234,9 @@ jobs:
             echo "No new public bootstrap bytes to commit."
           else
             git commit -m "Recover public JILI 731 bootstrap assets"
+            # Another workflow may update this branch while downloads are running.
+            # Rebase the recovered files onto the latest branch before pushing.
+            git pull --rebase origin jili-catalog-inventory
             git push
           fi
       - name: Upload probe report
