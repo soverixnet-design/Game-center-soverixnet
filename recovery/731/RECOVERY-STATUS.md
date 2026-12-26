@@ -37,3 +37,14 @@ The original ZIP contains 30 entries: 5 import binary packs and 25 native binary
 
 ## Status and limitations
 This is a substantial partial public-client recovery, not a complete standalone game package. The 52 unresolved native references, complete bundle dependency audit, authorized launch integration, and independent gameplay test remain outstanding. No authenticated provider launch, gameplay action, bet, wager, or purchase was performed. 
+
+
+## Follow-up candidates — 2026-12-26
+
+Four additional public asset URLs have been reported as located, but the binary bodies have not yet been downloaded, signature-checked, SHA-256 verified, or committed:
+- `11cbea4fe.c2852.webp` (note: the current 274-reference mapping records this UUID/version with a `.png` extension; confirm the exact live response before saving or changing the manifest).
+- `1205f7aee.c9499.astc`.
+- `1a2449d44.590e5.astc`.
+- `1dfe9860c.df534.astc`.
+
+These four candidates are **not included** in the 224/274 recovered count. The current mapping remains 224 resolved / 50 unresolved until each exact URL response is archived and validated. Gameplay remains unverified.
