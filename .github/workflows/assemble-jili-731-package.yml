@@ -1,4 +1,4 @@
-name: Assemble JILI 731 public client package
+name: Assemble JILI 731 public client package (verified no-op safe)
 on:
   push:
     branches: [jili-catalog-inventory]
