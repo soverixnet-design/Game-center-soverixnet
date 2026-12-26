@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Assemble and verify a local JILI 731 public client-asset package."""
+"""Assemble and verify a local JILI 731 public client-asset package, including all captured public bootstrap bundles."""
 import base64
 import hashlib
 import json
