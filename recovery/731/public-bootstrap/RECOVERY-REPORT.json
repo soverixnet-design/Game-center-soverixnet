@@ -593,6 +593,26 @@
       "saved": true
     },
     {
+      "path": "plinkofootball/src/aeon-framework/scripts/utils/fflate.min.5fd4f.js",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/src/aeon-framework/scripts/utils/fflate.min.5fd4f.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 33382,
+      "truncated": false,
+      "sha256": "2fbc2fce1d5a4b7aa0baa9c38827185a429b7a9e187c6c64e1c128890a5d6d9a",
+      "saved": true
+    },
+    {
+      "path": "logo/ld_7c41e9a2.webp",
+      "url": "https://casino-wbgame.jiligames.com/logo/ld_7c41e9a2.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 54044,
+      "truncated": false,
+      "sha256": "ba892be0bba397cdf8b37f800b66438100e284a415f77b9282a4c88af57a3541",
+      "saved": true
+    },
+    {
       "path": "plinkofootball/src/chunks/bundle.9eeaa.js",
       "url": "https://casino-wbgame.jiligames.com/plinkofootball/src/chunks/bundle.9eeaa.js",
       "status": 200,
@@ -612,9 +632,9 @@
     "finalPath": "/plinkofootball/"
   },
   "summary": {
-    "checked": 60,
-    "http200": 60,
-    "saved": 60,
+    "checked": 62,
+    "http200": 62,
+    "saved": 62,
     "failed": 0
   }
 }
