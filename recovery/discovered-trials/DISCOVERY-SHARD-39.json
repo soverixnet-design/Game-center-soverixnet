@@ -1,0 +1,20 @@
+{
+  "catalogue_total": 276,
+  "candidates_in_shard": 1,
+  "shard": 39,
+  "shards": 241,
+  "new_game_routes_found": 1,
+  "total_bytes": 47665,
+  "results": [
+    {
+      "id": 324,
+      "title": "Nightfall Hunting",
+      "status": 200,
+      "files": 5,
+      "bytes": 47665,
+      "result": "public_shell_assets_captured"
+    }
+  ],
+  "complete_packages_verified": 0,
+  "gameplay_verified": 0
+}
