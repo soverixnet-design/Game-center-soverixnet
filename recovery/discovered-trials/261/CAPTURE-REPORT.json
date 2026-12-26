@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 261,
+  "title": "Crash Bonus",
+  "trial_url": "https://jiligames.com/PlusTrial/261/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/crashbonus/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 31417,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashbonus/index.html",
+      "content_type": "text/html",
+      "bytes": 17890,
+      "sha256": "fe0375fc705df3be060639446c69a01d9eeda2d7f52ff711fbc9b8a9815d5ac3",
+      "repository_path": "recovery/discovered-trials/261/casino-wbgame.jiligames.com/crashbonus/index.html.__q_f0ef4bef"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashbonus/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/261/casino-wbgame.jiligames.com/crashbonus/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashbonus/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/261/casino-wbgame.jiligames.com/crashbonus/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashbonus/src/import-map.15163.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "117bd4d88ef1fef4f1b7a0b543b781e476ac63ee2b7655db98564f55ae2fe6d9",
+      "repository_path": "recovery/discovered-trials/261/casino-wbgame.jiligames.com/crashbonus/src/import-map.15163.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

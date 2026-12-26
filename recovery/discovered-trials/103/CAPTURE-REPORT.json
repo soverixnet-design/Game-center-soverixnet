@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 103,
+  "title": "Golden Empire",
+  "trial_url": "https://jiligames.com/PlusTrial/103/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/mw2/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 47669,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mw2/",
+      "content_type": "text/html",
+      "bytes": 19392,
+      "sha256": "326ee7a041456ad69f78a2122f5ba65af46d7db9f176b7a7c0d5ebb45834b1ed",
+      "repository_path": "recovery/discovered-trials/103/casino-wbgame.jiligames.com/mw2/.html.__q_49da2d89"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mw2/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/103/casino-wbgame.jiligames.com/mw2/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mw2/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/103/casino-wbgame.jiligames.com/mw2/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mw2/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/103/casino-wbgame.jiligames.com/mw2/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mw2/src/import-map.0f09f.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "2d82939e1dce44acfe4d2df79655f65100902a41952e7768dc960e64f2a04821",
+      "repository_path": "recovery/discovered-trials/103/casino-wbgame.jiligames.com/mw2/src/import-map.0f09f.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
