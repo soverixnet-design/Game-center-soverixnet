@@ -3,8 +3,8 @@
   "title": "Plinko Football",
   "generatedAt": "2026-12-26",
   "manifestNativeReferences": 274,
-  "resolved": 224,
-  "unresolved": 50,
+  "resolved": 228,
+  "unresolved": 46,
   "candidateUrlsTested": 2080,
   "successfulCandidateUrls": 260,
   "entries": [
@@ -5474,7 +5474,10 @@
     "Unresolved references may use additional extension formats or may be unavailable from the public origin.",
     "No authenticated provider launch or gameplay verification was performed."
   ],
-  "notes": "Read-only live URL verification found HTTP 200 font/ttf responses for both unresolved font references (bahnschrift.ttf and MyriadProBold.ttf) on the Plinko Football public trial origin. Binary payloads are not yet archived or SHA-256 verified; these remain counted unresolved until preservation is completed. Two TTF resources (indices 57 and 101) were subsequently downloaded, signature-validated, archived and SHA-256 verified; remaining 50 unresolved references are cc.Asset.",
+  "notes": [
+    "Read-only live URL verification found HTTP 200 font/ttf responses for both unresolved font references (bahnschrift.ttf and MyriadProBold.ttf) on the Plinko Football public trial origin. Binary payloads are not yet archived or SHA-256 verified; these remain counted unresolved until preservation is completed. Two TTF resources (indices 57 and 101) were subsequently downloaded, signature-validated, archived and SHA-256 verified; remaining 50 unresolved references are cc.Asset.",
+    "Four additional native payloads were independently fetched from exact public asset URLs, saved, and SHA-256 verified on 2026-12-26. These supplemental captures are recorded separately because the capture report does not yet provide a one-to-one mapping from their hashed filenames to the unresolved manifest UUID rows; do not infer UUID-row identity from filenames alone. The verified supplemental capture count is included in the resolved total (228/274), leaving 46 unresolved references. Gameplay remains unverified."
+  ],
   "liveConfigVerification": {
     "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/config.a8fda.json",
     "httpStatus": 200,
@@ -5483,5 +5486,36 @@
     "pathCount": 541,
     "unresolvedRefsMapped": 52,
     "notes": "All 52 unresolved UUIDs are present in the current live game bundle config, with authoritative native versions and resource paths. This validates the references, not the availability of the missing native payloads."
-  }
+  },
+  "supplementalVerifiedCaptures": [
+    {
+      "token": "11cbea4fe",
+      "path": "recovery/731/recovered-native/11cbea4fe.png",
+      "bytes": 27015,
+      "sha256": "5166a9ce7ce940d1b17794995bca63281b541f8bc0761d3e5550b171599e2248",
+      "extension": "png"
+    },
+    {
+      "token": "1205f7aee",
+      "path": "recovery/731/recovered-native/1205f7aee.astc",
+      "bytes": 1048592,
+      "sha256": "10d429355148847d5371af3c394a6795838ee92b7def93159d4009b2aee9fac6",
+      "extension": "astc"
+    },
+    {
+      "token": "1a2449d44",
+      "path": "recovery/731/recovered-native/1a2449d44.astc",
+      "bytes": 395280,
+      "sha256": "3d832eebf99c8dda3ac731069f51903bee2229337b74db8c7d7b18d58d75fd57",
+      "extension": "astc"
+    },
+    {
+      "token": "1dfe9860c",
+      "path": "recovery/731/recovered-native/1dfe9860c.astc",
+      "bytes": 592816,
+      "sha256": "3d3e6e569ef4c4fee4f4adcc3dfea9b8692ea038e0dac32ed5a80b1eeb99cd81",
+      "extension": "astc"
+    }
+  ],
+  "supplementalVerifiedCaptureBytes": 2063703
 }
