@@ -1,0 +1,19 @@
+{
+  "gameId": 737,
+  "title": "Jackpot Football",
+  "capturedAt": "2026-12-26",
+  "configUrl": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/config.2f8ed.json",
+  "cocosEngine": "3.8.8",
+  "uuidCount": 820,
+  "nativeVersionEntries": 345,
+  "importVersionEntries": 415,
+  "importPackGroups": 45,
+  "publicNetworkCaptureResponses": 20,
+  "mainNativeResponsesHttp200": 3,
+  "gameZipCaptured": true,
+  "spineWasmCaptured": true,
+  "all345NativeAssetsMapped": false,
+  "packageComplete": false,
+  "playableVerified": false,
+  "notes": "Manifest configuration enumerates 345 native version entries and 415 import version entries across 820 UUID slots. Capture includes 20 public network responses, including the game ZIP and Spine WASM in Base64, but does not yet include all lazy-loaded native responses or decoded ZIP extraction."
+}
