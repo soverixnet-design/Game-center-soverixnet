@@ -33,9 +33,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recovery/731/recovered-native/ recovery/731/CAPTURE-REPORT-2026-12-26.json
+          git add recovery/731/recovered-native/
           if git diff --cached --quiet; then
-            echo "No verified new assets or report changes to commit."
+            echo "No verified new assets to commit."
           else
             git commit -m "Capture verified JILI 731 public assets"
             git push origin HEAD:jili-catalog-inventory
