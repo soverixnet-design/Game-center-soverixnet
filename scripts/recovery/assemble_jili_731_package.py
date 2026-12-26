@@ -48,6 +48,20 @@ def main():
     shutil.copy2(REC / "assets/game/game.a8fda.zip", GAME_OUT / "game.a8fda.zip")
 
     extracted = []
+    # Extract the original game ZIP too: it carries the five import binary packs
+    # referenced by the live Cocos config, plus the original 25-entry startup bundle.
+    original_zip = GAME_OUT / "game.a8fda.zip"
+    with zipfile.ZipFile(original_zip) as original:
+        for info in original.infolist():
+            if not safe_member(info.filename):
+                raise SystemExit(f"Unsafe original game ZIP member: {info.filename}")
+            if info.is_dir():
+                continue
+            target = GAME_OUT / info.filename
+            target.parent.mkdir(parents=True, exist_ok=True)
+            payload = original.read(info)
+            target.write_bytes(payload)
+            extracted.append(info.filename)
     with zipfile.ZipFile(__import__("io").BytesIO(archive_bytes)) as zf:
         for info in zf.infolist():
             if not safe_member(info.filename):
