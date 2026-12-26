@@ -10,93 +10,132 @@
     {
       "path": "import/09/095e6da4e.68034.bin",
       "sizeBytes": 66856,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/import/09/095e6da4e.68034.bin",
+      "sha256": "08fe481d54b046bf155697f1ee7b69edaf89d4b47f47956b264c45931979d1e2"
     },
     {
       "path": "import/54/54e08c55-4315-4da2-b62a-a9632ce442a5.8f88a.bin",
       "sizeBytes": 29168,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/import/54/54e08c55-4315-4da2-b62a-a9632ce442a5.8f88a.bin",
+      "sha256": "b247afb1ea72e7b320a287fd72a2426aba3a586c3a949a8229dfd938c0ffe99d"
     },
     {
       "path": "import/60/60175f61-41da-41bc-b591-95b4318bb1b8.23c7a.bin",
       "sizeBytes": 30440,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/import/60/60175f61-41da-41bc-b591-95b4318bb1b8.23c7a.bin",
+      "sha256": "f330a0d90a8ffeb0467b149560a95480482b4db69ed05b9f42f95a6a2e06392c"
     },
     {
       "path": "import/76/76ffa1f0-fb80-46ac-aae1-66b45491fc7b.4b009.bin",
       "sizeBytes": 29528,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/import/76/76ffa1f0-fb80-46ac-aae1-66b45491fc7b.4b009.bin",
+      "sha256": "ca8b59ecb1c0631d174dddff5af6ec96615e1397e8c843ed337a026906f12816"
     },
     {
       "path": "import/c5/c5dcbf9b-a1b3-4573-ad46-04de9f6f85d9.17dd8.bin",
       "sizeBytes": 17654,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/import/c5/c5dcbf9b-a1b3-4573-ad46-04de9f6f85d9.17dd8.bin",
+      "sha256": "c9ad3de204b921d4a2904379ff0717905fda6188cccfa520808f5ad462a8a8b9"
     },
     {
       "path": "native/00/00849832-c32c-47fa-b1e5-d81588ba71b4.c646c.plist",
       "sizeBytes": 3824,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/00/00849832-c32c-47fa-b1e5-d81588ba71b4.c646c.plist",
+      "sha256": "03e45427802c97276a518066598a1400ff494b62fbcd5565df6cba4ab40dc9c7"
     },
     {
       "path": "native/01/01bdc34f-7717-4be2-a018-08a4b23c20f3.b0e60.bin",
       "sizeBytes": 7119,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/01/01bdc34f-7717-4be2-a018-08a4b23c20f3.b0e60.bin",
+      "sha256": "6c7e47241bbbd5f431f470765f024410c65ddd565f1cbc004607b649188b42a9"
     },
     {
       "path": "native/02/02065ec4-c0d6-45c4-91d6-e818e7eea276.d51a8.bin",
       "sizeBytes": 12537,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/02/02065ec4-c0d6-45c4-91d6-e818e7eea276.d51a8.bin",
+      "sha256": "9c3ca40ac07bdae637b0ff7de9b6657333ac3fe632945c25c3e1afb1edd318c3"
     },
     {
       "path": "native/02/02e2fd54-193a-45ad-855e-86446ce9e82a.f63c7.bin",
       "sizeBytes": 6493,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/02/02e2fd54-193a-45ad-855e-86446ce9e82a.f63c7.bin",
+      "sha256": "4f1890c2e15eb895015ed60a4e2406a0a1b5764d7ce500e1af010ebf7bb4133d"
     },
     {
       "path": "native/12/1224d93e-7053-496c-b34d-65cee1b8c13b.7dbb1.bin",
       "sizeBytes": 83938,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/12/1224d93e-7053-496c-b34d-65cee1b8c13b.7dbb1.bin",
+      "sha256": "46493f3437e1aa29190c5e79c35238fe00c5d29618ad5422e4f63a3f7fc8b09c"
     },
     {
       "path": "native/2a/2a3b3670-6f61-47a9-990f-a599c432b9cc.b6f10.bin",
       "sizeBytes": 6385,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/2a/2a3b3670-6f61-47a9-990f-a599c432b9cc.b6f10.bin",
+      "sha256": "288942963f211524ef206459eca96e08a09f136db46ff9d31c91f2725843a921"
     },
     {
       "path": "native/5a/5a254b14-deff-4cef-8004-a4082dfb68b1.0a0ea.bin",
       "sizeBytes": 9047,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/5a/5a254b14-deff-4cef-8004-a4082dfb68b1.0a0ea.bin",
+      "sha256": "5f8a1d3abc4c5340b4210bf1fdaf420366d818b4f1b56c3308f5859131475405"
     },
     {
       "path": "native/72/725145be-cdb8-4230-ad68-fb19dddc4fcf.a58e8.bin",
       "sizeBytes": 2364,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/72/725145be-cdb8-4230-ad68-fb19dddc4fcf.a58e8.bin",
+      "sha256": "8a7ee3fb9f427f2505f025889535391b186a57a410c061d3c7a0ea25c1c8a822"
     },
     {
       "path": "native/c0/c0a52ce6-63f8-4b07-b973-05f215edbd70.319c9.bin",
       "sizeBytes": 15628,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/c0/c0a52ce6-63f8-4b07-b973-05f215edbd70.319c9.bin",
+      "sha256": "baf62adff7a6edfc28e7fe38dccc31c0e3ea952cf4eb10e85a161cdeced2972f"
     },
     {
       "path": "native/cb/cbebd31d-30e5-45b0-b9a1-b2f2a60ec673.5674f.bin",
       "sizeBytes": 6396,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/cb/cbebd31d-30e5-45b0-b9a1-b2f2a60ec673.5674f.bin",
+      "sha256": "b1106256f9ae13b3b68df9c27a4dda0a73cbf5448fe6b72cd7a97b79f7cba7bc"
     },
     {
       "path": "native/d7/d7babcd1-2f8d-4559-bc15-81bcc03d2a7b.90e2f.bin",
       "sizeBytes": 8097,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/d7/d7babcd1-2f8d-4559-bc15-81bcc03d2a7b.90e2f.bin",
+      "sha256": "95b85c2afeb468a0caa7e95c3438a377281def45b986f10c4585e4e76af7228f"
     },
     {
       "path": "native/e4/e424d280-a632-49bd-aa5a-b602ab5a3703.51320.bin",
       "sizeBytes": 12570,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/e4/e424d280-a632-49bd-aa5a-b602ab5a3703.51320.bin",
+      "sha256": "689811aad24d50a0f8ed6884e1219f222c6a113806b39c5de6291e34433c53e2"
     },
     {
       "path": "native/f1/f1381477-17be-479b-a9ac-092f6b0b7549.18816.bin",
       "sizeBytes": 15421,
-      "extractedToRepository": false
+      "extractedToRepository": true,
+      "extractedPath": "recovery/737/extracted/native/f1/f1381477-17be-479b-a9ac-092f6b0b7549.18816.bin",
+      "sha256": "8d8999ffc49945a30ef686ab461f2da5ed5305656100674588910a0bf54111a1"
     }
   ],
-  "nativeBinaryEntries": 13
+  "nativeBinaryEntries": 13,
+  "extractedEntryCount": 18,
+  "extractedBytes": 363465,
+  "extractionVerified": true
 }
