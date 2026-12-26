@@ -22,14 +22,19 @@ jobs:
     container:
       image: mcr.microsoft.com/playwright/python:v1.56.0-noble
     timeout-minutes: 8
+    defaults:
+      run:
+        working-directory: ${{ github.workspace }}
     steps:
       - name: Checkout recovery branch
         uses: actions/checkout@v4
         with:
           ref: jili-catalog-inventory
           fetch-depth: 0
-      - name: Capture public assets in preinstalled Chromium
-        run: python scripts/recovery/capture_jili_731_pending_assets.py
+      - name: Install Python binding and capture public assets
+        run: |
+          python -m pip install --no-cache-dir playwright==1.56.0
+          python scripts/recovery/capture_jili_731_pending_assets.py
       - name: Commit verified assets and report
         if: always()
         run: |
