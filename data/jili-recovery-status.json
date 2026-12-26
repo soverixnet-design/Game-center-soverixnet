@@ -29,7 +29,11 @@
         "public_game_manifest_accessible",
         "one_public_import_asset_pack_preserved",
         "partial_client_assets_committed_to_recovery_repo",
-        "remaining_import_packs_and_native_assets_not_verified"
+        "remaining_import_packs_and_native_assets_not_verified",
+        "game_zip_bundle_preserved",
+        "all_9_import_pack_payloads_accounted_for",
+        "21_native_zip_assets_inventoried",
+        "cocos_runtime_preserved"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -46,7 +50,15 @@
         "nativeAssetSampleHTTP404": true,
         "packageComplete": false,
         "playableVerified": false,
-        "repositoryPath": "recovery/794/"
+        "repositoryPath": "recovery/794/",
+        "gameBundleZipPreserved": true,
+        "gameBundleZipPath": "recovery/794/assets/game/game.ab553.zip",
+        "gameBundleZipBytes": 152899,
+        "gameZipArchiveEntryCount": 29,
+        "gameZipImportBinaryEntries": 8,
+        "gameZipNativeBinaryEntries": 21,
+        "allImportPackPayloadsCovered": true,
+        "notes": "Public game ZIP, game manifest, game loader and Cocos runtime are preserved. ZIP inventory contains 8 import binary packs and 21 native assets. Together with the previously saved large JSON import pack, all 9 manifest import-pack entries are now accounted for. 366 native versions are referenced; only 21 ZIP native files are inventoried. Full native reconciliation and standalone gameplay test remain outstanding."
       }
     },
     {
@@ -125,18 +137,38 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/W8rpE06EPWXiaxZbY99rlko8juEtauvOPz1Z0qTI.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/00jgJFaOVLVONYPZgvwHWAdhjaMBjAUNlksM7r2I.png",
-      "recoveryStatus": "trial_page_observed_package_not_recovered",
+      "recoveryStatus": "partial_public_client_assets_preserved_in_repo_incomplete",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
       "evidence": [
-        "public_trial_page_fetch_completed"
+        "public_trial_page_fetch_completed",
+        "game_zip_bundle_preserved",
+        "game_manifest_preserved",
+        "game_loader_preserved",
+        "large_import_pack_preserved",
+        "cocos_runtime_preserved"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
-      "trialRoute": "https://jiligames.com/PlusTrial/731/en-US"
+      "trialRoute": "https://jiligames.com/PlusTrial/731/en-US",
+      "recoveryNotes": {
+        "engine": "Cocos Creator 3.x",
+        "manifestUUIDs": 584,
+        "importPackCount": 6,
+        "accessibleImportPacks": 1,
+        "zipImportBinaryPacks": 5,
+        "nativeAssetReferences": 274,
+        "zipNativeAssets": 25,
+        "packageComplete": false,
+        "playableVerified": false,
+        "repositoryPath": "recovery/731/",
+        "gameBundleZipPreserved": true,
+        "gameBundleZipBytes": 279410,
+        "notes": "Public game ZIP, manifest, loader, Cocos runtime, Spine WASM, and first large import JSON are preserved. ZIP inventory contains 5 import binary packs and 25 native assets, accounting for all 6 import pack entries together with the large JSON import resource. 274 native versions are referenced; 25 ZIP native files inventoried. Full native reconciliation and standalone gameplay test remain outstanding."
+      }
     },
     {
       "catalogueId": 719,
@@ -144,18 +176,37 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/iUJth3TNBTqcfZ4WQFcHQ4t2SqJxJdVOEXxiumH0.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/UKHcTUcMytWkiApIdk7U3VnVU24lXU5DUGhW6vfA.png",
-      "recoveryStatus": "trial_page_observed_package_not_recovered",
+      "recoveryStatus": "partial_public_client_assets_preserved_in_repo_incomplete",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
       "evidence": [
-        "public_trial_page_fetch_completed"
+        "public_trial_page_fetch_completed",
+        "game_manifest_preserved",
+        "game_loader_preserved",
+        "large_import_pack_preserved",
+        "cocos_runtime_preserved",
+        "spine_and_meshopt_wasm_preserved"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
-      "trialRoute": "https://jiligames.com/PlusTrial/719/en-US"
+      "trialRoute": "https://jiligames.com/PlusTrial/719/en-US",
+      "recoveryNotes": {
+        "engine": "Cocos Creator 3.x",
+        "repositoryPath": "recovery/719/",
+        "gameManifestPreserved": true,
+        "gameLoaderPreserved": true,
+        "largeImportPackPreserved": true,
+        "cocosRuntimePreserved": true,
+        "spineWasmPreserved": true,
+        "meshoptWasmPreserved": true,
+        "gameZipBundleObserved": false,
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": "Public game manifest, loader, 1.59 MB import JSON, Cocos runtime, Spine WASM and Meshopt WASM are preserved. No game ZIP was captured in the initial network pass; continue probing the public launch flow and remaining native/import resources. Native manifest reconciliation and standalone gameplay test remain outstanding."
+      }
     },
     {
       "catalogueId": 709,
