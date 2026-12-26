@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Probe JILI 731 exact Cocos native URLs using custom extensions from the import pack."""
+# Trigger workflow after its workflow definition is committed.
 import concurrent.futures
 import hashlib
 import json
