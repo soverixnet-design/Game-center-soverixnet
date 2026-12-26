@@ -8,31 +8,60 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: read
 concurrency:
   group: jili-trial-route-public-capture
   cancel-in-progress: false
 jobs:
   capture:
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6]
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 12
     steps:
       - name: Checkout recovery branch
         uses: actions/checkout@v4
         with:
           ref: jili-catalog-inventory
-          fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - name: Install Playwright
         run: |
-          python -m pip install --upgrade pip
           python -m pip install playwright
-          python -m playwright install --with-deps chromium
-      - name: Capture public assets across all trial routes
+          python -m playwright install chromium
+      - name: Capture shard public assets
+        env:
+          JILI_SHARD_INDEX: ${{ matrix.shard }}
+          JILI_SHARD_COUNT: "7"
         run: python scripts/recovery/capture_jili_trial_routes.py
-      - name: Commit captured files and reports
+      - name: Upload shard capture
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-capture-shard-${{ matrix.shard }}
+          path: recovery/trial-captures/
+          if-no-files-found: error
+          retention-days: 7
+  commit:
+    needs: capture
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout recovery branch
+        uses: actions/checkout@v4
+        with:
+          ref: jili-catalog-inventory
+          fetch-depth: 0
+      - name: Download all shard captures
+        uses: actions/download-artifact@v4
+        with:
+          pattern: jili-capture-shard-*
+          path: recovery/trial-captures/
+          merge-multiple: true
+      - name: Commit recovered public files and reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -40,6 +69,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No public assets captured."
           else
-            git commit -m "Capture public JILI trial-route assets"
+            git commit -m "Capture JILI trial-route public assets in parallel shards"
             git push origin HEAD:jili-catalog-inventory
           fi
