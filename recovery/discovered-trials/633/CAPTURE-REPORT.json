@@ -2,7 +2,7 @@
   "catalogue_id": 633,
   "title": "Gallina Fortunata",
   "trial_url": "https://jiligames.com/PlusTrial/633/en-US",
-  "final_url": "https://casino-wbgame.jiligames.com/gallinafortunata/&lang=en-US&legalLang=true&gameId=633&loginFrom=trial&gs=1afafaflj&domain_platform=moc.semagilij.mroftalp-tolsbw-tau&domain_gs=1afafaflj&be=moc.2afafaflj.ipabewbw-tau&iu=true&apiId=2&demo=true&skin=0",
+  "final_url": "https://casino-wbgame.jiligames.com/gallinafortunata/",
   "http_status": 200,
   "page_title": "",
   "browser_canvas_verified": false,
@@ -52,5 +52,5 @@
   ],
   "errors": [],
   "complete_package_verified": false,
-  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted. Redirect query parameters are intentionally omitted from this committed report."
 }
