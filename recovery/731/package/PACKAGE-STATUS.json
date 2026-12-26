@@ -95,5 +95,9 @@
     "Local reconstructed package browser boot was verified with the Cocos Game.scene load event, zero local HTTP 404s and zero page errors; no SSO key or provider session was used.",
     "The official public trial also emitted the Game.scene load event in a read-only browser smoke test.",
     "This is not yet a standalone playable build; provider-authorized launch integration and actual gameplay remain unverified."
-  ]
+  ],
+  "aeonImportRecoveryRun": 52005724198,
+  "aeonImportFilesRecovered": 21,
+  "aeonImportBytesRecovered": 7877929,
+  "aeonImportRecoveryReport": "recovery/731/aeon-import-recovery/AEON-IMPORT-RECOVERY-REPORT.json"
 }
