@@ -8,9 +8,9 @@
     "uniqueIds": 276,
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
-    "partialAssetRecoveries": 7,
-    "trialPagesObserved": 32,
-    "catalogueOnly": 238
+    "partialAssetRecoveries": 8,
+    "trialPagesObserved": 33,
+    "catalogueOnly": 237
   },
   "games": [
     {
@@ -325,7 +325,17 @@
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
-      "trialRoute": "https://jiligames.com/PlusTrial/695/en-US"
+      "trialRoute": "https://jiligames.com/PlusTrial/695/en-US",
+      "recoveryNotes": {
+        "firecrawlNetworkCapturePath": "recovery/695/firecrawl-network/SOURCE-BUNDLE.json",
+        "firecrawlNetworkCapturedFiles": 16,
+        "firecrawlNetworkCaptureCommit": "628442113157c9697597b32c6d07fa3304cbbe07",
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": [
+          "16 public initial-load text source/config responses saved in SOURCE-BUNDLE.json; binary WASM payloads excluded pending byte-safe capture; no gameplay test."
+        ]
+      }
     },
     {
       "catalogueId": 652,
@@ -4240,6 +4250,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26",
-  "auditNote": "JILI 719 Grand Golden Treasure: public initial-load source capture saved and indexed; partial only, no gameplay test."
+  "auditUpdatedAt": "2026-12-26T15:27:15.143Z",
+  "auditNote": "Added partial public network source capture for JILI 695; no standalone package or gameplay verification claimed."
 }
