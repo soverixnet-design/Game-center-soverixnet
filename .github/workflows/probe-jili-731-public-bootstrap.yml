@@ -156,12 +156,80 @@ jobs:
           (ROOT/"RECOVERY-REPORT.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
           print(json.dumps(report["summary"],indent=2))
           PY
+      - name: Recover public aeon import packs
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import base64, concurrent.futures, hashlib, json, urllib.request
+          from pathlib import Path
+          from datetime import datetime, timezone
+          BASE="https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/"
+          ROOT=Path("recovery/731/public-bootstrap/aeon/3.8/web-mobile")
+          UA="Mozilla/5.0 (compatible; JILI-Public-Asset-Recovery/1.2)"
+          report={"game":731,"date":datetime.now(timezone.utc).date().isoformat(),"scope":"Public unauthenticated GET only; static Cocos aeon bundle import files; no credentials, cookies, sessions, wagers or API actions.","bundles":[],"assets":[]}
+          def get(url):
+            req=urllib.request.Request(url,headers={"User-Agent":UA,"Accept":"*/*"})
+            with urllib.request.urlopen(req,timeout=25) as res:
+              data=res.read(25*1024*1024+1)
+              if len(data)>25*1024*1024: raise ValueError("response exceeds 25 MiB")
+              return res.status,data,res.headers.get("Content-Type","")
+          def decode_uuid(s):
+            raw=base64.b64decode(s+"="*((4-len(s)%4)%4),validate=True)
+            if len(raw)!=16: raise ValueError("not a compact UUID")
+            h=raw.hex()
+            return f"{h[:8]}-{h[8:12]}-{h[12:16]}-{h[16:20]}-{h[20:]}"
+          status,body,_=get(BASE+"assets/versions.json")
+          if status!=200: raise SystemExit("aeon versions.json not HTTP 200")
+          versions=json.loads(body.decode())
+          version_file=ROOT/"assets/versions.json"; version_file.parent.mkdir(parents=True,exist_ok=True); version_file.write_bytes(body)
+          configs=[]
+          for name,ver in sorted(versions.items()):
+            if not (name=="aeon" or name.startswith("aeon-") or name in ("main","internal","game")): continue
+            try:
+              st,data,ct=get(BASE+f"assets/{name}/config.{ver}.json")
+              cfg=json.loads(data.decode())
+              dest=ROOT/"assets"/name/f"config.{ver}.json"; dest.parent.mkdir(parents=True,exist_ok=True); dest.write_bytes(data)
+              configs.append((name,cfg))
+              report["bundles"].append({"name":name,"version":ver,"status":st,"bytes":len(data),"sha256":hashlib.sha256(data).hexdigest(),"uuidCount":len(cfg.get("uuids",[])),"importPairs":len(cfg.get("versions",{}).get("import",[]))//2,"nativePairs":len(cfg.get("versions",{}).get("native",[]))//2})
+            except Exception as e: report["bundles"].append({"name":name,"version":ver,"status":None,"error":str(e)})
+          tasks=[]
+          for name,cfg in configs:
+            uuids=cfg.get("uuids",[]); pairs=cfg.get("versions",{}).get("import",[])
+            for i in range(0,len(pairs)-1,2):
+              idx,h=pairs[i],str(pairs[i+1])
+              if not isinstance(idx,int) or idx<0 or idx>=len(uuids):
+                report["assets"].append({"bundle":name,"index":idx,"status":None,"error":"uuid index out of range"}); continue
+              aid=str(uuids[idx]); candidates=[]
+              if len(aid)==22:
+                try:
+                  uid=decode_uuid(aid); candidates.append((f"import/{uid[:2]}/{uid}.{h}.json","decoded-uuid"))
+                except Exception: pass
+              if len(aid)>=2: candidates.append((f"import/{aid[:2]}/{aid}.{h}.json","raw-id"))
+              seen=set(); candidates=[x for x in candidates if not (x[0] in seen or seen.add(x[0]))]
+              tasks.append((name,aid,h,candidates))
+          def fetch_one(task):
+            name,aid,h,candidates=task; attempts=[]
+            for rel,kind in candidates:
+              try:
+                st,data,ct=get(BASE+f"assets/{name}/{rel}"); attempts.append({"kind":kind,"path":rel,"status":st})
+                if st==200:
+                  dest=ROOT/"assets"/name/rel; dest.parent.mkdir(parents=True,exist_ok=True); dest.write_bytes(data)
+                  return {"bundle":name,"assetId":aid,"version":h,"status":200,"saved":True,"path":str(dest.relative_to(ROOT)),"bytes":len(data),"sha256":hashlib.sha256(data).hexdigest(),"contentType":ct,"attempts":attempts}
+              except Exception as e: attempts.append({"kind":kind,"path":rel,"status":None,"error":str(e)})
+            return {"bundle":name,"assetId":aid,"version":h,"status":None,"saved":False,"attempts":attempts}
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+            report["assets"].extend(pool.map(fetch_one,tasks))
+          report["summary"]={"bundleConfigsFetched":sum(x.get("status")==200 for x in report["bundles"]),"bundleConfigsExpected":len(configs),"importReferences":len(tasks),"importFilesSaved":sum(x.get("saved") for x in report["assets"]),"importFilesUnresolved":sum(not x.get("saved") for x in report["assets"]),"bytesSaved":sum(x.get("bytes",0) for x in report["assets"])}
+          out=Path("recovery/731/aeon-import-recovery/AEON-IMPORT-RECOVERY-REPORT.json"); out.parent.mkdir(parents=True,exist_ok=True); out.write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\\n")
+          print(json.dumps(report["summary"],indent=2))
+          if report["summary"]["importFilesSaved"]==0: raise SystemExit("No public aeon import files recovered")
+          PY
       - name: Commit recovered public bootstrap files
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recovery/731/public-bootstrap/
+          git add recovery/731/public-bootstrap/ recovery/731/aeon-import-recovery/
           if git diff --cached --quiet; then
             echo "No new public bootstrap bytes to commit."
           else
