@@ -8,9 +8,9 @@
     "uniqueIds": 276,
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
-    "partialAssetRecoveries": 8,
-    "trialPagesObserved": 33,
-    "catalogueOnly": 237
+    "partialAssetRecoveries": 9,
+    "trialPagesObserved": 34,
+    "catalogueOnly": 236
   },
   "games": [
     {
@@ -354,7 +354,17 @@
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
-      "trialRoute": "https://jiligames.com/PlusTrial/652/en-US"
+      "trialRoute": "https://jiligames.com/PlusTrial/652/en-US",
+      "recoveryNotes": {
+        "firecrawlNetworkCapturePath": "recovery/652/firecrawl-network/SOURCE-BUNDLE.json",
+        "firecrawlNetworkCapturedFiles": 17,
+        "firecrawlNetworkCaptureCommit": "6019fb9884976893a5f59c6b145e5c17e7716df5",
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": [
+          "17 public initial-load text source/config responses saved in SOURCE-BUNDLE.json; binary payloads excluded pending byte-safe capture; no gameplay test."
+        ]
+      }
     },
     {
       "catalogueId": 636,
@@ -4250,6 +4260,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T15:27:15.143Z",
-  "auditNote": "Added partial public network source capture for JILI 695; no standalone package or gameplay verification claimed."
+  "auditUpdatedAt": "2026-12-26T15:27:46.600Z",
+  "auditNote": "Added partial public network source capture for JILI 652; no standalone package or gameplay verification claimed."
 }
