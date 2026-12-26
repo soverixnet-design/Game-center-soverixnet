@@ -9,8 +9,8 @@
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
     "partialAssetRecoveries": 6,
-    "trialPagesObserved": 45,
-    "catalogueOnly": 231
+    "trialPagesObserved": 50,
+    "catalogueOnly": 226
   },
   "games": [
     {
@@ -2059,13 +2059,33 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/fYyVJakEZWRoyjVptM1SuABMTy0VkaCUaUXEmvRs.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Zsj2cUPi9FTco1O4iYHwzMoKuibwDoKbcvs4msny.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_public_static_assets_captured_http200_sha256_verified_2026_12_27",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/526/en-US",
+      "recoveryNotes": {
+        "publicTrialCapture": {
+          "reportPath": "recovery/discovered-trials/526/CAPTURE-REPORT.json",
+          "files": 5,
+          "sourceBytes": 47667,
+          "httpStatus": 200,
+          "sha256PerFile": true,
+          "anonymousPublicStaticAssetsOnly": true,
+          "completePackageVerified": false,
+          "gameplayVerified": false
+        }
+      }
     },
     {
       "catalogueId": 541,
@@ -2073,13 +2093,33 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/TREZLEDRsvmgP8rM9IhU0fnqbsr89QWNF9xgL1eE.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/QAR833S7SmGiTW07LQEvIbeQ2WSJuOEHDp1THJdE.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_public_static_assets_captured_http200_sha256_verified_2026_12_27",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/541/en-US",
+      "recoveryNotes": {
+        "publicTrialCapture": {
+          "reportPath": "recovery/discovered-trials/541/CAPTURE-REPORT.json",
+          "files": 5,
+          "sourceBytes": 46249,
+          "httpStatus": 200,
+          "sha256PerFile": true,
+          "anonymousPublicStaticAssetsOnly": true,
+          "completePackageVerified": false,
+          "gameplayVerified": false
+        }
+      }
     },
     {
       "catalogueId": 495,
@@ -2087,13 +2127,33 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1HsTJJ5euUB5Zg8uMc9aOii8jsFqJDdrlf1wiJLA.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/yIOSz8dzGeMva26CTpxTQ1FhUVNmdHZW4kl8sfVI.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_public_static_assets_captured_http200_sha256_verified_2026_12_27",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/495/en-US",
+      "recoveryNotes": {
+        "publicTrialCapture": {
+          "reportPath": "recovery/discovered-trials/495/CAPTURE-REPORT.json",
+          "files": 5,
+          "sourceBytes": 51575,
+          "httpStatus": 200,
+          "sha256PerFile": true,
+          "anonymousPublicStaticAssetsOnly": true,
+          "completePackageVerified": false,
+          "gameplayVerified": false
+        }
+      }
     },
     {
       "catalogueId": 529,
@@ -2101,13 +2161,33 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/4XEcSp4y411qGQMy0cg5uKzdVGADyrcbRaMlPDOh.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/z8tZ5HVyHaEsK5C4whbvjBhwLkKN42St0BD8a1zh.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_public_static_assets_captured_http200_sha256_verified_2026_12_27",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/529/en-US",
+      "recoveryNotes": {
+        "publicTrialCapture": {
+          "reportPath": "recovery/discovered-trials/529/CAPTURE-REPORT.json",
+          "files": 5,
+          "sourceBytes": 51681,
+          "httpStatus": 200,
+          "sha256PerFile": true,
+          "anonymousPublicStaticAssetsOnly": true,
+          "completePackageVerified": false,
+          "gameplayVerified": false
+        }
+      }
     },
     {
       "catalogueId": 736,
@@ -2115,13 +2195,33 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/zN6WbtRw1pLejLspV831L5XNEGeSnk8w9EQnlydJ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/O9tp3tRV04TTmH9I0rSw6l2iakvN6FdINolIaNNE.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_public_static_assets_captured_http200_sha256_verified_2026_12_27",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/736/en-US",
+      "recoveryNotes": {
+        "publicTrialCapture": {
+          "reportPath": "recovery/discovered-trials/736/CAPTURE-REPORT.json",
+          "files": 5,
+          "sourceBytes": 39380,
+          "httpStatus": 200,
+          "sha256PerFile": true,
+          "anonymousPublicStaticAssetsOnly": true,
+          "completePackageVerified": false,
+          "gameplayVerified": false
+        }
+      }
     },
     {
       "catalogueId": 637,
@@ -5210,6 +5310,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-27T00:00:00Z",
-  "auditNote": "Additional anonymous public JILI trial captures verified: Game 536 Lucky Jaguar 2 (5 files, 46,245 bytes), 545 Clover Coins 3x3 (4, 48,946), 586 Party Ape (5, 44,599), 698 Frog Dash (4, 37,830). All HTTP 200 with per-file SHA-256 records. Game 545 redirect URL sanitized. No complete package, authorized launch integration, canvas boot, or gameplay verified."
+  "auditUpdatedAt": "2026-12-27T00:10:00Z",
+  "auditNote": "Additional anonymous public JILI trial captures verified: Game 526 10 Sparkling Crown (5 files, 47,667 bytes), 541 Money Pot DELUXE (5, 46,249), 495 Boxing King Title Match (5, 51,575), 529 Joker Coins (5, 51,681), 736 Jackpot Fishing 2 (5, 39,380). All HTTP 200, zero capture errors, per-file SHA-256 valid. URL redirect parameters absent. No complete package or gameplay verified."
 }
