@@ -117,7 +117,12 @@
         "spine_wasm_http200_captured_base64",
         "three_main_native_responses_http200_captured_base64",
         "nine_import_or_config_responses_captured",
-        "full_native_reference_mapping_not_completed"
+        "full_native_reference_mapping_not_completed",
+        "fresh_manifest_audit_2026_12_26",
+        "game_config_820_uuid_slots",
+        "game_config_345_native_version_entries",
+        "game_config_415_import_version_entries",
+        "game_config_import_pack_groups_counted"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -136,7 +141,7 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "Existing recovery includes 44/45 standalone JSON import packs and a previously extracted 18-entry 95,206-byte ZIP. A fresh public trial network capture has now been preserved separately with 20 responses, including a newer 126,944-character Base64 game ZIP response, 273,568-character Base64 Spine WASM response, three main native responses and nine config/import JSON responses. New ZIP has not yet been decoded/extracted; 345 native manifest references have not been fully mapped. No gameplay test; package completeness and playability remain false.",
+        "notes": "Fresh 20-response public network capture saved separately. Parsed game config confirms 820 UUID slots, 345 native version entries, 415 import version entries and 45 import pack groups. Game ZIP and Spine WASM are captured Base64 but not yet decoded/extracted; only three main native responses were observed, and the 345 native entries are not fully mapped. No gameplay verification.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
@@ -188,6 +193,17 @@
           "importJsonResponses": 9,
           "sha256": "pending",
           "standalonePackageComplete": false,
+          "playableVerified": false
+        },
+        "manifestAudit": {
+          "path": "recovery/737/firecrawl-capture/MANIFEST-AUDIT-2026-12-26.json",
+          "commit": "8a591d9c666e9550a7b9787776340e2503eb31e5",
+          "uuidSlots": 820,
+          "nativeVersionEntries": 345,
+          "importVersionEntries": 415,
+          "importPackGroups": 45,
+          "allNativeAssetsMapped": false,
+          "packageComplete": false,
           "playableVerified": false
         }
       }
@@ -4302,6 +4318,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T19:30:00Z",
-  "auditNote": "Saved a fresh 20-response JILI 737 public asset capture including a newer game ZIP, Spine WASM, three main native responses and nine JSON responses; full extraction and native reference mapping remain pending."
+  "auditUpdatedAt": "2026-12-26T19:45:00Z",
+  "auditNote": "Added a manifest audit for JILI 737: 820 UUID slots, 345 native version entries, 415 import version entries and import pack-group count; full binary extraction and native mapping remain pending."
 }
