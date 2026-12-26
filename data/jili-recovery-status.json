@@ -8,9 +8,9 @@
     "uniqueIds": 276,
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
-    "partialAssetRecoveries": 5,
+    "partialAssetRecoveries": 6,
     "trialPagesObserved": 31,
-    "catalogueOnly": 240
+    "catalogueOnly": 239
   },
   "games": [
     {
@@ -274,18 +274,31 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/aFrXEnpXdllrn9eHgnbrfUS8oPqasxcMlkYzOX2E.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/oISYbuJeEjv9DfttjGer2pJj31KzOZ9ISiRRlta5.png",
-      "recoveryStatus": "trial_page_observed_package_not_recovered",
+      "recoveryStatus": "partial_public_client_assets_preserved_in_repo_incomplete",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
       "evidence": [
-        "public_trial_page_fetch_completed"
+        "public_trial_page_fetch_completed",
+        "firecrawl_public_network_capture_saved",
+        "14_public_static_client_source_and_asset_files_committed",
+        "cocos_runtime_preserved",
+        "spine_wasm_preserved",
+        "internal_import_json_preserved"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
-      "trialRoute": "https://jiligames.com/PlusTrial/705/en-US"
+      "trialRoute": "https://jiligames.com/PlusTrial/705/en-US",
+      "recoveryNotes": {
+        "firecrawlCapturePath": "recovery/705/firecrawl-capture/",
+        "firecrawlCapturedFiles": 14,
+        "firecrawlCaptureInventory": "recovery/705/firecrawl-capture/NETWORK-CAPTURE-INVENTORY.json",
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": "14 public static initial-load files saved: Cocos runtime, loader/application scripts, settings, internal config/index/import JSON and Spine WASM. SSO/query URLs, HTML, APIs and placeholder logos excluded. Native and lazy-loaded game assets remain unresolved. No gameplay testing performed."
+      }
     },
     {
       "catalogueId": 695,
@@ -4220,5 +4233,5 @@
     }
   ],
   "auditUpdatedAt": "2026-12-26",
-  "auditNote": "Added verified partial public static network capture for JILI 709 Lucky Caramelo; package completeness and playable status remain false."
+  "auditNote": "Added verified partial public static network captures for JILI 709 Lucky Caramelo and 705 Storm of Seth 2; neither package is complete or gameplay verified."
 }
