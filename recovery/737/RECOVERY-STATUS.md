@@ -43,11 +43,10 @@ All listed resources returned HTTP 200 during the public trial-page inspection. 
 - Main manifest and its single declared import pack were preserved.
 - Internal manifest and its single import pack are preserved in the repository.
 - Native asset references remain incomplete.
-- The game-specific `game` bundle is now recovered partially: its manifest, loader and 44 of 45 declared import packs are preserved.
-- No gameplay test was performed; this is **not** a complete or playable package.
+- The game-specific `game` bundle is partially recovered: manifest, loader, 44 of 45 declared standalone import packs, and a ZIP archive containing 5 import binary packs plus 13 native files.
+- No independent gameplay test has been performed; this is **not** a complete or playable package.
 
 Transient SSO query strings were intentionally not stored or reused. No authentication or access controls were bypassed.
-
 
 ## Additional files preserved in the next pass
 
@@ -58,45 +57,29 @@ Transient SSO query strings were intentionally not stored or reused. No authenti
 - `assets/internal/import/0c/0ca60d3e4.828c7.json` — 158,889 bytes.
 - `assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.47bbc.webp` — 92 bytes (captured response representation; verify actual binary decoding before runtime use).
 
-These are preserved client resources, not proof of a complete game package. The main game-specific bundle, full native asset set, launch configuration and an end-to-end gameplay test remain outstanding.
-
+These are preserved client resources, not proof of a complete game package. The full native asset set, launch configuration and an end-to-end gameplay test remain outstanding.
 
 ## Game bundle resources preserved — 2026-12-26
 
-The public Cocos `game` bundle manifest `assets/game/config.2f8ed.json` was accessible (HTTP 200) and declares 820 UUID entries. The game loader `assets/game/index.2f8ed.js` and 44 of 45 declared game import packs were preserved. One declared pack (`095e6da4e.68034.json`) returned HTTP 404. The manifest lists 345 native versions; 2 native resources have been captured so far. The native resources were captured as base64 text and require binary decoding before runtime use.
+The public Cocos `game` bundle manifest `assets/game/config.2f8ed.json` was accessible (HTTP 200) and declares 820 UUID entries. The game loader `assets/game/index.2f8ed.js` and 44 of 45 declared game import packs were preserved as standalone JSON files. One declared pack (`095e6da4e.68034.json`) returned HTTP 404 as a standalone endpoint. The manifest lists 345 native versions; 2 native resources had previously been captured as base64 text and require decoding/verification.
 
-**Status:** substantially expanded partial client recovery; still not a complete or playable package. Manifest-to-file reconciliation, remaining native resources, launch requirements, and end-to-end gameplay validation remain outstanding. Temporary SSO query parameters were not saved or reused.
+## ZIP extraction completed and verified — 2026-12-26
 
+GitHub Actions run `51951669254` completed successfully. The extraction step and commit step both passed.
 
-## Import-pack inventory update
+- Archive: `recovery/737/assets/game/game.2f8ed.zip` (95,206 bytes).
+- Entries extracted: **18 of 18**.
+- Total extracted bytes: **363,465**.
+- ZIP entry sizes were checked against the inventory before writing.
+- SHA-256 checksums were generated for every extracted file and saved in `GAME-ZIP-ENTRY-INVENTORY.json`.
+- Extracted files are committed under `recovery/737/extracted/`.
+- The 18 entries comprise 5 import binary packs and 13 native `.bin`/`.plist` files.
+- The import payload `095e6da4e.68034.bin` is present inside the ZIP even though its standalone JSON URL returned 404.
 
-- Declared game import packs: 45.
-- Publicly retrieved and preserved: 44.
-- Unavailable on the public static path (HTTP 404): `assets/game/import/09/095e6da4e.68034.json`.
-- Native versions referenced by the game manifest: 345.
-- Native resources preserved so far: 2 (captured as base64 text; decode/verify before runtime use).
+This extraction verifies the archive contents and byte sizes, not the correctness of decoding every Cocos asset or the ability to launch/play the game. The manifest references 345 native versions; the 13 native ZIP entries are only a subset. Full native-resource reconciliation and an end-to-end gameplay test remain outstanding.
 
-The 44 preserved import resources are stored under `recovery/737/assets/game/import/`. The one 404 resource is marked missing rather than fabricated.
-
-
-## Full game ZIP bundle captured — 2026-12-26
-
-The public free-trial browser session reached the live Cocos canvas and exposed the actual game bundle archive at `assets/game/game.2f8ed.zip`. The archive was captured from the public network response and committed as a **binary Git blob** at `recovery/737/assets/game/game.2f8ed.zip` (95,206 bytes). This is the first preserved complete ZIP bundle resource for this title; it has not yet been unpacked and reconciled against every manifest reference, so the full client package is not yet marked complete.
-
-The manifest declares 45 import packs. 44 corresponding JSON packs are preserved in the repository; `assets/game/import/09/095e6da4e.68034.json` returned HTTP 404 from both public host variants tested. The manifest references 345 native versions; 2 native files are preserved so far. The trial browser also loaded the Cocos runtime and Spine WASM. No session credential or token was stored.
-
-**Next verification:** unpack the ZIP, compare its contents with the 820-UUID manifest, retrieve the remaining native assets from the live public resource list, and perform an independent local launch test. The package remains partial until those checks pass.
-
-
-## ZIP contents verified in the live browser — 2026-12-26
-
-The browser's loaded `fflate` library successfully opened `game.2f8ed.zip` in memory. The archive contains 18 entries totaling 363465 uncompressed bytes: 5 import `.bin` packs and 13 native `.bin`/`.plist` assets. Crucially, the import payload whose standalone JSON URL returned HTTP 404 (`095e6da4e.68034`) is present inside the archive as `import/09/095e6da4e.68034.bin`. Therefore the payload is not considered missing; the standalone JSON endpoint is unavailable, but its matching binary payload is preserved inside the ZIP.
-
-The archive itself is committed as a binary file. Its 19 entries have been inventoried in `GAME-ZIP-ENTRY-INVENTORY.json`; they have not yet been expanded into individual repository files. The game's manifest references 345 native versions, so archive extraction and full native-resource reconciliation remain necessary. The game is still marked partial and not independently playable-tested.
-
-
-## Native asset recovery follow-up (2026-12-26)
+## Native asset recovery follow-up
 
 - Generated `NATIVE-ASSET-INVENTORY.json` directly from the recovered Cocos game manifest: 345 native asset references, all 345 UUIDs unique.
 - The inventory records each UUID, version hash, resource path and Cocos resource type. File extensions are deliberately left unresolved until confirmed from the bundle runtime mapping or a successful public fetch; no guessed binary files are presented as recovered.
-- Native asset fetching could not continue in this run because the connected Firecrawl account returned an insufficient-credits response before the requests were executed. No additional native resources were retrieved in this run.
+- Additional native asset fetching was blocked in the prior run because the connected Firecrawl account returned an insufficient-credits response. No claim is made that all 345 native assets are recovered.
