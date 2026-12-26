@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Discover additional anonymous JILI trial routes and preserve public static assets."""
+"""Discover additional anonymous JILI trial routes and preserve public static assets.\nThis scanner is intentionally non-interactive and never starts a round."""
 from __future__ import annotations
 import hashlib, json, os, re
 from pathlib import Path
