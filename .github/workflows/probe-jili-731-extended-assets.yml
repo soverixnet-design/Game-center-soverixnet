@@ -1,0 +1,36 @@
+name: JILI 731 extended public native probe
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/probe-jili-731-extended-assets.yml"
+      - "scripts/recovery/probe_jili_731_extended_assets.py"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: jili-731-extended-probe
+  cancel-in-progress: true
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe additional public extensions
+        run: python scripts/recovery/probe_jili_731_extended_assets.py
+      - name: Commit verified public candidates and report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/731/recovered-native/extended-probe/
+          if git diff --cached --quiet; then
+            echo "No additional public candidates were saved."
+          else
+            git commit -m "Probe additional JILI 731 public native assets"
+            git push
+          fi
