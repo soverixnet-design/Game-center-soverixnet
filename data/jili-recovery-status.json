@@ -128,7 +128,10 @@
         "zip_inventory_verified_18_entries",
         "zip_confirmed_duplicate_of_prior_95206_byte_capture",
         "spine_wasm_downloaded_http200_sha256_verified",
-        "345_native_manifest_entries_not_fully_recovered"
+        "345_native_manifest_entries_not_fully_recovered",
+        "public_trial_loaded_129_additional_asset_urls_http200",
+        "native_and_import_url_inventory_saved",
+        "full_binary_mirror_pending"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -147,7 +150,7 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "Public ZIP endpoint re-downloaded and audited. It is the same previously known 95,206-byte ZIP (SHA-256 386741571fd8a670cac788cbfd7e1c3afc240f6f4cd8225f064ce4f2b2aef2a8), with 18 entries: 13 native + 5 import, 363,465 uncompressed bytes. Therefore the 126,944-character Base64 response is not a new larger ZIP; it is this same archive. Public Spine WASM separately verified at 205,175 bytes, SHA-256 b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2. Manifest has 345 native references and only 13 are represented in this ZIP; full native recovery remains pending. Binary files are not yet committed as raw GitHub assets; no gameplay test.",
+        "notes": "Public ZIP endpoint re-downloaded and audited. It is the same previously known 95,206-byte ZIP (SHA-256 386741571fd8a670cac788cbfd7e1c3afc240f6f4cd8225f064ce4f2b2aef2a8), with 18 entries: 13 native + 5 import, 363,465 uncompressed bytes. Therefore the 126,944-character Base64 response is not a new larger ZIP; it is this same archive. Public Spine WASM separately verified at 205,175 bytes, SHA-256 b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2. Manifest has 345 native references and only 13 are represented in this ZIP; full native recovery remains pending. Binary files are not yet committed as raw GitHub assets; no gameplay test. Public browser session observed 129 additional HTTP 200 loaded native/import resource URLs (native 58, import 71), inventory saved at recovery/737/firecrawl-capture/NATIVE-IMPORT-LOADED-ASSET-INVENTORY-2026-12-26.json. These are observed loaded requests only; binary payloads are not yet mirrored and all 345 manifest native entries are not yet mapped.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
@@ -224,6 +227,27 @@
           "duplicateOfPriorCapture": true,
           "spineWasmBytes": 205175,
           "spineWasmSha256": "b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2"
+        },
+        "loadedAssetInventory": {
+          "path": "recovery/737/firecrawl-capture/NATIVE-IMPORT-LOADED-ASSET-INVENTORY-2026-12-26.json",
+          "commit": "4001295c4b2f1829eb7dee57c7af286dcbcb87a4",
+          "totalAssets": 129,
+          "byDirectory": {
+            "native": 58,
+            "import": 71
+          },
+          "byContentType": {
+            "application/json; charset=utf-8": 71,
+            "text/bin": 1,
+            "font/ttf": 1,
+            "text/astc": 19,
+            "image/png": 7,
+            "audio/mpeg": 12,
+            "audio/mp4": 18
+          },
+          "reportedTotalBytes": 9960750,
+          "binaryBodiesSaved": false,
+          "all345NativeAssetsMapped": false
         }
       }
     },
@@ -4337,6 +4361,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T20:05:00Z",
-  "auditNote": "Corrected JILI 737 capture interpretation: the new network response was a Base64 encoding of the same prior 95,206-byte ZIP, now independently downloaded and SHA-256 verified. Inventory: 18 entries (13 native, 5 import); Spine WASM separately hash-verified. 345 native manifest entries remain mostly unrecovered."
+  "auditUpdatedAt": "2026-12-26T20:20:00Z",
+  "auditNote": "Saved a 129-resource HTTP 200 URL inventory from the public JILI 737 trial session (native/import resources). Binary mirroring and complete manifest coverage remain pending."
 }
