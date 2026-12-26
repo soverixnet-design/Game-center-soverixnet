@@ -90,14 +90,23 @@ def main():
         if target.is_file():
             data = target.read_bytes()
         else:
-            probe = probe_by_index.get(item["index"])
-            validated = validated_by_index.get(item["index"])
-            if not probe or not validated or not validated.get("valid"):
-                raise SystemExit(f"No verified source for mapped reference index {item['index']}: {item['path']}")
-            data = Path(probe["path"]).read_bytes()
+            # The two independently captured fonts are stored outside the native archive.
+            font_sources = {
+                "2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5.ttf": REC / "recovered-native/bahnschrift.ttf",
+                "62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e.ttf": REC / "recovered-native/MyriadProBold.ttf",
+            }
+            font_source = font_sources.get(Path(item["path"]).name)
+            if font_source and font_source.is_file():
+                data = font_source.read_bytes()
+            else:
+                probe = probe_by_index.get(item["index"])
+                validated = validated_by_index.get(item["index"])
+                if not probe or not validated or not validated.get("valid"):
+                    raise SystemExit(f"No verified source for mapped reference index {item['index']}: {item['path']}")
+                data = Path(probe["path"]).read_bytes()
+                copied_custom.append(item["path"])
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(data)
-            copied_custom.append(item["path"])
         if len(data) != item["bytes"] or sha256(data) != item["sha256"]:
             raise SystemExit(f"Mapped native asset SHA/size mismatch at index {item['index']}: {item['path']}")
 
