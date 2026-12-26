@@ -1,0 +1,72 @@
+name: Probe JILI 731 alternate public asset host
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/probe-jili-731-alt-public-host.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe only publicly referenced static paths
+        run: |
+          python3 <<'PY'
+          import json, hashlib, urllib.request, urllib.error
+          from datetime import datetime, timezone
+
+          hosts = [
+            ("official", "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/"),
+            ("alternate-public-reference", "https://test-wbgame.jlfafafa1.com/"),
+          ]
+          ua = "Mozilla/5.0 (compatible; JILI-Public-Asset-Recovery/1.3)"
+          def get(url):
+            req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "*/*"})
+            try:
+              with urllib.request.urlopen(req, timeout=15) as r:
+                b = r.read(2 * 1024 * 1024 + 1)
+                return {"status": r.status, "bytes": len(b), "sha256": hashlib.sha256(b).hexdigest(), "contentType": r.headers.get("Content-Type",""), "body": b}
+            except urllib.error.HTTPError as e:
+              return {"status": e.code, "bytes": 0, "error": str(e)}
+            except Exception as e:
+              return {"status": None, "bytes": 0, "error": str(e)}
+          out = {"game":731,"date":datetime.now(timezone.utc).isoformat(),"scope":"Unauthenticated public GET only; no cookies, credentials, sessions, provider APIs, bets or transactions.","hosts":[]}
+          for label, base in hosts:
+            versions_url = base + "assets/versions.json"
+            v = get(versions_url)
+            item = {"label":label,"base":base,"versions":{k:x for k,x in v.items() if k!="body"},"checks":[]}
+            if v.get("status") == 200:
+              try:
+                versions = json.loads(v["body"].decode("utf-8"))
+                item["versionKeys"] = sorted(versions.keys())
+                main_ver = versions.get("main")
+                if main_ver:
+                  cfg = get(base + f"assets/main/config.{main_ver}.json")
+                  item["checks"].append({"kind":"main-config","version":main_ver,**{k:x for k,x in cfg.items() if k!="body"}})
+                  if cfg.get("status") == 200:
+                    conf = json.loads(cfg["body"].decode("utf-8"))
+                    uuids = conf.get("uuids",[])
+                    pairs = conf.get("versions",{}).get("import",[])
+                    if len(pairs) >= 2:
+                      ix, ver = pairs[0], str(pairs[1])
+                      aid = str(uuids[ix])
+                      rel = f"assets/main/import/{aid[:2]}/{aid}.{ver}.json"
+                      check = get(base + rel)
+                      item["checks"].append({"kind":"first-main-import-short-id","path":rel,**{k:x for k,x in check.items() if k!="body"}})
+                # Cross-check a known public static asset path from the official recovered package.
+                item["checks"].append({"kind":"known-public-runtime","path":"cocos-js/cc.25ce2.js",**{k:x for k,x in get(base+"cocos-js/cc.25ce2.js").items() if k!="body"}})
+              except Exception as e:
+                item["parseError"] = str(e)
+            out["hosts"].append(item)
+          print(json.dumps(out,indent=2))
+          with open("jili-731-alt-host-probe.json","w") as f: json.dump(out,f,indent=2)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jili-731-alt-host-probe
+          path: jili-731-alt-host-probe.json
+          retention-days: 14
