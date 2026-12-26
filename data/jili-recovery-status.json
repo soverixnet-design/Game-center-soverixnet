@@ -200,6 +200,15 @@
             }
           ],
           "note": "Both font URLs now return HTTP 200. Binary payloads remain unarchived and unverified by SHA-256; native recovery remains 364/366."
+        },
+        "liveConfigVerification": {
+          "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/config.ab553.json",
+          "httpStatus": 200,
+          "verifiedAt": "2026-12-26",
+          "uuidCount": 788,
+          "pathCount": 720,
+          "unresolvedRefsMapped": 2,
+          "notes": "Both unresolved font UUIDs are present in the current live game bundle config with exact paths and native versions. This validates references, not binary preservation."
         }
       }
     },
@@ -725,6 +734,15 @@
             }
           ],
           "note": "URLs are live and return HTTP 200, but binary payloads are not yet preserved or SHA-256 verified; native recovery remains 222/274."
+        },
+        "liveConfigVerification": {
+          "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/config.a8fda.json",
+          "httpStatus": 200,
+          "verifiedAt": "2026-12-26",
+          "uuidCount": 584,
+          "pathCount": 541,
+          "unresolvedRefsMapped": 52,
+          "notes": "All 52 unresolved UUIDs are present in the current live game bundle config, with authoritative native versions and resource paths. This validates the references, not the availability of the missing native payloads."
         }
       }
     },
@@ -4794,6 +4812,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T17:56:00Z",
-  "auditNote": "Chicken Dash Jackpot 794: 364/366 native assets preserved. Both previously missing font URLs (bahnschrift.ttf and MyriadProBold.ttf) now independently return HTTP 200 font/ttf on the public trial origin; binary preservation and SHA-256 verification remain pending. Gameplay remains unverified."
+  "auditUpdatedAt": "2026-12-26T18:12:00Z",
+  "auditNote": "Live public bundle configs verified: Plinko Football 731 config.a8fda.json (584 UUIDs, 541 paths) maps all 52 unresolved references; Chicken Dash Jackpot 794 config.ab553.json (788 UUIDs, 720 paths) maps both missing fonts. Exact font URLs are discoverable and return HTTP 200 font/ttf, but binary payloads are not yet archived or SHA-256 verified. Recovery counts remain unchanged; gameplay unverified."
 }
