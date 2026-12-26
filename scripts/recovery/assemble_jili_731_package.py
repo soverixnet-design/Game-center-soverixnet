@@ -228,7 +228,36 @@ def main():
         "sha256PerFile": True,
         "files": package_files
     }
-    (OUT / "PACKAGE-MANIFEST.json").write_text(json.dumps(package_manifest, indent=2) + "\n")
+    manifest_path = OUT / "PACKAGE-MANIFEST.json"
+    status_path = OUT / "PACKAGE-STATUS.json"
+    # Reconcile status metrics against the exact package inventory. The status
+    # file is included in the manifest; the manifest itself is not.
+    status_data = json.loads(status_path.read_text())
+    status_data["packageFilesBeforeManifest"] = len(package_files)
+    status_data["packageBytesBeforeManifest"] = sum(x["bytes"] for x in package_files)
+    status_data["packageMetricsVerified"] = True
+    for _ in range(5):
+        status_path.write_text(json.dumps(status_data, indent=2) + "\n")
+        package_files = []
+        for path in sorted(p for p in OUT.rglob("*") if p.is_file() and p != manifest_path):
+            data = path.read_bytes()
+            package_files.append({"path": path.relative_to(OUT).as_posix(), "bytes": len(data), "sha256": sha256(data)})
+        new_total = sum(x["bytes"] for x in package_files)
+        if status_data["packageBytesBeforeManifest"] == new_total:
+            break
+        status_data["packageBytesBeforeManifest"] = new_total
+    else:
+        raise SystemExit("Package status byte metric did not converge")
+    package_manifest = {
+        "catalogueId": 731,
+        "title": "Plinko Football",
+        "generatedBy": "scripts/recovery/assemble_jili_731_package.py",
+        "filesBeforeManifest": len(package_files),
+        "totalBytesBeforeManifest": sum(x["bytes"] for x in package_files),
+        "sha256PerFile": True,
+        "files": package_files
+    }
+    manifest_path.write_text(json.dumps(package_manifest, indent=2) + "\n")
 
     print(json.dumps({
         "archiveBytes": len(archive_bytes),
