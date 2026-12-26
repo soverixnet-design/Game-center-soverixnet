@@ -1,0 +1,179 @@
+name: Probe JILI 731 public aeon native assets
+
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/probe-jili-731-aeon-native.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe native files referenced by public Cocos bundle configs
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import json, hashlib, urllib.request, concurrent.futures
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          BASE = "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/"
+          ROOT = Path("recovery/731/public-bootstrap/aeon/3.8/web-mobile")
+          OUT = Path("recovery/731/aeon-native-probe")
+          UA = "Mozilla/5.0 (compatible; JILI-Public-Native-Recovery/1.0)"
+          HEX = "0123456789abcdef"
+          ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/="
+          DECODE = [64] * 123
+          for n, ch in enumerate(ALPHABET[:64]):
+            DECODE[ord(ch)] = n
+
+          def cocos_decode_uuid(value):
+            base = value.split("@", 1)[0]
+            if len(base) != 22:
+              return base
+            out = [base[0], base[1]]
+            for i in range(2, 22, 2):
+              a = DECODE[ord(base[i])] if ord(base[i]) < len(DECODE) else 64
+              b = DECODE[ord(base[i + 1])] if ord(base[i + 1]) < len(DECODE) else 64
+              out.extend((HEX[a >> 2], HEX[((3 & a) << 2) | (b >> 4)], HEX[15 & b]))
+            h = "".join(out)
+            return f"{h[:8]}-{h[8:12]}-{h[12:16]}-{h[16:20]}-{h[20:]}"
+
+          def get(url):
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=20) as res:
+              data = res.read(25 * 1024 * 1024 + 1)
+              if len(data) > 25 * 1024 * 1024:
+                raise ValueError("response exceeds 25 MiB safety limit")
+              return res.status, data, res.headers.get("Content-Type", "")
+
+          versions_status, versions_bytes, _ = get(BASE + "assets/versions.json")
+          if versions_status != 200:
+            raise SystemExit("Public aeon versions manifest unavailable")
+          versions = json.loads(versions_bytes.decode("utf-8"))
+          (ROOT / "assets").mkdir(parents=True, exist_ok=True)
+          (ROOT / "assets/versions.json").write_bytes(versions_bytes)
+
+          report = {
+            "game": 731,
+            "date": datetime.now(timezone.utc).date().isoformat(),
+            "scope": "Public unauthenticated static GET only; no cookies, credentials, sessions, provider APIs, bets, or transactions.",
+            "decoder": "Cocos 3.8 decodeUuid algorithm extracted from recovered public runtime.",
+            "bundles": [],
+            "assets": []
+          }
+          tasks = []
+          allowed = [k for k in versions if k == "aeon" or k.startswith("aeon-") or k in ("main", "internal", "game")]
+          for name in sorted(allowed):
+            ver = versions[name]
+            try:
+              status, cfg_bytes, _ = get(BASE + f"assets/{name}/config.{ver}.json")
+              cfg = json.loads(cfg_bytes.decode("utf-8"))
+              cfg_path = ROOT / "assets" / name / f"config.{ver}.json"
+              cfg_path.parent.mkdir(parents=True, exist_ok=True)
+              cfg_path.write_bytes(cfg_bytes)
+              native_pairs = cfg.get("versions", {}).get("native", [])
+              uuids = cfg.get("uuids", [])
+              types = cfg.get("types", [])
+              paths = cfg.get("paths", {})
+              cconb = set(cfg.get("extensionMap", {}).get(".cconb", []))
+              report["bundles"].append({
+                "name": name, "version": ver, "status": status,
+                "configBytes": len(cfg_bytes), "configSha256": hashlib.sha256(cfg_bytes).hexdigest(),
+                "nativeReferences": len(native_pairs) // 2, "uuidCount": len(uuids)
+              })
+              for i in range(0, len(native_pairs) - 1, 2):
+                ix, asset_ver = native_pairs[i], str(native_pairs[i + 1])
+                if not isinstance(ix, int) or ix < 0 or ix >= len(uuids):
+                  continue
+                aid = str(uuids[ix])
+                decoded = cocos_decode_uuid(aid)
+                path_info = paths.get(str(ix), [])
+                type_index = path_info[1] if len(path_info) > 1 and isinstance(path_info[1], int) else None
+                type_name = types[type_index] if type_index is not None and type_index < len(types) else ""
+                if ix in cconb:
+                  exts = [".cconb"]
+                elif type_name == "cc.AudioClip":
+                  exts = [".mp3", ".ogg", ".wav", ".m4a"]
+                elif type_name in ("cc.ImageAsset", "cc.Texture2D", "cc.SpriteFrame", "cc.SpriteAtlas"):
+                  exts = [".png", ".jpg", ".webp", ".astc", ".pvr", ".pkm", ".jpeg", ".bmp", ".image", ".tiff", ".gif"]
+                elif type_name in ("cc.BitmapFont", "cc.TTFFont"):
+                  exts = [".ttf", ".fnt", ".png"]
+                else:
+                  exts = [".cconb", ".png", ".jpg", ".astc", ".mp3", ".ogg", ".wav", ".json", ".bin"]
+                tasks.append((name, aid, decoded, asset_ver, type_name, exts))
+            except Exception as e:
+              report["bundles"].append({"name": name, "version": ver, "status": None, "error": str(e)})
+
+          def probe(task):
+            name, aid, decoded, asset_ver, type_name, exts = task
+            attempts = []
+            for ext in exts:
+              rel = f"native/{decoded[:2]}/{decoded}.{asset_ver}{ext}"
+              try:
+                status, data, ctype = get(BASE + f"assets/{name}/{rel}")
+                attempts.append({"path": rel, "status": status})
+                if status == 200:
+                  dest = ROOT / "assets" / name / rel
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  dest.write_bytes(data)
+                  return {
+                    "bundle": name, "assetId": aid, "decodedUuid": decoded,
+                    "version": asset_ver, "type": type_name, "saved": True,
+                    "path": str(dest.relative_to(ROOT)), "bytes": len(data),
+                    "sha256": hashlib.sha256(data).hexdigest(),
+                    "contentType": ctype, "attempts": attempts
+                  }
+              except Exception as e:
+                attempts.append({"path": rel, "status": None, "error": str(e)})
+            return {
+              "bundle": name, "assetId": aid, "decodedUuid": decoded,
+              "version": asset_ver, "type": type_name, "saved": False,
+              "attempts": attempts
+            }
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+            report["assets"] = list(pool.map(probe, tasks))
+
+          report["summary"] = {
+            "bundleConfigsFetched": sum(x.get("status") == 200 for x in report["bundles"]),
+            "bundleConfigsExpected": len(allowed),
+            "nativeReferences": len(tasks),
+            "nativeFilesSaved": sum(bool(x.get("saved")) for x in report["assets"]),
+            "nativeFilesUnresolved": sum(not x.get("saved") for x in report["assets"]),
+            "bytesSaved": sum(x.get("bytes", 0) for x in report["assets"])
+          }
+          OUT.mkdir(parents=True, exist_ok=True)
+          (OUT / "AEON-NATIVE-PROBE-REPORT.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
+          print(json.dumps(report["summary"], indent=2))
+          if report["summary"]["bundleConfigsFetched"] == 0:
+            raise SystemExit("No public bundle configs fetched")
+          PY
+      - name: Commit saved public native assets and report
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/731/public-bootstrap/aeon/ recovery/731/aeon-native-probe/
+          if git diff --cached --quiet; then
+            echo "No new public native bytes or report changes."
+          else
+            git commit -m "Recover public JILI 731 aeon native assets"
+            git pull --rebase origin jili-catalog-inventory
+            git push
+          fi
+      - name: Upload native probe report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-731-aeon-native-probe
+          path: recovery/731/aeon-native-probe/AEON-NATIVE-PROBE-REPORT.json
+          if-no-files-found: warn
+          retention-days: 14
