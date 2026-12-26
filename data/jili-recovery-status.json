@@ -122,7 +122,13 @@
         "game_config_820_uuid_slots",
         "game_config_345_native_version_entries",
         "game_config_415_import_version_entries",
-        "game_config_import_pack_groups_counted"
+        "game_config_import_pack_groups_counted",
+        "public_zip_downloaded_http200",
+        "zip_sha256_verified",
+        "zip_inventory_verified_18_entries",
+        "zip_confirmed_duplicate_of_prior_95206_byte_capture",
+        "spine_wasm_downloaded_http200_sha256_verified",
+        "345_native_manifest_entries_not_fully_recovered"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -141,7 +147,7 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "Fresh 20-response public network capture saved separately. Parsed game config confirms 820 UUID slots, 345 native version entries, 415 import version entries and 45 import pack groups. Game ZIP and Spine WASM are captured Base64 but not yet decoded/extracted; only three main native responses were observed, and the 345 native entries are not fully mapped. No gameplay verification.",
+        "notes": "Public ZIP endpoint re-downloaded and audited. It is the same previously known 95,206-byte ZIP (SHA-256 386741571fd8a670cac788cbfd7e1c3afc240f6f4cd8225f064ce4f2b2aef2a8), with 18 entries: 13 native + 5 import, 363,465 uncompressed bytes. Therefore the 126,944-character Base64 response is not a new larger ZIP; it is this same archive. Public Spine WASM separately verified at 205,175 bytes, SHA-256 b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2. Manifest has 345 native references and only 13 are represented in this ZIP; full native recovery remains pending. Binary files are not yet committed as raw GitHub assets; no gameplay test.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
@@ -205,6 +211,19 @@
           "allNativeAssetsMapped": false,
           "packageComplete": false,
           "playableVerified": false
+        },
+        "zipAudit": {
+          "path": "recovery/737/firecrawl-capture/ZIP-EXTRACTION-AUDIT-2026-12-26.json",
+          "commit": "b25ae0e75d3375b777d662b14a3d3148c28079b4",
+          "zipBytes": 95206,
+          "zipSha256": "386741571fd8a670cac788cbfd7e1c3afc240f6f4cd8225f064ce4f2b2aef2a8",
+          "entries": 18,
+          "nativeEntries": 13,
+          "importEntries": 5,
+          "uncompressedBytes": 363465,
+          "duplicateOfPriorCapture": true,
+          "spineWasmBytes": 205175,
+          "spineWasmSha256": "b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2"
         }
       }
     },
@@ -4318,6 +4337,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T19:45:00Z",
-  "auditNote": "Added a manifest audit for JILI 737: 820 UUID slots, 345 native version entries, 415 import version entries and import pack-group count; full binary extraction and native mapping remain pending."
+  "auditUpdatedAt": "2026-12-26T20:05:00Z",
+  "auditNote": "Corrected JILI 737 capture interpretation: the new network response was a Base64 encoding of the same prior 95,206-byte ZIP, now independently downloaded and SHA-256 verified. Inventory: 18 entries (13 native, 5 import); Spine WASM separately hash-verified. 345 native manifest entries remain mostly unrecovered."
 }
