@@ -1,0 +1,181 @@
+{
+  "gameId": 794,
+  "archive": "jili-794-shared-runtime-assets-2026-12-26.zip",
+  "archiveBytes": 345656,
+  "archiveSha256": "39f977373099382ed37cac755963d8aaf87f8b3de3cfa74e399305a8214ccd82",
+  "base64Characters": 460876,
+  "partCount": 1,
+  "parts": [
+    {
+      "index": 1,
+      "path": "/tmp/jili794-shared-parts/part-001.b64",
+      "chars": 460876,
+      "sha256": "eae31f4a0434e6b99e00a7d93c9785751be3d08bb918e1b2003251f13e0f919a"
+    }
+  ],
+  "downloadedFiles": 20,
+  "failedFiles": [],
+  "sourceBytes": 1098063,
+  "files": [
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/config.91be3.json",
+      "path": "assets/main/config.91be3.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 1107,
+      "sha256": "8d56226ef3c34a089c8d25d8d41c5419d6690b16f3b3b56fc88148c0d381fabd"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/index.91be3.js",
+      "path": "assets/main/index.91be3.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 482686,
+      "sha256": "093f1c8eb8e407e933a8dcb83f39b968cfcc2b6a24c0c91db13253fb4be52794"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/import/0e/0ee9afff4.28164.json",
+      "path": "assets/main/import/0e/0ee9afff4.28164.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 8609,
+      "sha256": "ea1f45a42e169cffd01fc872ecf19d1c3b856a0aaab061ee7a00b7f2f32877f0"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/internal/config.91a60.json",
+      "path": "assets/internal/config.91a60.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 1856,
+      "sha256": "442e56adcc5b870674f958a82466399c53745341df9dc1d63011ed98332da935"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/internal/index.91a60.js",
+      "path": "assets/internal/index.91a60.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 7773,
+      "sha256": "f85df39a381d51a118df5abce427b7ee266505b07c0d37808b1019c2795c21d0"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/internal/import/02/02d925cee.e1cb3.json",
+      "path": "assets/internal/import/02/02d925cee.e1cb3.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 150720,
+      "sha256": "ac73020c5f982088f722bb60de17b902b8762afb12320bc8e28e023fcbe3d04a"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/src/settings.e6fe8.json",
+      "path": "src/settings.e6fe8.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 1959,
+      "sha256": "497f487bc633ecd94390878b191a96eeabc27c9f550c3fb49b77fdaa4d0b94b3"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/src/import-map.ccf58.json",
+      "path": "src/import-map.ccf58.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 46,
+      "sha256": "02ada77f399b025a906fb3db93fa1ce609ef07318861a4a8a915525d63f181e2"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/src/system.bundle.543e6.js",
+      "path": "src/system.bundle.543e6.js",
+      "status": 200,
+      "contentType": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/index.e1f09.js",
+      "path": "index.e1f09.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 1983,
+      "sha256": "d60b8bbaf81b514c3f871ce460f337a1f178c32a6a3f4f7ff9e4eabc2af7a59f"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/application.f3793.js",
+      "path": "application.f3793.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 12186,
+      "sha256": "5a2a2c4ef96c5f801ba7fe9209f2b8dbb9232b9e1bc756f3635eed11625d548d"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/cocos-js/spine-BGFFnNyc.js",
+      "path": "cocos-js/spine-BGFFnNyc.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 119,
+      "sha256": "df3e7ef18435df7ceea12c8c235d1cef37fc9c6cb9ab6a3b4bc735c7d134c7f6"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/cocos-js/spine.wasm-CwfEpiCe.js",
+      "path": "cocos-js/spine.wasm-CwfEpiCe.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 21782,
+      "sha256": "4856c3b7da93785ae6c56cee2e501f7424c806dc511d4cef6f10441ecbc58fe8"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/cocos-js/assets/spine-CC34fKUR.wasm",
+      "path": "cocos-js/assets/spine-CC34fKUR.wasm",
+      "status": 200,
+      "contentType": "application/wasm",
+      "bytes": 205175,
+      "sha256": "b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/src/chunks/bundle.a2fe2.js",
+      "path": "src/chunks/bundle.a2fe2.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 112403,
+      "sha256": "010676c0aab418c3c8e56caa3aa11a91852b71765e788c4610fb4fa81e38ffd3"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/src/aeon-framework/scripts/utils/fflate.min.5fd4f.js",
+      "path": "src/aeon-framework/scripts/utils/fflate.min.5fd4f.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 33382,
+      "sha256": "2fbc2fce1d5a4b7aa0baa9c38827185a429b7a9e187c6c64e1c128890a5d6d9a"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/native/c3/c390ac29-bdba-4545-854b-5ba343b60231.028e8.webp",
+      "path": "assets/main/native/c3/c390ac29-bdba-4545-854b-5ba343b60231.028e8.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 18878,
+      "sha256": "ed1cee5ecbfc360df91bc53e21c1e58dac692abcec79668fbb656a4f7d3e042f"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/native/76/76e25a14-7d1d-4dec-a79c-ee9b7f5c3a35.37d31.webp",
+      "path": "assets/main/native/76/76e25a14-7d1d-4dec-a79c-ee9b7f5c3a35.37d31.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 8602,
+      "sha256": "8ee995a0a99157f8bc9ed9e23132fec348f86ce8e3d159bd6489137dce71800d"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/native/b3/b3abe5e2-6c3e-48c1-b598-9ba94e2f36ee.9157a.webp",
+      "path": "assets/main/native/b3/b3abe5e2-6c3e-48c1-b598-9ba94e2f36ee.9157a.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 7376,
+      "sha256": "4b0b7f0a65dc9b465ff7dac0e269c457df7b323c354da667e41b87a251e9c9d6"
+    },
+    {
+      "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/main/native/fd/fd3110c7-db93-44af-a57e-cb466fec54e2.ad7fc.webp",
+      "path": "assets/main/native/fd/fd3110c7-db93-44af-a57e-cb466fec54e2.ad7fc.webp",
+      "status": 200,
+      "contentType": "image/webp",
+      "bytes": 9162,
+      "sha256": "cf0d4261425b7bccf5504af09e28c976dfac3df4ad213bdfab9860211bc53572"
+    }
+  ]
+}
