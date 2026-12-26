@@ -139,6 +139,11 @@ jobs:
           for url_path,save_path in extra_project_assets:
             fetch(BASE+url_path,save_path)
 
+          # Browser shell dependencies observed in the public trial network trace.
+          fetch(BASE+"plinkofootball/src/aeon-framework/scripts/utils/fflate.min.5fd4f.js",
+                "plinkofootball/src/aeon-framework/scripts/utils/fflate.min.5fd4f.js")
+          fetch(BASE+"logo/ld_7c41e9a2.webp","logo/ld_7c41e9a2.webp")
+
           # Project chunk version pinned in the preserved Cocos settings.
           fetch(BASE+"plinkofootball/src/chunks/bundle.9eeaa.js","plinkofootball/src/chunks/bundle.9eeaa.js")
 
