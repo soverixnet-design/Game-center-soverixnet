@@ -1,0 +1,36 @@
+name: JILI 731 custom native extension public probe
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/probe-jili-731-custom-native-extensions.yml"
+      - "scripts/recovery/probe_jili_731_custom_native_extensions.py"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: jili-731-custom-native-extension-probe
+  cancel-in-progress: true
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Probe exact Cocos native URLs
+        run: python scripts/recovery/probe_jili_731_custom_native_extensions.py
+      - name: Commit candidate payloads and report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/731/recovered-native/custom-extension-probe/
+          if git diff --cached --quiet; then
+            echo "No custom-extension candidates were saved."
+          else
+            git commit -m "Probe exact JILI 731 custom native extensions"
+            git push
+          fi
