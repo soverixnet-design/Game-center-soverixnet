@@ -71,7 +71,7 @@
         "preservedImportPackUUIDs": 380,
         "nativeAssetReferences": 366,
         "missingImportPackHTTP404": 8,
-        "nativeAssetSampleHTTP404": true,
+        "nativeAssetSampleHTTP404": false,
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/794/",
@@ -209,6 +209,13 @@
           "pathCount": 720,
           "unresolvedRefsMapped": 2,
           "notes": "Both unresolved font UUIDs are present in the current live game bundle config with exact paths and native versions. This validates references, not binary preservation."
+        },
+        "fontFollowUp": {
+          "priorVariantTests": 72,
+          "exactPublicUrlsFound": 2,
+          "verifiedAt": "2026-12-26",
+          "binaryArchived": false,
+          "note": "The earlier 72 guessed URL variants did not find the fonts. A live site map of the exact game root exposed the correct native font URLs; both now return HTTP 200 font/ttf. The binary payloads are not yet archived or SHA-256 verified."
         }
       }
     },
@@ -392,9 +399,10 @@
           "nativeVersionEntries": 345,
           "importVersionEntries": 415,
           "importPackGroups": 45,
-          "allNativeAssetsMapped": false,
+          "allNativeAssetsMapped": true,
           "packageComplete": false,
-          "playableVerified": false
+          "playableVerified": false,
+          "note": "Corrected 2026-12-26: the later native reference mapping resolves all 345/345 native references; this supersedes the earlier stale false flag. Package completeness and gameplay remain unverified."
         },
         "zipAudit": {
           "path": "recovery/737/firecrawl-capture/ZIP-EXTRACTION-AUDIT-2026-12-26.json",
@@ -4812,6 +4820,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T18:12:00Z",
-  "auditNote": "Live public bundle configs verified: Plinko Football 731 config.a8fda.json (584 UUIDs, 541 paths) maps all 52 unresolved references; Chicken Dash Jackpot 794 config.ab553.json (788 UUIDs, 720 paths) maps both missing fonts. Exact font URLs are discoverable and return HTTP 200 font/ttf, but binary payloads are not yet archived or SHA-256 verified. Recovery counts remain unchanged; gameplay unverified."
+  "auditUpdatedAt": "2026-12-26T18:16:00Z",
+  "auditNote": "Live public bundle configs verified: Plinko Football 731 config.a8fda.json maps all 52 unresolved UUIDs (50 cc.Asset, 2 fonts); Chicken Dash Jackpot 794 config.ab553.json maps both missing fonts and exact public font URLs now return HTTP 200. Tracker cleanup also reconciles Jackpot Football 737's stale manifestAudit flag: 345/345 native references are mapped and archived, but gameplay remains unverified. Binary font payloads are not yet archived; recovery counts unchanged."
 }
