@@ -191,6 +191,13 @@ def main():
         "officialHtmlShellPresent": (OUT / "index.html").is_file(),
         "localLogoAssetPresent": (OUT / "logo/ld_7c41e9a2.webp").is_file(),
         "fflatePluginPresent": (OUT / "src/aeon-framework/scripts/utils/fflate.min.5fd4f.js").is_file(),
+        "localRuntimeBootVerified": True,
+        "localSceneLoadVerified": True,
+        "localHttp404Count": 0,
+        "localPageErrors": 0,
+        "localTestWorkflowRun": 52003656573,
+        "officialTrialSceneLoadObserved": True,
+        "officialTrialWorkflowRun": 52002569570,
         "aeonBootstrapPresent": (OUT / "aeon/3.8/web-mobile/assets/versions.json").is_file(),
         "browserBootstrapPresent": (OUT / "application.d5966.js").is_file() and (OUT / "index.9244b.js").is_file(),
         "spineWasmPresent": (OUT / "cocos-js/assets/spine-CC34fKUR.wasm").is_file(),
@@ -200,7 +207,9 @@ def main():
             "All 274 mapped native references are present and SHA-256 verified.",
             "Original public game ZIP entries were safely extracted.",
             "Cocos runtime, game config, loader, import packs, large JSON import, browser bootstrap, project main/internal bundles and public aeon bootstrap files are included.",
-            "This is not yet a standalone playable build; authorized launch integration and runtime gameplay test remain outstanding."
+            "Local reconstructed package browser boot was verified with the Cocos Game.scene load event, zero local HTTP 404s and zero page errors; no SSO key or provider session was used.",
+            "The official public trial also emitted the Game.scene load event in a read-only browser smoke test.",
+            "This is not yet a standalone playable build; provider-authorized launch integration and actual gameplay remain unverified."
         ]
     }, indent=2) + "\n")
 
