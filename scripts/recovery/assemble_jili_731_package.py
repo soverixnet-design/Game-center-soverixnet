@@ -117,6 +117,23 @@ def main():
         source = REC / "recovered-native" / source_name
         if not source.is_file():
             raise SystemExit(f"Missing recovered font: {source_name}")
+    # Build a complete SHA-256 inventory of every reconstructed package file.
+    package_files = []
+    for path in sorted(p for p in OUT.rglob("*") if p.is_file()):
+        rel = path.relative_to(OUT).as_posix()
+        data = path.read_bytes()
+        package_files.append({"path": rel, "bytes": len(data), "sha256": sha256(data)})
+    package_manifest = {
+        "catalogueId": 731,
+        "title": "Plinko Football",
+        "generatedBy": "scripts/recovery/assemble_jili_731_package.py",
+        "filesBeforeManifest": len(package_files),
+        "totalBytesBeforeManifest": sum(x["bytes"] for x in package_files),
+        "sha256PerFile": True,
+        "files": package_files
+    }
+    (OUT / "PACKAGE-MANIFEST.json").write_text(json.dumps(package_manifest, indent=2) + "\\n")
+
     (OUT / "PACKAGE-STATUS.json").write_text(json.dumps({
         "catalogueId": 731,
         "title": "Plinko Football",
