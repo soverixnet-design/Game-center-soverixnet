@@ -77,3 +77,12 @@ The public Cocos `game` bundle manifest `assets/game/config.2f8ed.json` was acce
 - Native resources preserved so far: 2 (captured as base64 text; decode/verify before runtime use).
 
 The 44 preserved import resources are stored under `recovery/737/assets/game/import/`. The one 404 resource is marked missing rather than fabricated.
+
+
+## Full game ZIP bundle captured — 2026-12-26
+
+The public free-trial browser session reached the live Cocos canvas and exposed the actual game bundle archive at `assets/game/game.2f8ed.zip`. The archive was captured from the public network response and committed as a **binary Git blob** at `recovery/737/assets/game/game.2f8ed.zip` (95,206 bytes). This is the first preserved complete ZIP bundle resource for this title; it has not yet been unpacked and reconciled against every manifest reference, so the full client package is not yet marked complete.
+
+The manifest declares 45 import packs. 44 corresponding JSON packs are preserved in the repository; `assets/game/import/09/095e6da4e.68034.json` returned HTTP 404 from both public host variants tested. The manifest references 345 native versions; 2 native files are preserved so far. The trial browser also loaded the Cocos runtime and Spine WASM. No session credential or token was stored.
+
+**Next verification:** unpack the ZIP, compare its contents with the 820-UUID manifest, retrieve the remaining native assets from the live public resource list, and perform an independent local launch test. The package remains partial until those checks pass.
