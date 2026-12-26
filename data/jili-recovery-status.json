@@ -207,7 +207,7 @@
         },
         "fontBinaryRecovery": {
           "manifestPath": "recovery/font-binary-capture-manifest-2026-12-26.json",
-          "manifestCommit": "pending-current-commit-known-after-action",
+          "manifestCommit": "fe06863bffb3f27ba16b4e920d3acbde51f44b61",
           "downloadedAndVerified": 2,
           "sourceBytes": 467864,
           "files": [
@@ -766,7 +766,7 @@
         },
         "fontBinaryRecovery": {
           "manifestPath": "recovery/font-binary-capture-manifest-2026-12-26.json",
-          "manifestCommit": "pending-current-commit-known-after-action",
+          "manifestCommit": "fe06863bffb3f27ba16b4e920d3acbde51f44b61",
           "downloadedAndVerified": 2,
           "sourceBytes": 467864,
           "files": [
