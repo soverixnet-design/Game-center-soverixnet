@@ -1,10 +1,11 @@
-name: Capture JILI Trial Route Public Assets
+name: Capture and Discover JILI Public Game Assets
 on:
   push:
     branches: [jili-catalog-inventory]
     paths:
       - ".github/workflows/capture-jili-trial-routes.yml"
       - "scripts/recovery/capture_jili_trial_routes.py"
+      - "scripts/recovery/discover_jili_trial_routes.py"
   workflow_dispatch:
 permissions:
   contents: write
@@ -33,20 +34,52 @@ jobs:
         run: |
           python -m pip install playwright
           python -m playwright install chromium
-      - name: Capture shard public assets
+      - name: Capture known public trial routes
         env:
           JILI_SHARD_INDEX: ${{ matrix.shard }}
           JILI_SHARD_COUNT: "7"
         run: python scripts/recovery/capture_jili_trial_routes.py
-      - name: Upload shard capture
+      - name: Upload known-route assets
         uses: actions/upload-artifact@v4
         with:
           name: jili-capture-shard-${{ matrix.shard }}
           path: recovery/trial-captures/
           if-no-files-found: error
           retention-days: 7
+  discover:
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout recovery branch
+        uses: actions/checkout@v4
+        with:
+          ref: jili-catalog-inventory
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright
+        run: |
+          python -m pip install playwright
+          python -m playwright install chromium
+      - name: Discover routes missing from current inventory
+        env:
+          JILI_DISCOVERY_SHARD: ${{ matrix.shard }}
+          JILI_DISCOVERY_SHARDS: "7"
+        run: python scripts/recovery/discover_jili_trial_routes.py
+      - name: Upload newly discovered assets
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-route-discovery-${{ matrix.shard }}
+          path: recovery/discovered-trials/
+          if-no-files-found: error
+          retention-days: 7
   commit:
-    needs: capture
+    needs: [capture, discover]
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -55,20 +88,26 @@ jobs:
         with:
           ref: jili-catalog-inventory
           fetch-depth: 0
-      - name: Download all shard captures
+      - name: Download known-route captures
         uses: actions/download-artifact@v4
         with:
           pattern: jili-capture-shard-*
           path: recovery/trial-captures/
           merge-multiple: true
+      - name: Download newly discovered assets
+        uses: actions/download-artifact@v4
+        with:
+          pattern: jili-route-discovery-*
+          path: recovery/discovered-trials/
+          merge-multiple: true
       - name: Commit recovered public files and reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recovery/trial-captures/
+          git add recovery/trial-captures/ recovery/discovered-trials/
           if git diff --cached --quiet; then
-            echo "No public assets captured."
+            echo "No public game assets captured."
           else
-            git commit -m "Capture JILI trial-route public assets in parallel shards"
+            git commit -m "Capture and discover JILI public game assets"
             git push origin HEAD:jili-catalog-inventory
           fi
