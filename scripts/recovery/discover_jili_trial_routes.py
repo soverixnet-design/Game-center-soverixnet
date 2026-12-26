@@ -67,7 +67,7 @@ def main():
                 page_bytes+=len(body); total+=len(body)
         except Exception as e: errs.append("trial: "+str(e)[:220])
         folder.mkdir(parents=True,exist_ok=True)
-        report={"catalogue_id":int(gid),"title":g.get("title"),"trial_url":trial,"final_url":final_url,"http_status":status,"page_title":title,"browser_canvas_verified":False,"captured_count":len(saved),"captured_bytes":page_bytes,"captured":saved,"errors":errs,"complete_package_verified":False,"notes":"Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."}
+        report={"catalogue_id":int(gid),"title":g.get("title"),"trial_url":trial,"final_url":re.sub(r"[?&](?:ssoKey|token|access_token|authorization|auth|signature|sig|session|sessionid|sid|jwt|key)=[^&]*","",final_url,flags=re.I).rstrip("?&"),"http_status":status,"page_title":title,"browser_canvas_verified":False,"captured_count":len(saved),"captured_bytes":page_bytes,"captured":saved,"errors":errs,"complete_package_verified":False,"notes":"Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."}
         (folder/"CAPTURE-REPORT.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
         results.append({"id":int(gid),"title":g.get("title"),"status":status,"files":len(saved),"bytes":page_bytes,"result":"public_shell_assets_captured" if saved else "no_public_static_assets_captured"})
         print(json.dumps(results[-1],ensure_ascii=False),flush=True)
