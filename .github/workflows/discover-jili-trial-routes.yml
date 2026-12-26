@@ -1,4 +1,4 @@
-name: Discover Additional JILI Trial Routes
+name: Discover Additional JILI Trial Routes\n# Triggered on the recovery branch to scan public trial pages without gameplay interaction.
 on:
   push:
     branches: [jili-catalog-inventory]
