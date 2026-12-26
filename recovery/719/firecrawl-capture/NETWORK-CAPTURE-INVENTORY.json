@@ -1,0 +1,48 @@
+{
+  "gameId": 719,
+  "gameTitle": "Grand Golden Treasure",
+  "captureMethod": "exact public static resource fetch",
+  "capturedAt": "2026-12-26",
+  "capturedFiles": [
+    {
+      "path": "recovery/719/firecrawl-capture/style.02f4a.css",
+      "bytes": 1222,
+      "contentType": "text/css",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/GrandGoldenTreasure/style.02f4a.css"
+    },
+    {
+      "path": "recovery/719/firecrawl-capture/src/settings.f8695.json",
+      "bytes": 2431,
+      "contentType": "application/json; charset=utf-8",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/GrandGoldenTreasure/src/settings.f8695.json"
+    },
+    {
+      "path": "recovery/719/firecrawl-capture/assets/internal/config.aec98.json",
+      "bytes": 2945,
+      "contentType": "application/json; charset=utf-8",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/GrandGoldenTreasure/assets/internal/config.aec98.json"
+    },
+    {
+      "path": "recovery/719/firecrawl-capture/index.002b9.js",
+      "bytes": 824,
+      "contentType": "text/javascript; charset=utf-8",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/GrandGoldenTreasure/index.002b9.js"
+    },
+    {
+      "path": "recovery/719/firecrawl-capture/application.d2fdb.js",
+      "bytes": 6980,
+      "contentType": "text/javascript; charset=utf-8",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/GrandGoldenTreasure/application.d2fdb.js"
+    },
+    {
+      "path": "recovery/719/firecrawl-capture/assets/internal/index.aec98.js",
+      "bytes": 7773,
+      "contentType": "text/javascript; charset=utf-8",
+      "sourceUrl": "https://casino-wbgame.jiligames.com/GrandGoldenTreasure/assets/internal/index.aec98.js"
+    }
+  ],
+  "totalBytes": 22175,
+  "completePackageVerified": false,
+  "playableVerified": false,
+  "notes": "Only exact public static resource responses are included. Launch query strings, HTML, APIs and authentication material excluded. Lazy assets and native package reconciliation remain outstanding."
+}
