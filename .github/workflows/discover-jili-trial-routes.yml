@@ -1,5 +1,5 @@
-name: Discover Additional JILI Trial Routes\n# Triggered on the recovery branch to scan public trial pages without gameplay interaction.
-# 2026-12-27 continuation: refresh anonymous route discovery for remaining catalogue IDs.
+name: Discover Additional JILI Trial Routes
+# Anonymous public trial discovery only; no gameplay, login, private APIs, or access-control bypass.
 on:
   push:
     branches: [jili-catalog-inventory]
@@ -11,16 +11,17 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: jili-trial-route-discovery-14shards
+  group: jili-trial-route-discovery-serial
   cancel-in-progress: false
 jobs:
   discover:
     strategy:
       fail-fast: false
+      max-parallel: 2
       matrix:
         shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Checkout recovery branch
         uses: actions/checkout@v4
