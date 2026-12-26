@@ -1,0 +1,26 @@
+{
+  "gameId": 737,
+  "title": "Jackpot Football",
+  "testedAt": "2026-12-26",
+  "sourcePage": "https://jiligames.com/PlusTrial/737/en-US",
+  "testMode": "Read-only public trial smoke test; no game controls, bets, wagers, spins or purchases clicked",
+  "canvas": {
+    "exists": true,
+    "id": "GameCanvas",
+    "width": 1920,
+    "height": 993,
+    "clientWidth": 1920,
+    "clientHeight": 993
+  },
+  "cocosRuntime": {
+    "ccObjectExists": true,
+    "ccGameExists": true,
+    "state": "Cocos runtime object and game object exist"
+  },
+  "observedLoadedAssetRequests": 141,
+  "consoleErrors": [],
+  "failedAssetRequests": "Not separately enumerated in returned smoke-test summary; not claimed absent",
+  "gameplayInteractionPerformed": false,
+  "playableVerified": false,
+  "conclusion": "The public trial page initializes a non-zero 1920x993 game canvas and exposes the Cocos runtime objects, with no JavaScript console errors reported. This confirms runtime initialization only; it does not verify betting/gameplay flow or standalone package playability."
+}
