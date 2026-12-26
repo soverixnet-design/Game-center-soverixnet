@@ -7,6 +7,7 @@ import json
 import time
 from pathlib import Path
 from urllib.request import Request, urlopen
+from urllib.parse import quote
 from urllib.error import HTTPError, URLError
 
 ROOT = Path(".")
@@ -48,7 +49,7 @@ def fetch_one(item):
         if head.startswith((b"<!doctype html", b"<html", b"<?xml")) or b"404 not found" in head:
             return {"index": item["index"], "url": url, "httpStatus": status,
                     "bytes": len(body), "status": "html_or_error_body"}
-        filename = f'{item["index"]:03d}-{item["uuid"]}.{item["version"]}{item["extension"]}'
+        filename = f"{item['index']:03d}-{item['variant']}-{item['uuid']}.{item['version']}{item['extension']}"
         destination = OUT / filename
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_bytes(body)
@@ -87,13 +88,22 @@ def main():
             raise RuntimeError(f"Expected one import extension for {token}; found {extensions}")
         extension = extensions[0]
         # Cocos 3.8.8 loader: native/{uuid[:2]}/{uuid}.{nativeVersion}{nativeExt}
-        path = f'native/{uuid[:2]}/{uuid}.{version}{extension}'
-        tasks.append({
-            "index": index, "uuid": uuid, "version": version, "assetPathToken": token,
-            "extension": extension, "importMetadataMatches": matches,
-            "url": BASE + path, "loaderPath": path,
-            "configType": config.get("types", [])[config_path[1]]
-        })
+        engine_path = f'native/{uuid[:2]}/{uuid}.{version}{extension}'
+        variants = [
+            ("compressed_uuid_engine", engine_path),
+            ("decoded_uuid", f'native/{entry["decodedUuid"][:2]}/{entry["decodedUuid"]}.{version}{extension}'),
+            ("compressed_uuid_percent_encoded", f'native/{uuid[:2]}/{quote(uuid, safe="")}.{version}{extension}'),
+            ("asset_path_hash_prefixed", f'native/{token[:2]}/{token}.{version}{extension}'),
+            ("asset_path_hash_unprefixed", f'native/{token}.{version}{extension}')
+        ]
+        for variant, path in variants:
+            tasks.append({
+                "index": index, "uuid": uuid, "decodedUuid": entry["decodedUuid"],
+                "version": version, "assetPathToken": token, "extension": extension,
+                "importMetadataMatches": matches, "variant": variant,
+                "url": BASE + path, "loaderPath": path, "engineExpectedPath": engine_path,
+                "configType": config.get("types", [])[config_path[1]]
+            })
 
     OUT.mkdir(parents=True, exist_ok=True)
     results = []
@@ -110,9 +120,10 @@ def main():
         "catalogueId": 731,
         "title": "Plinko Football",
         "capturedAtUtc": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-        "method": "anonymous_public_exact_cocos_native_extension_probe",
+        "method": "anonymous_public_custom_native_extension_probe_with_path_variants",
         "unresolvedInputCount": len(tasks),
         "candidateRequests": len(tasks),
+        "pathVariants": ["compressed_uuid_engine", "decoded_uuid", "compressed_uuid_percent_encoded", "asset_path_hash_prefixed", "asset_path_hash_unprefixed"],
         "extensionSource": str(IMPORT),
         "loaderSource": "recovery/731/cocos-js/cc.25ce2.js",
         "loaderRule": "native/{uuid[:2]}/{uuid}.{nativeVersion}{nativeExt}",
