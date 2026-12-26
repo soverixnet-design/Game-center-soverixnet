@@ -139,6 +139,21 @@ def main():
     shutil.copytree(public_bootstrap / "aeon", OUT / "aeon", dirs_exist_ok=True)
     shutil.copytree(public_bootstrap / "plinkofootball", OUT / "plinkofootball", dirs_exist_ok=True)
 
+    # Put the exact project bundles where the Cocos runtime resolves them at the package root.
+    for bundle in ("main", "internal"):
+        source = public_bootstrap / "plinkofootball" / "assets" / bundle
+        if not source.is_dir():
+            raise SystemExit(f"Missing project {bundle} bundle source")
+        shutil.copytree(source, OUT / "assets" / bundle, dirs_exist_ok=True)
+    shutil.copytree(public_bootstrap / "plinkofootball" / "src" / "chunks",
+                    OUT / "src" / "chunks", dirs_exist_ok=True)
+
+    # Reuse the sanitized official public-trial HTML shell, with no SSO query value persisted.
+    shell = public_bootstrap / "trial-shell.html"
+    if not shell.is_file():
+        raise SystemExit("Missing sanitized public trial HTML shell")
+    shutil.copy2(shell, OUT / "index.html")
+
     # Preserve the Cocos runtime beside the game bundle for a local web harness.
     shutil.copytree(REC / "cocos-js", OUT / "cocos-js", dirs_exist_ok=True)
     # Copy the separately captured fonts into the package's native paths if not already present.
@@ -165,6 +180,12 @@ def main():
         "projectMainBundlePresent": (OUT / "plinkofootball/assets/main/index.22c3d.js").is_file(),
         "projectInternalBundlePresent": (OUT / "plinkofootball/assets/internal/index.58359.js").is_file(),
         "projectChunkPresent": (OUT / "plinkofootball/src/chunks/bundle.9eeaa.js").is_file(),
+        "rootProjectChunkPresent": (OUT / "src/chunks/bundle.9eeaa.js").is_file(),
+        "rootMainBundlePresent": (OUT / "assets/main/index.22c3d.js").is_file(),
+        "rootInternalBundlePresent": (OUT / "assets/internal/index.58359.js").is_file(),
+        "projectImportPacksPresent": (OUT / "assets/main/import/0f/0f11bcdbf.84401.json").is_file() and (OUT / "assets/internal/import/0c/0ca60d3e4.828c7.json").is_file(),
+        "projectMainNativeAssetsPresent": len(list((OUT / "assets/main/native").rglob("*.astc"))) == 4,
+        "officialHtmlShellPresent": (OUT / "index.html").is_file(),
         "aeonBootstrapPresent": (OUT / "aeon/3.8/web-mobile/assets/versions.json").is_file(),
         "browserBootstrapPresent": (OUT / "application.d5966.js").is_file() and (OUT / "index.9244b.js").is_file(),
         "spineWasmPresent": (OUT / "cocos-js/assets/spine-CC34fKUR.wasm").is_file(),
