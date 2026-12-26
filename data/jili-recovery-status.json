@@ -77,7 +77,11 @@
         "one_game_import_pack_public_404",
         "game_native_reference_count_345",
         "public_trial_canvas_running",
-        "game_zip_bundle_captured_and_preserved"
+        "game_zip_bundle_captured_and_preserved",
+        "game_zip_archive_unzipped_in_browser",
+        "zip_contains_5_import_and_14_native_entries",
+        "missing_import_json_payload_found_in_zip",
+        "live_trial_canvas_loaded"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -96,18 +100,23 @@
         "packageComplete": false,
         "playableVerified": false,
         "repositoryPath": "recovery/737/",
-        "notes": "Public free-trial Cocos client reached the running canvas. The complete game ZIP resource (95,206 bytes) has been preserved as a binary Git blob in the repo. Manifest inventory shows 45 import packs: 44 public pack JSON files saved, one public path returns 404. 345 native versions are referenced; 2 native resources saved so far. ZIP extraction, all native files, API/launch requirements and independent gameplay validation remain outstanding.",
+        "notes": "The public trial reached the live Cocos canvas. The 95,206-byte game ZIP is preserved as a binary Git blob. Browser-side fflate inspection confirmed 19 archive entries (5 import binaries, 14 native binaries), including the missing 095e6da4e.68034 import payload as a .bin inside the ZIP. 44/45 standalone import JSON URLs were preserved; the 45th JSON URL returns 404 but its matching binary payload is present in the ZIP. ZIP contents have not yet been extracted into individual repo files; 345 native manifest references remain only partially reconciled. Runtime/launch integration and independent gameplay test remain outstanding.",
         "gameManifestUUIDs": 820,
         "gameImportResourcesPreserved": 44,
         "gameNativeResourcesPreserved": 2,
         "gameBundleManifestPreserved": true,
         "gameLoaderPreserved": true,
         "gameImportPackCount": 45,
-        "gameImportPacksMissing": 1,
+        "gameImportPacksMissing": 0,
         "gameNativeAssetsReferenced": 345,
         "gameBundleZipPreserved": true,
         "gameBundleZipPath": "recovery/737/assets/game/game.2f8ed.zip",
-        "gameBundleZipBytes": 95206
+        "gameBundleZipBytes": 95206,
+        "gameZipArchiveEntryCount": 18,
+        "gameZipImportBinaryEntries": 5,
+        "gameZipNativeBinaryEntries": 14,
+        "gameImportPackJson404": "095e6da4e.68034.json",
+        "gameImportPackBinaryFoundInZip": "import/09/095e6da4e.68034.bin"
       }
     },
     {
