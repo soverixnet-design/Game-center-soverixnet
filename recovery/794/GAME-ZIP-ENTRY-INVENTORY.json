@@ -1,0 +1,157 @@
+{
+  "catalogueId": 794,
+  "title": "Chicken Dash Jackpot",
+  "archive": "assets/game/game.ab553.zip",
+  "archiveSizeBytes": 152899,
+  "entryCount": 29,
+  "importBinaryEntries": 8,
+  "nativeBinaryEntries": 21,
+  "totalUncompressedBytes": 802989,
+  "entries": [
+    {
+      "path": "import/03/03a10b8f0.5777a.bin",
+      "sizeBytes": 129564,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/54/54e08c55-4315-4da2-b62a-a9632ce442a5.8f88a.bin",
+      "sizeBytes": 29168,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/60/60175f61-41da-41bc-b591-95b4318bb1b8.23c7a.bin",
+      "sizeBytes": 30440,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/72/72428b84-40da-4e23-aab8-8ada7826e038.9a339.bin",
+      "sizeBytes": 35822,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/76/76ffa1f0-fb80-46ac-aae1-66b45491fc7b.4b009.bin",
+      "sizeBytes": 29528,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/b8/b838034f-693f-4aa0-a025-d4b1f04934d2.69168.bin",
+      "sizeBytes": 35778,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/c5/c5dcbf9b-a1b3-4573-ad46-04de9f6f85d9.17dd8.bin",
+      "sizeBytes": 17654,
+      "extractedToRepository": false
+    },
+    {
+      "path": "import/eb/eb847d4c-afdc-4eb8-a669-25083f8e3e95.4796b.bin",
+      "sizeBytes": 35872,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/00/00849832-c32c-47fa-b1e5-d81588ba71b4.c646c.plist",
+      "sizeBytes": 3824,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/1b/1b798aa1-8fc7-45f6-af3f-038598e90a86.1b252.bin",
+      "sizeBytes": 57766,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/26/26e0f51c-069c-4656-9991-858f1cd12c33.60584.bin",
+      "sizeBytes": 2357,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/33/33805a39-9bf4-4cc8-b9a2-cf96ff8049d8.acc13.bin",
+      "sizeBytes": 5014,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/34/346e8726-354f-445f-8a6c-e42e2bd8bb3b.42a34.bin",
+      "sizeBytes": 14327,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/56/56f243ec-8f11-4d36-9976-c972174a3e34.e1ab1.bin",
+      "sizeBytes": 81944,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/5a/5a254b14-deff-4cef-8004-a4082dfb68b1.0a0ea.bin",
+      "sizeBytes": 9047,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/6c/6ca7d954-dd65-4b44-a245-cea5fd1fbff4.780df.bin",
+      "sizeBytes": 2670,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/72/72ee5742-3754-44ff-9711-f4ae631a9a0a.666b5.bin",
+      "sizeBytes": 7881,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/73/73909395-d9c1-4c89-8108-71873c1992e3.4749e.bin",
+      "sizeBytes": 3609,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/7b/7b3363b3-685b-4ce2-bfb2-0caeb3a807c7.970ae.bin",
+      "sizeBytes": 5864,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/98/983ab3c9-d3a6-49be-832e-18d2a3b948e2.b1519.bin",
+      "sizeBytes": 10832,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/a1/a13db5d8-3fa1-4484-8c53-428b7bec951b.ef100.bin",
+      "sizeBytes": 2854,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/c0/c0a52ce6-63f8-4b07-b973-05f215edbd70.319c9.bin",
+      "sizeBytes": 15628,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/c9/c9281f76-314c-431c-a385-b58b1d9dc1e1.d3e8d.bin",
+      "sizeBytes": 15859,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/cb/cbebd31d-30e5-45b0-b9a1-b2f2a60ec673.5674f.bin",
+      "sizeBytes": 6396,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/d0/d06ef376-a9dc-45b7-aa00-38bbe76c0096.b3d54.bin",
+      "sizeBytes": 609,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/d3/d362ea2d-174d-42b5-a1c7-37ca0164aa37.7a3dd.bin",
+      "sizeBytes": 29130,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/d7/d7babcd1-2f8d-4559-bc15-81bcc03d2a7b.90e2f.bin",
+      "sizeBytes": 8097,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/f0/f01976a7-acd8-442f-8844-65cd2bef5042.1f6a4.bin",
+      "sizeBytes": 120206,
+      "extractedToRepository": false
+    },
+    {
+      "path": "native/f2/f2244a0c-f7a2-4651-85c0-7b663742be31.ffb3d.bin",
+      "sizeBytes": 55249,
+      "extractedToRepository": false
+    }
+  ]
+}
