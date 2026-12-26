@@ -34,7 +34,7 @@ Date: 2026-12-26
 ## Reconstructed package
 - Package root: `recovery/731/package/`.
 - `PACKAGE-STATUS.json` records archive verification, 274/274 native SHA-256 checks, and package contents.
-- Package assembly workflow completed successfully (run `52000552779`).
+- Package assembly workflow completed successfully (latest verified run `52000826145`).
 - This is a reconstructed public client asset directory, not yet a standalone playable build.
 
 ## Original ZIP and import resources
@@ -49,10 +49,10 @@ Date: 2026-12-26
 - Custom MP3 format validation: **verified 50/50**.
 - Reconstructed public client-asset package: **assembled successfully** at `recovery/731/package/`.
 - Package contains 286 files (15,712,008 bytes), including 274 native assets (all SHA-256 verified), six import resources, game config/loader, Cocos runtime and Spine WASM.
-- Package assembly workflow run: `52000552779` — success.
+- Package assembly workflow run: `52000826145` — success.
 - Standalone package, authorized provider launch, runtime rendering, audio playback and gameplay: **not verified**.
 - Standalone package: **not yet verified**.
 - Authorized provider launch integration: **not verified**.
 - In-game rendering, audio playback, and gameplay: **not verified**.
 
-No production Sharika resources, Android app, or D1 wallet are part of this recovery task.
+## Launch-readiness follow-up — 2026-12-27\n- Bootstrap audit: `LAUNCH-READINESS-2026-12-27.md`.\n- The captured settings require `main`, `internal`, and `game` project bundles; the reconstructed package currently contains only `game` plus the Cocos runtime.\n- Application startup also preloads versioned remote `aeon` chunks and `aeon-script` / `aeon-loading` bundles. These were not part of the preserved initial capture.\n- A local harness was not created because it would be incomplete and could not provide a valid runtime test. No session token was fabricated and no access controls were bypassed.\n\nNo production Sharika resources, Android app, or D1 wallet are part of this recovery task.
