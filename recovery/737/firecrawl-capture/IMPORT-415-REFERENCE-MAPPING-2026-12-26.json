@@ -1,0 +1,3379 @@
+{
+  "gameId": 737,
+  "title": "Jackpot Football",
+  "auditedAt": "2026-12-26",
+  "manifestImportReferences": 415,
+  "counts": {
+    "downloaded_in_import_archives": 339,
+    "captured_in_129_asset_mirror": 71,
+    "represented_by_bin_in_original_zip": 5
+  },
+  "allImportReferencesAccountedFor": true,
+  "archives": [
+    {
+      "path": "recovery/737/binaries/jili-737-public-import-assets-part-1-2026-12-26.zip.b64",
+      "archiveBytes": 116614,
+      "archiveSha256": "568151cfa82ca6982c8a7e72cbd0531184a1fde4a4e4b51c5b7093b909a1aee6",
+      "downloaded": 114,
+      "requested": 115,
+      "errors": 1,
+      "base64Characters": 155488,
+      "commit": "3b740919a7c9e91a71d43a874121a27f67e481e7"
+    },
+    {
+      "path": "recovery/737/binaries/jili-737-public-import-assets-part-2-2026-12-26.zip.b64",
+      "archiveBytes": 117915,
+      "archiveSha256": "371b7dcd2158572075849de931394d925320733bec170d5eb412150bc8a84b04",
+      "downloaded": 112,
+      "requested": 115,
+      "errors": 3,
+      "base64Characters": 157220,
+      "commit": "1b235fca690a344fdfe510d76f8c8fee105d4748"
+    },
+    {
+      "path": "recovery/737/binaries/jili-737-public-import-assets-part-3-2026-12-26.zip.b64",
+      "archiveBytes": 69882,
+      "archiveSha256": "31560b5470efe0ff5559d2477a26138125fca30be6723302aeca8db344a10f10",
+      "downloaded": 113,
+      "requested": 114,
+      "errors": 1,
+      "base64Characters": 93176,
+      "commit": "654f3d03597d1a1d3d510bd70111fb1e3c9813ab"
+    }
+  ],
+  "newDownloadSummary": {
+    "requested": 344,
+    "downloaded": 339,
+    "http404": 5,
+    "sourceBytes": 1163925,
+    "eachDownloadedFileHasSha256": true
+  },
+  "notes": [
+    "The five JSON URLs returning 404 correspond to five import/*.bin files already present in the original ZIP; these five references are therefore accounted for by the binary pack.",
+    "The 339 newly downloaded JSON files are archived with per-file SHA-256 manifests inside the three ZIP archives.",
+    "The 71 previously observed import JSON URLs are already inside the earlier three public-loaded-asset archives.",
+    "All 415 manifest import references are therefore accounted for, but full game package completeness still depends on the 345 native references."
+  ],
+  "entries": [
+    {
+      "manifestIndex": 0,
+      "uuid": "00cZChNQhClYrLNLqRmyvh",
+      "decodedUuid": "007190a1-3508-4295-8acb-34ba919b2be1",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/00/007190a1-3508-4295-8acb-34ba919b2be1.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 2,
+      "uuid": "00vZW3+oZAqKl721wOYO9A",
+      "decodedUuid": "00bd95b7-fa86-40a8-a97b-db5c0e60ef40",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/00/00bd95b7-fa86-40a8-a97b-db5c0e60ef40.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 719,
+      "uuid": "0117541a6",
+      "decodedUuid": "0117541a6",
+      "version": "86e12",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/01/0117541a6.86e12.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 3,
+      "uuid": "01RQ0FkllKjJ5rkgz/QEgA",
+      "decodedUuid": "01450d05-9259-4a8c-9e6b-920cff404800",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/01/01450d05-9259-4a8c-9e6b-920cff404800.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 720,
+      "uuid": "0148d2728",
+      "decodedUuid": "0148d2728",
+      "version": "144c4",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/01/0148d2728.144c4.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 4,
+      "uuid": "01erwQd0tJnr6Dy1MLuA5Y",
+      "decodedUuid": "017abc10-774b-499e-be83-cb530bb80e58",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/01/017abc10-774b-499e-be83-cb530bb80e58.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 721,
+      "uuid": "01f4d795d",
+      "decodedUuid": "01f4d795d",
+      "version": "8df82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/01/01f4d795d.8df82.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 722,
+      "uuid": "0205f7aee",
+      "decodedUuid": "0205f7aee",
+      "version": "65277",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/02/0205f7aee.65277.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 723,
+      "uuid": "022a01c0c",
+      "decodedUuid": "022a01c0c",
+      "version": "055e2",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/02/022a01c0c.055e2.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 724,
+      "uuid": "028d2bbec",
+      "decodedUuid": "028d2bbec",
+      "version": "0a188",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/02/028d2bbec.0a188.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 725,
+      "uuid": "032c0dd57",
+      "decodedUuid": "032c0dd57",
+      "version": "834d9",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/03/032c0dd57.834d9.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 726,
+      "uuid": "035b40780",
+      "decodedUuid": "035b40780",
+      "version": "0502f",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/03/035b40780.0502f.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 727,
+      "uuid": "0364702e9",
+      "decodedUuid": "0364702e9",
+      "version": "aa867",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/03/0364702e9.aa867.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 8,
+      "uuid": "03hcIpr0pCnK0KbF/0LLfM",
+      "decodedUuid": "0385c229-af4a-429c-ad0a-6c5ff42cb7cc",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/03/0385c229-af4a-429c-ad0a-6c5ff42cb7cc.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 728,
+      "uuid": "04c7f609e",
+      "decodedUuid": "04c7f609e",
+      "version": "dd766",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/04/04c7f609e.dd766.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 729,
+      "uuid": "04e1aaf83",
+      "decodedUuid": "04e1aaf83",
+      "version": "30bc9",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/04/04e1aaf83.30bc9.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 730,
+      "uuid": "05b1b0a0a",
+      "decodedUuid": "05b1b0a0a",
+      "version": "cfd21",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/05/05b1b0a0a.cfd21.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 731,
+      "uuid": "062fc79ae",
+      "decodedUuid": "062fc79ae",
+      "version": "2b1dc",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/06/062fc79ae.2b1dc.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 732,
+      "uuid": "064c06ea1",
+      "decodedUuid": "064c06ea1",
+      "version": "b3e02",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/06/064c06ea1.b3e02.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 733,
+      "uuid": "06b3cdbfa",
+      "decodedUuid": "06b3cdbfa",
+      "version": "37669",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/06/06b3cdbfa.37669.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 734,
+      "uuid": "06bc4caa5",
+      "decodedUuid": "06bc4caa5",
+      "version": "cf158",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/06/06bc4caa5.cf158.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 10,
+      "uuid": "07K2YPg4lL54j+SBe0c3fO",
+      "decodedUuid": "072b660f-8389-4be7-88fe-4817b47377ce",
+      "version": "e5a60",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/07/072b660f-8389-4be7-88fe-4817b47377ce.e5a60.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 11,
+      "uuid": "07jlM41ddC07MGT1m6sdoK",
+      "decodedUuid": "078e5338-d5d7-42d3-b306-4f59bab1da0a",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/07/078e5338-d5d7-42d3-b306-4f59bab1da0a.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 735,
+      "uuid": "07d83c72a",
+      "decodedUuid": "07d83c72a",
+      "version": "b29c9",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/07/07d83c72a.b29c9.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 736,
+      "uuid": "080801b62",
+      "decodedUuid": "080801b62",
+      "version": "c9524",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/08/080801b62.c9524.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 737,
+      "uuid": "08156c4c9",
+      "decodedUuid": "08156c4c9",
+      "version": "235f2",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/08/08156c4c9.235f2.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 738,
+      "uuid": "0818bb6ac",
+      "decodedUuid": "0818bb6ac",
+      "version": "16060",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/08/0818bb6ac.16060.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 739,
+      "uuid": "08458caef",
+      "decodedUuid": "08458caef",
+      "version": "6d96d",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/08/08458caef.6d96d.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 740,
+      "uuid": "086a1985e",
+      "decodedUuid": "086a1985e",
+      "version": "f95dd",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/08/086a1985e.f95dd.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 741,
+      "uuid": "095815f5b",
+      "decodedUuid": "095815f5b",
+      "version": "75e5f",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/09/095815f5b.75e5f.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 742,
+      "uuid": "095e6da4e",
+      "decodedUuid": "095e6da4e",
+      "version": "68034",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/09/095e6da4e.68034.json",
+      "status": "represented_by_bin_in_original_zip"
+    },
+    {
+      "manifestIndex": 743,
+      "uuid": "097e1fbec",
+      "decodedUuid": "097e1fbec",
+      "version": "ddb9f",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/09/097e1fbec.ddb9f.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 12,
+      "uuid": "09hxYASZ1BW5HNMaZV4kGD",
+      "decodedUuid": "09871600-499d-415b-91cd-31a655e24183",
+      "version": "ba0f1",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/09/09871600-499d-415b-91cd-31a655e24183.ba0f1.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 744,
+      "uuid": "0a896a829",
+      "decodedUuid": "0a896a829",
+      "version": "b5955",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0a/0a896a829.b5955.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 745,
+      "uuid": "0b0435f42",
+      "decodedUuid": "0b0435f42",
+      "version": "47576",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0b/0b0435f42.47576.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 746,
+      "uuid": "0b2c1edac",
+      "decodedUuid": "0b2c1edac",
+      "version": "3ff83",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0b/0b2c1edac.3ff83.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 747,
+      "uuid": "0b4f30622",
+      "decodedUuid": "0b4f30622",
+      "version": "3dda2",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0b/0b4f30622.3dda2.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 748,
+      "uuid": "0b7dc2eb7",
+      "decodedUuid": "0b7dc2eb7",
+      "version": "a7711",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0b/0b7dc2eb7.a7711.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 13,
+      "uuid": "0bl8sgXGFDUr9MdMDlx9PW",
+      "decodedUuid": "0b97cb20-5c61-4352-bf4c-74c0e5c7d3d6",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0b/0b97cb20-5c61-4352-bf4c-74c0e5c7d3d6.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 14,
+      "uuid": "0boUDIQc9MM4vn7c24lURo",
+      "decodedUuid": "0ba140c8-41cf-4c33-8be7-edcdb8954468",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0b/0ba140c8-41cf-4c33-8be7-edcdb8954468.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 749,
+      "uuid": "0bc9dabbf",
+      "decodedUuid": "0bc9dabbf",
+      "version": "1068a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0b/0bc9dabbf.1068a.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 750,
+      "uuid": "0c0fbbbf6",
+      "decodedUuid": "0c0fbbbf6",
+      "version": "37c8c",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0c/0c0fbbbf6.37c8c.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 751,
+      "uuid": "0c9b0b557",
+      "decodedUuid": "0c9b0b557",
+      "version": "2da2a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0c/0c9b0b557.2da2a.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 752,
+      "uuid": "0c9ebb8a2",
+      "decodedUuid": "0c9ebb8a2",
+      "version": "b4cfa",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0c/0c9ebb8a2.b4cfa.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 15,
+      "uuid": "0c5GNLpWJCca8XvPJYm2EB",
+      "decodedUuid": "0ce4634b-a562-4271-af17-bcf2589b6101",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0c/0ce4634b-a562-4271-af17-bcf2589b6101.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 753,
+      "uuid": "0ceff0283",
+      "decodedUuid": "0ceff0283",
+      "version": "53b2e",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0c/0ceff0283.53b2e.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 754,
+      "uuid": "0cf258ef7",
+      "decodedUuid": "0cf258ef7",
+      "version": "1f1db",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0c/0cf258ef7.1f1db.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 16,
+      "uuid": "0dSKBmqFBAG5/inbpISTMW",
+      "decodedUuid": "0d48a066-a850-401b-9fe2-9dba48493316",
+      "version": "30b42",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0d/0d48a066-a850-401b-9fe2-9dba48493316.30b42.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 755,
+      "uuid": "0d5438300",
+      "decodedUuid": "0d5438300",
+      "version": "580af",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0d/0d5438300.580af.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 756,
+      "uuid": "0d8ed6345",
+      "decodedUuid": "0d8ed6345",
+      "version": "68e72",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0d/0d8ed6345.68e72.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 17,
+      "uuid": "0dm0IIGkZDE6im13L/5x9s",
+      "decodedUuid": "0d9b4208-1a46-4313-a8a6-d772ffe71f6c",
+      "version": "b9fee",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0d/0d9b4208-1a46-4313-a8a6-d772ffe71f6c.b9fee.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 757,
+      "uuid": "0dc182c76",
+      "decodedUuid": "0dc182c76",
+      "version": "9217f",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0d/0dc182c76.9217f.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 18,
+      "uuid": "0d8PM6zSpKYrIU7hphjiXo",
+      "decodedUuid": "0df0f33a-cd2a-4a62-b214-ee1a618e25e8",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0d/0df0f33a-cd2a-4a62-b214-ee1a618e25e8.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 758,
+      "uuid": "0dfe9860c",
+      "decodedUuid": "0dfe9860c",
+      "version": "933f9",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0d/0dfe9860c.933f9.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 19,
+      "uuid": "0eGJqLPx9KV6T6JpbB+X29",
+      "decodedUuid": "0e189a8b-3f1f-4a57-a4fa-2696c1f97dbd",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0e/0e189a8b-3f1f-4a57-a4fa-2696c1f97dbd.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 759,
+      "uuid": "0f5494e7a",
+      "decodedUuid": "0f5494e7a",
+      "version": "ddbad",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0f/0f5494e7a.ddbad.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 760,
+      "uuid": "0f6708b85",
+      "decodedUuid": "0f6708b85",
+      "version": "f5504",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0f/0f6708b85.f5504.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 761,
+      "uuid": "0f70fa993",
+      "decodedUuid": "0f70fa993",
+      "version": "99c25",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0f/0f70fa993.99c25.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 762,
+      "uuid": "0f7198923",
+      "decodedUuid": "0f7198923",
+      "version": "837c5",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0f/0f7198923.837c5.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 763,
+      "uuid": "0f8708ced",
+      "decodedUuid": "0f8708ced",
+      "version": "864d3",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/0f/0f8708ced.864d3.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 20,
+      "uuid": "10MhkkGP5A/J7KOVZIlUrG",
+      "decodedUuid": "10321924-18fe-40fc-9eca-395648954ac6",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/10/10321924-18fe-40fc-9eca-395648954ac6.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 21,
+      "uuid": "10sfoxWYBKB6kjZYUjlqHH",
+      "decodedUuid": "10b1fa31-5980-4a07-a923-65852396a1c7",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/10/10b1fa31-5980-4a07-a923-65852396a1c7.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 340,
+      "uuid": "1107bb28d",
+      "decodedUuid": "1107bb28d",
+      "version": "cf71c",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/11/1107bb28d.cf71c.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 22,
+      "uuid": "11EHgmqYdGC7apFw5fXN+v",
+      "decodedUuid": "11107826-a987-460b-b6a9-170e5f5cdfaf",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/11/11107826-a987-460b-b6a9-170e5f5cdfaf.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 342,
+      "uuid": "112090452",
+      "decodedUuid": "112090452",
+      "version": "38764",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/11/112090452.38764.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 23,
+      "uuid": "11SvIvK/dLuYAuNDVyVOk5",
+      "decodedUuid": "114af22f-2bf7-4bb9-802e-34357254e939",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/11/114af22f-2bf7-4bb9-802e-34357254e939.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 24,
+      "uuid": "11f+fHjFxI4ogP9HbN2ri5",
+      "decodedUuid": "117fe7c7-8c5c-48e2-880f-f476cddab8b9",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/11/117fe7c7-8c5c-48e2-880f-f476cddab8b9.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 345,
+      "uuid": "1205f7aee",
+      "decodedUuid": "1205f7aee",
+      "version": "bf8bd",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/12/1205f7aee.bf8bd.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 27,
+      "uuid": "12eCrq/8RJlaw40QmIgkPn",
+      "decodedUuid": "12782aea-ffc4-4995-ac38-d109888243e7",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/12/12782aea-ffc4-4995-ac38-d109888243e7.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 29,
+      "uuid": "13CbTIZiRJ8bPaW1sdyQBn",
+      "decodedUuid": "1309b4c8-6624-49f1-b3da-5b5b1dc90067",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/13/1309b4c8-6624-49f1-b3da-5b5b1dc90067.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 349,
+      "uuid": "131b3b7d5",
+      "decodedUuid": "131b3b7d5",
+      "version": "78e9b",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/13/131b3b7d5.78e9b.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 350,
+      "uuid": "131cc1104",
+      "decodedUuid": "131cc1104",
+      "version": "13466",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/13/131cc1104.13466.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 351,
+      "uuid": "138b05599",
+      "decodedUuid": "138b05599",
+      "version": "6ad7a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/13/138b05599.6ad7a.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 352,
+      "uuid": "1396a730f",
+      "decodedUuid": "1396a730f",
+      "version": "ce5cb",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/13/1396a730f.ce5cb.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 30,
+      "uuid": "13sb+nEApN5KB5WatKRK6x",
+      "decodedUuid": "13b1bfa7-100a-4de4-a079-59ab4a44aeb1",
+      "version": "b51f8",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/13/13b1bfa7-100a-4de4-a079-59ab4a44aeb1.b51f8.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 353,
+      "uuid": "13c7993ab",
+      "decodedUuid": "13c7993ab",
+      "version": "2035a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/13/13c7993ab.2035a.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 354,
+      "uuid": "13ded947f",
+      "decodedUuid": "13ded947f",
+      "version": "0b914",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/13/13ded947f.0b914.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 355,
+      "uuid": "13fe09548",
+      "decodedUuid": "13fe09548",
+      "version": "8e11d",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/13/13fe09548.8e11d.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 31,
+      "uuid": "14ApbktptEeqr/zxco/pB5",
+      "decodedUuid": "140296e4-b69b-447a-aaff-cf1728fe9079",
+      "version": "a2baf",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/14/140296e4-b69b-447a-aaff-cf1728fe9079.a2baf.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 356,
+      "uuid": "144b39dfa",
+      "decodedUuid": "144b39dfa",
+      "version": "51b9a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/14/144b39dfa.51b9a.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 32,
+      "uuid": "14Uo5KzzZAaJUBc9VCDJ9g",
+      "decodedUuid": "14528e4a-cf36-4068-9501-73d5420c9f60",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/14/14528e4a-cf36-4068-9501-73d5420c9f60.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 33,
+      "uuid": "14fBobs/BBD7zS/Tkm9AYB",
+      "decodedUuid": "147c1a1b-b3f0-410f-bcd2-fd3926f40601",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/14/147c1a1b-b3f0-410f-bcd2-fd3926f40601.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 360,
+      "uuid": "1508ad07e",
+      "decodedUuid": "1508ad07e",
+      "version": "83864",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/15/1508ad07e.83864.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 362,
+      "uuid": "168099dc0",
+      "decodedUuid": "168099dc0",
+      "version": "36f65",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/16/168099dc0.36f65.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 363,
+      "uuid": "16b3cdbfa",
+      "decodedUuid": "16b3cdbfa",
+      "version": "2be04",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/16/16b3cdbfa.2be04.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 34,
+      "uuid": "16uPXjVihKJoWhr8N66SSe",
+      "decodedUuid": "16b8f5e3-5628-4a26-85a1-afc37ae9249e",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/16/16b8f5e3-5628-4a26-85a1-afc37ae9249e.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 365,
+      "uuid": "16e161077",
+      "decodedUuid": "16e161077",
+      "version": "a942a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/16/16e161077.a942a.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 366,
+      "uuid": "17MoLI1ZZGqrHbVAGKV7eZ",
+      "decodedUuid": "173282c8-d596-46aa-b1db-54018a57b799",
+      "version": "499d0",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/17/173282c8-d596-46aa-b1db-54018a57b799.499d0.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 35,
+      "uuid": "17kQmZ6gZP6b9hdwMHG8ee",
+      "decodedUuid": "17910999-ea06-4fe9-bf61-7703071bc79e",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/17/17910999-ea06-4fe9-bf61-7703071bc79e.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 369,
+      "uuid": "1818bb6ac",
+      "decodedUuid": "1818bb6ac",
+      "version": "97a16",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/18/1818bb6ac.97a16.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 371,
+      "uuid": "18ded9586",
+      "decodedUuid": "18ded9586",
+      "version": "7ea5a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/18/18ded9586.7ea5a.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 372,
+      "uuid": "190aff5c9",
+      "decodedUuid": "190aff5c9",
+      "version": "f34f2",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/19/190aff5c9.f34f2.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 37,
+      "uuid": "19V1gBKdhP74bsMH9hS8j4",
+      "decodedUuid": "19575801-29d8-4fef-86ec-307f614bc8f8",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/19/19575801-29d8-4fef-86ec-307f614bc8f8.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 374,
+      "uuid": "195815f5b",
+      "decodedUuid": "195815f5b",
+      "version": "b1942",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/19/195815f5b.b1942.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 375,
+      "uuid": "19955d91c",
+      "decodedUuid": "19955d91c",
+      "version": "19073",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/19/19955d91c.19073.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 38,
+      "uuid": "195ByDgWtHsKTagV+TT+Rx",
+      "decodedUuid": "19e41c83-816b-47b0-a4da-815f934fe471",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/19/19e41c83-816b-47b0-a4da-815f934fe471.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 377,
+      "uuid": "1a2243137",
+      "decodedUuid": "1a2243137",
+      "version": "d4068",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1a/1a2243137.d4068.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 378,
+      "uuid": "1a30b6f50",
+      "decodedUuid": "1a30b6f50",
+      "version": "48301",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1a/1a30b6f50.48301.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 379,
+      "uuid": "1a321f4dc",
+      "decodedUuid": "1a321f4dc",
+      "version": "d3bf9",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1a/1a321f4dc.d3bf9.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 380,
+      "uuid": "1a896a829",
+      "decodedUuid": "1a896a829",
+      "version": "f658f",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1a/1a896a829.f658f.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 39,
+      "uuid": "1a71i1w2FPtY67hsI02zOp",
+      "decodedUuid": "1aef58b5-c361-4fb5-8ebb-86c234db33a9",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1a/1aef58b5-c361-4fb5-8ebb-86c234db33a9.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 383,
+      "uuid": "1b2c1edac",
+      "decodedUuid": "1b2c1edac",
+      "version": "21019",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1b/1b2c1edac.21019.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 384,
+      "uuid": "1b37bed32",
+      "decodedUuid": "1b37bed32",
+      "version": "8a1b1",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1b/1b37bed32.8a1b1.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 385,
+      "uuid": "1bTwv4ljRFR7UUOgASZp4Y",
+      "decodedUuid": "1b4f0bf8-9634-4547-b514-3a0012669e18",
+      "version": "bf553",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1b/1b4f0bf8-9634-4547-b514-3a0012669e18.bf553.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 386,
+      "uuid": "1bc0c4256",
+      "decodedUuid": "1bc0c4256",
+      "version": "a3b33",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1b/1bc0c4256.a3b33.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 387,
+      "uuid": "1bc9dabbf",
+      "decodedUuid": "1bc9dabbf",
+      "version": "c98eb",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1b/1bc9dabbf.c98eb.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 40,
+      "uuid": "1cD+IdFJZFpIQ7kBH8a11M",
+      "decodedUuid": "1c0fe21d-1496-45a4-843b-9011fc6b5d4c",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1c/1c0fe21d-1496-45a4-843b-9011fc6b5d4c.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 41,
+      "uuid": "1cN8fD5ehLmaogQGPj1iAV",
+      "decodedUuid": "1c37c7c3-e5e8-4b99-aa20-4063e3d62015",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1c/1c37c7c3-e5e8-4b99-aa20-4063e3d62015.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 390,
+      "uuid": "1dQag3S2NFQq2NLxnQZa+6",
+      "decodedUuid": "1d41a837-4b63-4542-ad8d-2f19d065afba",
+      "version": "75909",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1d/1d41a837-4b63-4542-ad8d-2f19d065afba.75909.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 42,
+      "uuid": "1dbCNWPdpOB4HnOUNFCQ1U",
+      "decodedUuid": "1d6c2356-3dda-4e07-81e7-394345090d54",
+      "version": "6d754",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1d/1d6c2356-3dda-4e07-81e7-394345090d54.6d754.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 391,
+      "uuid": "1d7f6bfac",
+      "decodedUuid": "1d7f6bfac",
+      "version": "c4bbb",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1d/1d7f6bfac.c4bbb.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 392,
+      "uuid": "1d82b8bd7",
+      "decodedUuid": "1d82b8bd7",
+      "version": "ed33c",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1d/1d82b8bd7.ed33c.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 43,
+      "uuid": "1djNlcwZ9KZq4DqyyRMmiQ",
+      "decodedUuid": "1d8cd95c-c19f-4a66-ae03-ab2c91326890",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1d/1d8cd95c-c19f-4a66-ae03-ab2c91326890.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 394,
+      "uuid": "1dbcf0757",
+      "decodedUuid": "1dbcf0757",
+      "version": "554c6",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1d/1dbcf0757.554c6.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 395,
+      "uuid": "1dyxVxy89Pg5ai7atj/DU2",
+      "decodedUuid": "1dcb1571-cbcf-4f83-96a2-edab63fc3536",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1d/1dcb1571-cbcf-4f83-96a2-edab63fc3536.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 396,
+      "uuid": "1dfe9860c",
+      "decodedUuid": "1dfe9860c",
+      "version": "bf422",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1d/1dfe9860c.bf422.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 397,
+      "uuid": "1f4f74edc",
+      "decodedUuid": "1f4f74edc",
+      "version": "8a542",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1f/1f4f74edc.8a542.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 398,
+      "uuid": "1f5494e7a",
+      "decodedUuid": "1f5494e7a",
+      "version": "3f903",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1f/1f5494e7a.3f903.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 44,
+      "uuid": "1f4CJEXu5HQY9crPlXEqnu",
+      "decodedUuid": "1fe02244-5eee-4741-8f5c-acf95712a9ee",
+      "version": "47685",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/1f/1fe02244-5eee-4741-8f5c-acf95712a9ee.47685.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 45,
+      "uuid": "213AhG3YFFE75S5+RldpZ8",
+      "decodedUuid": "21dc0846-dd81-4513-be52-e7e46576967c",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/21/21dc0846-dd81-4513-be52-e7e46576967c.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 46,
+      "uuid": "2159voEGxPRI/E3hNrGAMD",
+      "decodedUuid": "21e7dbe8-106c-4f44-8fc4-de136b180303",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/21/21e7dbe8-106c-4f44-8fc4-de136b180303.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 47,
+      "uuid": "23yhl5IPhFMZYBNNM/9xZ5",
+      "decodedUuid": "23ca1979-20f8-4531-9601-34d33ff71679",
+      "version": "7670e",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/23/23ca1979-20f8-4531-9601-34d33ff71679.7670e.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 48,
+      "uuid": "23+PEdrZJPk5SPe92/kjxp",
+      "decodedUuid": "23f8f11d-ad92-4f93-948f-7bddbf923c69",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/23/23f8f11d-ad92-4f93-948f-7bddbf923c69.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 49,
+      "uuid": "24V8xqbTRHxo2J+z17BuLH",
+      "decodedUuid": "2457cc6a-6d34-47c6-8d89-fb3d7b06e2c7",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/24/2457cc6a-6d34-47c6-8d89-fb3d7b06e2c7.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 50,
+      "uuid": "25vMw17iNPabDk1LWO0cao",
+      "decodedUuid": "25bccc35-ee23-4f69-b0e4-d4b58ed1c6a8",
+      "version": "6d54b",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/25/25bccc35-ee23-4f69-b0e4-d4b58ed1c6a8.6d54b.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 51,
+      "uuid": "26HcAjdehCIqVf6ZlMwV46",
+      "decodedUuid": "261dc023-75e8-4222-a55f-e9994cc15e3a",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/26/261dc023-75e8-4222-a55f-e9994cc15e3a.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 52,
+      "uuid": "265jvgoCFEzJrSk0IQMyFt",
+      "decodedUuid": "26e63be0-a021-44cc-9ad2-93421033216d",
+      "version": "9e99a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/26/26e63be0-a021-44cc-9ad2-93421033216d.9e99a.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 53,
+      "uuid": "273kTv2CJHCqPOI1FF1RIQ",
+      "decodedUuid": "27de44ef-d822-470a-a3ce-235145d51210",
+      "version": "6d731",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/27/27de44ef-d822-470a-a3ce-235145d51210.6d731.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 54,
+      "uuid": "28MtIsFGJOS74Grh7HECed",
+      "decodedUuid": "2832d22c-1462-4e4b-be06-ae1ec710279d",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/28/2832d22c-1462-4e4b-be06-ae1ec710279d.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 55,
+      "uuid": "29InavbKpPwq4/LOhOLpiC",
+      "decodedUuid": "292276af-6caa-4fc2-ae3f-2ce84e2e9882",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/29/292276af-6caa-4fc2-ae3f-2ce84e2e9882.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 58,
+      "uuid": "2asa63HcFLsqlbr+VyRQCq",
+      "decodedUuid": "2ab1aeb7-1dc1-4bb2-a95b-afe5724500aa",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/2a/2ab1aeb7-1dc1-4bb2-a95b-afe5724500aa.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 59,
+      "uuid": "2dPSaL0fBHfY6LPvkp6bDX",
+      "decodedUuid": "2d3d268b-d1f0-477d-8e8b-3ef929e9b0d7",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/2d/2d3d268b-d1f0-477d-8e8b-3ef929e9b0d7.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 60,
+      "uuid": "2dU8dQ8EpLSJ010DQcXOvb",
+      "decodedUuid": "2d53c750-f04a-4b48-9d35-d0341c5cebdb",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/2d/2d53c750-f04a-4b48-9d35-d0341c5cebdb.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 61,
+      "uuid": "2ecJyH1etBM77l8175A2Ot",
+      "decodedUuid": "2e709c87-d5eb-4133-bee5-f35ef90363ad",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/2e/2e709c87-d5eb-4133-bee5-f35ef90363ad.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 62,
+      "uuid": "2en/Dyf+RArrc6I0c1Veej",
+      "decodedUuid": "2e9ff0f2-7fe4-40ae-b73a-23473555e7a3",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/2e/2e9ff0f2-7fe4-40ae-b73a-23473555e7a3.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 63,
+      "uuid": "2fDWtW13lCTLkLBg6vKvzk",
+      "decodedUuid": "2f0d6b56-d779-424c-b90b-060eaf2afce4",
+      "version": "52be2",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.52be2.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 64,
+      "uuid": "2fJaOeGS1BiLYuOfpIVrSG",
+      "decodedUuid": "2f25a39e-192d-4188-b62e-39fa4856b486",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/2f/2f25a39e-192d-4188-b62e-39fa4856b486.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 65,
+      "uuid": "2fkHrvgclAOadiMLAx97Fg",
+      "decodedUuid": "2f907aef-81c9-4039-a762-30b031f7b160",
+      "version": "7a908",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/2f/2f907aef-81c9-4039-a762-30b031f7b160.7a908.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 66,
+      "uuid": "30Z3yzApBFz6N+X+tQfiw7",
+      "decodedUuid": "30677cb3-0290-45cf-a37e-5feb507e2c3b",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/30/30677cb3-0290-45cf-a37e-5feb507e2c3b.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 421,
+      "uuid": "30r+Y4ExxEGbt4o7wPhxN4",
+      "decodedUuid": "30afe638-131c-4419-bb78-a3bc0f871378",
+      "version": "329d1",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/30/30afe638-131c-4419-bb78-a3bc0f871378.329d1.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 422,
+      "uuid": "30yKnRZ8FPRZeqWo897rsv",
+      "decodedUuid": "30c8a9d1-67c1-4f45-97aa-5a8f3deebb2f",
+      "version": "ad732",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/30/30c8a9d1-67c1-4f45-97aa-5a8f3deebb2f.ad732.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 67,
+      "uuid": "31sdC+GiRJkJyVNMuu+/lr",
+      "decodedUuid": "31b1d0be-1a24-4990-9c95-34cbaefbf96b",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/31/31b1d0be-1a24-4990-9c95-34cbaefbf96b.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 68,
+      "uuid": "34ar1mv/xGK79QKQtsho+7",
+      "decodedUuid": "346abd66-bffc-462b-bf50-290b6c868fbb",
+      "version": "1b9b4",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/34/346abd66-bffc-462b-bf50-290b6c868fbb.1b9b4.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 69,
+      "uuid": "34hfWmD1VOe54Lqookia2U",
+      "decodedUuid": "3485f5a6-0f55-4e7b-9e0b-aa8a2489ad94",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/34/3485f5a6-0f55-4e7b-9e0b-aa8a2489ad94.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 427,
+      "uuid": "35RMsfZOVCKrP3H3VlN7zB",
+      "decodedUuid": "3544cb1f-64e5-422a-b3f7-1f756537bcc1",
+      "version": "f919b",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/35/3544cb1f-64e5-422a-b3f7-1f756537bcc1.f919b.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 70,
+      "uuid": "35SFADQ+1NFL8u6NFaEeGZ",
+      "decodedUuid": "35485003-43ed-4d14-bf2e-e8d15a11e199",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/35/35485003-43ed-4d14-bf2e-e8d15a11e199.a2533.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 71,
+      "uuid": "354v2hywRK+4PUz7SvHrQl",
+      "decodedUuid": "35e2fda1-cb04-4afb-83d4-cfb4af1eb425",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/35/35e2fda1-cb04-4afb-83d4-cfb4af1eb425.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 72,
+      "uuid": "36ZjYE6+RAPZTQG0uPf/Sr",
+      "decodedUuid": "36663604-ebe4-403d-94d0-1b4b8f7ff4ab",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/36/36663604-ebe4-403d-94d0-1b4b8f7ff4ab.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 73,
+      "uuid": "36u5ySreNH5aD/qWpKUkHH",
+      "decodedUuid": "36bb9c92-ade3-47e5-a0ff-a96a4a5241c7",
+      "version": "345b3",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/36/36bb9c92-ade3-47e5-a0ff-a96a4a5241c7.345b3.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 74,
+      "uuid": "367xsRUnZOV4jU9v1fiNMu",
+      "decodedUuid": "36ef1b11-5276-4e57-88d4-f6fd5f88d32e",
+      "version": "a0d81",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/36/36ef1b11-5276-4e57-88d4-f6fd5f88d32e.a0d81.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 75,
+      "uuid": "37xCiv1KhIIpYI0mcd6VkS",
+      "decodedUuid": "37c428af-d4a8-4822-9608-d2671de95912",
+      "version": "4a160",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/37/37c428af-d4a8-4822-9608-d2671de95912.4a160.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 436,
+      "uuid": "3bMoLtexlFjo4KYVtm2PSP",
+      "decodedUuid": "3b3282ed-7b19-458e-8e0a-615b66d8f48f",
+      "version": "697d8",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/3b/3b3282ed-7b19-458e-8e0a-615b66d8f48f.697d8.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 437,
+      "uuid": "3cDQh6CiBLdYoMCZbhMgT5",
+      "decodedUuid": "3c0d087a-0a20-4b75-8a0c-0996e13204f9",
+      "version": "8f276",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/3c/3c0d087a-0a20-4b75-8a0c-0996e13204f9.8f276.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 76,
+      "uuid": "3ctv78hpNMPbTqA1s+8gp7",
+      "decodedUuid": "3cb6fefc-8693-4c3d-b4ea-035b3ef20a7b",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/3c/3cb6fefc-8693-4c3d-b4ea-035b3ef20a7b.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 77,
+      "uuid": "3d/NNkS5lFjYF6YbOERZP6",
+      "decodedUuid": "3dfcd364-4b99-458d-817a-61b3844593fa",
+      "version": "9dcf6",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/3d/3dfcd364-4b99-458d-817a-61b3844593fa.9dcf6.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 78,
+      "uuid": "3eyvE1zrRMiZ4de6tX0TU/",
+      "decodedUuid": "3ecaf135-ceb4-4c89-9e1d-7bab57d1353f",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/3e/3ecaf135-ceb4-4c89-9e1d-7bab57d1353f.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 79,
+      "uuid": "3fG73w0DhBLYQx44wOJIwg",
+      "decodedUuid": "3f1bbdf0-d038-412d-8431-e38c0e248c20",
+      "version": "e4486",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/3f/3f1bbdf0-d038-412d-8431-e38c0e248c20.e4486.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 80,
+      "uuid": "3fn0EuGQJB4pQ6/R52g4DM",
+      "decodedUuid": "3f9f412e-1902-41e2-943a-fd1e768380cc",
+      "version": "aa845",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/3f/3f9f412e-1902-41e2-943a-fd1e768380cc.aa845.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 81,
+      "uuid": "40v/UCIPVJlrAtmTwUg0kq",
+      "decodedUuid": "40bff502-20f5-4996-b02d-993c1483492a",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/40/40bff502-20f5-4996-b02d-993c1483492a.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 82,
+      "uuid": "42UlbYniZLvqksEYl3CvFu",
+      "decodedUuid": "425256d8-9e26-4bbe-a92c-1189770af16e",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/42/425256d8-9e26-4bbe-a92c-1189770af16e.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 83,
+      "uuid": "431iI3RGVPGbTdSSzwpvaL",
+      "decodedUuid": "43d62237-4465-4f19-b4dd-492cf0a6f68b",
+      "version": "18f81",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/43/43d62237-4465-4f19-b4dd-492cf0a6f68b.18f81.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 446,
+      "uuid": "45Enbi2F1JgpXAOgRsfa0g",
+      "decodedUuid": "451276e2-d85d-4982-95c0-3a046c7dad20",
+      "version": "dfbd5",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/45/451276e2-d85d-4982-95c0-3a046c7dad20.dfbd5.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 448,
+      "uuid": "46IgFVGZlGyoqM7S3gx9rI",
+      "decodedUuid": "46220155-1999-46ca-8a8c-ed2de0c7dac8",
+      "version": "74464",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/46/46220155-1999-46ca-8a8c-ed2de0c7dac8.74464.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 84,
+      "uuid": "46lmNTeqxG/ZP/iynTawK/",
+      "decodedUuid": "46966353-7aac-46fd-93ff-8b29d36b02bf",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/46/46966353-7aac-46fd-93ff-8b29d36b02bf.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 85,
+      "uuid": "48LMfgDrxMbaa+uVoHZ6PX",
+      "decodedUuid": "482cc7e0-0ebc-4c6d-a6be-b95a0767a3d7",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/48/482cc7e0-0ebc-4c6d-a6be-b95a0767a3d7.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 86,
+      "uuid": "48pj5rdfBH2pzHvXPEbB6Q",
+      "decodedUuid": "48a63e6b-75f0-47da-9cc7-bd73c46c1e90",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/48/48a63e6b-75f0-47da-9cc7-bd73c46c1e90.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 87,
+      "uuid": "49M8KKQW1Dt5QOaxlgft4s",
+      "decodedUuid": "4933c28a-416d-43b7-940e-6b19607ede2c",
+      "version": "b683d",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/49/4933c28a-416d-43b7-940e-6b19607ede2c.b683d.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 88,
+      "uuid": "4aEKBtjplPrr8f0C8Z1nnj",
+      "decodedUuid": "4a10a06d-8e99-4fae-bf1f-d02f19d679e3",
+      "version": "507d9",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/4a/4a10a06d-8e99-4fae-bf1f-d02f19d679e3.507d9.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 89,
+      "uuid": "4acNkDmd1HC7r+Hr0hYep2",
+      "decodedUuid": "4a70d903-99dd-470b-bafe-1ebd2161ea76",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/4a/4a70d903-99dd-470b-bafe-1ebd2161ea76.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 90,
+      "uuid": "4afdXuUnlPD6yKOZvqhGgY",
+      "decodedUuid": "4a7dd5ee-5279-4f0f-ac8a-399bea846818",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/4a/4a7dd5ee-5279-4f0f-ac8a-399bea846818.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 91,
+      "uuid": "4a/DFdxJdIO7ZUOlfbDbFI",
+      "decodedUuid": "4afc315d-c497-483b-b654-3a57db0db148",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/4a/4afc315d-c497-483b-b654-3a57db0db148.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 92,
+      "uuid": "4bZgZsuUhAY42l6ljcT/eG",
+      "decodedUuid": "4b66066c-b948-4063-8da5-ea58dc4ff786",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/4b/4b66066c-b948-4063-8da5-ea58dc4ff786.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 459,
+      "uuid": "4cNeLRt81L8J33HHaS4UDS",
+      "decodedUuid": "4c35e2d1-b7cd-4bf0-9df7-1c7692e140d2",
+      "version": "d4f4b",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/4c/4c35e2d1-b7cd-4bf0-9df7-1c7692e140d2.d4f4b.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 93,
+      "uuid": "4fF+KEVp9FSIK2P9eccLnO",
+      "decodedUuid": "4f17e284-569f-4548-82b6-3fd79c70b9ce",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/4f/4f17e284-569f-4548-82b6-3fd79c70b9ce.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 94,
+      "uuid": "4fLzqh3pdLQ6yyI3HFGqmi",
+      "decodedUuid": "4f2f3aa1-de97-4b43-acb2-2371c51aa9a2",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/4f/4f2f3aa1-de97-4b43-acb2-2371c51aa9a2.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 467,
+      "uuid": "50JvlY3PJAzr6H1rk/b6e2",
+      "decodedUuid": "5026f958-dcf2-40ce-be87-d6b93f6fa7b6",
+      "version": "b3681",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/50/5026f958-dcf2-40ce-be87-d6b93f6fa7b6.b3681.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 95,
+      "uuid": "515msyqT5HDrjVRborzyBI",
+      "decodedUuid": "51e66b32-a93e-470e-b8d5-45ba2bcf2048",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/51/51e66b32-a93e-470e-b8d5-45ba2bcf2048.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 96,
+      "uuid": "517WmpeFNFnYrpn5m0JpIK",
+      "decodedUuid": "51ed69a9-7853-459d-8ae9-9f99b426920a",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/51/51ed69a9-7853-459d-8ae9-9f99b426920a.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 97,
+      "uuid": "52RfwozvJEk5Ej8GYRecMy",
+      "decodedUuid": "5245fc28-cef2-4493-9123-f0661179c332",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/52/5245fc28-cef2-4493-9123-f0661179c332.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 98,
+      "uuid": "52fKOWGEJN7pQSIDOKOaAg",
+      "decodedUuid": "527ca396-1842-4dee-9412-20338a39a020",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/52/527ca396-1842-4dee-9412-20338a39a020.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 473,
+      "uuid": "523qym62NHwbRRfXn3ecFi",
+      "decodedUuid": "52deaca6-eb63-47c1-b451-7d79f779c162",
+      "version": "70da7",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/52/52deaca6-eb63-47c1-b451-7d79f779c162.70da7.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 99,
+      "uuid": "54UDkHnL5IvqTMSSXXEge6",
+      "decodedUuid": "54503907-9cbe-48be-a4cc-4925d71207ba",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/54/54503907-9cbe-48be-a4cc-4925d71207ba.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 100,
+      "uuid": "544IxVQxVNorYqqWMs5EKl",
+      "decodedUuid": "54e08c55-4315-4da2-b62a-a9632ce442a5",
+      "version": "8f88a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/54/54e08c55-4315-4da2-b62a-a9632ce442a5.8f88a.json",
+      "status": "represented_by_bin_in_original_zip"
+    },
+    {
+      "manifestIndex": 101,
+      "uuid": "56i/HAIOhIN4J/i2MyEwLf",
+      "decodedUuid": "568bf1c0-20e8-4837-827f-8b63321302df",
+      "version": "261be",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/56/568bf1c0-20e8-4837-827f-8b63321302df.261be.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 102,
+      "uuid": "56l08oAG5GT5xOXHNm545w",
+      "decodedUuid": "56974f28-006e-464f-9c4e-5c7366e78e70",
+      "version": "ab45e",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/56/56974f28-006e-464f-9c4e-5c7366e78e70.ab45e.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 103,
+      "uuid": "57v6T6CatNTbKYi/mUovZO",
+      "decodedUuid": "57bfa4fa-09ab-4d4d-b298-8bf994a2f64e",
+      "version": "ce634",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/57/57bfa4fa-09ab-4d4d-b298-8bf994a2f64e.ce634.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 104,
+      "uuid": "5aJUsU3v9M74AEpAgt+2ix",
+      "decodedUuid": "5a254b14-deff-4cef-8004-a4082dfb68b1",
+      "version": "05293",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/5a/5a254b14-deff-4cef-8004-a4082dfb68b1.05293.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 105,
+      "uuid": "5azao2RTlKvKGdJXcikKzR",
+      "decodedUuid": "5acdaa36-4539-4abc-a19d-25772290acd1",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/5a/5acdaa36-4539-4abc-a19d-25772290acd1.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 106,
+      "uuid": "5basEnFltPoYbbgIzB4LUF",
+      "decodedUuid": "5b6ac127-165b-4fa1-86db-808cc1e0b505",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/5b/5b6ac127-165b-4fa1-86db-808cc1e0b505.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 107,
+      "uuid": "5cSm9ab5xANbgyWyTcwcEx",
+      "decodedUuid": "5c4a6f5a-6f9c-4035-b832-5b24dcc1c131",
+      "version": "0745a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/5c/5c4a6f5a-6f9c-4035-b832-5b24dcc1c131.0745a.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 108,
+      "uuid": "5d5c4wsIxPdL/aiU5pBVAc",
+      "decodedUuid": "5de5ce30-b08c-4f74-bfda-894e6905501c",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/5d/5de5ce30-b08c-4f74-bfda-894e6905501c.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 109,
+      "uuid": "5eEt/ywdlBdI7lX++iGfRb",
+      "decodedUuid": "5e12dff2-c1d9-4174-8ee5-5fefa219f45b",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/5e/5e12dff2-c1d9-4174-8ee5-5fefa219f45b.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 110,
+      "uuid": "5eKh+MJjJPVKGaNzf3z/H/",
+      "decodedUuid": "5e2a1f8c-2632-4f54-a19a-3737f7cff1ff",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/5e/5e2a1f8c-2632-4f54-a19a-3737f7cff1ff.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 111,
+      "uuid": "5foNYDQSlO7qAJwHhX1rLl",
+      "decodedUuid": "5fa0d603-4129-4eee-a009-c07857d6b2e5",
+      "version": "3a50d",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/5f/5fa0d603-4129-4eee-a009-c07857d6b2e5.3a50d.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 112,
+      "uuid": "60CVHx1plJmJFc8iE2pAPk",
+      "decodedUuid": "600951f1-d699-4998-915c-f22136a403e4",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/60/600951f1-d699-4998-915c-f22136a403e4.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 113,
+      "uuid": "60F19hQdpBvLWRlbQxi7G4",
+      "decodedUuid": "60175f61-41da-41bc-b591-95b4318bb1b8",
+      "version": "23c7a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/60/60175f61-41da-41bc-b591-95b4318bb1b8.23c7a.json",
+      "status": "represented_by_bin_in_original_zip"
+    },
+    {
+      "manifestIndex": 114,
+      "uuid": "60RMRWna1EnYnLb6CukhoZ",
+      "decodedUuid": "6044c456-9dad-449d-89cb-6fa0ae921a19",
+      "version": "20571",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/60/6044c456-9dad-449d-89cb-6fa0ae921a19.20571.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 115,
+      "uuid": "60cws0mxlKs41xPioGOxSe",
+      "decodedUuid": "60730b34-9b19-4ab3-8d71-3e2a063b149e",
+      "version": "bebe6",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/60/60730b34-9b19-4ab3-8d71-3e2a063b149e.bebe6.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 116,
+      "uuid": "60yftrKIZNp403olJAhwNa",
+      "decodedUuid": "60c9fb6b-2886-4da7-8d37-a2524087035a",
+      "version": "ee0b4",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/60/60c9fb6b-2886-4da7-8d37-a2524087035a.ee0b4.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 117,
+      "uuid": "61gON197VP04pej0IKVto8",
+      "decodedUuid": "6180e375-f7b5-4fd3-8a5e-8f420a56da3c",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/61/6180e375-f7b5-4fd3-8a5e-8f420a56da3c.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 119,
+      "uuid": "63XW/wchBFuK4qOEu4walx",
+      "decodedUuid": "635d6ff0-7210-45b8-ae2a-384bb8c1a971",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/63/635d6ff0-7210-45b8-ae2a-384bb8c1a971.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 120,
+      "uuid": "65wheftwFKIIXgG5p283N+",
+      "decodedUuid": "65c2179f-b701-4a20-85e0-1b9a76f3737e",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/65/65c2179f-b701-4a20-85e0-1b9a76f3737e.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 121,
+      "uuid": "656gJUP49BC430z0wk2qo9",
+      "decodedUuid": "65ea0254-3f8f-410b-8df4-cf4c24daaa3d",
+      "version": "4a1dc",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/65/65ea0254-3f8f-410b-8df4-cf4c24daaa3d.4a1dc.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 122,
+      "uuid": "66ArC40JxO9bHj+aMtXiVQ",
+      "decodedUuid": "6602b0b8-d09c-4ef5-b1e3-f9a32d5e2550",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/66/6602b0b8-d09c-4ef5-b1e3-f9a32d5e2550.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 123,
+      "uuid": "66J4B71YROtrFnW3N+NCeB",
+      "decodedUuid": "6627807b-d584-4eb6-b167-5b737e342781",
+      "version": "7dc47",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/66/6627807b-d584-4eb6-b167-5b737e342781.7dc47.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 124,
+      "uuid": "66j/o3aNBL/L3lxibIG4I5",
+      "decodedUuid": "668ffa37-68d0-4bfc-bde5-c626c81b8239",
+      "version": "85f5e",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/66/668ffa37-68d0-4bfc-bde5-c626c81b8239.85f5e.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 125,
+      "uuid": "66vXtCxLBC65HDszH37Bpi",
+      "decodedUuid": "66bd7b42-c4b0-42eb-91c3-b331f7ec1a62",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/66/66bd7b42-c4b0-42eb-91c3-b331f7ec1a62.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 126,
+      "uuid": "6652Luty9LJazipjwfyQXd",
+      "decodedUuid": "66e762ee-b72f-4b25-ace2-a63c1fc905dd",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/66/66e762ee-b72f-4b25-ace2-a63c1fc905dd.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 502,
+      "uuid": "6a3/I2petIubZA7ke+J0q3",
+      "decodedUuid": "6adff236-a5eb-48b9-b640-ee47be274ab7",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/6a/6adff236-a5eb-48b9-b640-ee47be274ab7.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 127,
+      "uuid": "6bw399VVZPir1oxanwt2KW",
+      "decodedUuid": "6bc37f7d-5556-4f8a-bd68-c5a9f0b76296",
+      "version": "b8ce8",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/6b/6bc37f7d-5556-4f8a-bd68-c5a9f0b76296.b8ce8.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 128,
+      "uuid": "6cNgHxgq1DRJeZinM+8yp1",
+      "decodedUuid": "6c3601f1-82ad-4344-9799-8a733ef32a75",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/6c/6c3601f1-82ad-4344-9799-8a733ef32a75.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 129,
+      "uuid": "6dTc1QqOpAd41EqjhpqynD",
+      "decodedUuid": "6d4dcd50-a8ea-4077-8d44-aa3869ab29c3",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/6d/6d4dcd50-a8ea-4077-8d44-aa3869ab29c3.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 130,
+      "uuid": "6dYYdVCLJKOrFORtlw8JLs",
+      "decodedUuid": "6d618755-08b2-4a3a-b14e-46d970f092ec",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/6d/6d618755-08b2-4a3a-b14e-46d970f092ec.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 131,
+      "uuid": "6eLyIoxDNB8bCqZ8DX8R5T",
+      "decodedUuid": "6e2f2228-c433-41f1-b0aa-67c0d7f11e53",
+      "version": "d2de2",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/6e/6e2f2228-c433-41f1-b0aa-67c0d7f11e53.d2de2.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 507,
+      "uuid": "70eTFUueNAY6AffG0fqoSt@f9941",
+      "decodedUuid": "70793154-b9e3-4063-a01f-7c6d1faa84ad@f9941",
+      "version": "4d0c6",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/70/70793154-b9e3-4063-a01f-7c6d1faa84ad@f9941.4d0c6.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 132,
+      "uuid": "70xrOI4V1BD6T9qlnVuYs8",
+      "decodedUuid": "70c6b388-e15d-410f-a4fd-aa59d5b98b3c",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/70/70c6b388-e15d-410f-a4fd-aa59d5b98b3c.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 134,
+      "uuid": "71TY8Xm0FA6reYlzOAZpsB",
+      "decodedUuid": "714d8f17-9b41-40ea-b798-973380669b01",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/71/714d8f17-9b41-40ea-b798-973380669b01.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 136,
+      "uuid": "72UdiNOQxIbLzGzjOSJO8V",
+      "decodedUuid": "7251d88d-390c-486c-bcc6-ce339224ef15",
+      "version": "0be6a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/72/7251d88d-390c-486c-bcc6-ce339224ef15.0be6a.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 137,
+      "uuid": "76bQDzzStJepyDGGzgWZ8o",
+      "decodedUuid": "766d00f3-cd2b-497a-9c83-186ce0599f28",
+      "version": "36485",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/76/766d00f3-cd2b-497a-9c83-186ce0599f28.36485.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 514,
+      "uuid": "769w2BvRNGRps3oYQcWcKk",
+      "decodedUuid": "76f70d81-bd13-4646-9b37-a1841c59c2a4",
+      "version": "e982b",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/76/76f70d81-bd13-4646-9b37-a1841c59c2a4.e982b.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 138,
+      "uuid": "76/6Hw+4BGrKrhZrRUkfx7",
+      "decodedUuid": "76ffa1f0-fb80-46ac-aae1-66b45491fc7b",
+      "version": "4b009",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/76/76ffa1f0-fb80-46ac-aae1-66b45491fc7b.4b009.json",
+      "status": "represented_by_bin_in_original_zip"
+    },
+    {
+      "manifestIndex": 139,
+      "uuid": "77FNE68sdCDr0brp5OuZPw",
+      "decodedUuid": "7714d13a-f2c7-420e-bd1b-ae9e4eb993f0",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/77/7714d13a-f2c7-420e-bd1b-ae9e4eb993f0.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 140,
+      "uuid": "78EDua5EVF8JsXXbon8On0",
+      "decodedUuid": "78103b9a-e445-45f0-9b17-5dba27f0e9f4",
+      "version": "95a16",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/78/78103b9a-e445-45f0-9b17-5dba27f0e9f4.95a16.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 141,
+      "uuid": "7asJYfFp5FoJwRAPZee2Pc",
+      "decodedUuid": "7ab0961f-169e-45a0-9c11-00f65e7b63dc",
+      "version": "a0e05",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7a/7ab0961f-169e-45a0-9c11-00f65e7b63dc.a0e05.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 142,
+      "uuid": "7avg3yUDNH4ZcbAuQY1sDB",
+      "decodedUuid": "7abe0df2-5033-47e1-971b-02e418d6c0c1",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7a/7abe0df2-5033-47e1-971b-02e418d6c0c1.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 143,
+      "uuid": "7bb4GozClOMZSua0FmDUzb",
+      "decodedUuid": "7b6f81a8-cc29-4e31-94ae-6b41660d4cdb",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7b/7b6f81a8-cc29-4e31-94ae-6b41660d4cdb.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 144,
+      "uuid": "7cRB0y/DhFGYaHJVL9fykZ",
+      "decodedUuid": "7c441d32-fc38-4519-8687-2552fd7f2919",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7c/7c441d32-fc38-4519-8687-2552fd7f2919.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 145,
+      "uuid": "7dD41QzZNJLLZIQuXkYf6h",
+      "decodedUuid": "7d0f8d50-cd93-492c-b648-42e5e461fea1",
+      "version": "7db71",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7d/7d0f8d50-cd93-492c-b648-42e5e461fea1.7db71.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 520,
+      "uuid": "7dj5uJT9FMn6OrOOx83tfK",
+      "decodedUuid": "7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 146,
+      "uuid": "7dpm8bIlpGKLjiTbtNlWBy",
+      "decodedUuid": "7da66f1b-225a-4628-b8e2-4dbb4d956072",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7d/7da66f1b-225a-4628-b8e2-4dbb4d956072.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 147,
+      "uuid": "7eeuaGSS1BGY/jn8FFO15s",
+      "decodedUuid": "7e7ae686-492d-4119-8fe3-9fc1453b5e6c",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7e/7e7ae686-492d-4119-8fe3-9fc1453b5e6c.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 148,
+      "uuid": "7fTdjV0ANOQqGLIA0vx5k1",
+      "decodedUuid": "7f4dd8d5-d003-4e42-a18b-200d2fc79935",
+      "version": "8dc28",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7f/7f4dd8d5-d003-4e42-a18b-200d2fc79935.8dc28.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 525,
+      "uuid": "7fzNRqXPRAUbledqAsu6PS",
+      "decodedUuid": "7fccd46a-5cf4-4051-b95e-76a02cbba3d2",
+      "version": "6a152",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7f/7fccd46a-5cf4-4051-b95e-76a02cbba3d2.6a152.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 149,
+      "uuid": "7f6XJtoJ1Ln6mwPfz9UnUV",
+      "decodedUuid": "7fe9726d-a09d-4b9f-a9b0-3dfcfd527515",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7f/7fe9726d-a09d-4b9f-a9b0-3dfcfd527515.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 150,
+      "uuid": "7f8P0rPJNJX4bdEDMmArDS",
+      "decodedUuid": "7ff0fd2b-3c93-495f-86dd-10332602b0d2",
+      "version": "98744",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/7f/7ff0fd2b-3c93-495f-86dd-10332602b0d2.98744.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 528,
+      "uuid": "80sTBfE5dBp6ghwkZWfYbw",
+      "decodedUuid": "80b1305f-1397-41a7-a821-c246567d86f0",
+      "version": "ca581",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/80/80b1305f-1397-41a7-a821-c246567d86f0.ca581.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 151,
+      "uuid": "81ZKziM29Ou7puRIrt7b2S",
+      "decodedUuid": "8164ace2-336f-4ebb-ba6e-448aededbd92",
+      "version": "ec2a2",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/81/8164ace2-336f-4ebb-ba6e-448aededbd92.ec2a2.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 152,
+      "uuid": "81d+V4JydGrIeAXmmMWzHJ",
+      "decodedUuid": "8177e578-2727-46ac-8780-5e698c5b31c9",
+      "version": "c5aea",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/81/8177e578-2727-46ac-8780-5e698c5b31c9.c5aea.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 153,
+      "uuid": "827qMZ8fRITaZf1pf8e4i1",
+      "decodedUuid": "82eea319-f1f4-484d-a65f-d697fc7b88b5",
+      "version": "209f9",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/82/82eea319-f1f4-484d-a65f-d697fc7b88b5.209f9.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 154,
+      "uuid": "8281D7ha9OWb6Ss0TJ6AU9",
+      "decodedUuid": "82f350fb-85af-4e59-be92-b344c9e8053d",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/82/82f350fb-85af-4e59-be92-b344c9e8053d.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 155,
+      "uuid": "84yZdX5TtIC7xmZLUahZ+g",
+      "decodedUuid": "84c99757-e53b-480b-bc66-64b51a859fa0",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/84/84c99757-e53b-480b-bc66-64b51a859fa0.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 156,
+      "uuid": "8494+dLFpHlJMvpR0KuPQF",
+      "decodedUuid": "84f78f9d-2c5a-4794-932f-a51d0ab8f405",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/84/84f78f9d-2c5a-4794-932f-a51d0ab8f405.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 157,
+      "uuid": "85KTDHcCVMbq1yRI2CIQyy",
+      "decodedUuid": "852930c7-7025-4c6e-ad72-448d82210cb2",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/85/852930c7-7025-4c6e-ad72-448d82210cb2.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 158,
+      "uuid": "86yIxQIshE27eW8hwTYAeQ",
+      "decodedUuid": "86c88c50-22c8-44db-b796-f21c13600790",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/86/86c88c50-22c8-44db-b796-f21c13600790.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 159,
+      "uuid": "86+9a+xGtJcrbhlCC96WwM",
+      "decodedUuid": "86fbd6be-c46b-4972-b6e1-9420bde96c0c",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/86/86fbd6be-c46b-4972-b6e1-9420bde96c0c.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 540,
+      "uuid": "87qL9oNOdPTIXY2AiQNsr8",
+      "decodedUuid": "87a8bf68-34e7-4f4c-85d8-d8089036cafc",
+      "version": "eb1f5",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/87/87a8bf68-34e7-4f4c-85d8-d8089036cafc.eb1f5.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 542,
+      "uuid": "88eyXEkwBEkY46FXJLjSxM",
+      "decodedUuid": "887b25c4-9300-4491-8e3a-15724b8d2c4c",
+      "version": "9f127",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/88/887b25c4-9300-4491-8e3a-15724b8d2c4c.9f127.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 160,
+      "uuid": "8a/JG/9UVNwb2GfT325Ugw",
+      "decodedUuid": "8afc91bf-f545-4dc1-bd86-7d3df6e54830",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/8a/8afc91bf-f545-4dc1-bd86-7d3df6e54830.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 161,
+      "uuid": "8bfltznflKZbX9KnuzNgGi",
+      "decodedUuid": "8b7e5b73-9df9-4a65-b5fd-2a7bb33601a2",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/8b/8b7e5b73-9df9-4a65-b5fd-2a7bb33601a2.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 162,
+      "uuid": "8ck4KHy0tM95/1W8sWZmTx",
+      "decodedUuid": "8c938287-cb4b-4cf7-9ff5-5bcb166664f1",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/8c/8c938287-cb4b-4cf7-9ff5-5bcb166664f1.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 163,
+      "uuid": "8dLIUm3CNLOJNss0rPFGBm",
+      "decodedUuid": "8d2c8526-dc23-4b38-936c-b34acf146066",
+      "version": "d009a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/8d/8d2c8526-dc23-4b38-936c-b34acf146066.d009a.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 164,
+      "uuid": "8eLLE+jPBKd5mnP6kRsvNF",
+      "decodedUuid": "8e2cb13e-8cf0-4a77-99a7-3fa911b2f345",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/8e/8e2cb13e-8cf0-4a77-99a7-3fa911b2f345.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 166,
+      "uuid": "8f6bVyVQ5Gz5anRhdEPpnt",
+      "decodedUuid": "8fe9b572-550e-46cf-96a7-4617443e99ed",
+      "version": "50006",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/8f/8fe9b572-550e-46cf-96a7-4617443e99ed.50006.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 167,
+      "uuid": "90nohVOCVE4KDVkb6mPdFI",
+      "decodedUuid": "909e8855-3825-44e0-a0d5-91bea63dd148",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/90/909e8855-3825-44e0-a0d5-91bea63dd148.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 168,
+      "uuid": "90xGA11oVJxJ6VSnG09FI2",
+      "decodedUuid": "90c46035-d685-49c4-9e95-4a71b4f45236",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/90/90c46035-d685-49c4-9e95-4a71b4f45236.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 169,
+      "uuid": "91OadupqBLsLNP1fVMPMdF",
+      "decodedUuid": "9139a76e-a6a0-4bb0-b34f-d5f54c3cc745",
+      "version": "ad1d7",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/91/9139a76e-a6a0-4bb0-b34f-d5f54c3cc745.ad1d7.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 170,
+      "uuid": "91Qg7bl15LqaTd+Qdg+GRK",
+      "decodedUuid": "91420edb-975e-4ba9-a4dd-f90760f8644a",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/91/91420edb-975e-4ba9-a4dd-f90760f8644a.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 171,
+      "uuid": "91v6Kfw4FI7KRDgjw7f1I3",
+      "decodedUuid": "91bfa29f-c381-48ec-a443-823c3b7f5237",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/91/91bfa29f-c381-48ec-a443-823c3b7f5237.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 172,
+      "uuid": "92sehFGZBFOYHxSmL2Quw1",
+      "decodedUuid": "92b1e845-1990-4539-81f1-4a62f642ec35",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/92/92b1e845-1990-4539-81f1-4a62f642ec35.9ba82.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 555,
+      "uuid": "92sehFGZBFOYHxSmL2Quw1@f9941",
+      "decodedUuid": "92b1e845-1990-4539-81f1-4a62f642ec35@f9941",
+      "version": "d1aac",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/92/92b1e845-1990-4539-81f1-4a62f642ec35@f9941.d1aac.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 173,
+      "uuid": "935SgzvMhFuKUmKqjvBlKl",
+      "decodedUuid": "93e52833-bcc8-45b8-a526-2aa8ef0652a5",
+      "version": "c257f",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/93/93e52833-bcc8-45b8-a526-2aa8ef0652a5.c257f.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 174,
+      "uuid": "94xx5kLT5P+KY/usH9u7G+",
+      "decodedUuid": "94c71e64-2d3e-4ff8-a63f-bac1fdbbb1be",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/94/94c71e64-2d3e-4ff8-a63f-bac1fdbbb1be.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 175,
+      "uuid": "9474nO+MVOmbpb9fYz/Ozs",
+      "decodedUuid": "94ef89ce-f8c5-4e99-ba5b-f5f633fcecec",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/94/94ef89ce-f8c5-4e99-ba5b-f5f633fcecec.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 176,
+      "uuid": "95GBU2tzhJhqxoBPa6AOsa",
+      "decodedUuid": "95181536-b738-4986-ac68-04f6ba00eb1a",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/95/95181536-b738-4986-ac68-04f6ba00eb1a.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 178,
+      "uuid": "96Ols7PB9LaY+2gsT/HM2Y",
+      "decodedUuid": "963a5b3b-3c1f-4b69-8fb6-82c4ff1ccd98",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/96/963a5b3b-3c1f-4b69-8fb6-82c4ff1ccd98.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 179,
+      "uuid": "96+6nVOdxLm7/HPDAQxUCq",
+      "decodedUuid": "96fba9d5-39dc-4b9b-bfc7-3c3010c540aa",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/96/96fba9d5-39dc-4b9b-bfc7-3c3010c540aa.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 180,
+      "uuid": "976yps0JNA3YNaYLAUNRid",
+      "decodedUuid": "97eb2a6c-d093-40dd-835a-60b01435189d",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/97/97eb2a6c-d093-40dd-835a-60b01435189d.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 181,
+      "uuid": "98BUNKRH1BLaBelJgUb8tZ",
+      "decodedUuid": "9805434a-447d-412d-a05e-9498146fcb59",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/98/9805434a-447d-412d-a05e-9498146fcb59.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 182,
+      "uuid": "98JySWDhtASrAUlWsW/dRI",
+      "decodedUuid": "98272496-0e1b-404a-b014-956b16fdd448",
+      "version": "52f1f",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/98/98272496-0e1b-404a-b014-956b16fdd448.52f1f.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 565,
+      "uuid": "99htKDONFJ/qGo5OKBFIVC",
+      "decodedUuid": "9986d283-38d1-49fe-a1a8-e4e281148542",
+      "version": "2885e",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/99/9986d283-38d1-49fe-a1a8-e4e281148542.2885e.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 183,
+      "uuid": "9aE/YjBB5CNrxLtZLDhNhn",
+      "decodedUuid": "9a13f623-041e-4236-bc4b-b592c384d867",
+      "version": "12c82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9a/9a13f623-041e-4236-bc4b-b592c384d867.12c82.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 566,
+      "uuid": "9aQSfDgAJGwKj8Mf5X4J6u",
+      "decodedUuid": "9a4127c3-8002-46c0-a8fc-31fe57e09eae",
+      "version": "16179",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9a/9a4127c3-8002-46c0-a8fc-31fe57e09eae.16179.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 567,
+      "uuid": "9aRMGbdiZP1aBulMz00atO",
+      "decodedUuid": "9a44c19b-7626-4fd5-a06e-94ccf4d1ab4e",
+      "version": "62a3d",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9a/9a44c19b-7626-4fd5-a06e-94ccf4d1ab4e.62a3d.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 184,
+      "uuid": "9aTTcqkBRBFojPtpenjq2n",
+      "decodedUuid": "9a4d372a-9014-4116-88cf-b697a78eada7",
+      "version": "23f4d",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9a/9a4d372a-9014-4116-88cf-b697a78eada7.23f4d.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 185,
+      "uuid": "9bDERAn9BHCZ+6zTxj6vXt",
+      "decodedUuid": "9b0c4440-9fd0-4709-9fba-cd3c63eaf5ed",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9b/9b0c4440-9fd0-4709-9fba-cd3c63eaf5ed.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 186,
+      "uuid": "9bVmpf4hdB9rcceJadLTcw",
+      "decodedUuid": "9b566a5f-e217-41f6-b71c-78969d2d3730",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9b/9b566a5f-e217-41f6-b71c-78969d2d3730.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 187,
+      "uuid": "9cKkNxAgZBu7J/w259hwhC",
+      "decodedUuid": "9c2a4371-0206-41bb-b27f-c36e7d870842",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9c/9c2a4371-0206-41bb-b27f-c36e7d870842.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 188,
+      "uuid": "9dGkVE7j5K8Z160JGALkMr",
+      "decodedUuid": "9d1a4544-ee3e-4af1-9d7a-d091802e432b",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9d/9d1a4544-ee3e-4af1-9d7a-d091802e432b.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 189,
+      "uuid": "9d9teSOcxE3qApls++cRLK",
+      "decodedUuid": "9df6d792-39cc-44de-a029-96cfbe7112ca",
+      "version": "ab29c",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9d/9df6d792-39cc-44de-a029-96cfbe7112ca.ab29c.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 190,
+      "uuid": "9fFY60IOdOTZ3wAFyAKgdC",
+      "decodedUuid": "9f158eb4-20e7-4e4d-9df0-005c802a0742",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9f/9f158eb4-20e7-4e4d-9df0-005c802a0742.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 191,
+      "uuid": "9fIDgeAe1A87XR4vKYhn4I",
+      "decodedUuid": "9f20381e-01ed-40f3-b5d1-e2f298867e08",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9f/9f20381e-01ed-40f3-b5d1-e2f298867e08.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 192,
+      "uuid": "9fSrsB2CNN0avlamW19y3i",
+      "decodedUuid": "9f4abb01-d823-4dd1-abe5-6a65b5f72de2",
+      "version": "68f57",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/9f/9f4abb01-d823-4dd1-abe5-6a65b5f72de2.68f57.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 193,
+      "uuid": "a1OSyeSqFAYpQyk5QbWtAy",
+      "decodedUuid": "a1392c9e-4aa1-4062-9432-93941b5ad032",
+      "version": "d00aa",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a1/a1392c9e-4aa1-4062-9432-93941b5ad032.d00aa.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 194,
+      "uuid": "a1cip2/ptNz5/sbQFTO2QB",
+      "decodedUuid": "a1722a76-fe9b-4dcf-9fec-6d01533b6401",
+      "version": "bf354",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a1/a1722a76-fe9b-4dcf-9fec-6d01533b6401.bf354.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 195,
+      "uuid": "a1+45N1A5DOLlGgV3v79fb",
+      "decodedUuid": "a1fb8e4d-d40e-4338-b946-815defefd7db",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a1/a1fb8e4d-d40e-4338-b946-815defefd7db.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 196,
+      "uuid": "a2Scup3LVKEbNrNDplPOSV",
+      "decodedUuid": "a249cba9-dcb5-4a11-b36b-343a653ce495",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a2/a249cba9-dcb5-4a11-b36b-343a653ce495.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 197,
+      "uuid": "a2X2305g5E/ZKZBsO5Ry5t",
+      "decodedUuid": "a25f6df4-e60e-44fd-9299-06c3b9472e6d",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a2/a25f6df4-e60e-44fd-9299-06c3b9472e6d.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 198,
+      "uuid": "a3unpHabhBvreIbWZg275M",
+      "decodedUuid": "a3ba7a47-69b8-41be-b788-6d6660dbbe4c",
+      "version": "6bc25",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a3/a3ba7a47-69b8-41be-b788-6d6660dbbe4c.6bc25.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 199,
+      "uuid": "a4lnwHRn1F3JKTr6gAhcbM",
+      "decodedUuid": "a4967c07-467d-45dc-9293-afa80085c6cc",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a4/a4967c07-467d-45dc-9293-afa80085c6cc.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 200,
+      "uuid": "a5vFB00Z5CPLiRMo5ButrP",
+      "decodedUuid": "a5bc5074-d19e-423c-b891-328e41badacf",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a5/a5bc5074-d19e-423c-b891-328e41badacf.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 201,
+      "uuid": "a6yPLPC5lDN6Jsop09h8n7",
+      "decodedUuid": "a6c8f2cf-0b99-4337-a26c-a29d3d87c9fb",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a6/a6c8f2cf-0b99-4337-a26c-a29d3d87c9fb.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 202,
+      "uuid": "a7QTcu0hVNZ65oaesZya0z",
+      "decodedUuid": "a741372e-d215-4d67-ae68-69eb19c9ad33",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a7/a741372e-d215-4d67-ae68-69eb19c9ad33.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 203,
+      "uuid": "a80eDSaqlEIb3o+GE+yKb4",
+      "decodedUuid": "a8d1e0d2-6aa9-4421-bde8-f8613ec8a6f8",
+      "version": "ead00",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a8/a8d1e0d2-6aa9-4421-bde8-f8613ec8a6f8.ead00.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 204,
+      "uuid": "a96Yi2H/FD85SaqKwGZsDY",
+      "decodedUuid": "a9e988b6-1ff1-43f3-949a-a8ac0666c0d8",
+      "version": "8a1c3",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/a9/a9e988b6-1ff1-43f3-949a-a8ac0666c0d8.8a1c3.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 588,
+      "uuid": "aaVpiMwNFO96XYM8uHk7VQ",
+      "decodedUuid": "aa56988c-c0d1-4ef7-a5d8-33cb8793b550",
+      "version": "81465",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/aa/aa56988c-c0d1-4ef7-a5d8-33cb8793b550.81465.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 589,
+      "uuid": "aaZEvSZ7NNlpeyzo19UyDW",
+      "decodedUuid": "aa644bd2-67b3-4d96-97b2-ce8d7d5320d6",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/aa/aa644bd2-67b3-4d96-97b2-ce8d7d5320d6.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 205,
+      "uuid": "abpJme5S1AEK5ZTHNhXKNS",
+      "decodedUuid": "aba4999e-e52d-4010-ae59-4c73615ca352",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ab/aba4999e-e52d-4010-ae59-4c73615ca352.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 206,
+      "uuid": "acmTeBk6FDiYgkVnO/GiCD",
+      "decodedUuid": "ac993781-93a1-4389-8824-5673bf1a2083",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ac/ac993781-93a1-4389-8824-5673bf1a2083.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 207,
+      "uuid": "ac4x3UzKhBj4q/ns7GP9/z",
+      "decodedUuid": "ace31dd4-cca8-418f-8abf-9ecec63fdff3",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ac/ace31dd4-cca8-418f-8abf-9ecec63fdff3.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 208,
+      "uuid": "afDkfc4HxNNoMt7zQwzSQv",
+      "decodedUuid": "af0e47dc-e07c-4d36-832d-ef3430cd242f",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/af/af0e47dc-e07c-4d36-832d-ef3430cd242f.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 595,
+      "uuid": "afxHkx8GZGsJC+n+YfITQo",
+      "decodedUuid": "afc47931-f066-46b0-90be-9fe61f213428",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/af/afc47931-f066-46b0-90be-9fe61f213428.a2533.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 211,
+      "uuid": "b0atC4MmhJlYo/WnrBiBj6",
+      "decodedUuid": "b06ad0b8-3268-4995-8a3f-5a7ac18818fa",
+      "version": "0937f",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b0/b06ad0b8-3268-4995-8a3f-5a7ac18818fa.0937f.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 596,
+      "uuid": "b0sqwwP/lKA749C8wRVlMR",
+      "decodedUuid": "b0b2ac30-3ff9-4a03-be3d-0bcc11565311",
+      "version": "f383f",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b0/b0b2ac30-3ff9-4a03-be3d-0bcc11565311.f383f.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 212,
+      "uuid": "b1uNDw/VlMpqve37NosCv4",
+      "decodedUuid": "b1b8d0f0-fd59-4ca6-abde-dfb368b02bf8",
+      "version": "4eeb4",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b1/b1b8d0f0-fd59-4ca6-abde-dfb368b02bf8.4eeb4.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 214,
+      "uuid": "b3A9VECm5AR4CNseC9//5x",
+      "decodedUuid": "b303d544-0a6e-4047-808d-b1e0bdfffe71",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b3/b303d544-0a6e-4047-808d-b1e0bdfffe71.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 216,
+      "uuid": "b4plROaWZM3Y5YO70Nfp40",
+      "decodedUuid": "b4a6544e-6966-4cdd-8e58-3bbd0d7e9e34",
+      "version": "fafef",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b4/b4a6544e-6966-4cdd-8e58-3bbd0d7e9e34.fafef.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 217,
+      "uuid": "b55VSYJEpN/qiUKnH9npqi",
+      "decodedUuid": "b5e55498-244a-4dfe-a894-2a71fd9e9aa2",
+      "version": "8f4f9",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b5/b5e55498-244a-4dfe-a894-2a71fd9e9aa2.8f4f9.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 218,
+      "uuid": "b6BNjNOr5JyYGJiEwukTcU",
+      "decodedUuid": "b604d8cd-3abe-49c9-8189-884c2e913714",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b6/b604d8cd-3abe-49c9-8189-884c2e913714.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 219,
+      "uuid": "b6Z8N56+dO953ULUxe1JtL",
+      "decodedUuid": "b667c379-ebe7-4ef7-9dd4-2d4c5ed49b4b",
+      "version": "e5b17",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b6/b667c379-ebe7-4ef7-9dd4-2d4c5ed49b4b.e5b17.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 220,
+      "uuid": "b6iFIf8pRKCo386uhK6ns0",
+      "decodedUuid": "b688521f-f294-4a0a-8dfc-eae84aea7b34",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b6/b688521f-f294-4a0a-8dfc-eae84aea7b34.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 221,
+      "uuid": "b6tYRk72BBC5N/Tr3JXjlF",
+      "decodedUuid": "b6b58464-ef60-410b-937f-4ebdc95e3945",
+      "version": "c16a8",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b6/b6b58464-ef60-410b-937f-4ebdc95e3945.c16a8.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 605,
+      "uuid": "b6tYRk72BBC5N/Tr3JXjlF@f9941",
+      "decodedUuid": "b6b58464-ef60-410b-937f-4ebdc95e3945@f9941",
+      "version": "f019b",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b6/b6b58464-ef60-410b-937f-4ebdc95e3945@f9941.f019b.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 222,
+      "uuid": "b68CalR2JDEKY4QcVBm/VT",
+      "decodedUuid": "b6f026a5-4762-4310-a638-41c5419bf553",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b6/b6f026a5-4762-4310-a638-41c5419bf553.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 607,
+      "uuid": "b7MFJ8MjNBwqr3fNq1j5dJ",
+      "decodedUuid": "b730527c-3233-41c2-aaf7-7cdab58f9749",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b7/b730527c-3233-41c2-aaf7-7cdab58f9749.a2533.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 612,
+      "uuid": "b9p0BpqV9MHp1xkqk+5z7d",
+      "decodedUuid": "b9a74069-a95f-4c1e-9d71-92a93ee73edd",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/b9/b9a74069-a95f-4c1e-9d71-92a93ee73edd.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 223,
+      "uuid": "bbEsdl1FdPZLhfV3O6XrLJ",
+      "decodedUuid": "bb12c765-d457-4f64-b85f-5773ba5eb2c9",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/bb/bb12c765-d457-4f64-b85f-5773ba5eb2c9.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 224,
+      "uuid": "bbO6vZ+e5E86Cuc0l+WdCn",
+      "decodedUuid": "bb3babd9-f9ee-44f3-a0ae-73497e59d0a7",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/bb/bb3babd9-f9ee-44f3-a0ae-73497e59d0a7.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 616,
+      "uuid": "bbZLVwemxBUYOtYeClhq/9",
+      "decodedUuid": "bb64b570-7a6c-4151-83ad-61e0a586affd",
+      "version": "3f8e4",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/bb/bb64b570-7a6c-4151-83ad-61e0a586affd.3f8e4.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 225,
+      "uuid": "bcW88i4YFKw5RdhGzwIKl7",
+      "decodedUuid": "bc5bcf22-e181-4ac3-945d-846cf020a97b",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/bc/bc5bcf22-e181-4ac3-945d-846cf020a97b.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 226,
+      "uuid": "bdMZGQR/9KuYLLH8CNLiaB",
+      "decodedUuid": "bd319190-47ff-4ab9-82cb-1fc08d2e2681",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/bd/bd319190-47ff-4ab9-82cb-1fc08d2e2681.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 227,
+      "uuid": "bdUDizC7ZJ67ckfRo6yBRS",
+      "decodedUuid": "bd5038b3-0bb6-49eb-b724-7d1a3ac81452",
+      "version": "057b1",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/bd/bd5038b3-0bb6-49eb-b724-7d1a3ac81452.057b1.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 228,
+      "uuid": "beDhLae3FI17QRJ/mTnx2W",
+      "decodedUuid": "be0e12da-7b71-48d7-b411-27f9939f1d96",
+      "version": "3f353",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/be/be0e12da-7b71-48d7-b411-27f9939f1d96.3f353.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 620,
+      "uuid": "beuifdRMdGvrcQev1qref2",
+      "decodedUuid": "beba27dd-44c7-46be-b710-7afd6aade7f6",
+      "version": "73206",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/be/beba27dd-44c7-46be-b710-7afd6aade7f6.73206.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 229,
+      "uuid": "be7Hf2xQ5KsIRJqzW6IkWI",
+      "decodedUuid": "beec77f6-c50e-4ab0-8449-ab35ba224588",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/be/beec77f6-c50e-4ab0-8449-ab35ba224588.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 230,
+      "uuid": "c0pSzmY/hLB7lzBfIV7b1w",
+      "decodedUuid": "c0a52ce6-63f8-4b07-b973-05f215edbd70",
+      "version": "8adb7",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c0/c0a52ce6-63f8-4b07-b973-05f215edbd70.8adb7.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 231,
+      "uuid": "c05QohNp1KFZXyR5eMqREx",
+      "decodedUuid": "c0e50a21-369d-4a15-95f2-47978ca91131",
+      "version": "617d2",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c0/c0e50a21-369d-4a15-95f2-47978ca91131.617d2.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 232,
+      "uuid": "c1CD3QVKNAwIxeeXjBDjVq",
+      "decodedUuid": "c1083dd0-54a3-40c0-8c5e-7978c10e356a",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c1/c1083dd0-54a3-40c0-8c5e-7978c10e356a.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 624,
+      "uuid": "c1TtyUC2hBa7fk9/SIqugS",
+      "decodedUuid": "c14edc94-0b68-416b-b7e4-f7f488aae812",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c1/c14edc94-0b68-416b-b7e4-f7f488aae812.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 233,
+      "uuid": "c2wlsrcMZGA4+vuCUgVAZN",
+      "decodedUuid": "c2c25b2b-70c6-4603-8faf-b8252054064d",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c2/c2c25b2b-70c6-4603-8faf-b8252054064d.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 234,
+      "uuid": "c3Y7mltD1P57wZpGrIwN3D",
+      "decodedUuid": "c363b9a5-b43d-4fe7-bc19-a46ac8c0ddc3",
+      "version": "dd8f0",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c3/c363b9a5-b43d-4fe7-bc19-a46ac8c0ddc3.dd8f0.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 627,
+      "uuid": "c4PyXpmfxKVoqms9i72jP2",
+      "decodedUuid": "c43f25e9-99fc-4a56-8aa6-b3d8bbda33f6",
+      "version": "c547a",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c4/c43f25e9-99fc-4a56-8aa6-b3d8bbda33f6.c547a.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 235,
+      "uuid": "c53L+bobNFc61GBN6fb4XZ",
+      "decodedUuid": "c5dcbf9b-a1b3-4573-ad46-04de9f6f85d9",
+      "version": "17dd8",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c5/c5dcbf9b-a1b3-4573-ad46-04de9f6f85d9.17dd8.json",
+      "status": "represented_by_bin_in_original_zip"
+    },
+    {
+      "manifestIndex": 236,
+      "uuid": "c6WFEEFUJFwoXFvB2GnqSN",
+      "decodedUuid": "c6585104-1542-45c2-85c5-bc1d869ea48d",
+      "version": "d2a77",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c6/c6585104-1542-45c2-85c5-bc1d869ea48d.d2a77.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 237,
+      "uuid": "c6/M3tFvVGZ6oYKlaQ3ipJ",
+      "decodedUuid": "c6fccded-16f5-4667-aa18-2a5690de2a49",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c6/c6fccded-16f5-4667-aa18-2a5690de2a49.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 238,
+      "uuid": "c7BAxSt0pDF7H1QXy6tylw",
+      "decodedUuid": "c7040c52-b74a-4317-b1f5-417cbab72970",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c7/c7040c52-b74a-4317-b1f5-417cbab72970.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 632,
+      "uuid": "c7E5jKmHBOaLmoHkWtby5t",
+      "decodedUuid": "c71398ca-9870-4e68-b9a8-1e45ad6f2e6d",
+      "version": "ee958",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c7/c71398ca-9870-4e68-b9a8-1e45ad6f2e6d.ee958.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 239,
+      "uuid": "c87/5GAuBOQ4PRpP4N6WZB",
+      "decodedUuid": "c8effe46-02e0-4e43-83d1-a4fe0de96641",
+      "version": "e0359",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/c8/c8effe46-02e0-4e43-83d1-a4fe0de96641.e0359.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 240,
+      "uuid": "caCkSPfxJNZoAt62/sBKVf",
+      "decodedUuid": "ca0a448f-7f12-4d66-802d-eb6fec04a55f",
+      "version": "9e4d1",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ca/ca0a448f-7f12-4d66-802d-eb6fec04a55f.9e4d1.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 241,
+      "uuid": "cbXPgg3jZBrIiMUL01Jiq9",
+      "decodedUuid": "cb5cf820-de36-41ac-888c-50bd35262abd",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/cb/cb5cf820-de36-41ac-888c-50bd35262abd.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 242,
+      "uuid": "cboDTfHq5C75ZUZkgC1Pyb",
+      "decodedUuid": "cba034df-1eae-42ef-9654-664802d4fc9b",
+      "version": "aa8df",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/cb/cba034df-1eae-42ef-9654-664802d4fc9b.aa8df.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 246,
+      "uuid": "ceAfUkJxxCc5puXJ2EQng9",
+      "decodedUuid": "ce01f524-271c-4273-9a6e-5c9d8442783d",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ce/ce01f524-271c-4273-9a6e-5c9d8442783d.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 247,
+      "uuid": "cfHSCnmYpApIi+FjWsG9DH",
+      "decodedUuid": "cf1d20a7-998a-40a4-88be-1635ac1bd0c7",
+      "version": "8ed9e",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/cf/cf1d20a7-998a-40a4-88be-1635ac1bd0c7.8ed9e.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 248,
+      "uuid": "cfQM5JA99MOJfsLk/MHoVW",
+      "decodedUuid": "cf40ce49-03df-4c38-97ec-2e4fcc1e8556",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/cf/cf40ce49-03df-4c38-97ec-2e4fcc1e8556.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 250,
+      "uuid": "d0mE+CkeRLbrkIuMfHTJOz",
+      "decodedUuid": "d0984f82-91e4-4b6e-b908-b8c7c74c93b3",
+      "version": "cc236",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d0/d0984f82-91e4-4b6e-b908-b8c7c74c93b3.cc236.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 251,
+      "uuid": "d1CGF/icJPsLxkNM4AlGAz",
+      "decodedUuid": "d108617f-89c2-4fb0-bc64-34ce00946033",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d1/d108617f-89c2-4fb0-bc64-34ce00946033.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 252,
+      "uuid": "d1Ol0KUjFI/66EPmVVNGM5",
+      "decodedUuid": "d13a5d0a-5231-48ff-ae84-3e6555346339",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d1/d13a5d0a-5231-48ff-ae84-3e6555346339.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 253,
+      "uuid": "d1hW9OQ9ZP86tEE/i3YDSQ",
+      "decodedUuid": "d1856f4e-43d6-4ff3-ab44-13f8b7603490",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d1/d1856f4e-43d6-4ff3-ab44-13f8b7603490.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 254,
+      "uuid": "d2fcqCjYtGTYgTs1HT/uJt",
+      "decodedUuid": "d27dca82-8d8b-464d-8813-b351d3fee26d",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d2/d27dca82-8d8b-464d-8813-b351d3fee26d.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 255,
+      "uuid": "d2hfb0A6tKZJLCiHTGbSxE",
+      "decodedUuid": "d285f6f4-03ab-4a64-92c2-8874c66d2c44",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d2/d285f6f4-03ab-4a64-92c2-8874c66d2c44.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 256,
+      "uuid": "d26w+9YjRJLJvFLEhThsEi",
+      "decodedUuid": "d2eb0fbd-6234-492c-9bc5-2c485386c122",
+      "version": "310f0",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d2/d2eb0fbd-6234-492c-9bc5-2c485386c122.310f0.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 646,
+      "uuid": "d3MqJLvTBKpYVWxg2J1tFS",
+      "decodedUuid": "d332a24b-bd30-4aa5-8556-c60d89d6d152",
+      "version": "c60a6",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d3/d332a24b-bd30-4aa5-8556-c60d89d6d152.c60a6.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 257,
+      "uuid": "d3Vr0TdpNOFY1xWaOw6Xrb",
+      "decodedUuid": "d356bd13-7693-4e15-8d71-59a3b0e97adb",
+      "version": "f1fae",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d3/d356bd13-7693-4e15-8d71-59a3b0e97adb.f1fae.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 258,
+      "uuid": "d3XCkjHipCzqwxLEeRKLGX",
+      "decodedUuid": "d35c2923-1e2a-42ce-ac31-2c479128b197",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d3/d35c2923-1e2a-42ce-ac31-2c479128b197.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 259,
+      "uuid": "d4X6tPdAZCCpAz3JG8F/WA",
+      "decodedUuid": "d45fab4f-7406-420a-9033-dc91bc17f580",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d4/d45fab4f-7406-420a-9033-dc91bc17f580.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 260,
+      "uuid": "d5AZNmu5RBF4PoOc5uSMGh",
+      "decodedUuid": "d5019366-bb94-4117-83e8-39ce6e48c1a1",
+      "version": "14647",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d5/d5019366-bb94-4117-83e8-39ce6e48c1a1.14647.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 261,
+      "uuid": "d5iBdC7hpM17jHreuCITH2",
+      "decodedUuid": "d5881742-ee1a-4cd7-b8c7-adeb822131f6",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d5/d5881742-ee1a-4cd7-b8c7-adeb822131f6.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 262,
+      "uuid": "d6ZfTlX5VII51jhWxDkBFu",
+      "decodedUuid": "d665f4e5-5f95-4823-9d63-856c4390116e",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d6/d665f4e5-5f95-4823-9d63-856c4390116e.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 263,
+      "uuid": "d7cd216mNLKamd8FHdl2rJ",
+      "decodedUuid": "d771ddb5-ea63-4b29-a99d-f051dd976ac9",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d7/d771ddb5-ea63-4b29-a99d-f051dd976ac9.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 265,
+      "uuid": "d7urzRL41FWbwVgbzAPSp7",
+      "decodedUuid": "d7babcd1-2f8d-4559-bc15-81bcc03d2a7b",
+      "version": "6352e",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d7/d7babcd1-2f8d-4559-bc15-81bcc03d2a7b.6352e.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 266,
+      "uuid": "d7wwSWETtO/pXXqRgQmkuD",
+      "decodedUuid": "d7c30496-113b-4efe-95d7-a918109a4b83",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d7/d7c30496-113b-4efe-95d7-a918109a4b83.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 267,
+      "uuid": "d9KbJAWgdB8qQ8pqYb0p8R",
+      "decodedUuid": "d929b240-5a07-41f2-a43c-a6a61bd29f11",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d9/d929b240-5a07-41f2-a43c-a6a61bd29f11.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 268,
+      "uuid": "d9Pd1aI7JIH6z/JZopEebc",
+      "decodedUuid": "d93ddd5a-23b2-481f-acff-259a2911e6dc",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d9/d93ddd5a-23b2-481f-acff-259a2911e6dc.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 269,
+      "uuid": "d9YtgWyAhB/KaxnEe6qFE2",
+      "decodedUuid": "d962d816-c808-41fc-a6b1-9c47baa85136",
+      "version": "46058",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/d9/d962d816-c808-41fc-a6b1-9c47baa85136.46058.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 270,
+      "uuid": "daXngyoNNBUYqj6tH6Bbae",
+      "decodedUuid": "da5e7832-a0d3-4151-8aa3-ead1fa05b69e",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/da/da5e7832-a0d3-4151-8aa3-ead1fa05b69e.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 661,
+      "uuid": "dakxZhQrhLM4r+bkPl4WhJ",
+      "decodedUuid": "da931661-42b8-4b33-8afe-6e43e5e16849",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/da/da931661-42b8-4b33-8afe-6e43e5e16849.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 271,
+      "uuid": "dbTu7eILRMHrpMF4nE6hLA",
+      "decodedUuid": "db4eeede-20b4-4c1e-ba4c-1789c4ea12c0",
+      "version": "c16a8",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/db/db4eeede-20b4-4c1e-ba4c-1789c4ea12c0.c16a8.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 663,
+      "uuid": "dbTu7eILRMHrpMF4nE6hLA@f9941",
+      "decodedUuid": "db4eeede-20b4-4c1e-ba4c-1789c4ea12c0@f9941",
+      "version": "49fb4",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/db/db4eeede-20b4-4c1e-ba4c-1789c4ea12c0@f9941.49fb4.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 272,
+      "uuid": "dc725VmeZGyIr5xjV05MDW",
+      "decodedUuid": "dcef6e55-99e6-46c8-8af9-c63574e4c0d6",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/dc/dcef6e55-99e6-46c8-8af9-c63574e4c0d6.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 274,
+      "uuid": "deaFPkh5xDTZRDLCp616+n",
+      "decodedUuid": "de6853e4-879c-434d-9443-2c2a7ad7afa7",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/de/de6853e4-879c-434d-9443-2c2a7ad7afa7.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 275,
+      "uuid": "de9/0laThMzbNGxX/oEuUG",
+      "decodedUuid": "def7fd25-6938-4ccd-b346-c57fe812e506",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/de/def7fd25-6938-4ccd-b346-c57fe812e506.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 276,
+      "uuid": "e1fpGW68lCDrOJQSAQwZlo",
+      "decodedUuid": "e17e9196-ebc9-420e-b389-412010c19968",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e1/e17e9196-ebc9-420e-b389-412010c19968.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 277,
+      "uuid": "e1pQYL7zhDbLwWRhbm85z+",
+      "decodedUuid": "e1a5060b-ef38-436c-bc16-4616e6f39cfe",
+      "version": "38d86",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e1/e1a5060b-ef38-436c-bc16-4616e6f39cfe.38d86.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 278,
+      "uuid": "e2Yv86wrdCWI9jiFuOtVN9",
+      "decodedUuid": "e262ff3a-c2b7-4258-8f63-885b8eb5537d",
+      "version": "7d1b2",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e2/e262ff3a-c2b7-4258-8f63-885b8eb5537d.7d1b2.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 279,
+      "uuid": "e2nUX7XHJENrvRX5GbYjZD",
+      "decodedUuid": "e29d45fb-5c72-4436-bbd1-5f919b623643",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e2/e29d45fb-5c72-4436-bbd1-5f919b623643.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 280,
+      "uuid": "e3Y6e8G11AEbt6mknGvVYa",
+      "decodedUuid": "e363a7bc-1b5d-4011-bb7a-9a49c6bd561a",
+      "version": "1816e",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e3/e363a7bc-1b5d-4011-bb7a-9a49c6bd561a.1816e.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 281,
+      "uuid": "e4GrbOi8pKOom4+llTaJwh",
+      "decodedUuid": "e41ab6ce-8bca-4a3a-89b8-fa5953689c21",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e4/e41ab6ce-8bca-4a3a-89b8-fa5953689c21.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 283,
+      "uuid": "e5VEPEy45KFZHWaHKuLBsW",
+      "decodedUuid": "e55443c4-cb8e-4a15-91d6-6872ae2c1b16",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e5/e55443c4-cb8e-4a15-91d6-6872ae2c1b16.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 284,
+      "uuid": "e5uQXHsWJGHqQSKmDxwF+w",
+      "decodedUuid": "e5b905c7-b162-461e-a412-2a60f1c05fb0",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e5/e5b905c7-b162-461e-a412-2a60f1c05fb0.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 285,
+      "uuid": "e6eG8j2f5EiYHs8wRp7EmU",
+      "decodedUuid": "e6786f23-d9fe-4489-81ec-f30469ec4994",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e6/e6786f23-d9fe-4489-81ec-f30469ec4994.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 286,
+      "uuid": "e6uIIuTNhKVrXnQnvedbEj",
+      "decodedUuid": "e6b8822e-4cd8-4a56-b5e7-427bde75b123",
+      "version": "26e72",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e6/e6b8822e-4cd8-4a56-b5e7-427bde75b123.26e72.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 287,
+      "uuid": "e7ohKZmzFHnZ17JIiYuwRX",
+      "decodedUuid": "e7a21299-9b31-479d-9d7b-248898bb0457",
+      "version": "98059",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e7/e7a21299-9b31-479d-9d7b-248898bb0457.98059.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 289,
+      "uuid": "e7xfasps5DBoNFyHbp41vh",
+      "decodedUuid": "e7c5f6ac-a6ce-4306-8345-c876e9e35be1",
+      "version": "4fd97",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e7/e7c5f6ac-a6ce-4306-8345-c876e9e35be1.4fd97.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 290,
+      "uuid": "e77VrMWLtL85nZ29ouK5X7",
+      "decodedUuid": "e7ed5acc-58bb-4bf3-99d9-dbda2e2b95fb",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e7/e7ed5acc-58bb-4bf3-99d9-dbda2e2b95fb.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 291,
+      "uuid": "e9BvJNawFGD687M3wPSj3O",
+      "decodedUuid": "e906f24d-6b01-460f-af3b-337c0f4a3dce",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e9/e906f24d-6b01-460f-af3b-337c0f4a3dce.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 292,
+      "uuid": "e9OerHswRHBrqNGvt+7Hcr",
+      "decodedUuid": "e939eac7-b304-4706-ba8d-1afb7eec772b",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/e9/e939eac7-b304-4706-ba8d-1afb7eec772b.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 293,
+      "uuid": "eay9KqJKdPjpKFfq6qj1VJ",
+      "decodedUuid": "eacbd2aa-24a7-4f8e-9285-7eaeaa8f5549",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ea/eacbd2aa-24a7-4f8e-9285-7eaeaa8f5549.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 294,
+      "uuid": "ecIh2gLoNPTYTuHq9Q3Xoh",
+      "decodedUuid": "ec221da0-2e83-4f4d-84ee-1eaf50dd7a21",
+      "version": "02c6d",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ec/ec221da0-2e83-4f4d-84ee-1eaf50dd7a21.02c6d.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 295,
+      "uuid": "ecJOnp6ttF+I9PJzfKJ4tm",
+      "decodedUuid": "ec24e9e9-eadb-45f8-8f4f-2737ca278b66",
+      "version": "eea32",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ec/ec24e9e9-eadb-45f8-8f4f-2737ca278b66.eea32.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 296,
+      "uuid": "ecScOYR+xJAqkewpbM7cTD",
+      "decodedUuid": "ec49c398-47ec-4902-a91e-c296ccedc4c3",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ec/ec49c398-47ec-4902-a91e-c296ccedc4c3.a2533.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 297,
+      "uuid": "ecZ44J7U5ALInTzhFnb3R6",
+      "decodedUuid": "ec678e09-ed4e-402c-89d3-ce11676f747a",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ec/ec678e09-ed4e-402c-89d3-ce11676f747a.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 298,
+      "uuid": "ecnt61p6RHaoWVJ6M2bL92",
+      "decodedUuid": "ec9edeb5-a7a4-476a-8595-27a3366cbf76",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ec/ec9edeb5-a7a4-476a-8595-27a3366cbf76.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 299,
+      "uuid": "edtjHUsstFiqx9dUcryqBj",
+      "decodedUuid": "edb631d4-b2cb-458a-ac7d-75472bcaa063",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ed/edb631d4-b2cb-458a-ac7d-75472bcaa063.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 300,
+      "uuid": "edyQs+Ic5Lwqq5XVaHk9PM",
+      "decodedUuid": "edc90b3e-21ce-4bc2-aab9-5d568793d3cc",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ed/edc90b3e-21ce-4bc2-aab9-5d568793d3cc.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 301,
+      "uuid": "eeLi9MgQ1JbIlSPqW4v1Ex",
+      "decodedUuid": "ee2e2f4c-810d-496c-8952-3ea5b8bf5131",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ee/ee2e2f4c-810d-496c-8952-3ea5b8bf5131.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 302,
+      "uuid": "efBpRP9TBGRK5nL3k83G98",
+      "decodedUuid": "ef06944f-f530-4644-ae67-2f793cdc6f7c",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ef/ef06944f-f530-4644-ae67-2f793cdc6f7c.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 303,
+      "uuid": "efx0k/SLtKqbUrOcODR1Rk",
+      "decodedUuid": "efc7493f-48bb-4aa9-b52b-39c383475464",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ef/efc7493f-48bb-4aa9-b52b-39c383475464.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 304,
+      "uuid": "f0MgCKFxVP3I95gcmct73U",
+      "decodedUuid": "f032008a-1715-4fdc-8f79-81c99cb7bdd4",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f0/f032008a-1715-4fdc-8f79-81c99cb7bdd4.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 307,
+      "uuid": "f1gS4DSCJM8IvXcz80zwBN",
+      "decodedUuid": "f1812e03-4822-4cf0-8bd7-733f34cf004d",
+      "version": "aa765",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f1/f1812e03-4822-4cf0-8bd7-733f34cf004d.aa765.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 308,
+      "uuid": "f2p1AM58NMYp6fR+RE/4zE",
+      "decodedUuid": "f2a7500c-e7c3-4c62-9e9f-47e444ff8cc4",
+      "version": "9ba82",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f2/f2a7500c-e7c3-4c62-9e9f-47e444ff8cc4.9ba82.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 702,
+      "uuid": "f2p1AM58NMYp6fR+RE/4zE@f9941",
+      "decodedUuid": "f2a7500c-e7c3-4c62-9e9f-47e444ff8cc4@f9941",
+      "version": "33d33",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f2/f2a7500c-e7c3-4c62-9e9f-47e444ff8cc4@f9941.33d33.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 309,
+      "uuid": "f4lqmXGBtKfbwzKTPWoZpv",
+      "decodedUuid": "f496a997-181b-4a7d-bc33-2933d6a19a6f",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f4/f496a997-181b-4a7d-bc33-2933d6a19a6f.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 310,
+      "uuid": "f6e2ik5xZEZ4mAb7gnYNqA",
+      "decodedUuid": "f67b68a4-e716-4467-8980-6fb82760da80",
+      "version": "5ac38",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f6/f67b68a4-e716-4467-8980-6fb82760da80.5ac38.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 311,
+      "uuid": "f7Du5DSIRGHqbVE4s+muEN",
+      "decodedUuid": "f70eee43-4884-461e-a6d5-138b3e9ae10d",
+      "version": "1478b",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f7/f70eee43-4884-461e-a6d5-138b3e9ae10d.1478b.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 707,
+      "uuid": "f7iJfCyHxIVqcXcSVJiRfR",
+      "decodedUuid": "f78897c2-c87c-4856-a717-7125498917d1",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f7/f78897c2-c87c-4856-a717-7125498917d1.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 312,
+      "uuid": "f735K8ifBKGpXgZspeCOEf",
+      "decodedUuid": "f7df92bc-89f0-4a1a-95e0-66ca5e08e11f",
+      "version": "d4c87",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f7/f7df92bc-89f0-4a1a-95e0-66ca5e08e11f.d4c87.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 313,
+      "uuid": "f9oznOLM1A3bGLrYLEyb/S",
+      "decodedUuid": "f9a339ce-2ccd-40dd-b18b-ad82c4c9bfd2",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/f9/f9a339ce-2ccd-40dd-b18b-ad82c4c9bfd2.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 314,
+      "uuid": "fcPBnhoCZM/5L+Roz1cwYF",
+      "decodedUuid": "fc3c19e1-a026-4cff-92fe-468cf5730605",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/fc/fc3c19e1-a026-4cff-92fe-468cf5730605.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 315,
+      "uuid": "fdpHT/RwNJUphdwYdkeSSD",
+      "decodedUuid": "fda474ff-4703-4952-985d-c18764792483",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/fd/fda474ff-4703-4952-985d-c18764792483.a2533.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 316,
+      "uuid": "fdxSdYy6dP07DttSu1JIJp",
+      "decodedUuid": "fdc52758-cba7-4fd3-b0ed-b52bb5248269",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/fd/fdc52758-cba7-4fd3-b0ed-b52bb5248269.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 317,
+      "uuid": "fd6R1+Ow9BKJ7V0I1yR3I3",
+      "decodedUuid": "fde91d7e-3b0f-4128-9ed5-d08d72477237",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/fd/fde91d7e-3b0f-4128-9ed5-d08d72477237.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 318,
+      "uuid": "feudOqBelD470TSIXL5FBN",
+      "decodedUuid": "feb9d3aa-05e9-43e3-bd13-4885cbe4504d",
+      "version": "824b4",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/fe/feb9d3aa-05e9-43e3-bd13-4885cbe4504d.824b4.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 319,
+      "uuid": "few+axdfZDjIrgT2uHv+8b",
+      "decodedUuid": "fec3e6b1-75f6-438c-8ae0-4f6b87bfef1b",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/fe/fec3e6b1-75f6-438c-8ae0-4f6b87bfef1b.a2533.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 320,
+      "uuid": "ffIEe37xFDrqNjDmkWerwu",
+      "decodedUuid": "ff2047b7-ef11-43ae-a363-0e69167abc2e",
+      "version": "f2cec",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ff/ff2047b7-ef11-43ae-a363-0e69167abc2e.f2cec.json",
+      "status": "captured_in_129_asset_mirror"
+    },
+    {
+      "manifestIndex": 717,
+      "uuid": "ffh/QILkZKjIytieYNEpKY",
+      "decodedUuid": "ff87f408-2e46-4a8c-8cad-89e60d129298",
+      "version": "d8909",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ff/ff87f408-2e46-4a8c-8cad-89e60d129298.d8909.json",
+      "status": "downloaded_in_import_archives"
+    },
+    {
+      "manifestIndex": 718,
+      "uuid": "ffuIqPr2JI9I8dPLYGRDpD",
+      "decodedUuid": "ffb88a8f-af62-48f4-8f1d-3cb606443a43",
+      "version": "a2533",
+      "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/game/import/ff/ffb88a8f-af62-48f4-8f1d-3cb606443a43.a2533.json",
+      "status": "captured_in_129_asset_mirror"
+    }
+  ]
+}
