@@ -1,0 +1,99 @@
+name: JILI 731 reconstructed package local boot test
+
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/test-jili-731-local-package.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  local-boot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Serve reconstructed package locally
+        shell: bash
+        run: |
+          python3 -m http.server 8000 --bind 0.0.0.0 --directory recovery/731/package >/tmp/jili731-http.log 2>&1 &
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8000/index.html >/dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat /tmp/jili731-http.log
+          exit 1
+      - name: Boot local package without provider session
+        shell: bash
+        run: |
+          mkdir -p jili-731-local-boot
+          cat > jili-731-local-boot/test.cjs <<'JS'
+          const { chromium } = require('playwright');
+          const fs = require('fs');
+          const strip = (u) => { try { const x = new URL(u); return x.origin + x.pathname; } catch { return String(u).split('?')[0]; } };
+          (async () => {
+            const report = {
+              scope: 'Local reconstructed static package only. No SSO key, login, clicks, bets, payments, or authenticated API session.',
+              game: 731, startedAt: new Date().toISOString(),
+              responses: [], consoleMessages: [], pageErrors: [], failedRequests: []
+            };
+            const browser = await chromium.launch({headless:true,args:[
+              '--use-angle=swiftshader','--enable-webgl','--ignore-gpu-blocklist',
+              '--host-resolver-rules=MAP game.local 127.0.0.1'
+            ]});
+            const context = await browser.newContext({viewport:{width:390,height:844},deviceScaleFactor:1,locale:'en-US'});
+            const page = await context.newPage();
+            await page.addInitScript(() => { window.LobbyData = { cdnHost: location.origin + '/' }; });
+            await page.route('https://www.googletagmanager.com/**', route => route.abort());
+            page.on('response', r => {
+              const u = new URL(r.url());
+              if (u.hostname === 'game.local' && report.responses.length < 300)
+                report.responses.push({url:strip(r.url()),status:r.status(),type:r.request().resourceType()});
+            });
+            page.on('console', m => {
+              if(report.consoleMessages.length<150)
+                report.consoleMessages.push({type:m.type(),text:m.text().slice(0,500)});
+            });
+            page.on('pageerror', e => { if(report.pageErrors.length<50) report.pageErrors.push(String(e).slice(0,500)); });
+            page.on('requestfailed', r => {
+              if(report.failedRequests.length<100) report.failedRequests.push({url:strip(r.url()),failure:r.failure()?.errorText||'failed'});
+            });
+            try {
+              const response=await page.goto('http://game.local:8000/index.html?demo=true&gameId=731&apiId=2&skin=0&lang=en-US',
+                {waitUntil:'commit',timeout:20000});
+              report.navigationStatus=response?.status()??null;
+            } catch(e) { report.navigationError=String(e).slice(0,600); }
+            await new Promise(resolve=>setTimeout(resolve,20000));
+            report.sceneLoadObserved=report.consoleMessages.some(x=>x.text.includes('LoadScene db://assets/Game.scene'));
+            report.local200=report.responses.filter(x=>x.status===200).length;
+            report.local404=report.responses.filter(x=>x.status===404).length;
+            report.finishedAt=new Date().toISOString();
+            fs.writeFileSync('jili-731-local-boot/report.json',JSON.stringify(report,null,2));
+            console.log(JSON.stringify({navigationStatus:report.navigationStatus,sceneLoadObserved:report.sceneLoadObserved,
+              localResponses:report.responses.length,local200:report.local200,local404:report.local404,
+              pageErrors:report.pageErrors.length,failedRequests:report.failedRequests.length,
+              navigationError:report.navigationError},null,2));
+            browser.close().catch(()=>{});
+            setTimeout(()=>process.exit(0),1500);
+          })();
+          JS
+          node jili-731-local-boot/test.cjs
+      - name: Upload local boot evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-731-local-package-boot
+          path: jili-731-local-boot/
+          if-no-files-found: warn
+          retention-days: 14
