@@ -1,56 +1,69 @@
 # JILI 731 launch-readiness audit
 
 Date: 2026-12-27  
-Game: Plinko Football (catalogue ID 731)  
-Scope: public client assets and legitimate public/authorized launch only.
+Game: Plinko Football (catalogue ID 731)
 
-## Result
+## Public bootstrap recovery
 
-**Status: blocked — bootstrap dependencies and authorized launch context are not present in the preserved package.**
+The official public trial route was opened read-only. It redirected to the public game host `casino-wbgame.jiligames.com`. The redirected query string, including its temporary SSO/demo key, was not persisted or reused.
 
-No local gameplay harness was created because a harness built from the currently captured files would fail before the game scene is initialized and could falsely suggest the recovered package is playable.
+- Public bootstrap assets recovered: **62/62 HTTP 200**.
+- SHA-256 recorded for all 62 assets.
+- Captured bytes: **10,639,151**.
+- Recovery report: `public-bootstrap/RECOVERY-REPORT.json`.
+- Captured the official HTML shell, Cocos bootstrap, Cocos settings/import map, SystemJS, Spine wrappers/WASM, fflate plugin, official logo, project main/internal bundles, project import packs, four main native textures, project chunk, aeon versions manifest, and all versioned aeon core/feature bundles.
 
-## Verified preserved bootstrap files
+## Reconstructed local package
 
-The repository contains these public initial-load files:
+The package now contains:
 
-- `recovery/731/firecrawl-network/plinkofootball/index.9244b.js`
-- `recovery/731/firecrawl-network/plinkofootball/application.d5966.js`
-- `recovery/731/firecrawl-network/plinkofootball/src/system.bundle.543e6.js`
-- `recovery/731/firecrawl-network/plinkofootball/src/settings.2f893.json`
-- `recovery/731/firecrawl-network/plinkofootball/src/import-map.5f72e.json`
-- `recovery/731/firecrawl-network/plinkofootball/cocos-js/spine-BGFFnNyc.js`
-- `recovery/731/firecrawl-network/plinkofootball/cocos-js/spine.wasm-CwfEpiCe.js`
+- `index.html` and the Cocos browser bootstrap.
+- `assets/game/` with the game config, loader, import resources and all 274 mapped native assets.
+- `assets/main/` and `assets/internal/` with project bundle configs, indexes, import packs and main native textures.
+- `src/` with Cocos settings, import map, SystemJS, project chunk and fflate plugin.
+- `cocos-js/` with the engine, Spine JS/WASM wrappers and Spine WASM.
+- `aeon/3.8/web-mobile/` with the version manifest, chunks, core, script/loading, and feature bundles.
+- `logo/` with the public trial logo asset.
 
-The settings file identifies Cocos Creator 3.8.8 and declares project bundles `internal`, `main`, and `game`, with `main` preloaded. The import map resolves the Cocos engine module.
+Package assembly run: `52003841017` — success.
 
-## Missing dependencies
+Integrity:
+- Native references: **274/274 mapped and SHA-256 verified**.
+- Public bootstrap: **62/62 HTTP 200 and SHA-256 recorded**.
+- Package manifest: **368/368 files hashed**.
+- Package size: **27,510,855 bytes** including the 73,471-byte manifest.
 
-The reconstructed package currently contains only:
+## Browser verification
 
-- `assets/game/` — game config, loader, ZIP, import resources, native resources
-- `cocos-js/` — Cocos engine runtime and Spine WASM
+### Official public trial
 
-It does not contain the `main` or `internal` project bundles required by the captured settings.
+Workflow run `52002569570` succeeded. The public route returned through its official redirect and the browser console recorded:
 
-The captured application bootstrap also dynamically requests the public remote `aeon/3.8/web-mobile` bootstrap:
-- `assets/versions.json`
-- versioned `src/chunks/bundle.<hash>.js`
-- `assets/aeon-script/config.<version>.json` and `index.<version>.js`
-- `assets/aeon-loading/config.<version>.json` and `index.<version>.js`
+`LoadScene db://assets/Game.scene`
 
-The remote host is selected from runtime host information and may depend on `LobbyData.cdnHost`. The preserved initial-load capture does not include those versioned remote files or the full legitimate launch context.
+No page errors or failed JILI requests were recorded. No clicks, bets, forms, purchases, or login actions were performed.
 
-## Safe next step
+### Local reconstructed package
 
-Continue only with public, unauthenticated requests to the official trial route and exact bootstrap URLs it exposes. Preserve any newly returned files with response status, byte length, and SHA-256. If the official trial requires a provider-issued session or launch context, obtain it through the provider's authorized flow; do not synthesize tokens, spoof sessions, or bypass access controls.
+Workflow run `52003656573` succeeded. The package was served locally and opened without an SSO key or provider session. The browser recorded:
 
-## Verification boundary
+`LoadScene db://assets/Game.scene`
 
-- Native mapping: 274/274 mapped, zero unresolved.
-- Reconstructed client-asset package: assembled; per-file manifest recorded.
-- Local harness: not created; required project/bootstrap dependencies are missing.
-- Standalone package: not verified.
-- Authorized provider launch: not verified.
-- Runtime rendering, audio playback, and gameplay: not verified.
-- Sharika Android app and production D1 wallet: untouched.
+Results:
+- Navigation: HTTP 200.
+- Local asset responses: 30 HTTP 200.
+- Local HTTP 404: 0.
+- Page errors: 0.
+- External Google Analytics was blocked and is not required for local client boot.
+
+This verifies the static Cocos client boot and Game.scene load. It does not verify game interactions, server-side round execution, audio playback, or a completed gameplay round.
+
+## Remaining boundary
+
+- Missing local main/internal project bundles: **none in the captured launch path**.
+- Missing captured public aeon bootstrap dependencies: **none in the 62-file capture**.
+- Provider-authorized session/launch integration: **not verified**.
+- Actual gameplay: **not verified**.
+- Standalone playable build: **not verified**.
+
+Next valid step is to use a legitimate provider-issued demo/launch context for an actual game interaction test. Do not fabricate, replay, or reuse SSO tokens, and do not bypass provider access controls.
