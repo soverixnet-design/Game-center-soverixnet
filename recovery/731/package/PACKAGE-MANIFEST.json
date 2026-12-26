@@ -1,0 +1,1435 @@
+{
+  "catalogueId": 731,
+  "title": "Plinko Football",
+  "generatedBy": "scripts/recovery/assemble_jili_731_package.py",
+  "filesBeforeManifest": 285,
+  "totalBytesBeforeManifest": 15707481,
+  "sha256PerFile": true,
+  "files": [
+    {
+      "path": "assets/game/config.a8fda.json",
+      "bytes": 49860,
+      "sha256": "d143fa3406651e493b45c4e464f79aefa28f38d036294b3340a7aa7e74c14b0b"
+    },
+    {
+      "path": "assets/game/game.a8fda.zip",
+      "bytes": 279410,
+      "sha256": "a949c493ef4e91c9326f5ee0e1df71638bf503a76784f088845eee0a9f88bbc9"
+    },
+    {
+      "path": "assets/game/import/09/09642f7c3.7ae65.json",
+      "bytes": 1551196,
+      "sha256": "9fa6a8a4fedf8af4fe3a99f19eafe9f8c028b767f5165277e287ca7d4d0209ea"
+    },
+    {
+      "path": "assets/game/import/0c/0ce57e759.b04fc.bin",
+      "bytes": 54608,
+      "sha256": "e7753c0785c006a484f8a32b60c8f3d45d642f7583d0d2f9c6efcbbec736764a"
+    },
+    {
+      "path": "assets/game/import/54/54e08c55-4315-4da2-b62a-a9632ce442a5.8f88a.bin",
+      "bytes": 29168,
+      "sha256": "b247afb1ea72e7b320a287fd72a2426aba3a586c3a949a8229dfd938c0ffe99d"
+    },
+    {
+      "path": "assets/game/import/60/60175f61-41da-41bc-b591-95b4318bb1b8.23c7a.bin",
+      "bytes": 30440,
+      "sha256": "f330a0d90a8ffeb0467b149560a95480482b4db69ed05b9f42f95a6a2e06392c"
+    },
+    {
+      "path": "assets/game/import/76/76ffa1f0-fb80-46ac-aae1-66b45491fc7b.4b009.bin",
+      "bytes": 29528,
+      "sha256": "ca8b59ecb1c0631d174dddff5af6ec96615e1397e8c843ed337a026906f12816"
+    },
+    {
+      "path": "assets/game/import/c5/c5dcbf9b-a1b3-4573-ad46-04de9f6f85d9.17dd8.bin",
+      "bytes": 17654,
+      "sha256": "c9ad3de204b921d4a2904379ff0717905fda6188cccfa520808f5ad462a8a8b9"
+    },
+    {
+      "path": "assets/game/index.a8fda.js",
+      "bytes": 1287059,
+      "sha256": "349eeaef0be1a7bf9e440e72534bf3bb9b20222ab738ead46cf7361436010e95"
+    },
+    {
+      "path": "assets/game/native/00/007190a1-3508-4295-8acb-34ba919b2be1.13e5a.png",
+      "bytes": 6555,
+      "sha256": "c8b3385626b3540b2f716094d80ba27c534e0081461af551396963ee85450599"
+    },
+    {
+      "path": "assets/game/native/00/00849832-c32c-47fa-b1e5-d81588ba71b4.c646c.plist",
+      "bytes": 3824,
+      "sha256": "03e45427802c97276a518066598a1400ff494b62fbcd5565df6cba4ab40dc9c7"
+    },
+    {
+      "path": "assets/game/native/03/03553c62-5cdd-467b-a782-6c178c7f8c4f.bc6af.atlas",
+      "bytes": 3022,
+      "sha256": "55f9fdd39a888eca8193fc079f8429c51ffa498cdaee5453e245d4e50470c9bb"
+    },
+    {
+      "path": "assets/game/native/03/0385c229-af4a-429c-ad0a-6c5ff42cb7cc.d4be9.png",
+      "bytes": 3122,
+      "sha256": "3f17b5ca58261f3168c7d7ffeab3af64d94a0662ede7b5d68a37c6fc22f1be49"
+    },
+    {
+      "path": "assets/game/native/04/0480268b-9607-4af9-8591-f1e70be6effe.72f3a.astc",
+      "bytes": 100816,
+      "sha256": "4dba7129ca8da306ac3b93d038be9638d4afcb03e8d16fcae27783c260f0e14b"
+    },
+    {
+      "path": "assets/game/native/06/06f619d3-7982-4d79-8b56-ead4443a94fa.f69f8.bin",
+      "bytes": 6125,
+      "sha256": "4258cebda409066f94a507c599445d78d8f7a1ce6bc18c194df00c99fba8b0e1"
+    },
+    {
+      "path": "assets/game/native/07/072b660f-8389-4be7-88fe-4817b47377ce.fe92b.atlas",
+      "bytes": 3695,
+      "sha256": "04e9cbaccf835e99bc9b27d89c64020ee09c8f92cb30ca7bb5f65948678ae340"
+    },
+    {
+      "path": "assets/game/native/08/080a42d2-1259-4d05-a4af-60a5f5b77bd4.bccfa.fxw84fywxw6",
+      "bytes": 972,
+      "sha256": "a0554c3cfdb2c09752d0c39494b321ede1e3e55683d8051116f700641b32aa07"
+    },
+    {
+      "path": "assets/game/native/09/0983c03c-7a12-4c90-a610-59fcda01cb87.dcd25.atlas",
+      "bytes": 707,
+      "sha256": "4865d97c503eaa407b7c6dc379f7b3278aede6018eb965527282c33c72d564c4"
+    },
+    {
+      "path": "assets/game/native/0a/0a2537d5-1ccc-456f-bc50-1a635ba00d75.9885d.p4e2694z2ur",
+      "bytes": 927,
+      "sha256": "b91e96fbcdc841d39ec39f27bf89b8a43f1e0758bdadab06098969880fe45180"
+    },
+    {
+      "path": "assets/game/native/0b/0b97cb20-5c61-4352-bf4c-74c0e5c7d3d6.2d316.png",
+      "bytes": 2643,
+      "sha256": "a370170297e957007407e655124499c2a70f1c3eddd1cba30bcc63312211eab6"
+    },
+    {
+      "path": "assets/game/native/0c/0ce4634b-a562-4271-af17-bcf2589b6101.28584.png",
+      "bytes": 10791,
+      "sha256": "10906f0c8e27bb2f030548c4c34c911d5cfab63d946b86a75ab3fa375ab62b4c"
+    },
+    {
+      "path": "assets/game/native/0d/0d04820a-75a0-42c3-ab7f-877139c088f6.5ebcb.akqw584gjhv",
+      "bytes": 929,
+      "sha256": "dedfb569efcecdeae00438ccbf749ce2721e12d26416a0debb884ae084684f06"
+    },
+    {
+      "path": "assets/game/native/0d/0d9b4208-1a46-4313-a8a6-d772ffe71f6c.9a280.mp3",
+      "bytes": 69007,
+      "sha256": "7f060ae7b0ab651649752f96bff8cb3b1edf060b39f40518b979143f51870b45"
+    },
+    {
+      "path": "assets/game/native/0d/0df0f33a-cd2a-4a62-b214-ee1a618e25e8.f903b.png",
+      "bytes": 3870,
+      "sha256": "868da7ca9ca1d3101610519ef6f86b5d4927723b9ae29611db797b8e26b26e09"
+    },
+    {
+      "path": "assets/game/native/10/1006a0c5-d0fe-4438-bdd1-a736337b069b.08b70.mp3",
+      "bytes": 19886,
+      "sha256": "9431e5ac665ddc1a1421dfadacd129331f9f843594004a3688224a70245457f5"
+    },
+    {
+      "path": "assets/game/native/10/10307f9c-2940-48e8-8dc3-b1e41906e12b.75a40.bin",
+      "bytes": 8649,
+      "sha256": "2add9453c81e256bf4a8468ab1c36f6ce55705f66e6cae7a50181d2b911d7bab"
+    },
+    {
+      "path": "assets/game/native/11/114af22f-2bf7-4bb9-802e-34357254e939.d463d.png",
+      "bytes": 12554,
+      "sha256": "00d38dcf9e9041eb191847916bfed3033085c4a86a9e0590eb38ac341f29be57"
+    },
+    {
+      "path": "assets/game/native/11/117fe7c7-8c5c-48e2-880f-f476cddab8b9.24e8b.png",
+      "bytes": 1590,
+      "sha256": "df18f7e6266f233fc4d3e3f187e2f7e15cb88af1ecb0745bf57ddb4f2518ad11"
+    },
+    {
+      "path": "assets/game/native/11/11cbea4fe.c2852.png",
+      "bytes": 27015,
+      "sha256": "5166a9ce7ce940d1b17794995bca63281b541f8bc0761d3e5550b171599e2248"
+    },
+    {
+      "path": "assets/game/native/12/1205f7aee.c9499.astc",
+      "bytes": 1048592,
+      "sha256": "10d429355148847d5371af3c394a6795838ee92b7def93159d4009b2aee9fac6"
+    },
+    {
+      "path": "assets/game/native/12/12ca74e1-e1e3-447d-9eb1-26b4ebee400c.019ff.png",
+      "bytes": 609,
+      "sha256": "457b53171521f69db963387ba55499df596f7238b77d42e200982f908a42d776"
+    },
+    {
+      "path": "assets/game/native/13/1309b4c8-6624-49f1-b3da-5b5b1dc90067.ae28e.png",
+      "bytes": 11231,
+      "sha256": "a604892db514316662949a99b21acf066b7a4e50e4d27fee63a17d25a8a330ef"
+    },
+    {
+      "path": "assets/game/native/13/13b1bfa7-100a-4de4-a079-59ab4a44aeb1.e32ce.mp3",
+      "bytes": 18528,
+      "sha256": "db77130cc0f4fc4e6d640e40e12c4bbf1e9898c65a4df6d5386fc98f569d4cb7"
+    },
+    {
+      "path": "assets/game/native/13/13b992c8-524e-4c86-9d55-c0986dd56055.6d345.g8fqkh6jypd",
+      "bytes": 866,
+      "sha256": "b5a767502636bf18fe4b9c012113f8a598aa364329bb78c7213506cc76397c56"
+    },
+    {
+      "path": "assets/game/native/14/140296e4-b69b-447a-aaff-cf1728fe9079.fe92b.atlas",
+      "bytes": 3695,
+      "sha256": "04e9cbaccf835e99bc9b27d89c64020ee09c8f92cb30ca7bb5f65948678ae340"
+    },
+    {
+      "path": "assets/game/native/14/147c1a1b-b3f0-410f-bcd2-fd3926f40601.28006.png",
+      "bytes": 6907,
+      "sha256": "61b220026051ed3ea3219ebd0e5e61000a0f255b7b732a55a44dda1ba073f65d"
+    },
+    {
+      "path": "assets/game/native/16/16b3cdbfa.cd50d.astc",
+      "bytes": 3344,
+      "sha256": "44f711a4dae644fe896740be6463e944afafc2605502bc4e9a9f56c33cb8eaa4"
+    },
+    {
+      "path": "assets/game/native/17/17910999-ea06-4fe9-bf61-7703071bc79e.62139.png",
+      "bytes": 618,
+      "sha256": "96d527baddc9ad681ecf41dfaecb6df62f6e83375ba6ac872f5a2004772002f9"
+    },
+    {
+      "path": "assets/game/native/18/1818bb6ac.24cd5.astc",
+      "bytes": 203376,
+      "sha256": "b025173814792fe40baf409cc66b3eae7f54d8675c83b485b5c34318ac90dee7"
+    },
+    {
+      "path": "assets/game/native/18/18b2eaa8-812e-4c63-85be-bb5fa579ac6d.7c9cd.png",
+      "bytes": 821,
+      "sha256": "f12259fcf50625b5fcb9ee507e1de006fab356447db55f5c9b793731d702f0ea"
+    },
+    {
+      "path": "assets/game/native/19/19575801-29d8-4fef-86ec-307f614bc8f8.b85af.png",
+      "bytes": 530,
+      "sha256": "02e47602986cbb0bbef19de7803b3e86d9bc11597104c91848893617f032d670"
+    },
+    {
+      "path": "assets/game/native/19/19e41c83-816b-47b0-a4da-815f934fe471.848f4.png",
+      "bytes": 4026,
+      "sha256": "eaa77e5c9ce2bdd5f29bc83e0ad63704464d2248effd998853ed8640ec6ed3f4"
+    },
+    {
+      "path": "assets/game/native/1a/1a2449d44.590e5.astc",
+      "bytes": 395280,
+      "sha256": "3d832eebf99c8dda3ac731069f51903bee2229337b74db8c7d7b18d58d75fd57"
+    },
+    {
+      "path": "assets/game/native/1a/1a896a829.4fff4.astc",
+      "bytes": 50192,
+      "sha256": "0e76359b6de24a722f31a9239e5d679dee20ccc08341c077ef1a41c29c8402d6"
+    },
+    {
+      "path": "assets/game/native/1a/1aef58b5-c361-4fb5-8ebb-86c234db33a9.24b8b.png",
+      "bytes": 14192,
+      "sha256": "f94a52a0b80d46707e4b07054768efb00abe8cc4dafbf256d05e108088038b3f"
+    },
+    {
+      "path": "assets/game/native/1b/1b2c1edac.cda6a.astc",
+      "bytes": 123920,
+      "sha256": "55c2b86194d2086ce1c8957c20e73486ac8485dee6578d78c3e61525ac99e648"
+    },
+    {
+      "path": "assets/game/native/1b/1bc9dabbf.e69f7.astc",
+      "bytes": 10576,
+      "sha256": "db3255f54c3ea93505736c2c7ca2c6033c85fe9dcd52521eaa092e3633c72ad2"
+    },
+    {
+      "path": "assets/game/native/1c/1c356f15-5c3a-4022-9fc0-f50f5bd92bde.a8f62.lk47nqd4rq",
+      "bytes": 814,
+      "sha256": "e54addd8910a6a42ab7f5afb26880be87bb3d38c1414deffe74936a92306c65d"
+    },
+    {
+      "path": "assets/game/native/1d/1d8cd95c-c19f-4a66-ae03-ab2c91326890.445ab.png",
+      "bytes": 1981,
+      "sha256": "022d879602b8e2426884dc88d2aa4bd71c45ce5892c01c3aa174e9b1fe1ff194"
+    },
+    {
+      "path": "assets/game/native/1d/1dcb1571-cbcf-4f83-96a2-edab63fc3536.3d48f.png",
+      "bytes": 302,
+      "sha256": "8a8dd22f06e307b748d446efed944a04d0ee853bcb4fc2df586bc6e36524a93e"
+    },
+    {
+      "path": "assets/game/native/1d/1dfe9860c.df534.astc",
+      "bytes": 592816,
+      "sha256": "3d3e6e569ef4c4fee4f4adcc3dfea9b8692ea038e0dac32ed5a80b1eeb99cd81"
+    },
+    {
+      "path": "assets/game/native/1e/1e23d7bc-542c-42f3-95f8-831e58614ead.90e18.3b4rqskz4ra",
+      "bytes": 906,
+      "sha256": "e45c9d7010f22cea162c0d41d4f46abd7407164655e96693d5c9019020df5d1f"
+    },
+    {
+      "path": "assets/game/native/1f/1f7cb955-11af-4a53-957b-8bc801d36370.1a1ad.png",
+      "bytes": 2026,
+      "sha256": "776fb8f2bf2c984bf7577c96468029506ecb435f33baf1380329c603c2f0b430"
+    },
+    {
+      "path": "assets/game/native/1f/1fe02244-5eee-4741-8f5c-acf95712a9ee.1e3d4.mp3",
+      "bytes": 4176,
+      "sha256": "e933b5fe834b887c97538c7b8f36a0aaae0a2c3ab287c5674362b32b0e12e85d"
+    },
+    {
+      "path": "assets/game/native/21/21dc0846-dd81-4513-be52-e7e46576967c.23268.png",
+      "bytes": 3130,
+      "sha256": "d31b6a86f9853deb5be27f91c70e3301d5ec7ccd351531591a4e14de43690951"
+    },
+    {
+      "path": "assets/game/native/23/23ca1979-20f8-4531-9601-34d33ff71679.19372.mp3",
+      "bytes": 39956,
+      "sha256": "6c7a7379ace08ed9a29ca7e7e8b58e08aae9a5ace66620388b645350b8326972"
+    },
+    {
+      "path": "assets/game/native/24/240ac1f2-858b-4d2f-97e4-aa3ea6eddf8c.2ff6a.png",
+      "bytes": 2207,
+      "sha256": "597c0ebd11aa9981fb7d41a4225666070def6cbe40cf6f07ee7324aeedbbd469"
+    },
+    {
+      "path": "assets/game/native/24/2457cc6a-6d34-47c6-8d89-fb3d7b06e2c7.4416b.png",
+      "bytes": 3626,
+      "sha256": "6dac1c32a56e547e963921757e0628f4e36a84c5f5fd026d295d3fba78f3544c"
+    },
+    {
+      "path": "assets/game/native/24/24f3e5df-3956-4e95-bd70-81ef4be6f433.e8c9a.4rv6uck70gq",
+      "bytes": 921,
+      "sha256": "9dfa6f25bd56a33173f28eeb816a0b91823b5318d6fe9e59c5b6397bf7930263"
+    },
+    {
+      "path": "assets/game/native/26/261dc023-75e8-4222-a55f-e9994cc15e3a.61f44.png",
+      "bytes": 16388,
+      "sha256": "cfb011f2661c378b229d00b25d73d21faff902f9566686476f5fb378f26cc548"
+    },
+    {
+      "path": "assets/game/native/28/28bb809c-a645-4e69-aab9-2f2fdd844abc.6f9f3.png",
+      "bytes": 6916,
+      "sha256": "e6950e8bf69a915b048bc65b85ddd1ad66b5dbbc62926a5b4d32e3385c894d65"
+    },
+    {
+      "path": "assets/game/native/29/292276af-6caa-4fc2-ae3f-2ce84e2e9882.bb7ff.png",
+      "bytes": 2529,
+      "sha256": "551cd77d0a51da7fb24f317d184bd157fd9045579192e145eb7c644e18104100"
+    },
+    {
+      "path": "assets/game/native/29/29263fc2-b37c-49c7-9ea5-3bd7c45a7736.886c2.webp",
+      "bytes": 13438,
+      "sha256": "2c090ba9280b92e38120cbf0fe0a20a3b3638665ffbff26ec9f5b40d1c619078"
+    },
+    {
+      "path": "assets/game/native/2a/2ab1aeb7-1dc1-4bb2-a95b-afe5724500aa.15473.png",
+      "bytes": 5306,
+      "sha256": "9b70639bf0ca0f24d8f38f5b36fc62df62ebbd994a258c123916f26c153efe07"
+    },
+    {
+      "path": "assets/game/native/2c/2c620ca3-cbe4-458c-b976-a237660e381d.90c08.lbgc7nxnv1",
+      "bytes": 968,
+      "sha256": "32b7f1009e88b6b9c94c4f9862e910a0fe0e2316de95cbf520bf17d2cc404caf"
+    },
+    {
+      "path": "assets/game/native/2c/2c7c4dff-1133-46c6-ac5f-97b033d86a3c.bc6af.atlas",
+      "bytes": 3022,
+      "sha256": "55f9fdd39a888eca8193fc079f8429c51ffa498cdaee5453e245d4e50470c9bb"
+    },
+    {
+      "path": "assets/game/native/2d/2d3d268b-d1f0-477d-8e8b-3ef929e9b0d7.31706.png",
+      "bytes": 829,
+      "sha256": "a53e9668a69d6c8a0ccc163ea0d79e29c3e614f73e960173cc10530c0c99872f"
+    },
+    {
+      "path": "assets/game/native/2d/2da83330-30b9-4066-a808-41abe1fca277.309ac.bin",
+      "bytes": 13847,
+      "sha256": "79949fd4c92f2ec2e9e3079a0cc8b866e47ae100f64409beca2d2e86f7969a6a"
+    },
+    {
+      "path": "assets/game/native/2d/2dd07b8c-aa2c-427b-93cc-829b789bf880.883dc.8dum5nmlarf",
+      "bytes": 863,
+      "sha256": "8f0c841fa6bda3e9775e987d3c0a55c3e47e9f09501c0c6527902e8798604e35"
+    },
+    {
+      "path": "assets/game/native/2e/2e709c87-d5eb-4133-bee5-f35ef90363ad.6ebff.png",
+      "bytes": 925,
+      "sha256": "f14e157e8a5f046d565699a558f6ba686c95c4359205f5e6a95a80df84e4fc78"
+    },
+    {
+      "path": "assets/game/native/2e/2e9ff0f2-7fe4-40ae-b73a-23473555e7a3.6e8b0.png",
+      "bytes": 1806,
+      "sha256": "6f89ba68f7d543712db8a319bd07443acbd2ecd8ffdde929461d16d233b4e712"
+    },
+    {
+      "path": "assets/game/native/2e/2ef46d62-aada-4c40-929d-2b7fd0428c07.1d622.png",
+      "bytes": 1828,
+      "sha256": "df37f501d0ff953dfa577849dc5297070d9ddda2ba6edcb08e19e9706aeaf4c3"
+    },
+    {
+      "path": "assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5.ttf",
+      "bytes": 371380,
+      "sha256": "bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd"
+    },
+    {
+      "path": "assets/game/native/2f/2f25a39e-192d-4188-b62e-39fa4856b486.ce4a2.png",
+      "bytes": 16942,
+      "sha256": "e4cb3ead29be694041253706dfbdb1076d70f305b81d1782a9855fc5f4576907"
+    },
+    {
+      "path": "assets/game/native/34/3438481d-90ca-49de-be58-31199da8eefb.213c8.bin",
+      "bytes": 3032,
+      "sha256": "16a0cd819f29828837c54e998d4628cabe6c02d7932e89ab010ddd4ec4075654"
+    },
+    {
+      "path": "assets/game/native/35/355d4257-8738-4216-975b-3fe564e20ccd.f31f5.atlas",
+      "bytes": 1974,
+      "sha256": "4b18af5b104fa750c94911a856c95d7efcde23d44ab1f87e4ebfbf72ed320f1b"
+    },
+    {
+      "path": "assets/game/native/35/35a1ce8f-93d3-4c6f-a88c-9a58aea4e345.5291f.png",
+      "bytes": 966,
+      "sha256": "65ffb108629dd11582e238feec7bbf1f272716d150ac6f27819e0df1c92e30c5"
+    },
+    {
+      "path": "assets/game/native/36/36663604-ebe4-403d-94d0-1b4b8f7ff4ab.1fcf0.png",
+      "bytes": 142806,
+      "sha256": "419ec4f2183ccd7aab9fafa0c7ab0aac775637c835f5491a639669e8d806284f"
+    },
+    {
+      "path": "assets/game/native/36/36bb9c92-ade3-47e5-a0ff-a96a4a5241c7.84ec2.mp3",
+      "bytes": 29406,
+      "sha256": "53d70d7b39589edc9c234aa99d804e3e45c4f216951896d5dc78a9132ae88907"
+    },
+    {
+      "path": "assets/game/native/38/38351286-26ca-497c-b7d1-4c0ff7592668.afab4.png",
+      "bytes": 1910,
+      "sha256": "e6cd8f4580ad75a83def3275a45616163647a847ecbdbd36e73daaf438b1fcd2"
+    },
+    {
+      "path": "assets/game/native/39/39b2c358-f685-491e-85fa-c108548a3b47.fbb5b.png",
+      "bytes": 6465,
+      "sha256": "2d0d1271d6df3c9a98bf4d318835705abd876658513b00a431fb2ab5240d19c7"
+    },
+    {
+      "path": "assets/game/native/3c/3cb6fefc-8693-4c3d-b4ea-035b3ef20a7b.18f25.png",
+      "bytes": 1385,
+      "sha256": "73b3b0a22be1d7790fb3a5679cdf81afd49b7a2654f0ddfe5c96ffc894c48196"
+    },
+    {
+      "path": "assets/game/native/3e/3eaceb03-c2a2-4738-8e53-e01d57c04e1b.8d4df.mp3",
+      "bytes": 33887,
+      "sha256": "bf646828aaebaec6684a6344e80a811ea47be3c708d53204820ca24cf2edf0e7"
+    },
+    {
+      "path": "assets/game/native/40/40bff502-20f5-4996-b02d-993c1483492a.c210b.png",
+      "bytes": 3115,
+      "sha256": "6866c64dbea33ed071fcb4c0072e02a664e78ae7447316a98845920b16e70a50"
+    },
+    {
+      "path": "assets/game/native/42/42c7b4fc-5efb-48a7-9c30-552fc9a86b9f.ea7dd.uhjnltuar7",
+      "bytes": 986,
+      "sha256": "3a805223233ee7e4916f1da3337a7f5712e3d934f62727416ddf3191ff467ab3"
+    },
+    {
+      "path": "assets/game/native/43/435b5a99-9fa6-42a0-b765-54ba5df7dd03.b6e9f.mp3",
+      "bytes": 315383,
+      "sha256": "833a90df2bad452508beb6407978c9c46c219538058f653881d523f7432c542f"
+    },
+    {
+      "path": "assets/game/native/46/46966353-7aac-46fd-93ff-8b29d36b02bf.5e292.png",
+      "bytes": 368,
+      "sha256": "b1f30264f83304daa8d3b5c22c49e0934afa483ea9ff925ddafd1f32163847fa"
+    },
+    {
+      "path": "assets/game/native/48/48a63e6b-75f0-47da-9cc7-bd73c46c1e90.0c59c.png",
+      "bytes": 4473,
+      "sha256": "0559ff7372bd4d4c45391447dcd4899550cf12122038ca1522f849ad97b7ba53"
+    },
+    {
+      "path": "assets/game/native/49/498de4ea-433e-46b5-872f-d81b8f0c592d.987e5.png",
+      "bytes": 247,
+      "sha256": "cba9f745d312b9d9a6afe69ddb58098de3865f3f687f7c1484b9b7ee61177025"
+    },
+    {
+      "path": "assets/game/native/4a/4a7dd5ee-5279-4f0f-ac8a-399bea846818.58bb6.png",
+      "bytes": 803,
+      "sha256": "40dab0a3bd99436b9718691c0b6710b0bfa1fdc7045bd3c3168be7afb03d8959"
+    },
+    {
+      "path": "assets/game/native/4a/4aefaae5-5290-446c-8ff3-48a76535defc.49e82.665ug4yfo4i",
+      "bytes": 912,
+      "sha256": "5225ac7984ca0ce2c314b4cf1e5ef5de9b30e6048c579fa6bff30f6e82bdec7d"
+    },
+    {
+      "path": "assets/game/native/4c/4cea03c1-5c6e-4359-8f50-ca12697e0207.ffb1c.igqrwazgg8",
+      "bytes": 771,
+      "sha256": "f6e6ef22bd41075c000ed8e54ff8ae06ef9751d9127372d58c9a3753137f6463"
+    },
+    {
+      "path": "assets/game/native/4f/4ffc9f4c-7f14-47b7-a79c-d069d58c48c7.59d5f.atlas",
+      "bytes": 939,
+      "sha256": "cdef63c3c13ba798fbf70ce0fcf95c75fa745184305ba1e80d2fb20b7f5859f4"
+    },
+    {
+      "path": "assets/game/native/50/5016aff2-26f7-46f3-8ca3-2ff82192d168.d9a99.webp",
+      "bytes": 61900,
+      "sha256": "7b1e4051b78e53aaac855b9477585b44fdc2b90a253af7bd199ac632fe07e0a3"
+    },
+    {
+      "path": "assets/game/native/50/5024e4f2-3593-4433-9f3d-b90fce184d16.b44fd.png",
+      "bytes": 950,
+      "sha256": "bd1347a682088479746e6a785b2b430bdf91ba59c6cc574fe8fbf166322c9ba1"
+    },
+    {
+      "path": "assets/game/native/51/51a7ff58-17f8-480e-8def-a7d1d509601d.b0eee.png",
+      "bytes": 4022,
+      "sha256": "6a1962c735e24b0b4a237a7fab9447c66939996592f20d4d8769dc6e1ac13d75"
+    },
+    {
+      "path": "assets/game/native/51/51ed69a9-7853-459d-8ae9-9f99b426920a.638c4.png",
+      "bytes": 234,
+      "sha256": "3f2dcf166e350e7131927afdf803a26718e7bd25e05fa0e7a9728d2bd362c860"
+    },
+    {
+      "path": "assets/game/native/52/527ca396-1842-4dee-9412-20338a39a020.ed12e.png",
+      "bytes": 581,
+      "sha256": "51495742f6889ec42acd1a3093ea3bfa70c11cae8f7bab6f16827667d8355187"
+    },
+    {
+      "path": "assets/game/native/54/54503907-9cbe-48be-a4cc-4925d71207ba.832c0.png",
+      "bytes": 17854,
+      "sha256": "218f1b818fa8e69ee8ef948f4b821ae07d978c2338225308cbed3c6c1844bbdb"
+    },
+    {
+      "path": "assets/game/native/55/55ad4b19-df03-4f34-9d21-0a15f1e2a6f0.277e0.atlas",
+      "bytes": 702,
+      "sha256": "5a97faeecc63420b0a0c55939131aff8a7c15350bc8cc20176dc6a1274824cfd"
+    },
+    {
+      "path": "assets/game/native/59/5948402b-62d5-4557-b466-e4419d575f9d.b3a2c.bin",
+      "bytes": 17647,
+      "sha256": "cbb27175978d23059b13e47203fb38d58e862b4c4f0483f007beccb2c89b84e8"
+    },
+    {
+      "path": "assets/game/native/5a/5a254b14-deff-4cef-8004-a4082dfb68b1.0a0ea.bin",
+      "bytes": 9047,
+      "sha256": "5f8a1d3abc4c5340b4210bf1fdaf420366d818b4f1b56c3308f5859131475405"
+    },
+    {
+      "path": "assets/game/native/5a/5acdaa36-4539-4abc-a19d-25772290acd1.f4740.astc",
+      "bytes": 523968,
+      "sha256": "fef8390fa8096964131de2ea2199992d8ca9b26e922d3c53f209bc0917da315f"
+    },
+    {
+      "path": "assets/game/native/5b/5b24fedb-8f23-4586-957b-369049648808.1a1ad.png",
+      "bytes": 2026,
+      "sha256": "776fb8f2bf2c984bf7577c96468029506ecb435f33baf1380329c603c2f0b430"
+    },
+    {
+      "path": "assets/game/native/5b/5b6ac127-165b-4fa1-86db-808cc1e0b505.ea00c.png",
+      "bytes": 1043,
+      "sha256": "79d80711358cc2f3aa528cbb1295d0145c7d149eabdf6eedce8da4d65f402400"
+    },
+    {
+      "path": "assets/game/native/5d/5d66376f-71f5-41b1-b0a3-2c655eb5de62.10b3b.fahyru727d8",
+      "bytes": 997,
+      "sha256": "d33538d2b2d6a5c58882c1f52851d4957296db8fdd166c04c34c3198a63886c3"
+    },
+    {
+      "path": "assets/game/native/5e/5e01302b-b38a-4990-9ee3-8c17664b1938.2b76f.k17s1umcl9c",
+      "bytes": 906,
+      "sha256": "7d782e38a6e72e85afc2e7dc6effcc9bd0fac917f63476fcb51c7b142fbdfd4f"
+    },
+    {
+      "path": "assets/game/native/5e/5e2a1f8c-2632-4f54-a19a-3737f7cff1ff.f86fe.png",
+      "bytes": 3929,
+      "sha256": "dfccd004504ebf0028dab0ecb8ec2ff79dcfe1be0eac702055f4bb63c46ac91a"
+    },
+    {
+      "path": "assets/game/native/5e/5e367ede-8621-4c87-9e25-4f67989e65b4.b0eee.png",
+      "bytes": 4022,
+      "sha256": "6a1962c735e24b0b4a237a7fab9447c66939996592f20d4d8769dc6e1ac13d75"
+    },
+    {
+      "path": "assets/game/native/5f/5fa0d603-4129-4eee-a009-c07857d6b2e5.fe92b.atlas",
+      "bytes": 3695,
+      "sha256": "04e9cbaccf835e99bc9b27d89c64020ee09c8f92cb30ca7bb5f65948678ae340"
+    },
+    {
+      "path": "assets/game/native/5f/5ffa988b-1659-4743-b7b8-cb7cbef76bd8.ba9cd.png",
+      "bytes": 2371,
+      "sha256": "d4b4aeca22e068b74d569acc1d1fb7f2fb7347762e9847319e93c838af0ae3fb"
+    },
+    {
+      "path": "assets/game/native/60/60c9fb6b-2886-4da7-8d37-a2524087035a.c0635.mp3",
+      "bytes": 10081,
+      "sha256": "a3a44b57a7c329d857bbfcf9b4a1a29294eef70b9662f6875fc88708b96f2215"
+    },
+    {
+      "path": "assets/game/native/60/60ef366b-ce4a-411c-8b2e-8839d20504bf.1c621.12nuqruwjzhp",
+      "bytes": 824,
+      "sha256": "3d2b3ee9e1f66258e698d7ec148734f1212bdccca483f9675e823143564c7dd3"
+    },
+    {
+      "path": "assets/game/native/62/628b1b8e-5358-45f4-b648-8685c7904750.57400.png",
+      "bytes": 3983,
+      "sha256": "45d9101b0dcc85c26e4b34dd6b4bcfe454d588e6e648c46bce21af03a466875b"
+    },
+    {
+      "path": "assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e.ttf",
+      "bytes": 96484,
+      "sha256": "ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160"
+    },
+    {
+      "path": "assets/game/native/62/62fb7584-9cef-4fd6-b26d-5850f58c6e46.4ae80.astc",
+      "bytes": 71360,
+      "sha256": "51654aad370045b9f0d29cb5564f41184361304529ab87a8f691ddb1e1cff6cf"
+    },
+    {
+      "path": "assets/game/native/63/638836f5-bb61-4cb4-883b-2ed4e552f5d3.35930.mp3",
+      "bytes": 7208,
+      "sha256": "44d6ce723f2f38ad329f809a70612929b80a89b2070964a4d57cbf6b7cccf05c"
+    },
+    {
+      "path": "assets/game/native/65/659f557e-74a3-4825-ae13-6d2e63c497c7.69e41.atlas",
+      "bytes": 2721,
+      "sha256": "e1499ba1d2e489e09b5862d19931627d91aad2b60c0091960a0d22518141253d"
+    },
+    {
+      "path": "assets/game/native/65/65c2179f-b701-4a20-85e0-1b9a76f3737e.bc6d0.png",
+      "bytes": 16894,
+      "sha256": "0504087c819959b67f906d02d69a5cbff03d0de4ca7418a38d8a8a4a9a6bfad9"
+    },
+    {
+      "path": "assets/game/native/66/6602b0b8-d09c-4ef5-b1e3-f9a32d5e2550.8f067.png",
+      "bytes": 1399,
+      "sha256": "36ac01b156b49de9d3c25000216557789a845e170d0c09bad14cfe675a20db8d"
+    },
+    {
+      "path": "assets/game/native/66/66c3fbc2-998a-4d02-9c2f-2818af4f5f3d.61207.t335slw1z3e",
+      "bytes": 934,
+      "sha256": "a7c05d842ef491cbeadebcc2229d247f408eba3366a280f00f9d9bd81ee771f3"
+    },
+    {
+      "path": "assets/game/native/68/68f60fd2-8227-4408-a43d-b9324a11ca0e.96a14.kfwamrr53b",
+      "bytes": 804,
+      "sha256": "4d84dd989ac18cb5b9900cc12d68b8b8af4f9097c2e0a61799cae731c399e021"
+    },
+    {
+      "path": "assets/game/native/6a/6adff236-a5eb-48b9-b640-ee47be274ab7.f2e40.png",
+      "bytes": 83,
+      "sha256": "f65293955d8a9a97f2f9fa9bf1aa209a711e30974bcaaa71f4a51c1a65d43d3c"
+    },
+    {
+      "path": "assets/game/native/6d/6d3585aa-5ee4-425d-8d2e-389ac8d86b54.57727.mp3",
+      "bytes": 42246,
+      "sha256": "46cee084eae96f3f1169f9070a3f4c4dc44fa73d4967fc42c8dc2fcccabb1183"
+    },
+    {
+      "path": "assets/game/native/6d/6d4dcd50-a8ea-4077-8d44-aa3869ab29c3.83415.png",
+      "bytes": 538,
+      "sha256": "e15a65a88a56a560a0ce63d8289a7e9703b9bbc23c3959389c5866dd3a112d5e"
+    },
+    {
+      "path": "assets/game/native/6d/6d618755-08b2-4a3a-b14e-46d970f092ec.aa50a.png",
+      "bytes": 7737,
+      "sha256": "140103dd23a561b0988f29ae72e0b5e03b7f8c89960c330cdbff9635a529ffa9"
+    },
+    {
+      "path": "assets/game/native/6e/6e5943e4-0684-4a88-9daa-328075a019b2.c83f9.anhsl88ml4",
+      "bytes": 837,
+      "sha256": "23a8ce9aef74c4c0a1f8c379739e88dcb5aa025a2ee95e11fa180db803f7465d"
+    },
+    {
+      "path": "assets/game/native/70/70c56e83-4512-4109-9259-d0f2cef249a3.bc6af.atlas",
+      "bytes": 3022,
+      "sha256": "55f9fdd39a888eca8193fc079f8429c51ffa498cdaee5453e245d4e50470c9bb"
+    },
+    {
+      "path": "assets/game/native/70/70c6b388-e15d-410f-a4fd-aa59d5b98b3c.37a65.png",
+      "bytes": 35243,
+      "sha256": "fd0c7c914c13aa6af917e4b2b1ee9c4f8fd973935ef52ff8f2ad0f49833270b5"
+    },
+    {
+      "path": "assets/game/native/71/714d8f17-9b41-40ea-b798-973380669b01.929f9.png",
+      "bytes": 1420,
+      "sha256": "aa1e3523a48acbce08f0dce3185f370b982889bfa83dc55ef624ee8c87db7b2d"
+    },
+    {
+      "path": "assets/game/native/71/7178419b-c3fd-4613-9cb4-747fee141581.4f61e.8g4tll5yfie",
+      "bytes": 921,
+      "sha256": "2ca04a8f3f9c74e3f3aa60747f294d91f8d2d01c533e01603f08722f2ad5c004"
+    },
+    {
+      "path": "assets/game/native/74/74913621-2a42-4cba-a0a9-c2d1206669be.bcb00.ubnajpeydyh",
+      "bytes": 965,
+      "sha256": "4057e9544c772f5a5c4f43fe865dc354679b34e5d44ae64c2c3199ee0101fb21"
+    },
+    {
+      "path": "assets/game/native/76/766d00f3-cd2b-497a-9c83-186ce0599f28.6350d.mp3",
+      "bytes": 6313,
+      "sha256": "44939622ffdd5cd91d47fee70171743ffca6808d9bb182587d73aa97514d07e7"
+    },
+    {
+      "path": "assets/game/native/7b/7b10cf6f-45ce-441a-85c1-3a7983bb196c.bc6af.atlas",
+      "bytes": 3022,
+      "sha256": "55f9fdd39a888eca8193fc079f8429c51ffa498cdaee5453e245d4e50470c9bb"
+    },
+    {
+      "path": "assets/game/native/7c/7c441d32-fc38-4519-8687-2552fd7f2919.ebaa5.png",
+      "bytes": 1220,
+      "sha256": "a4f15f5ff525d70090bc74e59d560ed86c7efbcf431f925aca4241b113e4eb16"
+    },
+    {
+      "path": "assets/game/native/7d/7d8f9b89-4fd1-4c9f-a3ab-38ec7cded7ca.cea68.png",
+      "bytes": 82,
+      "sha256": "83c9b8ce1937570a40bcedde29457a4ab7865ca1db23a46d2d68e6b1949f3c28"
+    },
+    {
+      "path": "assets/game/native/7f/7ff992bd-3929-4e20-86de-9afb527ab14d.b9cb7.mp3",
+      "bytes": 9019,
+      "sha256": "ab7ec6a65d3ea29e092525f10aba20bb79730e985fa51d96ffedcec055485f69"
+    },
+    {
+      "path": "assets/game/native/80/80d81e94-9907-49d0-ab20-dda218f40c90.7020b.png",
+      "bytes": 1152,
+      "sha256": "ca975e6d82b8b884903ff0be3e1f4f02f0545a60fa163b954837aabe79180d62"
+    },
+    {
+      "path": "assets/game/native/82/82f350fb-85af-4e59-be92-b344c9e8053d.b9a63.png",
+      "bytes": 2903,
+      "sha256": "40f3ffad04a78e9e1556232e9c0f3757cdbaf6913d1d94f970e101bb025876ee"
+    },
+    {
+      "path": "assets/game/native/84/84f78f9d-2c5a-4794-932f-a51d0ab8f405.873ff.png",
+      "bytes": 1752,
+      "sha256": "23c875e74e07ae19bd740cd3c4460d65a387c69fc48a4205683f0641e11c18a0"
+    },
+    {
+      "path": "assets/game/native/85/852930c7-7025-4c6e-ad72-448d82210cb2.04657.png",
+      "bytes": 9934,
+      "sha256": "21dbc6616121a6bdf623a1727b3aa047169b51deb666bab3e1be0dbdb8f35394"
+    },
+    {
+      "path": "assets/game/native/85/859f6842-b4cb-49f2-a470-303b266582c3.58d02.kzxb6uzfeos",
+      "bytes": 957,
+      "sha256": "58b0aba52b4bb1cdaa187cb863d13f36a7e79cfddd00b583fe95ad99af37f361"
+    },
+    {
+      "path": "assets/game/native/86/86619064-9449-4b9b-b27a-5c2226d9def5.8a0e2.atlas",
+      "bytes": 992,
+      "sha256": "f76ddce641856e6f72c79dfb63ac223c37d4d8628fa99a3932a4337ee4c0f073"
+    },
+    {
+      "path": "assets/game/native/86/86fbd6be-c46b-4972-b6e1-9420bde96c0c.61d58.png",
+      "bytes": 7296,
+      "sha256": "ac7f38a8666d7e0325c5a3dc3199f4d246e1098d702d15550bc1cc802c032ad1"
+    },
+    {
+      "path": "assets/game/native/87/87699f82-7354-45f2-8db8-0968cd204e1e.18dc4.astc",
+      "bytes": 58384,
+      "sha256": "655d8be35b75fe3171548936b0302bba85bd6354f55e0ebb02dd1785393cdf23"
+    },
+    {
+      "path": "assets/game/native/88/88c04789-9a37-422f-9f58-3cb5a988d159.cb02d.png",
+      "bytes": 4151,
+      "sha256": "38f0adbd9fe7023326e58e4f7553684bf3cc2a9829ccbb30cab742908211450c"
+    },
+    {
+      "path": "assets/game/native/88/88d0fd5e-abb3-48c6-a963-e882fa2a6d5a.9eb74.png",
+      "bytes": 10803,
+      "sha256": "f8fcfe55bd27362811b2b58130a53f51e742378fbe7b6393e00a2610f95a212e"
+    },
+    {
+      "path": "assets/game/native/8b/8bf8f468-a9e2-422d-b8c2-92c3ee5347b3.bb6bf.mp3",
+      "bytes": 10081,
+      "sha256": "dda8abb31b4071d1a0dba55487036bf921cc1446cdf4690fc8032f89ba874271"
+    },
+    {
+      "path": "assets/game/native/8e/8e2cb13e-8cf0-4a77-99a7-3fa911b2f345.310c3.png",
+      "bytes": 4273,
+      "sha256": "d3d9319b365267835ee4f089e009fdd55226a3b3e11bfec885fa46def18bde09"
+    },
+    {
+      "path": "assets/game/native/8f/8f8e9984-0e9c-4f98-8a63-4f99767468f9.3da00.vy9bup6rw5",
+      "bytes": 908,
+      "sha256": "31d04ca50e143f0bca498faf7d2ecf517a33b7b3f12a68ddf9eed2f602d536a7"
+    },
+    {
+      "path": "assets/game/native/90/90c46035-d685-49c4-9e95-4a71b4f45236.c9eff.png",
+      "bytes": 6434,
+      "sha256": "04a87ad1069bb645285efd064564c38197cdbae4be734906017dd7382fabd6a2"
+    },
+    {
+      "path": "assets/game/native/91/91420edb-975e-4ba9-a4dd-f90760f8644a.4d1b0.png",
+      "bytes": 2023,
+      "sha256": "9a37468558beb1d14a20367d4989e5169336bcad417b1b4211ca8f57b256c20f"
+    },
+    {
+      "path": "assets/game/native/91/91bfa29f-c381-48ec-a443-823c3b7f5237.f2e40.png",
+      "bytes": 83,
+      "sha256": "f65293955d8a9a97f2f9fa9bf1aa209a711e30974bcaaa71f4a51c1a65d43d3c"
+    },
+    {
+      "path": "assets/game/native/91/91c3000b-6667-4931-a353-f0bb8cd21564.62010.l3msn42g00s",
+      "bytes": 864,
+      "sha256": "b771dc34110d23e8c6c6bf1cbf0befe495ba7bcf089ddbfa341c97a1c73ee40a"
+    },
+    {
+      "path": "assets/game/native/92/92b1e845-1990-4539-81f1-4a62f642ec35.51229.astc",
+      "bytes": 2039200,
+      "sha256": "d23bb6743039de50182914042cdb0cd98dbc65521e272a60868ad39a88815a01"
+    },
+    {
+      "path": "assets/game/native/94/94a2cc04-b5a9-4fab-ae8b-e2558c9c8b62.35542.astc",
+      "bytes": 147760,
+      "sha256": "7f8b4b20c28d5f4a99a93714825470066bafa42c95d7c9aa121cdce841d07fb2"
+    },
+    {
+      "path": "assets/game/native/94/94b37ff7-5b15-446c-990b-3ae27f449ae4.d4df2.ol9yteobk0g",
+      "bytes": 954,
+      "sha256": "174f736f3ac3c1c4731464b81952e7d4b10ad0d7fee51756cf3971947fb2d3c2"
+    },
+    {
+      "path": "assets/game/native/94/94ef89ce-f8c5-4e99-ba5b-f5f633fcecec.5b083.png",
+      "bytes": 10092,
+      "sha256": "a5ee4cab8a32cb023e12d1a275d399f379226a371ed7a29bff69e15dcc11aa95"
+    },
+    {
+      "path": "assets/game/native/95/95181536-b738-4986-ac68-04f6ba00eb1a.dda45.png",
+      "bytes": 2414,
+      "sha256": "c0cee2975ade5313ca270cbdb51892aa2802c03999c3086f23bfe06ce1345592"
+    },
+    {
+      "path": "assets/game/native/96/963a5b3b-3c1f-4b69-8fb6-82c4ff1ccd98.22a1c.png",
+      "bytes": 6541,
+      "sha256": "76737c67f79f52915861e4f77f413bfd04626580401344c135b3859d56f77d19"
+    },
+    {
+      "path": "assets/game/native/98/9805434a-447d-412d-a05e-9498146fcb59.b94a7.png",
+      "bytes": 4902,
+      "sha256": "7f46af26700d15e8114a93b49b8ec26782da1792bf238dd2659aabe7a131d0c9"
+    },
+    {
+      "path": "assets/game/native/99/99da5ab7-e36a-41fe-ade0-3405ee14feb8.a1bbe.png",
+      "bytes": 973,
+      "sha256": "954aa52c59a871ffae0a927f2b2f6619087a55cc33fec90e331a81dfb9a7e9f4"
+    },
+    {
+      "path": "assets/game/native/9a/9aee2287-373d-4fba-94e2-d3743447ca6e.0760f.ayqofdlw3f",
+      "bytes": 803,
+      "sha256": "8e7a83f7c5e4c89b4015dbbb4225286fb34200cd34229c748b86a56258097981"
+    },
+    {
+      "path": "assets/game/native/9c/9c2a4371-0206-41bb-b27f-c36e7d870842.d3557.png",
+      "bytes": 2195,
+      "sha256": "901cccccb0edeb6dcf08c2a91512f59d7ffd1b3424b16e3c1446342b8df43be9"
+    },
+    {
+      "path": "assets/game/native/9d/9d1a4544-ee3e-4af1-9d7a-d091802e432b.c2848.png",
+      "bytes": 1156,
+      "sha256": "86e89ffc025720f029bb2ad971c53b2eca4b1a2a1e2d8a270ef0405fd9a5e483"
+    },
+    {
+      "path": "assets/game/native/9e/9e06ff7e-dea6-4efc-b90d-11d9b473e199.6fbf2.astc",
+      "bytes": 1008016,
+      "sha256": "2beaf959d5e8657d139837ccb784363df99c892e94aec2f74829254f8387cf43"
+    },
+    {
+      "path": "assets/game/native/9e/9eb52822-38c1-4f6c-a4cf-23e56c9e37fa.27480.mp3",
+      "bytes": 23267,
+      "sha256": "f4745fcca94f64dd2d457d48eb9ba200b210cf53a4d8d75078549196db0c1a9c"
+    },
+    {
+      "path": "assets/game/native/9f/9f4abb01-d823-4dd1-abe5-6a65b5f72de2.317cc.mp3",
+      "bytes": 13572,
+      "sha256": "0fdd3cbcaea7cf1c35b21f2a5d65e6786db0e320af040ed7d2d6a1bf19ac3d05"
+    },
+    {
+      "path": "assets/game/native/9f/9fd78114-cab1-4a37-9da2-6324fad0cf72.0fe39.astc",
+      "bytes": 18512,
+      "sha256": "4f9f1fb7c66f47fefc0e5837fadb409400c5f14f90cd0982ca9382c0befad4a3"
+    },
+    {
+      "path": "assets/game/native/a0/a06159df-f891-46cf-9eb1-0e77ed020c74.b0216.em2910zwnxo",
+      "bytes": 951,
+      "sha256": "e84c39a6e04194cb35fcdb28e1d05a992b740415e076b9226d5189f767c1f931"
+    },
+    {
+      "path": "assets/game/native/a1/a1392c9e-4aa1-4062-9432-93941b5ad032.e6a7f.mp3",
+      "bytes": 18528,
+      "sha256": "152c6638ac1a38242c7a3282b87a82de2bf7fdcf836d8b7e084a446078b29c3d"
+    },
+    {
+      "path": "assets/game/native/a1/a1722a76-fe9b-4dcf-9fec-6d01533b6401.d8e86.mp3",
+      "bytes": 3132,
+      "sha256": "84aa12d8cb9774a5325c0f29c62fcf09eae830c84aa6c86f91c864474dea26ff"
+    },
+    {
+      "path": "assets/game/native/a2/a249cba9-dcb5-4a11-b36b-343a653ce495.a0ce0.png",
+      "bytes": 3817,
+      "sha256": "af7786ccb76d7c91e65f76e40c595f41e8fc0228fce6294a9fff2dbb22977ccc"
+    },
+    {
+      "path": "assets/game/native/a2/a2e5baa4-93ed-452a-b149-a7e9c4e93f03.9ac1c.mp3",
+      "bytes": 12362,
+      "sha256": "86dbf47c25fd350b9790327c53f9808881f9d7459fd09742795533274da9a662"
+    },
+    {
+      "path": "assets/game/native/a3/a36f84e0-133c-49ab-87b9-3773909f2376.56677.astc",
+      "bytes": 453952,
+      "sha256": "60c64a8a39569e8385c73ed70f6a6bac0ff827eb0d46c7293b26cb2d05f61ce6"
+    },
+    {
+      "path": "assets/game/native/a4/a4093182-3684-4e4a-b633-241402afbc91.e9b67.mp3",
+      "bytes": 9646,
+      "sha256": "4e675da7cf5b0a61cd0dfef25ee7c7d2e34a7dcfefc7ef2b1e81365557ed8878"
+    },
+    {
+      "path": "assets/game/native/a4/a43b3b34-faf6-43b6-b7fc-39ae8f2b4259.ca483.png",
+      "bytes": 4386,
+      "sha256": "a75745fdfa9a88a1960097b5d4249936e7875727f27515f6c3f2291ec7f623b6"
+    },
+    {
+      "path": "assets/game/native/a4/a453efc1-12bf-48d1-9fa7-0fed21ec86eb.e8bf0.xi1ef6yh0ba",
+      "bytes": 875,
+      "sha256": "e996b9c04a09b4008edc997252caa79fceacd70e13d6de5c6d041b2ab4df33fd"
+    },
+    {
+      "path": "assets/game/native/a6/a6400455-8447-45f9-a817-7a1e2b222d81.2d512.bhuxhqc6xbm",
+      "bytes": 952,
+      "sha256": "a90169bc14330c20ffa2eeeac04e273c63ee496f7edd25851d5ac4bd76fae992"
+    },
+    {
+      "path": "assets/game/native/a6/a6bd9a58-db43-4bec-bfb9-5fe808d97dc1.ca483.png",
+      "bytes": 4386,
+      "sha256": "a75745fdfa9a88a1960097b5d4249936e7875727f27515f6c3f2291ec7f623b6"
+    },
+    {
+      "path": "assets/game/native/a6/a6c8f2cf-0b99-4337-a26c-a29d3d87c9fb.213df.png",
+      "bytes": 3999,
+      "sha256": "675bacc8115cda9db419d68e68b17bcbfd37a92a1ad40e705cee488e1ff8d4bf"
+    },
+    {
+      "path": "assets/game/native/a7/a70d994b-7752-4aba-8876-bdc24ba8d084.6314a.i4ryplwohu",
+      "bytes": 882,
+      "sha256": "3deb45abf589dc3a295a93ee0ca0c54f485d2aef02dba21b82d64a3e68f27379"
+    },
+    {
+      "path": "assets/game/native/aa/aa644bd2-67b3-4d96-97b2-ce8d7d5320d6.2441f.png",
+      "bytes": 1221,
+      "sha256": "c39ce979e2bf570fb069a52c26099a11570c8384839f740ec002d714e8b4f095"
+    },
+    {
+      "path": "assets/game/native/ab/abb39ab9-f7fc-4b5e-bedf-e9d8f65b3429.4834a.png",
+      "bytes": 1871,
+      "sha256": "c01c8df697b8c3cb4fcce8d5a4f4574ec8c5ae60a184f55202ca44d2cfbd4a19"
+    },
+    {
+      "path": "assets/game/native/ac/ac993781-93a1-4389-8824-5673bf1a2083.53d4d.png",
+      "bytes": 6945,
+      "sha256": "049da51dcc8bbab27afd7efa120c011b00db01a8266deeca6ba82097d91fe885"
+    },
+    {
+      "path": "assets/game/native/ac/ace31dd4-cca8-418f-8abf-9ecec63fdff3.69e19.png",
+      "bytes": 905,
+      "sha256": "ebcc19ec380934824e350b2e327b4f858fe4a6e2d88ba5bb1262e0e0922f34bc"
+    },
+    {
+      "path": "assets/game/native/af/af0e47dc-e07c-4d36-832d-ef3430cd242f.5ca16.png",
+      "bytes": 3996,
+      "sha256": "6196b0cfeeda9822908a0615748adf32e906fd9b16ab3a1ff41f95115af79377"
+    },
+    {
+      "path": "assets/game/native/b0/b00d5161-c6af-47df-84bd-b52c17012bd1.c8d3e.png",
+      "bytes": 1263,
+      "sha256": "2ce0618ac0d8978af7d49766db8352e00d4a9c51154dd145f7d2692314b64575"
+    },
+    {
+      "path": "assets/game/native/b0/b0c73f08-4259-4f26-834b-664788f7f77e.fa0b6.png",
+      "bytes": 1533,
+      "sha256": "099d9ca8637e6d662e5dd36cda3cfccd1fa2fd269093ad9f78bd687655a8c396"
+    },
+    {
+      "path": "assets/game/native/b1/b156b76f-0d5b-4570-8a29-19ca7b36d670.b0414.bin",
+      "bytes": 13741,
+      "sha256": "b6c866eb2ecbb1cbbe66a7838a41cfc6578f55c9ae2cf9597d422d52282cf3c5"
+    },
+    {
+      "path": "assets/game/native/b3/b303d544-0a6e-4047-808d-b1e0bdfffe71.c4f9d.png",
+      "bytes": 1515,
+      "sha256": "a39a0f0ae1b889b755bcfd162a388b83cd2a207b320b23c5fcb430046c4f2a63"
+    },
+    {
+      "path": "assets/game/native/b5/b552959c-e590-4108-a81c-0ce536cd507c.7232b.png",
+      "bytes": 2101,
+      "sha256": "2a97d6719053b44f574e678eef8fbcdaa0346d00a1fa8d4ca16b152f604ceb5c"
+    },
+    {
+      "path": "assets/game/native/b6/b604d8cd-3abe-49c9-8189-884c2e913714.9cf08.png",
+      "bytes": 4133,
+      "sha256": "950040158c3cd5ba10299c013dd2c1f9d8f0a19afca978fd8de25fe3d8a100f1"
+    },
+    {
+      "path": "assets/game/native/b6/b667c379-ebe7-4ef7-9dd4-2d4c5ed49b4b.c5f46.mp3",
+      "bytes": 57994,
+      "sha256": "da0e04ba4a01e268d3c159da5ece299c4e3cd18857240218623488ac0b0253c3"
+    },
+    {
+      "path": "assets/game/native/b6/b6b58464-ef60-410b-937f-4ebdc95e3945.b0462.jpg",
+      "bytes": 373274,
+      "sha256": "700f15c2d66863ec8abd9b9619a3843d176f5f6f3d562ac7b63078f3359607a4"
+    },
+    {
+      "path": "assets/game/native/b7/b713f95a-980a-4904-bbc9-6323e2fb04f1.30e67.hfyj0qj7u34",
+      "bytes": 926,
+      "sha256": "328f2c9e018bba1cb2cc64c08dd06625667c8aab73910c6387bc45d566e3ea02"
+    },
+    {
+      "path": "assets/game/native/b8/b8ca96b0-133c-4861-a0a5-f136f67d4682.68261.ng5cdsr81b",
+      "bytes": 762,
+      "sha256": "d26ab50ba5aad8d5a11149073b97264fd40779d49f303d2ce31da16a8b3e3fe8"
+    },
+    {
+      "path": "assets/game/native/b9/b987b276-77a7-49c1-9e0c-827dd7147538.70d37.rqk5se2yfrc",
+      "bytes": 820,
+      "sha256": "f47166539cd96e7063c5a0fc79bc04bf10cda0ec1a071062985373436360011d"
+    },
+    {
+      "path": "assets/game/native/b9/b9a74069-a95f-4c1e-9d71-92a93ee73edd.d177a.png",
+      "bytes": 496,
+      "sha256": "a8d3f7e866d98e5acce2c5e83d25a737d4ff57fe29a3cd7035f6abe430c99f0c"
+    },
+    {
+      "path": "assets/game/native/ba/ba31a0b5-b9d1-4787-bee8-47b40e12fde4.9c4b2.bin",
+      "bytes": 7194,
+      "sha256": "af65382850dc35a79c2c4ed310b66524e966283868f455d8f80fea5d762d3aeb"
+    },
+    {
+      "path": "assets/game/native/ba/bae1027d-9f1a-4b57-baa3-6faf5288e1e8.8c98c.png",
+      "bytes": 3799,
+      "sha256": "7113a618f50a6198fee40dece48f0639173d0ec94ef520a8d0ba6065e825348d"
+    },
+    {
+      "path": "assets/game/native/bb/bb3babd9-f9ee-44f3-a0ae-73497e59d0a7.30d7b.png",
+      "bytes": 3919,
+      "sha256": "ed27114ecd7c518755411cf09e0c9dd760c354266e48ef7209a2200d4bf2f934"
+    },
+    {
+      "path": "assets/game/native/bc/bc5bcf22-e181-4ac3-945d-846cf020a97b.43137.png",
+      "bytes": 8478,
+      "sha256": "90d7c8269d9de2921fb5332c3bb1389acff8883bbc9abd7b82556e04391da34f"
+    },
+    {
+      "path": "assets/game/native/be/beec77f6-c50e-4ab0-8449-ab35ba224588.2e4fc.astc",
+      "bytes": 16400,
+      "sha256": "4b2e19aa943fe55acc4abe9611e4fbeac382da1c0a28bf63cf2280c4aa526836"
+    },
+    {
+      "path": "assets/game/native/c0/c0a52ce6-63f8-4b07-b973-05f215edbd70.319c9.bin",
+      "bytes": 15628,
+      "sha256": "baf62adff7a6edfc28e7fe38dccc31c0e3ea952cf4eb10e85a161cdeced2972f"
+    },
+    {
+      "path": "assets/game/native/c1/c14edc94-0b68-416b-b7e4-f7f488aae812.ae5a7.png",
+      "bytes": 551,
+      "sha256": "9a0dc7a14ac6cc6f2eb5c14858fab845c43aa04bf840ba51132caf9803fad472"
+    },
+    {
+      "path": "assets/game/native/c1/c1670ffd-e2ab-4005-960b-7f58e5ced2fd.04c0d.7at3yubfygi",
+      "bytes": 889,
+      "sha256": "444b1ff04c6be4d001101ee7d4134e42e5a27b4aabbe74721149625e49eb711c"
+    },
+    {
+      "path": "assets/game/native/c1/c1e09455-ddc2-4d7f-bd60-d2d511a64df1.87482.gdvrkhuspjc",
+      "bytes": 824,
+      "sha256": "706eb7fe9d1fcf1acdddcb40124ed2030d45222897680180c5d4d4ff93c26fc5"
+    },
+    {
+      "path": "assets/game/native/c2/c2c25b2b-70c6-4603-8faf-b8252054064d.97b1e.png",
+      "bytes": 2006,
+      "sha256": "bdec59c5ff6fa6f745bc21836e76c128e2dc4efc4c276f8c9859a4db5cabcf75"
+    },
+    {
+      "path": "assets/game/native/c2/c2e72d9f-a1a4-42e6-9714-ce4ec361e5ed.d23e0.png",
+      "bytes": 2017,
+      "sha256": "8a713080c670392d056eb5ee072e2cfb70e5849208cb834a9bca6f2d0c58bffd"
+    },
+    {
+      "path": "assets/game/native/c3/c30b6743-f581-4730-9b3d-a509e9dd441c.236c7.png",
+      "bytes": 1704,
+      "sha256": "ca86fdc6e27fe1efcfcc25cac1005914395e2e9073e2433183641a4464bcb517"
+    },
+    {
+      "path": "assets/game/native/c3/c367b46c-e842-43e0-bb49-e9131f00b9b0.bdbdb.xwv9noq2fle",
+      "bytes": 782,
+      "sha256": "df7b93aa3900e6dd21b1aaa5023a222d65efe325b65a4603ea24ff053e24a941"
+    },
+    {
+      "path": "assets/game/native/c4/c48d375b-7480-427e-999e-dba30afa0a43.b110a.mp3",
+      "bytes": 18880,
+      "sha256": "eb287b2453556fb6b8b81239dc16fee2967a2275ae5a16fba391ea9799f25b4c"
+    },
+    {
+      "path": "assets/game/native/c6/c64df59f-6389-486e-9011-d83e19d89045.be96c.4iu2nty4uns",
+      "bytes": 873,
+      "sha256": "785a00d2b0185378a1ceaddea57c53dc305cd03d9ee47c34e5267cfc348c5b49"
+    },
+    {
+      "path": "assets/game/native/c6/c6c4374a-daf6-4c30-85b8-e5c4ec72be02.f2e40.png",
+      "bytes": 83,
+      "sha256": "f65293955d8a9a97f2f9fa9bf1aa209a711e30974bcaaa71f4a51c1a65d43d3c"
+    },
+    {
+      "path": "assets/game/native/ca/ca4a604c-5804-48a3-99c3-4b39d4b0a399.14906.png",
+      "bytes": 3914,
+      "sha256": "951742b79a337563066231864a8e03fff221d9f04d327bc7a6a5d504954edb59"
+    },
+    {
+      "path": "assets/game/native/ca/caca0023-7598-4fe8-8782-3572a52a9b67.a0d4c.uov8bmvd82j",
+      "bytes": 941,
+      "sha256": "97404528b63ad2ec32a04678f1aed7ec346d2a3f4652168ae8b3ec2f1dc4d4a3"
+    },
+    {
+      "path": "assets/game/native/cb/cbdf80d3-30e5-40fc-a6bb-0ae84d1c5eb0.4f498.0g9dkziju0f",
+      "bytes": 998,
+      "sha256": "22317edd6c9b56202937f1271a36b9b16b970228986a464dc9f9c20a70aead0a"
+    },
+    {
+      "path": "assets/game/native/cb/cbebd31d-30e5-45b0-b9a1-b2f2a60ec673.5674f.bin",
+      "bytes": 6396,
+      "sha256": "b1106256f9ae13b3b68df9c27a4dda0a73cbf5448fe6b72cd7a97b79f7cba7bc"
+    },
+    {
+      "path": "assets/game/native/cc/cc131f22-4a79-4617-a2ac-2a9fffc3e9d9.d4b2f.h7yygb414j7",
+      "bytes": 959,
+      "sha256": "84cf61e3822c4888492c393c63d637d1e7f0f0049a33ede3b61bd3c67f1ea261"
+    },
+    {
+      "path": "assets/game/native/cc/cc495b89-5eaa-4063-8438-40185d85c3c4.bc6ce.pu7cjdxih9",
+      "bytes": 993,
+      "sha256": "aaabc06e0fb586e356bcd456f94c867bc4159dbe1fa961ef6d17697be52584c3"
+    },
+    {
+      "path": "assets/game/native/cd/cd7ae9c8-5c19-41d5-8f0b-9716185b46f2.fe7bb.png",
+      "bytes": 1984,
+      "sha256": "2af1607822d275e177c610287ff3fb1f0490d0aa1bf74927347b61cf8b8017dd"
+    },
+    {
+      "path": "assets/game/native/ce/ced1e66b-9a72-4a2d-8e42-8a40fcba3804.daa67.tixtm17zmxf",
+      "bytes": 985,
+      "sha256": "ef872911f4132327a7794ec0994a2c8df1dbbd6e77eef635cae5b018b4f56770"
+    },
+    {
+      "path": "assets/game/native/d0/d039b10c-da3e-4ac4-bb35-61d9fcc77bc1.5f1e8.bin",
+      "bytes": 1868,
+      "sha256": "326bf9e026c7ffbc2c8803e2f6afb92c9ecaa7905254486138982c4a2d4de3c8"
+    },
+    {
+      "path": "assets/game/native/d0/d03d7044-53f1-40f6-9624-38d14f170c8c.655d4.png",
+      "bytes": 4548,
+      "sha256": "27bb618a1b5a46efc58c0000f464add4643082e5372b0d23e191f1722b031e2a"
+    },
+    {
+      "path": "assets/game/native/d0/d0ed9dcc-92af-4b24-977a-50f33327e440.c7ad1.v21wpwy1tdd",
+      "bytes": 978,
+      "sha256": "5e8816e6838545cd60091d5008b8e3e4a9856df868857a52096d9f225337f8d5"
+    },
+    {
+      "path": "assets/game/native/d1/d13a5d0a-5231-48ff-ae84-3e6555346339.f2f14.png",
+      "bytes": 1216,
+      "sha256": "59f880e0ba868b4edb471fe4fef895877b63c82965d31a2b2beec93c93174a13"
+    },
+    {
+      "path": "assets/game/native/d1/d17e7b15-dca0-466e-a3ef-849de963160c.31c8b.mp3",
+      "bytes": 47680,
+      "sha256": "2ac7b5f5a983e735662e7b012bead6c1ce473db6a84825ab664edce64a901919"
+    },
+    {
+      "path": "assets/game/native/d1/d1856f4e-43d6-4ff3-ab44-13f8b7603490.60fe3.png",
+      "bytes": 4658,
+      "sha256": "194aaa67adb6d77296cb7af0b9849be13dbe003d62d365303272602a7a77683c"
+    },
+    {
+      "path": "assets/game/native/d1/d1ae45f4-1145-4c2f-a851-8f990c20450d.4d522.mp3",
+      "bytes": 33887,
+      "sha256": "fb9d20b510202ef16c6949ec6d392d0bdd99ef7f6783661ba076762893e5180c"
+    },
+    {
+      "path": "assets/game/native/d2/d29145f4-a123-4b46-8d87-8a6c2e37238a.1fc0e.tjyb4jp2x7",
+      "bytes": 815,
+      "sha256": "1d7c55e67e5c1cff3205bdc72761498db15898e835e0bfab54331e1bcd5a426c"
+    },
+    {
+      "path": "assets/game/native/d3/d35c2923-1e2a-42ce-ac31-2c479128b197.89f3a.png",
+      "bytes": 13503,
+      "sha256": "4a6477ad6e096c263f9e7c08a6a4d31958231c48064a4eb513850538d8f2ec48"
+    },
+    {
+      "path": "assets/game/native/d5/d5881742-ee1a-4cd7-b8c7-adeb822131f6.bf187.png",
+      "bytes": 6705,
+      "sha256": "42cbae0264917d4092f8e8c1fff3cea41b37a2fbf2ed1aa4711034c190572ee9"
+    },
+    {
+      "path": "assets/game/native/d5/d5add72d-fc9b-4fdf-99bb-c1c0c366f494.e7e54.astc",
+      "bytes": 528,
+      "sha256": "c3f8a8e0e5f254b23ee70261651b54af75977814004fe4f8603e8807e26a9998"
+    },
+    {
+      "path": "assets/game/native/d6/d633d39d-1ead-4de6-a32c-e15cd0af4a90.41ce0.mp3",
+      "bytes": 7835,
+      "sha256": "e22608a59d951edc936a4636a9298dffba6e252c6c9b0c6f3739702cc2a299a3"
+    },
+    {
+      "path": "assets/game/native/d7/d771ddb5-ea63-4b29-a99d-f051dd976ac9.8fea3.png",
+      "bytes": 9848,
+      "sha256": "43701ece98ea17dbbb0353ad6f7c91d08eef253c91ebc6b6aa8f6704d2b8606b"
+    },
+    {
+      "path": "assets/game/native/d7/d778cac4-6979-4f03-91b9-535a62a111e7.e95af.png",
+      "bytes": 3908,
+      "sha256": "db25199b6a8a8d76900550a42ff5f5019a68d543d63b3edf1fd4b952698fbfaa"
+    },
+    {
+      "path": "assets/game/native/d7/d7babcd1-2f8d-4559-bc15-81bcc03d2a7b.90e2f.bin",
+      "bytes": 8097,
+      "sha256": "95b85c2afeb468a0caa7e95c3438a377281def45b986f10c4585e4e76af7228f"
+    },
+    {
+      "path": "assets/game/native/d7/d7c30496-113b-4efe-95d7-a918109a4b83.07398.png",
+      "bytes": 1858,
+      "sha256": "689f10f6e3d23532909316e2794fe1655f827fa95ff04adedd0dc091608db3d9"
+    },
+    {
+      "path": "assets/game/native/d8/d8930568-030f-421f-afcb-0b2adb1bea8f.5d341.png",
+      "bytes": 1767,
+      "sha256": "e8c97c4ec303163e7315bdadce6bc0326c430cc033598a03566ef1dd235dec09"
+    },
+    {
+      "path": "assets/game/native/d8/d8f15edd-ca41-4c2c-b92f-72c89c5cdd0c.88688.bin",
+      "bytes": 23498,
+      "sha256": "af732f5997cc67c53923d3642390950c3d62f1caa3a16e70d2e88a47ce0e84b9"
+    },
+    {
+      "path": "assets/game/native/d9/d93ddd5a-23b2-481f-acff-259a2911e6dc.6f19e.png",
+      "bytes": 10542,
+      "sha256": "68ab8d033f2d987b7076a1d56d1b2b0b01fd3f60a3b514a28d75ba752c61d751"
+    },
+    {
+      "path": "assets/game/native/da/da5e7832-a0d3-4151-8aa3-ead1fa05b69e.da6d4.png",
+      "bytes": 1513,
+      "sha256": "69ffc524d3053b9b42c2fa82bf1f4784314ba3107878dc562fe9511483ba1505"
+    },
+    {
+      "path": "assets/game/native/da/da931661-42b8-4b33-8afe-6e43e5e16849.5ad2e.png",
+      "bytes": 1337,
+      "sha256": "fb008326c30d0fb4d255784a2952e2248773125e253fbf5ffe216e7a4786ea22"
+    },
+    {
+      "path": "assets/game/native/db/db4eeede-20b4-4c1e-ba4c-1789c4ea12c0.34b26.jpg",
+      "bytes": 352744,
+      "sha256": "b1766e98f97f6b4be08fa131aeb42be5925df056cd74d3b40023b4cc0f81775c"
+    },
+    {
+      "path": "assets/game/native/dc/dc90a956-fe03-4888-8f7c-323574fe8b35.2ff6a.png",
+      "bytes": 2207,
+      "sha256": "597c0ebd11aa9981fb7d41a4225666070def6cbe40cf6f07ee7324aeedbbd469"
+    },
+    {
+      "path": "assets/game/native/dd/dd55d4b6-6ce5-4606-b35f-73f9a90bbd94.54555.111yigtswph",
+      "bytes": 974,
+      "sha256": "77acf0a47d840246f8a9e2abb5a98514f185d4727cb5759a034bf8178f647cce"
+    },
+    {
+      "path": "assets/game/native/dd/ddd19c87-a86b-4a73-b029-99235c5826db.806ed.png",
+      "bytes": 4191,
+      "sha256": "8c68dbe8cf30294aeb9985a2c7a3fe1eb72dc30fe40af0bc57c8639e1d53607a"
+    },
+    {
+      "path": "assets/game/native/de/de6853e4-879c-434d-9443-2c2a7ad7afa7.fe7bb.png",
+      "bytes": 1984,
+      "sha256": "2af1607822d275e177c610287ff3fb1f0490d0aa1bf74927347b61cf8b8017dd"
+    },
+    {
+      "path": "assets/game/native/df/df6579c0-5c62-4c62-bf4d-c4e46de676f0.635ab.png",
+      "bytes": 5083,
+      "sha256": "2b172166b00f8fe6027cd2b728cb7d4ce5319943f75421ae4ce242d7708a1188"
+    },
+    {
+      "path": "assets/game/native/e1/e17e9196-ebc9-420e-b389-412010c19968.df737.png",
+      "bytes": 11572,
+      "sha256": "da675d5f380e63a3e2e241660af7f99fd5a23cd80f0aac4b767abf5569891cea"
+    },
+    {
+      "path": "assets/game/native/e2/e261708f-ca94-48a8-abb9-7a9c58d7e923.99a53.png",
+      "bytes": 25113,
+      "sha256": "bc5769ef5fa397b7eb0052012dbd1888959d6dd8d5de631fc0d0db92355aff1d"
+    },
+    {
+      "path": "assets/game/native/e2/e262ff3a-c2b7-4258-8f63-885b8eb5537d.5d5fc.atlas",
+      "bytes": 1144,
+      "sha256": "818f295e25ac9c1e1af1d89c33527a6f9155db153b9b94805b91446cf2b46d36"
+    },
+    {
+      "path": "assets/game/native/e2/e29d45fb-5c72-4436-bbd1-5f919b623643.f6c31.astc",
+      "bytes": 151104,
+      "sha256": "fac10306e7d826f8a0d5bf0100cbac246e0bdace9f4fdba8b6cbb5cb9cf8976d"
+    },
+    {
+      "path": "assets/game/native/e2/e2b4279b-ac70-491c-98e2-72fea737803f.094f0.slfw5t49gyn",
+      "bytes": 807,
+      "sha256": "ec19408b2262d76ed5e0976a5825a40b6be933a7ddd9f8d212eb71f8b3cd1a2e"
+    },
+    {
+      "path": "assets/game/native/e3/e3bd8c72-fe4e-4b75-8634-61dba2928d29.36bfd.mp3",
+      "bytes": 68683,
+      "sha256": "aaa9853ba5627cb127f486a238ac8c8643110fd3cd83fbbb55f8b843333fc601"
+    },
+    {
+      "path": "assets/game/native/e5/e55443c4-cb8e-4a15-91d6-6872ae2c1b16.b3e6e.png",
+      "bytes": 11225,
+      "sha256": "254f184506ec75094f97bc1882d418cc55d2a6e08eba6a06b88be0ea51c2ed58"
+    },
+    {
+      "path": "assets/game/native/e5/e5b905c7-b162-461e-a412-2a60f1c05fb0.9ebe9.png",
+      "bytes": 4986,
+      "sha256": "3005ce3716c7ad1f0b74d05bdcb55d5b6b08e561806514cfb639139c541391bd"
+    },
+    {
+      "path": "assets/game/native/e6/e6786f23-d9fe-4489-81ec-f30469ec4994.f1894.png",
+      "bytes": 6377,
+      "sha256": "0acadd563b60574efae4986cf9500ddfea8ec1182d7357c326a76cb30c5a74d0"
+    },
+    {
+      "path": "assets/game/native/e6/e6b8822e-4cd8-4a56-b5e7-427bde75b123.f33be.mp3",
+      "bytes": 60009,
+      "sha256": "ca05dfabdb64e28f28796b7732484917e2d42ab9077306e73eec72d70c348156"
+    },
+    {
+      "path": "assets/game/native/e7/e7ed5acc-58bb-4bf3-99d9-dbda2e2b95fb.e9021.png",
+      "bytes": 6675,
+      "sha256": "a478946b3378f1282963a43e7656237d8f694a4888b1037e0c3f6c10ebda326b"
+    },
+    {
+      "path": "assets/game/native/e8/e8f2caa4-3512-4ee4-bbac-b8ce0ee03e4b.108fa.png",
+      "bytes": 1501,
+      "sha256": "8eef274e9fd22736950307940857a148b0eba0165f3d4141c84a14be0f81f0d3"
+    },
+    {
+      "path": "assets/game/native/e9/e906f24d-6b01-460f-af3b-337c0f4a3dce.1123a.png",
+      "bytes": 1235,
+      "sha256": "7cda5b1bc4c769f583885c7f68ccb7caf5ce80be13a0b1715eee1981d9741c03"
+    },
+    {
+      "path": "assets/game/native/ea/eacbd2aa-24a7-4f8e-9285-7eaeaa8f5549.d9b28.png",
+      "bytes": 1700,
+      "sha256": "a0ad9b17e112622a2e1b9e20eede2644ebf4d9b512bae7744bb62fa1e118395b"
+    },
+    {
+      "path": "assets/game/native/ec/ec678e09-ed4e-402c-89d3-ce11676f747a.8bf93.png",
+      "bytes": 16633,
+      "sha256": "b28712f59e7d793fd5d78fd98f11a081b8980b3a5dd48a1263e2c5cbe663e965"
+    },
+    {
+      "path": "assets/game/native/ec/ec9edeb5-a7a4-476a-8595-27a3366cbf76.c45ad.png",
+      "bytes": 1285,
+      "sha256": "7b2986ef8212005377a0645192fd78e05f89ba0f55ac040f6f456788500f0507"
+    },
+    {
+      "path": "assets/game/native/ed/edb631d4-b2cb-458a-ac7d-75472bcaa063.205de.png",
+      "bytes": 1573,
+      "sha256": "d7bcc5fe6434055653d28db9035919b2191b69b24c63be115588a9edbd764d7f"
+    },
+    {
+      "path": "assets/game/native/ed/edcf02ff-eb43-42e6-87e1-a21706b8b963.6c19e.png",
+      "bytes": 2454,
+      "sha256": "5a26833cdef1c2d0c6aae157b60f26c400ff00a7058c943fc0297d53b40ce0b6"
+    },
+    {
+      "path": "assets/game/native/ef/efc7493f-48bb-4aa9-b52b-39c383475464.d7035.png",
+      "bytes": 336,
+      "sha256": "a6e0b6731a3b85ab000471bf4d4d414de80978fafe1c473063febb24f8182d83"
+    },
+    {
+      "path": "assets/game/native/f0/f015469c-275d-4fea-95e5-c8649c931011.3ad39.jro9zz7bwqp",
+      "bytes": 961,
+      "sha256": "4f086a3342346d8514addf5244a46025baa4e89a1db353b9b90d25d3c7342a7f"
+    },
+    {
+      "path": "assets/game/native/f0/f032008a-1715-4fdc-8f79-81c99cb7bdd4.58911.png",
+      "bytes": 10108,
+      "sha256": "58677bfffe039fdb5afe267b52926138f70421d38d54549654302f6f529bf80a"
+    },
+    {
+      "path": "assets/game/native/f1/f172be98-cf6f-4e09-b8f4-e42a848efd37.37a7a.astc",
+      "bytes": 21648,
+      "sha256": "0ce76eb7b7993e99cbfae9492f7bc68ccd8748d49681dfda146e4f1072da0f7c"
+    },
+    {
+      "path": "assets/game/native/f2/f2a7500c-e7c3-4c62-9e9f-47e444ff8cc4.073b7.astc",
+      "bytes": 262160,
+      "sha256": "7a4ab58d553e91854026086e7bac389c02ec8c0bf39bffe87d09fbb7b4341520"
+    },
+    {
+      "path": "assets/game/native/f7/f78897c2-c87c-4856-a717-7125498917d1.ca979.png",
+      "bytes": 403,
+      "sha256": "6b49e8fe77132e7ce00fd05af4b44c2cff6213239a72faff9be98166a3874fcf"
+    },
+    {
+      "path": "assets/game/native/f8/f8df3ddc-5115-4da9-9c47-d07b6c8f1470.0f76e.png",
+      "bytes": 3865,
+      "sha256": "dd9aa513b2a9558188d876f16d0c9e7851b6dfb4ea8c9580758855b00dc0be6b"
+    },
+    {
+      "path": "assets/game/native/f9/f9566279-e409-4150-9428-4c70ca48cb6f.b5c5f.l9h0uhynma",
+      "bytes": 825,
+      "sha256": "574df73d2cad8793c38037fe82afdb4d8e019dd9be90ab8345c8c67a8030fab4"
+    },
+    {
+      "path": "assets/game/native/fa/fa407265-78e4-4dd1-b9f9-77d4981ab559.6e22b.0jari9geq4t",
+      "bytes": 779,
+      "sha256": "ae3e51732e93910fdd628cea6e2a05d08f484008342775491ac28d40c2c51fec"
+    },
+    {
+      "path": "assets/game/native/fb/fb275bbb-9e70-4f83-835b-33828b1f6598.fda89.e3j1ea43w9s",
+      "bytes": 772,
+      "sha256": "f03f90763df2433530dac99b17086f70b9c3bc0cc7b58ef3e13aca8572c2c250"
+    },
+    {
+      "path": "assets/game/native/fc/fc3c19e1-a026-4cff-92fe-468cf5730605.13a73.png",
+      "bytes": 515,
+      "sha256": "640ee8f1f9debcb5cb00fcf0c364df522a1d60fd46349e9d9f3083d91eeef57b"
+    },
+    {
+      "path": "assets/game/native/fd/fdc52758-cba7-4fd3-b0ed-b52bb5248269.0be36.png",
+      "bytes": 2924,
+      "sha256": "012c1f806ff4dcad6b807c528bc9865809bc076ab3bd95cd342236d242b77a98"
+    },
+    {
+      "path": "assets/game/native/fd/fde91d7e-3b0f-4128-9ed5-d08d72477237.b94c8.png",
+      "bytes": 22911,
+      "sha256": "502568d74ad0957d29264c9d5f4e7b2c675acd2c59b9251dbd7902d4656a453e"
+    },
+    {
+      "path": "assets/game/native/ff/ff0b776a-231b-4491-b24b-792cb8778835.99c3c.s1gr7hd5x8o",
+      "bytes": 858,
+      "sha256": "08597a359df812fe5198344041c8b2afdb2c4e5cd11da6f94fb55fe4e20a5439"
+    },
+    {
+      "path": "assets/game/native/ff/ffdedc0d-13be-4512-a71d-b6dc255ed88b.a8693.png",
+      "bytes": 3561,
+      "sha256": "8c4d9723733c2a131a5c82143c522c546f3fcf31518fb54dbd1ee6bc97a136d6"
+    },
+    {
+      "path": "cocos-js/assets/spine-CC34fKUR.wasm",
+      "bytes": 205175,
+      "sha256": "b3d705bd391da35dcf0980c1d8c526f609ad64ac12652dd8c0bf3b20a626f2f2"
+    },
+    {
+      "path": "cocos-js/cc.25ce2.js",
+      "bytes": 1592069,
+      "sha256": "7ae025de85bf6f59246060ffa6b64a650eae120998e9a56dd44c8930d5aa4304"
+    }
+  ]
+}\n
