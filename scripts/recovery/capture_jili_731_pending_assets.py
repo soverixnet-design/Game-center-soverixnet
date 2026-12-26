@@ -3,6 +3,7 @@
 
 Uses anonymous browser navigation and records only matching static responses.
 No login, private API, wager, purchase, or access-control bypass.
+Capture is intentionally hash- and size-gated; unverified bytes are never saved.
 """
 from __future__ import annotations
 import hashlib, json, re, time
@@ -45,7 +46,7 @@ def main():
             elif ext == "png" and not body.startswith(bytes.fromhex("89504e470d0a1a0a")):
                 entry.update({"status":"signature_mismatch","bytes":len(body),"sha256":digest})
             else:
-                filename = f"{token}.{urlsplit(url).path.rsplit('.',1)[-1]}"
+                filename = f"{token}.{ext}"
                 dest = OUT / filename
                 dest.write_bytes(body)
                 entry.update({"status":"saved_and_verified","bytes":len(body),"sha256":digest,"repository_path":str(dest)})
