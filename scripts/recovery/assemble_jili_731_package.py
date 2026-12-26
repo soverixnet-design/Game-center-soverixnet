@@ -132,7 +132,7 @@ def main():
         "sha256PerFile": True,
         "files": package_files
     }
-    (OUT / "PACKAGE-MANIFEST.json").write_text(json.dumps(package_manifest, indent=2) + "\\n")
+    (OUT / "PACKAGE-MANIFEST.json").write_text(json.dumps(package_manifest, indent=2) + "\n")
 
     (OUT / "PACKAGE-STATUS.json").write_text(json.dumps({
         "catalogueId": 731,
