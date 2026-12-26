@@ -57,7 +57,8 @@
         "runtime_canvas_1920x993_cocos_3_8_8",
         "loading_overlay_stuck_after_20_seconds",
         "no_js_console_errors_reported",
-        "gameplay_not_verified"
+        "gameplay_not_verified",
+        "two_native_ttf_fonts_downloaded_archived_sha256_verified_2026_12_26"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -82,7 +83,7 @@
         "gameZipImportBinaryEntries": 8,
         "gameZipNativeBinaryEntries": 21,
         "allImportPackPayloadsCovered": true,
-        "notes": "Chicken Dash Jackpot 794 public recovery update: manifest has 366 native references. 364/366 have now been mapped, downloaded and SHA-256 verified (15,449,335 source bytes, zero download failures). All 364 files are preserved in an 8,341,528-byte ZIP split into 13 Base64 text parts under recovery/794/binaries/, with a per-file SHA-256 manifest and archive SHA-256. The 77 native files loaded by the public trial and 21 native files in the original 29-entry game ZIP are included in the 364-file mirror. Two TTF references remain unresolved: bahnschrift and MyriadProBold. The 9 import packs are accounted for in the existing 8 ZIP binary packs plus the 1.52 MB public JSON import pack. No gameplay or betting interaction was performed; package completeness and playability remain unverified. Shared runtime recovery: 20 main/internal/bootstrap/Spine-WASM/shared-texture resources downloaded and archived (1,098,063 source bytes), all HTTP 200 and SHA-256 verified; main bundle has 4 native + 1 import, internal has 0 native + 1 import. Read-only smoke test shows Cocos 3.8.8 and 1920x993 canvas with no reported JS console errors, but visible loading overlay remains '.' after 20 seconds. Two native TTF references remain unresolved; gameplay and standalone playability are not verified. Exact filenames for the two missing TTF assets were identified in the public import JSON (bahnschrift.ttf and MyriadProBold.ttf), but 72 public URL variants across game/main/internal bundles returned no successful resource; these remain unrecovered.",
+        "notes": "Chicken Dash Jackpot 794 public recovery update: manifest has 366 native references. 364/366 have now been mapped, downloaded and SHA-256 verified (15,449,335 source bytes, zero download failures). All 364 files are preserved in an 8,341,528-byte ZIP split into 13 Base64 text parts under recovery/794/binaries/, with a per-file SHA-256 manifest and archive SHA-256. The 77 native files loaded by the public trial and 21 native files in the original 29-entry game ZIP are included in the 364-file mirror. Two TTF references remain unresolved: bahnschrift and MyriadProBold. The 9 import packs are accounted for in the existing 8 ZIP binary packs plus the 1.52 MB public JSON import pack. No gameplay or betting interaction was performed; package completeness and playability remain unverified. Shared runtime recovery: 20 main/internal/bootstrap/Spine-WASM/shared-texture resources downloaded and archived (1,098,063 source bytes), all HTTP 200 and SHA-256 verified; main bundle has 4 native + 1 import, internal has 0 native + 1 import. Read-only smoke test shows Cocos 3.8.8 and 1920x993 canvas with no reported JS console errors, but visible loading overlay remains '.' after 20 seconds. Two native TTF references remain unresolved; gameplay and standalone playability are not verified. Exact filenames for the two missing TTF assets were identified in the public import JSON (bahnschrift.ttf and MyriadProBold.ttf), but 72 public URL variants across game/main/internal bundles returned no successful resource; these remain unrecovered. Additional verified font recovery 2026-12-26: both TTF files downloaded from exact live public native URLs, recognized by TTF/OTF signatures, archived under recovery/794/recovered-native/, and SHA-256 verified. Native resource recovery is now 366/366. Package completeness and gameplay remain unverified.",
         "firecrawlNetworkCapturePath": "recovery/794/firecrawl-network/",
         "firecrawlNetworkCapturedFiles": 8,
         "firecrawlNetworkCaptureCommit": "6c337e1c067162fe058867e53b1976807be8f5c0",
@@ -105,29 +106,16 @@
           "path": "recovery/794/firecrawl-network/NATIVE-366-REFERENCE-MAPPING-2026-12-26.json",
           "commit": "fb281f68859773bcb71327b509d0822a1a5a2bf2",
           "total": 366,
-          "matched": 364,
-          "notObserved": 2,
+          "matched": 366,
+          "notObserved": 0,
           "candidateUrlsTested": 1888,
           "exactExtensionsFromImportMetadata": 50,
-          "unresolved": [
-            {
-              "index": 71,
-              "path": "fastGameComm/font/bahnschrift",
-              "nativeFilename": "bahnschrift.ttf",
-              "type": "cc.TTFFont"
-            },
-            {
-              "index": 140,
-              "path": "fastGameComm/font/MyriadProBold",
-              "nativeFilename": "MyriadProBold.ttf",
-              "type": "cc.TTFFont"
-            }
-          ]
+          "unresolved": []
         },
         "nativeAssetsReferenced": 366,
-        "nativeManifestReferencesResolved": 364,
-        "gameNativeResourcesMissing": 2,
-        "all366NativeAssetsMapped": false,
+        "nativeManifestReferencesResolved": 366,
+        "gameNativeResourcesMissing": 0,
+        "all366NativeAssetsMapped": true,
         "nativeAssetRecovery": {
           "path": "recovery/794/firecrawl-network/NATIVE-364-SHA256-MANIFEST-2026-12-26.json",
           "commit": "8ad80a769919f8bca8a007867bc1f5b4f3b500ec",
@@ -216,6 +204,29 @@
           "verifiedAt": "2026-12-26",
           "binaryArchived": false,
           "note": "The earlier 72 guessed URL variants did not find the fonts. A live site map of the exact game root exposed the correct native font URLs; both now return HTTP 200 font/ttf. The binary payloads are not yet archived or SHA-256 verified."
+        },
+        "fontBinaryRecovery": {
+          "manifestPath": "recovery/font-binary-capture-manifest-2026-12-26.json",
+          "manifestCommit": "pending-current-commit-known-after-action",
+          "downloadedAndVerified": 2,
+          "sourceBytes": 467864,
+          "files": [
+            {
+              "filename": "bahnschrift.ttf",
+              "path": "recovery/794/recovered-native/bahnschrift.ttf",
+              "bytes": 371380,
+              "sha256": "bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd",
+              "sourceUrl": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5/bahnschrift.ttf"
+            },
+            {
+              "filename": "MyriadProBold.ttf",
+              "path": "recovery/794/recovered-native/MyriadProBold.ttf",
+              "bytes": 96484,
+              "sha256": "ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160",
+              "sourceUrl": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf"
+            }
+          ],
+          "gameplayVerified": false
         }
       }
     },
@@ -670,7 +681,8 @@
         "native_sha256_manifest_saved",
         "native_archive_sha256_manifest_saved",
         "public_trial_network_capture_20_responses",
-        "gameplay_not_verified"
+        "gameplay_not_verified",
+        "two_native_ttf_fonts_downloaded_archived_sha256_verified_2026_12_26"
       ],
       "publicTrialPageFetch": "completed",
       "gameplayVerification": "not_verified",
@@ -688,20 +700,20 @@
         "repositoryPath": "recovery/731/",
         "gameBundleZipPreserved": true,
         "gameBundleZipBytes": 279410,
-        "notes": "Public game ZIP, manifest, loader, Cocos runtime, Spine WASM, and first large import JSON are preserved. ZIP inventory contains 5 import binary packs and 25 native assets, accounting for all 6 import pack entries together with the large JSON import resource. 274 native versions are referenced; 25 ZIP native files inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional public initial-load network capture saved 11 source/config files under recovery/731/firecrawl-network/. This does not resolve all native assets or lazy-loaded resources; package completeness and gameplay verification remain false. Updated 2026-12-26: Cocos native manifest reconciliation produced 274 unique native references. 2,080 type-specific candidate URLs were tested; 222 unique assets returned HTTP 200 and were downloaded with per-file SHA-256 checksums (10,068,760 source bytes, zero download failures). These 222 files are archived in a 5,164,022-byte ZIP (SHA-256 6d860e9aed75689fc3aed39b0cb6f179016dff60407460cf6c2becc67f39fbc0), split into 9 Base64 parts in recovery/731/binaries/. A full 274-reference mapping and per-file checksum manifest are committed. 52 references remain unresolved under the tested extension matrix; this is not proof that no alternate extension or source exists. Existing 30-entry game ZIP and initial public source/runtime captures remain preserved. No standalone package or gameplay verification is claimed.",
+        "notes": "Public game ZIP, manifest, loader, Cocos runtime, Spine WASM, and first large import JSON are preserved. ZIP inventory contains 5 import binary packs and 25 native assets, accounting for all 6 import pack entries together with the large JSON import resource. 274 native versions are referenced; 25 ZIP native files inventoried. Full native reconciliation and standalone gameplay test remain outstanding. Additional public initial-load network capture saved 11 source/config files under recovery/731/firecrawl-network/. This does not resolve all native assets or lazy-loaded resources; package completeness and gameplay verification remain false. Updated 2026-12-26: Cocos native manifest reconciliation produced 274 unique native references. 2,080 type-specific candidate URLs were tested; 222 unique assets returned HTTP 200 and were downloaded with per-file SHA-256 checksums (10,068,760 source bytes, zero download failures). These 222 files are archived in a 5,164,022-byte ZIP (SHA-256 6d860e9aed75689fc3aed39b0cb6f179016dff60407460cf6c2becc67f39fbc0), split into 9 Base64 parts in recovery/731/binaries/. A full 274-reference mapping and per-file checksum manifest are committed. 52 references remain unresolved under the tested extension matrix; this is not proof that no alternate extension or source exists. Existing 30-entry game ZIP and initial public source/runtime captures remain preserved. No standalone package or gameplay verification is claimed. Additional verified font recovery 2026-12-26: bahnschrift.ttf and MyriadProBold.ttf downloaded from exact live public native URLs, recognized by TTF/OTF signatures, archived under recovery/731/recovered-native/, and SHA-256 verified. Native recovery is now 224/274; 50 cc.Asset references remain unresolved. Gameplay remains unverified.",
         "firecrawlNetworkCapturePath": "recovery/731/firecrawl-network/",
         "firecrawlNetworkCapturedFiles": 11,
         "firecrawlNetworkCaptureCommit": "998983c0741d4d42b101a2bdd72d5238ca58e89b",
         "nativeAssetsReferenced": 274,
-        "nativeManifestReferencesResolved": 222,
-        "gameNativeResourcesMissing": 52,
+        "nativeManifestReferencesResolved": 224,
+        "gameNativeResourcesMissing": 50,
         "all274NativeAssetsMapped": false,
         "nativeReferenceMapping": {
           "path": "recovery/731/firecrawl-network/NATIVE-274-REFERENCE-MAPPING-2026-12-26.json",
           "commit": "5d74d28e949b0503c9e700a09a295cedf6f12932",
           "total": 274,
-          "matched": 222,
-          "notObserved": 52,
+          "matched": 224,
+          "notObserved": 50,
           "candidateUrlsTested": 2080,
           "successfulCandidateUrls": 260,
           "uniqueResolved": 222
@@ -751,6 +763,29 @@
           "pathCount": 541,
           "unresolvedRefsMapped": 52,
           "notes": "All 52 unresolved UUIDs are present in the current live game bundle config, with authoritative native versions and resource paths. This validates the references, not the availability of the missing native payloads."
+        },
+        "fontBinaryRecovery": {
+          "manifestPath": "recovery/font-binary-capture-manifest-2026-12-26.json",
+          "manifestCommit": "pending-current-commit-known-after-action",
+          "downloadedAndVerified": 2,
+          "sourceBytes": 467864,
+          "files": [
+            {
+              "filename": "bahnschrift.ttf",
+              "path": "recovery/731/recovered-native/bahnschrift.ttf",
+              "bytes": 371380,
+              "sha256": "bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd",
+              "sourceUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/2f/2f0d6b56-d779-424c-b90b-060eaf2afce4.551f5/bahnschrift.ttf"
+            },
+            {
+              "filename": "MyriadProBold.ttf",
+              "path": "recovery/731/recovered-native/MyriadProBold.ttf",
+              "bytes": 96484,
+              "sha256": "ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160",
+              "sourceUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf"
+            }
+          ],
+          "gameplayVerified": false
         }
       }
     },
@@ -4820,6 +4855,6 @@
       "evidence": []
     }
   ],
-  "auditUpdatedAt": "2026-12-26T18:16:00Z",
-  "auditNote": "Live public bundle configs verified: Plinko Football 731 config.a8fda.json maps all 52 unresolved UUIDs (50 cc.Asset, 2 fonts); Chicken Dash Jackpot 794 config.ab553.json maps both missing fonts and exact public font URLs now return HTTP 200. Tracker cleanup also reconciles Jackpot Football 737's stale manifestAudit flag: 345/345 native references are mapped and archived, but gameplay remains unverified. Binary font payloads are not yet archived; recovery counts unchanged."
+  "auditUpdatedAt": "2026-12-26T18:14:00Z",
+  "auditNote": "GitHub Actions run 51988036744 completed successfully. Four font binaries (two each for games 731 and 794) were downloaded from exact public URLs, validated by font signatures, archived in the repository and SHA-256 verified. Game 731 native recovery advanced from 222/274 to 224/274; 50 cc.Asset references remain. Game 794 native recovery advanced from 364/366 to 366/366. No gameplay verification or package completeness is claimed; overall catalogue counts remain unchanged."
 }
