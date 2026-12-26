@@ -9,8 +9,8 @@
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
     "partialAssetRecoveries": 6,
-    "trialPagesObserved": 37,
-    "catalogueOnly": 239
+    "trialPagesObserved": 41,
+    "catalogueOnly": 235
   },
   "games": [
     {
@@ -1717,13 +1717,33 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/zzggh2iutlUXBA48oMykK3xLWFZuT3L6xNNENHF9.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/aWeBygIdHvHpd0uZaKzWjHeKtvN3ODzorJBtVCJK.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "4_public_static_assets_captured_http200_sha256_verified",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/626/en-US",
+      "clientCanvasContainerObserved": false,
+      "recoveryNotes": {
+        "repositoryPath": "recovery/discovered-trials/626/",
+        "captureReportPath": "recovery/discovered-trials/626/CAPTURE-REPORT.json",
+        "capturedStaticAssets": 4,
+        "capturedBytes": 30323,
+        "sha256Verified": true,
+        "browserCanvasVerified": false,
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": "Anonymous public trial GET returned HTTP 200. 4 directly referenced static files (30323 bytes) preserved with SHA-256 records. Browser canvas, complete package and gameplay remain unverified; no login, private API, or access-control bypass."
+      }
     },
     {
       "catalogueId": 545,
@@ -1745,13 +1765,33 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/cg1XZ7iVf4C7P9L2vcgpLCjDJ6YEuih5IlBfBJnL.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/yY5zku5kdaBH3YE1CI3kmVqiz8sltkQO5smLY9As.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "4_public_static_assets_captured_http200_sha256_verified",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/645/en-US",
+      "clientCanvasContainerObserved": false,
+      "recoveryNotes": {
+        "repositoryPath": "recovery/discovered-trials/645/",
+        "captureReportPath": "recovery/discovered-trials/645/CAPTURE-REPORT.json",
+        "capturedStaticAssets": 4,
+        "capturedBytes": 30293,
+        "sha256Verified": true,
+        "browserCanvasVerified": false,
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": "Anonymous public trial GET returned HTTP 200. 4 directly referenced static files (30293 bytes) preserved with SHA-256 records. Browser canvas, complete package and gameplay remain unverified; no login, private API, or access-control bypass."
+      }
     },
     {
       "catalogueId": 633,
@@ -1759,13 +1799,33 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/2ELNstLtCtIU4d5jokZnUfIp7sLefMGH0xV2ilFu.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/c2YZw9HyGWAHbCZ968uQGjWGpsdPVKUtz5UOmggT.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "5_public_static_assets_captured_http200_sha256_verified",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/633/en-US",
+      "clientCanvasContainerObserved": false,
+      "recoveryNotes": {
+        "repositoryPath": "recovery/discovered-trials/633/",
+        "captureReportPath": "recovery/discovered-trials/633/CAPTURE-REPORT.json",
+        "capturedStaticAssets": 5,
+        "capturedBytes": 51693,
+        "sha256Verified": true,
+        "browserCanvasVerified": false,
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": "Anonymous public trial GET returned HTTP 200. 5 directly referenced static files (51693 bytes) preserved with SHA-256 records. Browser canvas, complete package and gameplay remain unverified; no login, private API, or access-control bypass."
+      }
     },
     {
       "catalogueId": 571,
@@ -1773,13 +1833,33 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/j8ogZPXbhrVuo5szdGMLceuDCQS41LRyf5yjBGXK.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HayUkhiSVraPAHwvPGfM9fUrPohBAAsueWonnOfF.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "5_public_static_assets_captured_http200_sha256_verified",
+        "complete_package_not_verified",
+        "gameplay_not_verified"
+      ],
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified",
+      "trialRoute": "https://jiligames.com/PlusTrial/571/en-US",
+      "clientCanvasContainerObserved": false,
+      "recoveryNotes": {
+        "repositoryPath": "recovery/discovered-trials/571/",
+        "captureReportPath": "recovery/discovered-trials/571/CAPTURE-REPORT.json",
+        "capturedStaticAssets": 5,
+        "capturedBytes": 43398,
+        "sha256Verified": true,
+        "browserCanvasVerified": false,
+        "packageComplete": false,
+        "playableVerified": false,
+        "notes": "Anonymous public trial GET returned HTTP 200. 5 directly referenced static files (43398 bytes) preserved with SHA-256 records. Browser canvas, complete package and gameplay remain unverified; no login, private API, or access-control bypass."
+      }
     },
     {
       "catalogueId": 505,
@@ -5051,5 +5131,5 @@
     }
   ],
   "auditUpdatedAt": "2026-12-26T22:23:15Z",
-  "auditNote": "Game 474 Amar Akbar Anthony: public trial HTTP 200; 4 static assets / 36,873 bytes SHA-256 verified. Game 573 Fortune Coins 2: 5 static assets / 47,661 bytes. Both browser canvas, complete package and gameplay unverified."
+  "auditNote": "Public anonymous static captures verified: Game 474 (4 files, 36,873 bytes), 573 (5, 47,661), 571 (5, 43,398), 626 (4, 30,323), 633 (5, 51,693), 645 (4, 30,293). All HTTP 200 with SHA-256 records; browser canvas, complete package and gameplay remain unverified."
 }
