@@ -1,0 +1,29 @@
+name: Assemble JILI 731 public client package
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/assemble-jili-731-package.yml"
+      - "scripts/recovery/assemble_jili_731_package.py"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: jili-731-package-assembly
+  cancel-in-progress: true
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble and verify package
+        run: python scripts/recovery/assemble_jili_731_package.py
+      - name: Commit reconstructed package
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/731/package
+          git status --short
+          git commit -m "Assemble verified JILI 731 public client assets"
+          git push
