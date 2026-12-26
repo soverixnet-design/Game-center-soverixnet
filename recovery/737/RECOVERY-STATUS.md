@@ -47,3 +47,15 @@ All listed resources returned HTTP 200 during the public trial-page inspection. 
 - No gameplay test was performed; this is **not** a complete or playable package.
 
 Transient SSO query strings were intentionally not stored or reused. No authentication or access controls were bypassed.
+
+
+## Additional files preserved in the next pass
+
+- `assets/main/index.9dcb0.js` — 476,211 bytes.
+- `src/settings.3e694.json` — 21,404 bytes.
+- `src/chunks/bundle.18d0b.js` — 110,915 bytes.
+- `assets/internal/index.58359.js` — 7,773 bytes.
+- `assets/internal/import/0c/0ca60d3e4.828c7.json` — 158,889 bytes.
+- `assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.47bbc.webp` — 92 bytes (captured response representation; verify actual binary decoding before runtime use).
+
+These are preserved client resources, not proof of a complete game package. The main game-specific bundle, full native asset set, launch configuration and an end-to-end gameplay test remain outstanding.
