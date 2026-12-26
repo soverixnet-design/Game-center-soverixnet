@@ -1,5 +1,5 @@
 name: JILI 731 reconstructed package local boot test
-# Re-run after adding the missing fflate and logo resources.
+# Re-run after placing fflate at the runtime plugin path.
 
 on:
   push:
