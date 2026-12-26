@@ -1,0 +1,74 @@
+name: Discover Additional JILI Trial Routes
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/discover-jili-trial-routes.yml"
+      - "scripts/recovery/discover_jili_trial_routes.py"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: jili-trial-route-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6]
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout recovery branch
+        uses: actions/checkout@v4
+        with:
+          ref: jili-catalog-inventory
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Playwright
+        run: |
+          python -m pip install playwright
+          python -m playwright install chromium
+      - name: Discover public routes and capture assets
+        env:
+          JILI_DISCOVERY_SHARD: ${{ matrix.shard }}
+          JILI_DISCOVERY_SHARDS: "7"
+        run: python scripts/recovery/discover_jili_trial_routes.py
+      - name: Upload discovery shard
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-route-discovery-${{ matrix.shard }}
+          path: recovery/discovered-trials/
+          if-no-files-found: error
+          retention-days: 7
+  commit:
+    needs: discover
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout recovery branch
+        uses: actions/checkout@v4
+        with:
+          ref: jili-catalog-inventory
+          fetch-depth: 0
+      - name: Download all discovery shards
+        uses: actions/download-artifact@v4
+        with:
+          pattern: jili-route-discovery-*
+          path: recovery/discovered-trials/
+          merge-multiple: true
+      - name: Commit discovered assets and reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/discovered-trials/
+          if git diff --cached --quiet; then
+            echo "No additional public game routes found."
+          else
+            git commit -m "Discover and capture additional JILI trial assets"
+            git push origin HEAD:jili-catalog-inventory
+          fi
