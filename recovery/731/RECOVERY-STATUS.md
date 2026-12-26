@@ -5,18 +5,35 @@ Date: 2026-12-26
 ## Scope
 Catalogue ID: 731  
 Title: Plinko Football  
-Engine: Cocos Creator 3.x
+Engine: Cocos Creator 3.8.8
 
-## Files preserved
+## Existing source files preserved
 - `assets/game/config.a8fda.json` — game manifest (584 UUID entries).
 - `assets/game/index.a8fda.js` — game bundle loader.
-- `assets/game/game.a8fda.zip` — binary game bundle archive (279,410 bytes).
+- `assets/game/game.a8fda.zip` — original binary game bundle archive (279,410 bytes).
 - `assets/game/import/09/09642f7c3.7ae65.json` — large public import JSON resource.
 - `cocos-js/cc.25ce2.js` — Cocos engine runtime.
 - `cocos-js/assets/spine-CC34fKUR.wasm` — Spine WASM runtime.
+- Existing initial-load public source capture under `firecrawl-network/plinkofootball/`.
 
-## ZIP inventory
-The ZIP was opened with the game's loaded `fflate` library. It contains 30 entries: 5 import `.bin` packs and 25 native `.bin`/`.astc` resources. Together with the large JSON import resource, all 6 manifest import-pack entries are accounted for. The manifest references 274 native versions; 25 ZIP native assets are inventoried, so native reconciliation is incomplete.
+## Original ZIP inventory
+The original ZIP contains 30 entries: 5 import binary packs and 25 native binary/ASTC resources. Together with the large JSON import resource, all 6 game manifest import-pack entries are accounted for. The ZIP inventory is preserved at `GAME-ZIP-ENTRY-INVENTORY.json`.
 
-## Status
-This is a substantial partial client recovery, not a verified standalone playable package. Remaining native assets, any additional runtime/launch requirements, and an independent gameplay test remain outstanding. No temporary SSO key was saved or reused.
+## Native manifest audit — 2026-12-26
+- 274 unique native manifest references enumerated.
+- 2,080 type-specific public candidate URLs probed.
+- 222 unique native assets returned HTTP 200 and were downloaded.
+- 10,068,760 source bytes downloaded; 0 download failures.
+- Per-file SHA-256 values recorded in `firecrawl-network/NATIVE-222-SHA256-MANIFEST-2026-12-26.json`.
+- Full mapping: `firecrawl-network/NATIVE-274-REFERENCE-MAPPING-2026-12-26.json`.
+- 52 references remain unresolved under the tested extension matrix; additional formats or sources may still exist.
+
+## Native archive
+- ZIP size: 5,164,022 bytes.
+- ZIP SHA-256: `6d860e9aed75689fc3aed39b0cb6f179016dff60407460cf6c2becc67f39fbc0`.
+- Base64 split into 9 parts under `binaries/jili-731-native-assets-2026-12-26.zip.b64.part001` through `part009`.
+- Reassemble by concatenating parts in numeric order, Base64-decoding the combined text, then extracting the ZIP.
+- Archive metadata: `binaries/NATIVE-ARCHIVE-MANIFEST-2026-12-26.json`.
+
+## Status and limitations
+This is a substantial partial public-client recovery, not a complete standalone game package. The 52 unresolved native references, complete bundle dependency audit, authorized launch integration, and independent gameplay test remain outstanding. No authenticated provider launch, gameplay action, bet, wager, or purchase was performed. 
