@@ -63,13 +63,20 @@
   "nativeArchiveSourceFiles": 222,
   "gameImportDirectoryPresent": true,
   "cocosRuntimePresent": true,
+  "publicBootstrapFilesVerified": 19,
+  "publicBootstrapFilesCopied": 19,
+  "projectMainBundlePresent": true,
+  "projectInternalBundlePresent": true,
+  "projectChunkPresent": true,
+  "aeonBootstrapPresent": true,
+  "browserBootstrapPresent": true,
   "spineWasmPresent": true,
   "gameplayVerified": false,
   "standalonePackageVerified": false,
   "notes": [
     "All 274 mapped native references are present and SHA-256 verified.",
     "Original public game ZIP entries were safely extracted.",
-    "Cocos runtime, game config, loader, import packs and large JSON import are included.",
+    "Cocos runtime, game config, loader, import packs, large JSON import, browser bootstrap, project main/internal bundles and public aeon bootstrap files are included.",
     "This is not yet a standalone playable build; authorized launch integration and runtime gameplay test remain outstanding."
   ]
 }
