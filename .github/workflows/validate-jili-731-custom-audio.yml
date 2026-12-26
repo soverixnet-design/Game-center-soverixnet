@@ -1,0 +1,37 @@
+name: Validate JILI 731 recovered MP3 assets
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/validate-jili-731-custom-audio.yml"
+      - "scripts/recovery/validate_jili_731_custom_audio.py"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: jili-731-custom-audio-validation
+  cancel-in-progress: true
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffprobe
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+      - name: Validate recovered audio payloads
+        run: python scripts/recovery/validate_jili_731_custom_audio.py
+      - name: Commit validation report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/731/recovered-native/custom-extension-probe/CUSTOM-EXTENSION-VALIDATION-REPORT-2026-12-26.json
+          if git diff --cached --quiet; then
+            echo "No validation report changes."
+          else
+            git commit -m "Validate JILI 731 custom-extension audio assets"
+            git push
+          fi
