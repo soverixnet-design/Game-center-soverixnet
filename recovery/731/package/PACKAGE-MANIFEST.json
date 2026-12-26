@@ -3,13 +3,13 @@
   "title": "Plinko Football",
   "generatedBy": "scripts/recovery/assemble_jili_731_package.py",
   "filesBeforeManifest": 2802,
-  "totalBytesBeforeManifest": 100660107,
+  "totalBytesBeforeManifest": 100660222,
   "sha256PerFile": true,
   "files": [
     {
       "path": "PACKAGE-STATUS.json",
-      "bytes": 5674,
-      "sha256": "4c9222f9b901987663d1b5697df6d99bc8714cfdebf1fb28de249cbcb2d08f07"
+      "bytes": 5789,
+      "sha256": "ac199875d0693bdbc4072f9bbf5e6d79b2cef7621dcd3dde228c6676757d635d"
     },
     {
       "path": "aeon/3.8/web-mobile/assets/aeon/config.76015.json",
