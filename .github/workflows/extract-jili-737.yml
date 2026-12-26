@@ -1,0 +1,29 @@
+name: Extract JILI 737 game ZIP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout recovery branch
+        uses: actions/checkout@v4
+        with:
+          ref: jili-catalog-inventory
+      - name: Extract and verify archive entries
+        run: python3 scripts/recovery/extract_jili_737_zip.py
+      - name: Commit extracted assets and updated inventory
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/737/extracted recovery/737/GAME-ZIP-ENTRY-INVENTORY.json
+          if git diff --cached --quiet; then
+            echo "No extraction changes to commit."
+          else
+            git commit -m "Extract and verify JILI 737 ZIP assets"
+            git push origin HEAD:jili-catalog-inventory
+          fi
