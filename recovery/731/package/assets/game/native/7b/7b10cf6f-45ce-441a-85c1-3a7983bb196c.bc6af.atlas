@@ -1,0 +1,202 @@
+
+Peg.png
+size: 272,592
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Peg2/HP_NUM1
+  rotate: false
+  xy: 82, 10
+  size: 39, 27
+  orig: 39, 27
+  offset: 0, 0
+  index: -1
+Peg2/Peg2
+  rotate: false
+  xy: 164, 20
+  size: 35, 43
+  orig: 35, 43
+  offset: 0, 0
+  index: -1
+Peg2/Peg2_Dialog
+  rotate: true
+  xy: 174, 211
+  size: 77, 46
+  orig: 77, 46
+  offset: 0, 0
+  index: -1
+Peg2/Peg2_Fx_Back
+  rotate: true
+  xy: 233, 471
+  size: 119, 32
+  orig: 119, 32
+  offset: 0, 0
+  index: -1
+Peg2/Peg2_Fx_Glow
+  rotate: true
+  xy: 105, 208
+  size: 151, 67
+  orig: 151, 69
+  offset: 0, 1
+  index: -1
+Peg2/Peg2_SW01
+  rotate: true
+  xy: 246, 1
+  size: 35, 25
+  orig: 35, 25
+  offset: 0, 0
+  index: -1
+Peg2/Peg2_SW02
+  rotate: true
+  xy: 201, 6
+  size: 35, 43
+  orig: 35, 43
+  offset: 0, 0
+  index: -1
+Peg2/SymbolWinFrameFx_00
+  rotate: false
+  xy: 233, 404
+  size: 38, 65
+  orig: 103, 72
+  offset: 4, 5
+  index: -1
+Peg2/SymbolWinFrameFx_02
+  rotate: false
+  xy: 233, 339
+  size: 37, 63
+  orig: 103, 72
+  offset: 5, 7
+  index: -1
+Peg2/SymbolWinFrameFx_04
+  rotate: false
+  xy: 219, 112
+  size: 52, 62
+  orig: 103, 72
+  offset: 6, 8
+  index: -1
+Peg2/SymbolWinFrameFx_05
+  rotate: false
+  xy: 103, 91
+  size: 59, 49
+  orig: 103, 72
+  offset: 6, 21
+  index: -1
+Peg2/SymbolWinFrameFx_06
+  rotate: true
+  xy: 205, 43
+  size: 67, 39
+  orig: 103, 72
+  offset: 8, 31
+  index: -1
+Peg2/SymbolWinFrameFx_07
+  rotate: true
+  xy: 164, 65
+  size: 72, 39
+  orig: 103, 72
+  offset: 8, 31
+  index: -1
+Peg2/SymbolWinFrameFx_08
+  rotate: true
+  xy: 222, 176
+  size: 78, 39
+  orig: 103, 72
+  offset: 9, 31
+  index: -1
+Peg2/SymbolWinFrameFx_10
+  rotate: true
+  xy: 233, 256
+  size: 81, 28
+  orig: 103, 72
+  offset: 19, 43
+  index: -1
+Peg2/SymbolWinFrameFx_12
+  rotate: true
+  xy: 174, 139
+  size: 70, 43
+  orig: 103, 72
+  offset: 30, 27
+  index: -1
+Peg2/SymbolWinFrameFx_14
+  rotate: true
+  xy: 174, 290
+  size: 69, 57
+  orig: 103, 72
+  offset: 31, 12
+  index: -1
+Peg2/frame03
+  rotate: true
+  xy: 82, 39
+  size: 50, 52
+  orig: 50, 52
+  offset: 0, 0
+  index: -1
+Peg3/EXP02
+  rotate: true
+  xy: 1, 361
+  size: 229, 230
+  orig: 230, 230
+  offset: 1, 0
+  index: -1
+Peg3/Ellipse07
+  rotate: false
+  xy: 103, 142
+  size: 64, 64
+  orig: 64, 64
+  offset: 0, 0
+  index: -1
+Peg3/FX_Glow
+  rotate: false
+  xy: 1, 257
+  size: 102, 102
+  orig: 102, 102
+  offset: 0, 0
+  index: -1
+Peg3/Peg3_1
+  rotate: false
+  xy: 1, 95
+  size: 79, 79
+  orig: 95, 97
+  offset: 8, 7
+  index: -1
+Peg3/Peg3_1_1
+  rotate: false
+  xy: 84, 183
+  size: 17, 72
+  orig: 17, 72
+  offset: 0, 0
+  index: -1
+Peg3/Peg3_2
+  rotate: false
+  xy: 1, 14
+  size: 79, 79
+  orig: 95, 97
+  offset: 8, 7
+  index: -1
+Peg3/Peg3_2_1
+  rotate: false
+  xy: 84, 109
+  size: 17, 72
+  orig: 17, 72
+  offset: 0, 0
+  index: -1
+Peg3/Peg3_3
+  rotate: true
+  xy: 1, 176
+  size: 79, 81
+  orig: 95, 97
+  offset: 8, 6
+  index: -1
+Peg3/Peg3_3_1
+  rotate: false
+  xy: 246, 38
+  size: 17, 72
+  orig: 17, 72
+  offset: 0, 0
+  index: -1
+Peg3/SW
+  rotate: true
+  xy: 136, 32
+  size: 57, 26
+  orig: 57, 26
+  offset: 0, 0
+  index: -1

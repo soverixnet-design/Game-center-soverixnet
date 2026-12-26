@@ -1,0 +1,48 @@
+
+Win.png
+size: 772,588
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/FX_Shine
+  rotate: false
+  xy: 479, 299
+  size: 288, 288
+  orig: 289, 288
+  offset: 0, 0
+  index: -1
+FX/FX_Shine_Cartoon
+  rotate: false
+  xy: 1, 180
+  size: 476, 407
+  orig: 642, 1159
+  offset: 82, 437
+  index: -1
+FX/FX_Star
+  rotate: false
+  xy: 511, 47
+  size: 60, 68
+  orig: 60, 71
+  offset: 0, 2
+  index: -1
+Win/Background
+  rotate: false
+  xy: 479, 117
+  size: 292, 180
+  orig: 294, 182
+  offset: 1, 1
+  index: -1
+Win/Trophy
+  rotate: true
+  xy: 275, 1
+  size: 114, 234
+  orig: 114, 234
+  offset: 0, 0
+  index: -1
+Win/Trophy_Glow
+  rotate: true
+  xy: 1, 32
+  size: 146, 272
+  orig: 154, 277
+  offset: 4, 2
+  index: -1

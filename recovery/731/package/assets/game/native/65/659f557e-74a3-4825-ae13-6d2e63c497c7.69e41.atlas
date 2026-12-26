@@ -1,0 +1,174 @@
+
+EX_Icon.png
+size: 2048,160
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Ex_Icon/Button
+  rotate: true
+  xy: 1731, 55
+  size: 103, 65
+  orig: 103, 65
+  offset: 0, 0
+  index: -1
+Ex_Icon/Button_FX1
+  rotate: true
+  xy: 415, 3
+  size: 57, 66
+  orig: 129, 91
+  offset: 9, 11
+  index: -1
+Ex_Icon/Button_FX2
+  rotate: true
+  xy: 1798, 79
+  size: 79, 71
+  orig: 129, 91
+  offset: 10, 10
+  index: -1
+Ex_Icon/Button_FX3
+  rotate: true
+  xy: 1656, 59
+  size: 99, 73
+  orig: 129, 91
+  offset: 11, 10
+  index: -1
+Ex_Icon/Button_FX4
+  rotate: true
+  xy: 1583, 55
+  size: 103, 71
+  orig: 129, 91
+  offset: 15, 12
+  index: -1
+Ex_Icon/Button_FX5
+  rotate: false
+  xy: 1971, 23
+  size: 74, 60
+  orig: 129, 91
+  offset: 45, 23
+  index: -1
+Ex_Icon/EX
+  rotate: false
+  xy: 1662, 16
+  size: 72, 37
+  orig: 72, 37
+  offset: 0, 0
+  index: -1
+Ex_Icon/Icon_1
+  rotate: false
+  xy: 1856, 5
+  size: 44, 48
+  orig: 44, 48
+  offset: 0, 0
+  index: -1
+Ex_Icon/Icon_2
+  rotate: false
+  xy: 1736, 7
+  size: 48, 46
+  orig: 48, 46
+  offset: 0, 0
+  index: -1
+Ex_Icon/Icon_3
+  rotate: false
+  xy: 1902, 6
+  size: 44, 47
+  orig: 44, 47
+  offset: 0, 0
+  index: -1
+Ex_Icon/icon_bg
+  rotate: true
+  xy: 1871, 55
+  size: 103, 48
+  orig: 103, 48
+  offset: 0, 0
+  index: -1
+Ex_Icon/icon_bg_FX
+  rotate: true
+  xy: 1921, 55
+  size: 103, 48
+  orig: 103, 48
+  offset: 0, 0
+  index: -1
+Ex_Icon/inatsuma
+  rotate: true
+  xy: 1971, 85
+  size: 73, 65
+  orig: 73, 65
+  offset: 0, 0
+  index: -1
+FX/Add_Lightning_chip_1
+  rotate: false
+  xy: 1524, 27
+  size: 57, 131
+  orig: 150, 150
+  offset: 14, 0
+  index: -1
+FX/Add_Lightning_chip_2
+  rotate: true
+  xy: 1290, 24
+  size: 134, 133
+  orig: 150, 150
+  offset: 16, 0
+  index: -1
+FX/Add_Lightning_chip_3
+  rotate: true
+  xy: 1004, 28
+  size: 130, 141
+  orig: 150, 150
+  offset: 20, 0
+  index: -1
+FX/Add_Lightning_chip_4
+  rotate: true
+  xy: 857, 24
+  size: 134, 145
+  orig: 150, 150
+  offset: 16, 0
+  index: -1
+FX/Add_Lightning_chip_5
+  rotate: false
+  xy: 1147, 30
+  size: 141, 128
+  orig: 150, 150
+  offset: 8, 16
+  index: -1
+FX/Add_Lightning_chip_6
+  rotate: true
+  xy: 1425, 22
+  size: 136, 97
+  orig: 150, 150
+  offset: 10, 27
+  index: -1
+FX/Add_Lightning_chip_7
+  rotate: true
+  xy: 1583, 16
+  size: 37, 77
+  orig: 150, 150
+  offset: 12, 29
+  index: -1
+FX/Add_Lightning_chip_8
+  rotate: false
+  xy: 1798, 3
+  size: 56, 74
+  orig: 150, 150
+  offset: 4, 30
+  index: -1
+FX/Add_Lightning_chip_9
+  rotate: false
+  xy: 427, 125
+  size: 26, 33
+  orig: 90, 90
+  offset: 11, 27
+  index: -1
+FX/Lightning_Channeling_06
+  rotate: 180
+  xy: 429, 37
+  size: 425, 123
+  orig: 425, 125
+  offset: 0, 0
+  index: -1
+FX/Lightning_Channeling_12
+  rotate: false
+  xy: 2, 37
+  size: 425, 122
+  orig: 425, 125
+  offset: 0, 0
+  index: -1

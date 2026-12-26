@@ -1,0 +1,125 @@
+
+FX_Bonus_Fly.png
+size: 572,228
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Bonus_Fly/Add_Circle
+  rotate: false
+  xy: 264, 33
+  size: 92, 92
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Bonus_Fly/Add_Circle_00
+  rotate: false
+  xy: 358, 33
+  size: 92, 92
+  orig: 100, 100
+  offset: 4, 4
+  index: -1
+Bonus_Fly/Add_Flare_5_00
+  rotate: false
+  xy: 190, 23
+  size: 56, 51
+  orig: 80, 80
+  offset: 15, 14
+  index: -1
+Bonus_Fly/Add_Glow
+  rotate: false
+  xy: 366, 127
+  size: 90, 90
+  orig: 100, 100
+  offset: 5, 5
+  index: -1
+Bonus_Fly/Add_Light_BG
+  rotate: false
+  xy: 264, 127
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+Bonus_Fly/Add_Point_1
+  rotate: false
+  xy: 53, 25
+  size: 26, 26
+  orig: 40, 40
+  offset: 7, 7
+  index: -1
+Bonus_Fly/Add_Point_4
+  rotate: false
+  xy: 109, 27
+  size: 24, 24
+  orig: 40, 40
+  offset: 8, 8
+  index: -1
+Bonus_Fly/FX_pinkwave
+  rotate: false
+  xy: 190, 76
+  size: 72, 151
+  orig: 79, 160
+  offset: 4, 5
+  index: -1
+Bonus_Fly/Hit_1_00
+  rotate: false
+  xy: 1, 53
+  size: 187, 174
+  orig: 200, 200
+  offset: 4, 11
+  index: -1
+Bonus_Fly/Soccer/Soccer_06
+  rotate: false
+  xy: 507, 115
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+Bonus_Fly/Soccer/Soccer_07
+  rotate: false
+  xy: 507, 167
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+Bonus_Fly/Soccer/Soccer_08
+  rotate: false
+  xy: 520, 63
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+Bonus_Fly/Soccer/Soccer_09
+  rotate: false
+  xy: 520, 11
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+Bonus_Fly/Soccer/Soccer_10
+  rotate: false
+  xy: 1, 1
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+Bonus_Fly/SoccerSpeedline_00
+  rotate: true
+  xy: 458, 115
+  size: 112, 47
+  orig: 112, 47
+  offset: 0, 0
+  index: -1
+_Temp/__Pivot_1
+  rotate: false
+  xy: 81, 25
+  size: 26, 26
+  orig: 26, 26
+  offset: 0, 0
+  index: -1
+_Temp/__Pivot_2
+  rotate: false
+  xy: 452, 47
+  size: 66, 66
+  orig: 66, 66
+  offset: 0, 0
+  index: -1

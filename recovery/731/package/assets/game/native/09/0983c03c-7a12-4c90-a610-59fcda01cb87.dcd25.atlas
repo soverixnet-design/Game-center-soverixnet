@@ -1,0 +1,48 @@
+
+Goal.png
+size: 364,196
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+FX/CircleShine
+  rotate: false
+  xy: 1, 4
+  size: 188, 188
+  orig: 188, 188
+  offset: 0, 0
+  index: -1
+FX/Goal_FrameGlow
+  rotate: true
+  xy: 191, 70
+  size: 122, 57
+  orig: 130, 62
+  offset: 4, 1
+  index: -1
+FX/Goal_FrameGlow2
+  rotate: false
+  xy: 250, 142
+  size: 112, 50
+  orig: 123, 57
+  offset: 5, 1
+  index: -1
+FX/Square_Soft_1
+  rotate: false
+  xy: 191, 10
+  size: 58, 58
+  orig: 60, 60
+  offset: 1, 1
+  index: -1
+FX/Square_Soft_2
+  rotate: false
+  xy: 251, 1
+  size: 98, 98
+  orig: 106, 106
+  offset: 4, 4
+  index: -1
+M/Football_Goal
+  rotate: false
+  xy: 250, 101
+  size: 95, 39
+  orig: 95, 39
+  offset: 0, 0
+  index: -1
