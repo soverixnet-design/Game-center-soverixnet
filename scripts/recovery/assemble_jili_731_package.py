@@ -148,6 +148,8 @@ def main():
         shutil.copytree(source, OUT / "assets" / bundle, dirs_exist_ok=True)
     shutil.copytree(public_bootstrap / "plinkofootball" / "src" / "chunks",
                     OUT / "src" / "chunks", dirs_exist_ok=True)
+    shutil.copytree(public_bootstrap / "plinkofootball" / "src" / "aeon-framework",
+                    OUT / "src" / "aeon-framework", dirs_exist_ok=True)
 
     # Reuse the sanitized official public-trial HTML shell, with no SSO query value persisted.
     shell = public_bootstrap / "trial-shell.html"
