@@ -4,7 +4,7 @@ from __future__ import annotations
 import hashlib, json, os, re, urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urljoin, urlsplit
+from urllib.parse import urljoin, urlsplit, urlunsplit
 
 TRACKER=Path("data/jili-recovery-status.json")
 OUT=Path("recovery/discovered-trials")
@@ -24,6 +24,10 @@ def safe_url(url):
     u=urlsplit(url)
     if u.scheme not in ("http","https") or not u.netloc or "/api/" in u.path.lower() or "/graphql" in u.path.lower(): return False
     return not ({x.lower() for x in re.findall(r"(?:^|&)([^=&]+)=",u.query)} & SENSITIVE)
+def public_final_url(url):
+    p=urlsplit(url)
+    clean_path=p.path.split("&",1)[0]
+    return urlunsplit((p.scheme,p.netloc,clean_path,"",""))
 def get(url):
     req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0 (compatible; JILI-Public-Recovery/1.0)","Accept":"*/*"})
     with urllib.request.urlopen(req,timeout=12) as r:
@@ -67,7 +71,7 @@ def main():
                 page_bytes+=len(body); total+=len(body)
         except Exception as e: errs.append("trial: "+str(e)[:220])
         folder.mkdir(parents=True,exist_ok=True)
-        report={"catalogue_id":int(gid),"title":g.get("title"),"trial_url":trial,"final_url":final_url.split("?",1)[0].split("&",1)[0],"http_status":status,"page_title":title,"browser_canvas_verified":False,"captured_count":len(saved),"captured_bytes":page_bytes,"captured":saved,"errors":errs,"complete_package_verified":False,"notes":"Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."}
+        report={"catalogue_id":int(gid),"title":g.get("title"),"trial_url":trial,"final_url":public_final_url(final_url),"http_status":status,"page_title":title,"browser_canvas_verified":False,"captured_count":len(saved),"captured_bytes":page_bytes,"captured":saved,"errors":errs,"complete_package_verified":False,"notes":"Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."}
         (folder/"CAPTURE-REPORT.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
         results.append({"id":int(gid),"title":g.get("title"),"status":status,"files":len(saved),"bytes":page_bytes,"result":"public_shell_assets_captured" if saved else "no_public_static_assets_captured"})
         print(json.dumps(results[-1],ensure_ascii=False),flush=True)
