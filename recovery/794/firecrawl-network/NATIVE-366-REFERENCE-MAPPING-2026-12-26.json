@@ -1256,7 +1256,19 @@
         "verifiedAt": "2026-12-26",
         "binaryArchived": false
       },
-      "status": "public_url_verified_http200_binary_not_archived"
+      "status": "public_url_verified_http200_binary_not_archived",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 71,
+        "path": [
+          "fastGameComm/font/bahnschrift",
+          5,
+          1
+        ],
+        "type": "cc.TTFFont",
+        "nativeVersion": "551f5",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 72,
@@ -2231,7 +2243,19 @@
         "verifiedAt": "2026-12-26",
         "binaryArchived": false
       },
-      "status": "public_url_verified_http200_binary_not_archived"
+      "status": "public_url_verified_http200_binary_not_archived",
+      "liveBundleConfig": {
+        "url": null,
+        "configIndex": 140,
+        "path": [
+          "fastGameComm/font/MyriadProBold",
+          5,
+          1
+        ],
+        "type": "cc.TTFFont",
+        "nativeVersion": "5468e",
+        "verifiedAt": "2026-12-26"
+      }
     },
     {
       "index": 141,
@@ -5529,5 +5553,14 @@
       "140": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/native/62/62f5d2cb-8a23-4b0e-b6f7-275477e64c8c.5468e/MyriadProBold.ttf"
     },
     "note": "Both exact native font URLs return HTTP 200 font/ttf on the public Chicken Dash Jackpot trial origin. Binary payloads are not yet archived or SHA-256 verified; the two references remain counted unresolved."
+  },
+  "liveConfigVerification": {
+    "url": "https://casino-wbgame.jiligames.com/chickendash3/assets/game/config.ab553.json",
+    "httpStatus": 200,
+    "verifiedAt": "2026-12-26",
+    "uuidCount": 788,
+    "pathCount": 720,
+    "unresolvedRefsMapped": 2,
+    "notes": "Both unresolved font UUIDs are present in the current live game bundle config with exact paths and native versions. This validates references, not binary preservation."
   }
 }
