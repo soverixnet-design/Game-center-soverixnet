@@ -213,6 +213,20 @@ jobs:
                 if len(aid)==22:
                   urlsafe=aid.replace("+","-").replace("/","_")
                   candidates.append((f"import/{urlsafe[:2]}/{urlsafe}.{h}.json","raw-id-base64url"))
+                # Cocos config UUID entries may append @subasset suffixes. Probe the
+                # base UUID independently; compact base UUIDs still need decoding.
+                base_id=aid.split("@",1)[0]
+                if base_id != aid and len(base_id)>=2:
+                  candidates.append((f"import/{base_id[:2]}/{base_id}.{h}.json","base-id"))
+                  candidates.append((f"import/{base_id[:2]}/{quote(base_id, safe='')}.{h}.json","base-id-percent-encoded"))
+                  if len(base_id)==22:
+                    try:
+                      base_uid=decode_uuid(base_id)
+                      candidates.append((f"import/{base_uid[:2]}/{base_uid}.{h}.json","base-id-decoded-uuid"))
+                    except Exception:
+                      pass
+                    base_url=base_id.replace("+","-").replace("/","_")
+                    candidates.append((f"import/{base_url[:2]}/{base_url}.{h}.json","base-id-base64url"))
               seen=set(); candidates=[x for x in candidates if not (x[0] in seen or seen.add(x[0]))]
               tasks.append((name,aid,h,candidates))
           def fetch_one(task):
