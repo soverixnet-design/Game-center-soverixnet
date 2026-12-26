@@ -23,8 +23,26 @@
       "importReferences": 1,
       "importRecovered": 1,
       "additionalNativeArchive": "recovery/737/binaries/jili-737-main-native-assets-2026-12-26.zip.b64",
-      "additionalNativeFiles": 2,
-      "initialNetworkNativeResponses": 3
+      "additionalNativeFiles": 5,
+      "initialNetworkNativeResponses": 3,
+      "runtimeObservedNativeFiles": [
+        {
+          "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/main/native/1c/1c06f480e.726e7.astc",
+          "bytes": 171472,
+          "sha256": "e8d1cbf955b4f49fc21fdbd288e5a8cd407e352b56801cc000f87a94d458c4ea"
+        },
+        {
+          "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/main/native/b8/b8bdb155-8e33-4f7c-8c35-9bd97fd0515a.30ab3.astc",
+          "bytes": 400016,
+          "sha256": "43a1b81d4cf375c908f6a2608eabf2aff0709968acde864c41486a0a02e06ae8"
+        },
+        {
+          "url": "https://casino-wbgame.jiligames.com/jackpotfootball/assets/main/native/f6/f682feac-5c28-477b-8a10-03cce06eebba.47bbc.astc",
+          "bytes": 36976,
+          "sha256": "3ff3ec95447878e9a5c7c5d3fd095d6ffb874f3c9aedf68e6e5b9abc9f5fc7f8"
+        }
+      ],
+      "runtimeObservedNativeArchive": "recovery/737/binaries/jili-737-main-native-astc-2026-12-26.zip.b64"
     },
     "internal": {
       "configPath": "recovery/737/runtime-assets/assets/internal/config.58359.json",
