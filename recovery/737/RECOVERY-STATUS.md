@@ -86,3 +86,10 @@ The public free-trial browser session reached the live Cocos canvas and exposed 
 The manifest declares 45 import packs. 44 corresponding JSON packs are preserved in the repository; `assets/game/import/09/095e6da4e.68034.json` returned HTTP 404 from both public host variants tested. The manifest references 345 native versions; 2 native files are preserved so far. The trial browser also loaded the Cocos runtime and Spine WASM. No session credential or token was stored.
 
 **Next verification:** unpack the ZIP, compare its contents with the 820-UUID manifest, retrieve the remaining native assets from the live public resource list, and perform an independent local launch test. The package remains partial until those checks pass.
+
+
+## ZIP contents verified in the live browser — 2026-12-26
+
+The browser's loaded `fflate` library successfully opened `game.2f8ed.zip` in memory. The archive contains 19 entries totaling 363465 uncompressed bytes: 5 import `.bin` packs and 14 native `.bin`/`.plist` assets. Crucially, the import payload whose standalone JSON URL returned HTTP 404 (`095e6da4e.68034`) is present inside the archive as `import/09/095e6da4e.68034.bin`. Therefore the payload is not considered missing; the standalone JSON endpoint is unavailable, but its matching binary payload is preserved inside the ZIP.
+
+The archive itself is committed as a binary file. Its 19 entries have been inventoried in `GAME-ZIP-ENTRY-INVENTORY.json`; they have not yet been expanded into individual repository files. The game's manifest references 345 native versions, so archive extraction and full native-resource reconciliation remain necessary. The game is still marked partial and not independently playable-tested.
