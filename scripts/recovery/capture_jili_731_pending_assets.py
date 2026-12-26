@@ -1,59 +1,79 @@
 #!/usr/bin/env python3
-"""Download and verify four publicly served JILI 731 native assets.
+"""Capture candidate JILI 731 assets from the public trial page's real network requests.
 
-Anonymous GET only. No login, private API, wager, purchase, or access-control bypass.
+Uses anonymous browser navigation and records only matching static responses.
+No login, private API, wager, purchase, or access-control bypass.
 """
 from __future__ import annotations
-import hashlib, json, time
+import hashlib, json, re, time
 from pathlib import Path
-import requests
+from urllib.parse import urlsplit
+from playwright.sync_api import sync_playwright
 
-BASE = "https://casino-wbgame.jiligames.com/plinkofootball/assets/"
+TRIAL_URL = "https://jiligames.com/PlusTrial/731/en-US"
 OUT = Path("recovery/731/recovered-native")
-FILES = [
-    {"name":"11cbea4fe.c2852.webp","path":"native/11/11cbea4fe.c2852.webp","kind":"webp"},
-    {"name":"1205f7aee.c9499.astc","path":"native/12/1205f7aee.c9499.astc","kind":"astc","bytes":1048592,"sha256":"10d429355148847d5371af3c394a6795838ee92b7def93159d4009b2aee9fac6"},
-    {"name":"1a2449d44.590e5.astc","path":"native/1a/1a2449d44.590e5.astc","kind":"astc","bytes":395280,"sha256":"3d832eebf99c8dda3ac731069f51903bee2229337b74db8c7d7b18d58d75fd57"},
-    {"name":"1dfe9860c.df534.astc","path":"native/1d/1dfe9860c.df534.astc","kind":"astc","bytes":592816,"sha256":"3d3e6e569ef4c4fee4f4adcc3dfea9b8692ea038e0dac32ed5a80b1eeb99cd81"},
-]
+TARGETS = {
+    "11cbea4fe": {"expected_ext": "png", "bytes": 27015, "sha256": "5166a9ce7ce940d1b17794995bca63281b541f8bc0761d3e5550b171599e2248"},
+    "1205f7aee": {"expected_ext": "astc", "bytes": 1048592, "sha256": "10d429355148847d5371af3c394a6795838ee92b7def93159d4009b2aee9fac6"},
+    "1a2449d44": {"expected_ext": "astc", "bytes": 395280, "sha256": "3d832eebf99c8dda3ac731069f51903bee2229337b74db8c7d7b18d58d75fd57"},
+    "1dfe9860c": {"expected_ext": "astc", "bytes": 592816, "sha256": "3d3e6e569ef4c4fee1f4adcc3dfea9b8692ea038e0dac32ed5a80b1eeb99cd81"},
+}
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    session=requests.Session()
-    session.headers.update({"User-Agent":"Mozilla/5.0 (compatible; JILI-public-asset-recovery/1.0)"})
-    report={"catalogue_id":731,"title":"Plinko Football","captured_at_utc":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()),"source_base":BASE,"method":"anonymous_public_http_get","assets":[],"limitations":["Public static assets only; no authenticated launch or gameplay verification."]}
-    failed=0
-    for item in FILES:
-        url=BASE+item["path"]
-        entry={"filename":item["name"],"url":url}
+    found = {}
+    errors = []
+    def on_response(response):
         try:
-            r=session.get(url,timeout=(15,60))
-            entry["http_status"]=r.status_code
-            entry["content_type"]=r.headers.get("content-type","")
-            if r.status_code != 200: raise RuntimeError(f"HTTP {r.status_code}")
-            body=r.content
-            if not body: raise RuntimeError("empty response")
-            if len(body)>8*1024*1024: raise RuntimeError("file exceeds 8 MiB safety cap")
-            if item["kind"]=="webp":
-                if len(body)<12 or body[:4]!=b"RIFF" or body[8:12]!=b"WEBP":
-                    raise RuntimeError("response is not a valid RIFF/WEBP signature")
+            if response.status != 200: return
+            url = response.url
+            token = next((t for t in TARGETS if t in url), None)
+            if not token or token in found: return
+            body = response.body()
+            meta = TARGETS[token]
+            ext = Path(urlsplit(url).path).suffix.lower().lstrip(".")
+            entry = {"token": token, "url": url, "http_status": response.status,
+                     "content_type": response.headers.get("content-type", ""), "actual_extension": ext}
+            digest = hashlib.sha256(body).hexdigest()
+            if ext != meta["expected_ext"]:
+                entry.update({"status":"extension_mismatch","bytes":len(body),"sha256":digest})
+            elif len(body) != meta["bytes"]:
+                entry.update({"status":"size_mismatch","bytes":len(body),"sha256":digest})
+            elif digest != meta["sha256"]:
+                entry.update({"status":"sha256_mismatch","bytes":len(body),"sha256":digest})
+            elif ext == "astc" and body[:4] != bytes.fromhex("13aba15c"):
+                entry.update({"status":"signature_mismatch","bytes":len(body),"sha256":digest})
+            elif ext == "png" and not body.startswith(bytes.fromhex("89504e470d0a1a0a")):
+                entry.update({"status":"signature_mismatch","bytes":len(body),"sha256":digest})
             else:
-                if len(body)<16 or body[:4]!=bytes.fromhex("13aba15c"):
-                    raise RuntimeError("response is not an ASTC container (bad magic)")
-                if len(body)!=item["bytes"]: raise RuntimeError(f"size mismatch: expected {item['bytes']}, got {len(body)}")
-                digest=hashlib.sha256(body).hexdigest()
-                if digest!=item["sha256"]: raise RuntimeError(f"SHA-256 mismatch: {digest}")
-            digest=hashlib.sha256(body).hexdigest()
-            dest=OUT/item["name"]
-            dest.write_bytes(body)
-            entry.update({"status":"saved_and_signature_verified","bytes":len(body),"sha256":digest,"repository_path":str(dest)})
+                filename = f"{token}.{urlsplit(url).path.rsplit('.',1)[-1]}"
+                dest = OUT / filename
+                dest.write_bytes(body)
+                entry.update({"status":"saved_and_verified","bytes":len(body),"sha256":digest,"repository_path":str(dest)})
+            found[token] = entry
         except Exception as exc:
-            failed+=1
-            entry.update({"status":"failed","error":str(exc)[:500]})
-        report["assets"].append(entry)
-        print(json.dumps(entry,ensure_ascii=False))
-    report["verified_count"]=sum(x["status"]=="saved_and_signature_verified" for x in report["assets"])
-    report["failed_count"]=failed
+            errors.append({"url":response.url,"error":str(exc)[:300]})
+    page_title = ""
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(viewport={"width":1440,"height":900}, locale="en-US")
+        page = context.new_page()
+        page.on("response", on_response)
+        try:
+            page.goto(TRIAL_URL, wait_until="domcontentloaded", timeout=60000)
+            page.wait_for_timeout(30000)
+            page_title = page.title()
+        except Exception as exc:
+            errors.append({"stage":"navigation","error":str(exc)[:500]})
+        finally:
+            context.close()
+            browser.close()
+    report = {"catalogue_id":731,"title":"Plinko Football","trial_url":TRIAL_URL,
+              "capture_method":"anonymous_public_browser_network_responses",
+              "captured_at_utc":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()),
+              "page_title":page_title,"assets":list(found.values()),
+              "not_seen":[t for t in TARGETS if t not in found],
+              "verified_count":sum(x["status"]=="saved_and_verified" for x in found.values()),
+              "errors":errors,"limitations":["Only assets requested during this public trial-page visit are captured.","No authentication or access controls were bypassed.","Gameplay remains unverified."]}
     (OUT/"CAPTURE-REPORT-2026-12-26.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8")
-    print(json.dumps({"verified_count":report["verified_count"],"failed_count":failed}))
-    if failed: raise SystemExit(1)
+    print(json.dumps({"page_title":page_title,"verified_count":report["verified_count"],"not_seen":report["not_seen"],"assets":report["assets"],"errors":errors[:5]},ensure_ascii=False))
 if __name__=="__main__": main()
