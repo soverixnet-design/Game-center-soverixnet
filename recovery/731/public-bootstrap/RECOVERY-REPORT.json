@@ -1,0 +1,173 @@
+{
+  "game": 731,
+  "date": "2026-12-27",
+  "scope": "Public unauthenticated GET only; no cookies, credentials, session tokens, or form submissions.",
+  "files": [
+    {
+      "path": "aeon/3.8/web-mobile/assets/versions.json",
+      "url": "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/assets/versions.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 537,
+      "truncated": false,
+      "sha256": "4f5f6cdd1bd766b5b33a0b12d5077ad601500dc62ac5b50a536047d74428691b",
+      "saved": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/src/chunks/bundle.5ee9f.js",
+      "url": "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/src/chunks/bundle.5ee9f.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 502906,
+      "truncated": false,
+      "sha256": "a2d7ee1c4875781ffd14a366659303b24fc1d52a2c5fe87394ba574d457f37b7",
+      "saved": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-script/config.911a2.json",
+      "url": "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/assets/aeon-script/config.911a2.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 268,
+      "truncated": false,
+      "sha256": "16dcdcc65c963f6cafa3ff5227d90680b99ab9bd6695ec776ef1678fa0eac608",
+      "saved": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-script/index.911a2.js",
+      "url": "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/assets/aeon-script/index.911a2.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 6554867,
+      "truncated": false,
+      "sha256": "0391ca189e517b3fbeac43b4f0331557ea352048ff50ec7f3318396dc98f93c9",
+      "saved": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/config.9b9af.json",
+      "url": "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/assets/aeon-loading/config.9b9af.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 49972,
+      "truncated": false,
+      "sha256": "453ae43e1e2acc0ff21928d9a1e6842ce09a40595a4d3966886c307369ae4f55",
+      "saved": true
+    },
+    {
+      "path": "aeon/3.8/web-mobile/assets/aeon-loading/index.9b9af.js",
+      "url": "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/assets/aeon-loading/index.9b9af.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 602,
+      "truncated": false,
+      "sha256": "62f3fb73c593ac28b80917fc945425bee28090249f0aea1084fad04242f9513a",
+      "saved": true
+    },
+    {
+      "path": "plinkofootball/assets/main/config.0cb21.json",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/main/config.0cb21.json",
+      "status": null,
+      "saved": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "plinkofootball/assets/main/index.0cb21.js",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/main/index.0cb21.js",
+      "status": null,
+      "saved": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "plinkofootball/assets/internal/config.2b5ff.json",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/internal/config.2b5ff.json",
+      "status": null,
+      "saved": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "plinkofootball/assets/internal/index.2b5ff.js",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/internal/index.2b5ff.js",
+      "status": null,
+      "saved": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "plinkofootball/assets/game/config.966f8.json",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/config.966f8.json",
+      "status": null,
+      "saved": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "plinkofootball/assets/game/index.966f8.js",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/index.966f8.js",
+      "status": null,
+      "saved": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "path": "plinkofootball/assets/main/config.22c3d.json",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/main/config.22c3d.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 1107,
+      "truncated": false,
+      "sha256": "20b6d224930653aeb86ebfaaa91a8f182e702d8180204d069889317f2aece5cf",
+      "saved": true
+    },
+    {
+      "path": "plinkofootball/assets/main/index.22c3d.js",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/main/index.22c3d.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 440112,
+      "truncated": false,
+      "sha256": "6459635df5f974e1746cb8ddce48371185f4fb5ac8271c9e5c6dbbf38a7cc4ab",
+      "saved": true
+    },
+    {
+      "path": "plinkofootball/assets/internal/config.58359.json",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/internal/config.58359.json",
+      "status": 200,
+      "contentType": "application/json; charset=utf-8",
+      "bytes": 1932,
+      "truncated": false,
+      "sha256": "c70e3975c5a13a312084695fd13c1dbb8299737f80ef4b5853171e318d5bf4db",
+      "saved": true
+    },
+    {
+      "path": "plinkofootball/assets/internal/index.58359.js",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/internal/index.58359.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 7773,
+      "truncated": false,
+      "sha256": "f85df39a381d51a118df5abce427b7ee266505b07c0d37808b1019c2795c21d0",
+      "saved": true
+    },
+    {
+      "path": "plinkofootball/src/chunks/bundle.9eeaa.js",
+      "url": "https://casino-wbgame.jiligames.com/plinkofootball/src/chunks/bundle.9eeaa.js",
+      "status": 200,
+      "contentType": "text/javascript; charset=utf-8",
+      "bytes": 155682,
+      "truncated": false,
+      "sha256": "43eba434a4caff00f6a8647e9b1d84365ed7a39f0cb30aba221b9494d02e8958",
+      "saved": true
+    }
+  ],
+  "notes": [
+    "The official trial redirect is checked only to confirm the public host. Its query string and SSO/demo key are never stored."
+  ],
+  "trialCheck": {
+    "status": 200,
+    "finalOrigin": "https://casino-wbgame.jiligames.com",
+    "finalPath": "/plinkofootball/"
+  },
+  "summary": {
+    "checked": 17,
+    "http200": 11,
+    "saved": 11,
+    "failed": 6
+  }
+}
