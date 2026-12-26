@@ -11,7 +11,7 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: jili-trial-route-discovery
+  group: jili-trial-route-discovery-14shards
   cancel-in-progress: false
 jobs:
   discover:
