@@ -1,0 +1,174 @@
+name: Probe JILI 731 imports with Cocos UUID decoder
+
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/probe-jili-731-cocos-uuid-imports.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe public import assets using the exact Cocos 3.8 UUID decoder
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import json, hashlib, urllib.request, concurrent.futures
+          from pathlib import Path
+          from datetime import datetime, timezone
+          from urllib.parse import quote
+
+          BASE = "https://casino-wbgame.jiligames.com/aeon/3.8/web-mobile/"
+          OUT = Path("recovery/731/cocos-uuid-import-probe")
+          ROOT = Path("recovery/731/public-bootstrap/aeon/3.8/web-mobile")
+          UA = "Mozilla/5.0 (compatible; JILI-Public-Asset-Recovery/1.3)"
+          HEX = "0123456789abcdef"
+          ALPHABET = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/="
+          DECODE = [64] * 123
+          for n, ch in enumerate(ALPHABET[:64]):
+            DECODE[ord(ch)] = n
+
+          report = {
+            "game": 731,
+            "date": datetime.now(timezone.utc).date().isoformat(),
+            "scope": "Public unauthenticated static GET only. No cookies, credentials, sessions, provider APIs, bets, or transactions.",
+            "decoder": "Exact Cocos 3.8 decodeUuid algorithm extracted from the recovered public cc.25ce2.js runtime.",
+            "bundles": [],
+            "assets": []
+          }
+
+          def get(url):
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=25) as res:
+              data = res.read(25 * 1024 * 1024 + 1)
+              if len(data) > 25 * 1024 * 1024:
+                raise ValueError("response exceeds 25 MiB safety limit")
+              return res.status, data, res.headers.get("Content-Type", "")
+
+          def cocos_decode_uuid(value):
+            base = value.split("@", 1)[0]
+            if len(base) != 22:
+              raise ValueError("not a 22-character Cocos compact UUID")
+            out = [base[0], base[1]]
+            for i in range(2, 22, 2):
+              a = DECODE[ord(base[i])] if ord(base[i]) < len(DECODE) else 64
+              b = DECODE[ord(base[i + 1])] if ord(base[i + 1]) < len(DECODE) else 64
+              out.extend((HEX[a >> 2], HEX[((3 & a) << 2) | (b >> 4)], HEX[15 & b]))
+            h = "".join(out)
+            return f"{h[:8]}-{h[8:12]}-{h[12:16]}-{h[16:20]}-{h[20:]}"
+
+          st, body, _ = get(BASE + "assets/versions.json")
+          if st != 200:
+            raise SystemExit("Public aeon versions.json did not return HTTP 200")
+          versions = json.loads(body.decode("utf-8"))
+          (ROOT / "assets").mkdir(parents=True, exist_ok=True)
+          (ROOT / "assets/versions.json").write_bytes(body)
+
+          tasks = []
+          for name, ver in sorted(versions.items()):
+            if not (name == "aeon" or name.startswith("aeon-") or name in ("main", "internal", "game")):
+              continue
+            try:
+              cs, config_bytes, _ = get(BASE + f"assets/{name}/config.{ver}.json")
+              cfg = json.loads(config_bytes.decode("utf-8"))
+              dest = ROOT / "assets" / name / f"config.{ver}.json"
+              dest.parent.mkdir(parents=True, exist_ok=True)
+              dest.write_bytes(config_bytes)
+              report["bundles"].append({
+                "name": name, "version": ver, "status": cs,
+                "configBytes": len(config_bytes),
+                "configSha256": hashlib.sha256(config_bytes).hexdigest(),
+                "uuidCount": len(cfg.get("uuids", [])),
+                "importPairs": len(cfg.get("versions", {}).get("import", [])) // 2
+              })
+              uuids = cfg.get("uuids", [])
+              pairs = cfg.get("versions", {}).get("import", [])
+              for i in range(0, len(pairs) - 1, 2):
+                ix, version = pairs[i], str(pairs[i + 1])
+                if not isinstance(ix, int) or ix < 0 or ix >= len(uuids):
+                  report["assets"].append({"bundle": name, "index": ix, "version": version, "saved": False, "error": "UUID index out of range"})
+                  continue
+                aid = str(uuids[ix])
+                candidates = []
+                base_id = aid.split("@", 1)[0]
+                if len(base_id) == 22:
+                  try:
+                    decoded = cocos_decode_uuid(base_id)
+                    candidates.append((f"import/{decoded[:2]}/{decoded}.{version}.json", "cocos-decodeUuid"))
+                  except Exception as e:
+                    report["assets"].append({"bundle": name, "assetId": aid, "version": version, "saved": False, "error": str(e)})
+                    continue
+                elif len(base_id) >= 2:
+                  candidates.append((f"import/{base_id[:2]}/{base_id}.{version}.json", "short-id"))
+                if len(base_id) >= 2:
+                  candidates.append((f"import/{base_id[:2]}/{quote(base_id, safe='')}.{version}.json", "short-id-percent-encoded"))
+                tasks.append((name, aid, version, candidates))
+            except Exception as e:
+              report["bundles"].append({"name": name, "version": ver, "status": None, "error": str(e)})
+
+          def probe(task):
+            name, aid, version, candidates = task
+            attempts = []
+            for rel, method in candidates:
+              try:
+                status, data, ctype = get(BASE + f"assets/{name}/{rel}")
+                attempts.append({"method": method, "path": rel, "status": status})
+                if status == 200:
+                  dest = ROOT / "assets" / name / rel
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  dest.write_bytes(data)
+                  return {
+                    "bundle": name, "assetId": aid, "version": version,
+                    "saved": True, "status": 200, "path": str(dest.relative_to(ROOT)),
+                    "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest(),
+                    "contentType": ctype, "attempts": attempts
+                  }
+              except Exception as e:
+                attempts.append({"method": method, "path": rel, "status": None, "error": str(e)})
+            return {"bundle": name, "assetId": aid, "version": version, "saved": False, "attempts": attempts}
+
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+            report["assets"] = list(pool.map(probe, tasks))
+
+          report["summary"] = {
+            "bundleConfigsFetched": sum(x.get("status") == 200 for x in report["bundles"]),
+            "bundleConfigsExpected": len([k for k in versions if k == "aeon" or k.startswith("aeon-") or k in ("main", "internal", "game")]),
+            "importReferences": len(tasks),
+            "importFilesSaved": sum(x.get("saved") for x in report["assets"]),
+            "importFilesUnresolved": sum(not x.get("saved") for x in report["assets"]),
+            "bytesSaved": sum(x.get("bytes", 0) for x in report["assets"])
+          }
+          OUT.mkdir(parents=True, exist_ok=True)
+          (OUT / "COCOS-UUID-IMPORT-PROBE-REPORT.json").write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n")
+          print(json.dumps(report["summary"], indent=2))
+          if report["summary"]["bundleConfigsFetched"] == 0:
+            raise SystemExit("No public bundle configs fetched")
+          PY
+      - name: Commit public assets and probe report
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/731/public-bootstrap/aeon/ recovery/731/cocos-uuid-import-probe/
+          if git diff --cached --quiet; then
+            echo "No new public asset bytes or report changes."
+          else
+            git commit -m "Probe JILI 731 imports with Cocos UUID decoder"
+            git pull --rebase origin jili-catalog-inventory
+            git push
+          fi
+      - name: Upload Cocos UUID probe report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-731-cocos-uuid-import-probe
+          path: recovery/731/cocos-uuid-import-probe/COCOS-UUID-IMPORT-PROBE-REPORT.json
+          if-no-files-found: warn
+          retention-days: 14
