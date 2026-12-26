@@ -1,0 +1,41 @@
+{
+  "catalogue_id": 731,
+  "title": "Plinko Football",
+  "captured_at_utc": "2026-12-26T19:47:41Z",
+  "method": "anonymous_public_cocos_nested_native_name_probe",
+  "unresolved_input_count": 50,
+  "candidate_requests": 2500,
+  "extensions": [
+    "png",
+    "astc",
+    "webp",
+    "jpg",
+    "jpeg",
+    "skel",
+    "atlas",
+    "plist",
+    "fnt",
+    "ttf",
+    "otf",
+    "woff",
+    "json",
+    "bin",
+    "dat",
+    "bytes",
+    "wav",
+    "ogg",
+    "mp3",
+    "mp4",
+    "ktx",
+    "ktx2",
+    "pvr",
+    "pkm"
+  ],
+  "saved_candidates": 0,
+  "assets": [],
+  "limitations": [
+    "HTTP 200 and a non-HTML body do not prove UUID/type match.",
+    "Candidates require Cocos signature and exact UUID/version mapping before counting as recovered.",
+    "Only public unauthenticated GET requests were made; no access controls bypassed. Gameplay remains unverified."
+  ]
+}
