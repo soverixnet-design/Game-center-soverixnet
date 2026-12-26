@@ -96,6 +96,13 @@ jobs:
               for filename in (f"config.{ver}.json",f"index.{ver}.js"):
                 fetch(REMOTE+f"assets/{name}/{filename}",f"aeon/3.8/web-mobile/assets/{name}/{filename}")
 
+          # Collect every versioned public aeon feature bundle advertised by versions.json.
+          # These are shared, publicly served modules; no authenticated API is called.
+          for name,ver in sorted(versions.items()):
+            if name.startswith("aeon-") and name not in ("aeon-script","aeon-loading"):
+              for filename in (f"config.{ver}.json",f"index.{ver}.js"):
+                fetch(REMOTE+f"assets/{name}/{filename}",f"aeon/3.8/web-mobile/assets/{name}/{filename}")
+
           # Previously captured project build versions: keep these as separate immutable versions.
           for name,ver in (("main","22c3d"),("internal","58359")):
             for filename in (f"config.{ver}.json",f"index.{ver}.js"):
