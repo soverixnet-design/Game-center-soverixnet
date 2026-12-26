@@ -5476,7 +5476,7 @@
   ],
   "notes": [
     "Read-only live URL verification found HTTP 200 font/ttf responses for both unresolved font references (bahnschrift.ttf and MyriadProBold.ttf) on the Plinko Football public trial origin. Binary payloads are not yet archived or SHA-256 verified; these remain counted unresolved until preservation is completed. Two TTF resources (indices 57 and 101) were subsequently downloaded, signature-validated, archived and SHA-256 verified; remaining 50 unresolved references are cc.Asset.",
-    "Four additional native payloads were independently fetched from exact public asset URLs, saved, and SHA-256 verified on 2026-12-26. These supplemental captures are recorded separately because the capture report does not yet provide a one-to-one mapping from their hashed filenames to the unresolved manifest UUID rows; do not infer UUID-row identity from filenames alone. The verified supplemental capture count is included in the resolved total (228/274), leaving 46 unresolved references. Gameplay remains unverified."
+    "Four previously supplemental captures are now exactly mapped to live config UUID/version rows: index 286 (11cbea4fe.c2852.png), 287 (1205f7aee.c9499.astc), 300 (1a2449d44.590e5.astc), and 311 (1dfe9860c.df534.astc). Each row matches the captured URL path, live config UUID and native version, and SHA-256 verified file. These four are already included in the 224 mapped entries and are not an additional count."
   ],
   "liveConfigVerification": {
     "url": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/config.a8fda.json",
@@ -5520,5 +5520,44 @@
   "supplementalVerifiedCaptureBytes": 2063703,
   "uniqueResolved": 224,
   "auditUpdatedAt": "2026-12-26T19:41:51Z",
-  "auditNote": "Corrected reconciliation: this mapping file contains 224 UUID-mapped entries and 50 unresolved references (274 total). Four separately captured public binaries (2,063,703 bytes) are SHA-256 verified but remain supplemental/unassigned because no exact UUID-row mapping has been established. Two alternative public URL probes completed with zero additional candidates. Gameplay remains unverified."
+  "auditNote": "Corrected reconciliation: 224/274 native references are UUID-mapped and 50 remain unresolved. The four captures previously labelled supplemental are now mapped to exact live config UUID/version rows (286, 287, 300, 311) and are already included in the 224 entries; do not add them again. The 17,500-URL hashed-path probe and 22,200-URL short-name/extensionless probe found zero additional candidates. Gameplay remains unverified.",
+  "captureMappingVerified": {
+    "verified": true,
+    "configUrl": "https://casino-wbgame.jiligames.com/plinkofootball/assets/game/config.a8fda.json",
+    "rows": [
+      {
+        "index": 286,
+        "uuid": "11cbea4fe",
+        "version": "c2852",
+        "path": "native/11/11cbea4fe.c2852.png",
+        "bytes": 27015,
+        "sha256": "5166a9ce7ce940d1b17794995bca63281b541f8bc0761d3e5550b171599e2248"
+      },
+      {
+        "index": 287,
+        "uuid": "1205f7aee",
+        "version": "c9499",
+        "path": "native/12/1205f7aee.c9499.astc",
+        "bytes": 1048592,
+        "sha256": "10d429355148847d5371af3c394a6795838ee92b7def93159d4009b2aee9fac6"
+      },
+      {
+        "index": 300,
+        "uuid": "1a2449d44",
+        "version": "590e5",
+        "path": "native/1a/1a2449d44.590e5.astc",
+        "bytes": 395280,
+        "sha256": "3d832eebf99c8dda3ac731069f51903bee2229337b74db8c7d7b18d58d75fd57"
+      },
+      {
+        "index": 311,
+        "uuid": "1dfe9860c",
+        "version": "df534",
+        "path": "native/1d/1dfe9860c.df534.astc",
+        "bytes": 592816,
+        "sha256": "3d3e6e569ef4c4fee4f4adcc3dfea9b8692ea038e0dac32ed5a80b1eeb99cd81"
+      }
+    ],
+    "note": "The exact UUID and native version are present in live config; URL token and file hash match capture report."
+  }
 }
