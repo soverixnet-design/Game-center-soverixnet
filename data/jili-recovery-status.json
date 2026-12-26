@@ -8,7 +8,9 @@
     "uniqueIds": 276,
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
-    "partialAssetRecoveries": 2
+    "partialAssetRecoveries": 4,
+    "trialPagesObserved": 31,
+    "catalogueOnly": 241
   },
   "games": [
     {
@@ -4177,5 +4179,7 @@
       "sandboxTest": "not_tested",
       "evidence": []
     }
-  ]
+  ],
+  "auditUpdatedAt": "2026-12-26",
+  "auditNote": "Summary counts reconciled against all 276 tracked catalogue records; no package or playable status was promoted."
 }
