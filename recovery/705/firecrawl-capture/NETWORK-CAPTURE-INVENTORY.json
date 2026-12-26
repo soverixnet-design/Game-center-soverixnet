@@ -1,0 +1,81 @@
+{
+  "gameId": 705,
+  "gameTitle": "Storm of Seth 2",
+  "capturedAt": "2026-12-26",
+  "captureMethod": "Firecrawl anonymous public static network capture",
+  "files": [
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/style.02f4a.css",
+      "bytes": 1222,
+      "contentType": "text/css"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/src/polyfills.bundle.5adbf.js",
+      "bytes": 14749,
+      "contentType": "application/javascript"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/src/system.bundle.543e6.js",
+      "bytes": 12259,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/index.4b7b9.js",
+      "bytes": 824,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/application.29cf5.js",
+      "bytes": 9412,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/cocos-js/cc.a435d.js",
+      "bytes": 8088,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/cocos-js/_virtual_cc-oh5XZhdy.js",
+      "bytes": 2094222,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/src/settings.8e59a.json",
+      "bytes": 21599,
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/cocos-js/spine.wasm-Cl5Wrs0U.js",
+      "bytes": 22167,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/cocos-js/assets/spine-CC34fKUR.wasm",
+      "bytes": 205176,
+      "contentType": "application/wasm"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/src/chunks/bundle.f8764.js",
+      "bytes": 9821,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/assets/internal/config.3416d.json",
+      "bytes": 2693,
+      "contentType": "application/json; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/assets/internal/index.3416d.js",
+      "bytes": 8006,
+      "contentType": "text/javascript; charset=utf-8"
+    },
+    {
+      "path": "recovery/705/firecrawl-capture/casino-wbgame.jiligames.com/sos2/assets/internal/import/07/07467f153.edfd7.json",
+      "bytes": 610535,
+      "contentType": "application/json; charset=utf-8"
+    }
+  ],
+  "packageComplete": false,
+  "playableVerified": false,
+  "notes": "Partial public initial-load static assets only. SSO/query URLs, HTML, APIs and placeholder logos excluded. Native and lazy-loaded game assets remain to be reconciled."
+}
