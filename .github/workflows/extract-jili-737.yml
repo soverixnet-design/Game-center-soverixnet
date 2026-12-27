@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/extract-jili-737.yml"
       - "scripts/recovery/extract_jili_737_zip.py"
+      - "scripts/recovery/assemble_jili_737_public_assets.py"
       - "recovery/737/assets/game/game.2f8ed.zip"
       - "recovery/737/GAME-ZIP-ENTRY-INVENTORY.json"
   workflow_dispatch:
@@ -24,6 +25,17 @@ jobs:
           ref: jili-catalog-inventory
       - name: Extract and verify archive entries
         run: python3 scripts/recovery/extract_jili_737_zip.py
+      - name: Assemble verified public recovery bundle
+        run: python3 scripts/recovery/assemble_jili_737_public_assets.py
+      - name: Upload public client recovery bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-737-public-client-recovery
+          path: |
+            dist/JILI-737-public-client-assets.zip
+            dist/jili-737-public-client-assets/BUILD-REPORT.json
+          if-no-files-found: error
+          retention-days: 14
       - name: Commit extracted assets and updated inventory
         run: |
           git config user.name "github-actions[bot]"
