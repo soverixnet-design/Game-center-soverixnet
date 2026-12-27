@@ -16,14 +16,12 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: jili-public-asset-capture-checkpoint-v3
+  group: jili-public-asset-capture-checkpoint-v4
   cancel-in-progress: false
 jobs:
   capture:
-    strategy:
-      fail-fast: false
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     steps:
       - name: Checkout recovery branch
         uses: actions/checkout@v4
@@ -33,11 +31,7 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install Playwright and headless Chromium
-        run: |
-          python -m pip install --disable-pip-version-check playwright
-          python -m playwright install --only-shell chromium
-      - name: Capture public static assets sequentially
+      - name: Capture anonymous public HTML and CSS static assets
         env:
           JILI_SHARD_INDEX: ${{ inputs.shard_index || '1' }}
           JILI_SHARD_COUNT: "251"
@@ -53,7 +47,7 @@ jobs:
   commit:
     if: always()
     needs: [capture]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       - name: Checkout recovery branch
