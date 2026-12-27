@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 119,
+  "title": "All-Star Fishing",
+  "trial_url": "https://jiligames.com/PlusTrial/119/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/fish12/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 39380,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish12/index.html",
+      "content_type": "text/html",
+      "bytes": 19386,
+      "sha256": "bb08ec5691ab2785f09d236fcd7565f5cdb37d00a9094987607f7358d70fd774",
+      "repository_path": "recovery/discovered-trials/119/casino-wbgame.jiligames.com/fish12/index.html.__q_8880ac2a"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish12/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/119/casino-wbgame.jiligames.com/fish12/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish12/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/discovered-trials/119/casino-wbgame.jiligames.com/fish12/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish12/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/119/casino-wbgame.jiligames.com/fish12/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish12/src/import-map.8a255.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "56d52cf5297eaac2b1b7738a809a38d6c739d85d70963218bc6601434ac214ee",
+      "repository_path": "recovery/discovered-trials/119/casino-wbgame.jiligames.com/fish12/src/import-map.8a255.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
