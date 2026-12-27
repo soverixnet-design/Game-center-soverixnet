@@ -163,12 +163,10 @@ jobs:
                   const nativeBase='petra/assets/'+bundle+'/native/'+fullUuid.slice(0,2)+'/'+fullUuid+'.'+hash;
                   const pathType=cfg.paths?.[String(idx)]?.[1];
                   const typeName=cfg.types?.[pathType]||'';
-                  const extCandidates=typeName==='cc.AudioClip'?['.mp3','.ogg','.wav','.m4a','.bin']:
-                    ['cc.ImageAsset','cc.Texture2D'].includes(typeName)?['.png','.jpg','.webp','.jpeg','.bin']:
-                    typeName==='cc.BitmapFont'?['.fnt','.png','.bin']:
-                    typeName==='cc.SpriteAtlas'?['.plist','.png','.bin']:
-                    typeName==='sp.SkeletonData'?['.json','.bin','.png']:
-                    ['.bin','.png','.jpg','.webp','.json','.cconb'];
+                  // Probe the known Cocos native extensions for every indexed UUID.
+                  // Some JILI configs omit paths metadata for audio/spine UUIDs; extension
+                  // probing avoids silently skipping those public client resources.
+                  const extCandidates=['.png','.webp','.jpg','.jpeg','.mp3','.ogg','.wav','.m4a','.aac','.bin','.json','.plist','.fnt','.ttf','.otf','.cconb'];
                   const probes=extCandidates.map(ext=>()=>probePublic(nativeBase+ext));
                   nativeTasks.push(...probes);
                 }
