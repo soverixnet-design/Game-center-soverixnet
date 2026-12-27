@@ -1,0 +1,20 @@
+{
+  "catalogue_total": 276,
+  "candidates_in_shard": 1,
+  "shard": 152,
+  "shards": 241,
+  "new_game_routes_found": 1,
+  "total_bytes": 26777,
+  "results": [
+    {
+      "id": 92,
+      "title": "Crazy Hunter",
+      "status": 200,
+      "files": 4,
+      "bytes": 26777,
+      "result": "public_shell_assets_captured"
+    }
+  ],
+  "complete_packages_verified": 0,
+  "gameplay_verified": 0
+}
