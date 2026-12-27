@@ -1,0 +1,43 @@
+name: Aggregate JILI Capture Audit
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/aggregate-jili-capture-audit.yml"
+      - "scripts/recovery/aggregate_jili_capture_audit.py"
+      - "recovery/trial-captures/BATCH-CAPTURE-REPORT-*.json"
+      - "recovery/trial-captures/**/CAPTURE-REPORT.json"
+      - "data/jili-recovery-status.json"
+      - "data/jili-catalog.json"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: jili-capture-audit
+  cancel-in-progress: false
+jobs:
+  aggregate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Checkout recovery branch
+        uses: actions/checkout@v4
+        with:
+          ref: jili-catalog-inventory
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Aggregate all public trial capture reports
+        run: python scripts/recovery/aggregate_jili_capture_audit.py
+      - name: Commit aggregate audit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add recovery/trial-captures/AGGREGATE-CAPTURE-AUDIT.json recovery/trial-captures/AGGREGATE-CAPTURE-AUDIT.md
+          if git diff --cached --quiet; then
+            echo "Aggregate audit unchanged."
+          else
+            git commit -m "Generate aggregate JILI public capture audit"
+            git push origin HEAD:jili-catalog-inventory
+          fi
