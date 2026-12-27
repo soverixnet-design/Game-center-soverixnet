@@ -1,0 +1,46 @@
+{
+  "catalogue_id": 182,
+  "catalogue_title": "GOLDEN LAND",
+  "trial_url": "https://jiligames.com/PlusTrial/182/en-US",
+  "page_title": "",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 4,
+  "captured_bytes": 27905,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/gl/style.e598f.css",
+      "content_type": "text/css",
+      "bytes": 1039,
+      "sha256": "b0c76da2a7ea9d7cd839b61ccdfd7df8c13c5516b57fc01cbe55b523a4b77cc1",
+      "repository_path": "recovery/trial-captures/182/casino-wbgame.jiligames.com/gl/style.e598f.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/gl/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/trial-captures/182/casino-wbgame.jiligames.com/gl/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/gl/src/system.bundle.9ee14.js",
+      "content_type": "application/javascript",
+      "bytes": 12070,
+      "sha256": "168d8aa3fd7c346dc5f2fcebfa688b07d308e4754938f0b57675442bfc76cdbb",
+      "repository_path": "recovery/trial-captures/182/casino-wbgame.jiligames.com/gl/src/system.bundle.9ee14.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/gl/src/import-map.4d341.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "817c8cee2d4ac202617c8449f5dc66c88dc2eec7add091741ef200acbf9cead4",
+      "repository_path": "recovery/trial-captures/182/casino-wbgame.jiligames.com/gl/src/import-map.4d341.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
