@@ -10,13 +10,13 @@ on:
       shard_index:
         description: 'Single game slot to capture (0-based)'
         required: true
-        default: '88'
+        default: '89'
         type: string
 permissions:
   contents: write
   actions: read
 concurrency:
-  group: jili-public-asset-capture-checkpoint-v91
+  group: jili-public-asset-capture-checkpoint-v92
   cancel-in-progress: false
 jobs:
   capture:
@@ -33,14 +33,14 @@ jobs:
           python-version: "3.12"
       - name: Capture anonymous public HTML and CSS static assets
         env:
-          JILI_SHARD_INDEX: ${{ inputs.shard_index || '88' }}
+          JILI_SHARD_INDEX: ${{ inputs.shard_index || '89' }}
           JILI_SHARD_COUNT: "251"
         run: python scripts/recovery/capture_jili_trial_routes.py
       - name: Preserve partial capture even if a later step fails
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: jili-capture-slot-${{ inputs.shard_index || '88' }}
+          name: jili-capture-slot-${{ inputs.shard_index || '89' }}
           path: recovery/trial-captures/
           if-no-files-found: ignore
           retention-days: 14
