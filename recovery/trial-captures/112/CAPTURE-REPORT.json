@@ -1,0 +1,174 @@
+{
+  "catalogue_id": 112,
+  "catalogue_title": "Journey West M",
+  "trial_url": "https://jiligames.com/PlusTrial/112/en-US",
+  "page_title": "JourneyWestM",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 20,
+  "captured_bytes": 885865,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/style-mobile.a082a.css",
+      "content_type": "text/css",
+      "bytes": 9634,
+      "sha256": "a7b1647d29e08eca696b7bbbabe6ca39559a679b1301558350dbc1f57c459765",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/style-mobile.a082a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/left.5c5fa.png",
+      "content_type": "image/png",
+      "bytes": 156379,
+      "sha256": "a79109b3b504a61cdac0e069a5f98a25020fe68118fed328cf05007d44a020f7",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/left.5c5fa.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/right.1be34.png",
+      "content_type": "image/png",
+      "bytes": 183987,
+      "sha256": "191decdfe52f0272eabe9e9268fc9fd14697e1d8f3be6108676c99901a1184cc",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/right.1be34.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/logo.32469.png",
+      "content_type": "image/png",
+      "bytes": 15336,
+      "sha256": "33db4196513c75795579874fdb81342ec78f140bbe3b8969ed8b1918e9c8f2a0",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/logo.32469.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/777APEX.d7c52.png",
+      "content_type": "image/png",
+      "bytes": 33184,
+      "sha256": "796db1af404195a937ba4fd1670ece8c5eb286273b3307453d1b4ff3ce72f2b2",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/777APEX.d7c52.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/JILI_NEW.2dc5d.png",
+      "content_type": "image/png",
+      "bytes": 242584,
+      "sha256": "34a9831751ff2e865bab71b2a0587a30f452b2fd0bf89aa1367e607d93d592a6",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/JILI_NEW.2dc5d.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/TaDa_Logo_APNG_s.1673f.png",
+      "content_type": "image/png",
+      "bytes": 121586,
+      "sha256": "ba90c2f72443aa4b35e516c55122fecd50c084bffd58b3eadb5352e4963560c5",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/TaDa_Logo_APNG_s.1673f.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/loading.a2174.gif",
+      "content_type": "image/gif",
+      "bytes": 72191,
+      "sha256": "82076465fd400fbad2c08a522707e222a00d826555d561e5c46b8ac502afeee6",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/loading.a2174.gif"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/src/settings.f3cd8.js",
+      "content_type": "application/javascript",
+      "bytes": 309,
+      "sha256": "b5972ec026f750529af876cf0b0aa24cf31d649f3cb4729cd8d5febf0245b081",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/src/settings.f3cd8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/main.1f65c.js",
+      "content_type": "application/javascript",
+      "bytes": 7949,
+      "sha256": "7057026e3f653d805262e9abce54048239358ef62fb83262d75797a48939f8ca",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/main.1f65c.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/gameViewbg_J03.aa9fd.png",
+      "content_type": "image/png",
+      "bytes": 2798,
+      "sha256": "242328f64664c34c89567de27c39b10f16d01b2746764af3cd0d422959208560",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/gameViewbg_J03.aa9fd.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/gameViewbg_J02.1f404.png",
+      "content_type": "image/png",
+      "bytes": 8772,
+      "sha256": "b4245afccd5fe9c748c285ebbeb5ec64a817de7e8b3e1d3c4cfdc1a6b661da0e",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/gameViewbg_J02.1f404.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/JILI_msgBox/img_betlist_off.png",
+      "content_type": "image/png",
+      "bytes": 100,
+      "sha256": "3b9c9f1382b7cb63117588a67d301d58c5b8020e3fe2d9c1eb368eec1c37ba10",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/JILI_msgBox/img_betlist_off.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/JILI_msgBox/mainframe.png",
+      "content_type": "image/png",
+      "bytes": 5782,
+      "sha256": "f569a3f38a58c87d219ada872b5f371557f36c1dfe10cf3e08d0f9a923d6cdf1",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/JILI_msgBox/mainframe.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/JILI_msgBox/btn.png",
+      "content_type": "image/png",
+      "bytes": 4054,
+      "sha256": "596251e1856ecdd95d0b745584f9923ac4b0f218f5757c7cecca12584cd94ee2",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/JILI_msgBox/btn.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/Tada_msgBox/img_betlist_off.png",
+      "content_type": "image/png",
+      "bytes": 100,
+      "sha256": "3b9c9f1382b7cb63117588a67d301d58c5b8020e3fe2d9c1eb368eec1c37ba10",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/Tada_msgBox/img_betlist_off.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/Tada_msgBox/mainframe.png",
+      "content_type": "image/png",
+      "bytes": 16404,
+      "sha256": "9a8a447f7945c998bd8bdcac77f61c2a9b5e195f7959b88c364267eea7138899",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/Tada_msgBox/mainframe.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/Tada_msgBox/btn_confirm.png",
+      "content_type": "image/png",
+      "bytes": 2786,
+      "sha256": "fe7aa1b3002a473506dc8df14e9aaabb1763089d416906bde563faf1bd4bc956",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/Tada_msgBox/btn_confirm.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/Intro_ProgressBar_Bottom.3b3e8.png",
+      "content_type": "image/png",
+      "bytes": 958,
+      "sha256": "2d709d8c741b26f72e0226dcc41a1f66ba5d7bc3268f62ca7c8576063b40ab34",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/Intro_ProgressBar_Bottom.3b3e8.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sy/Intro_ProgressBar.22ae1.png",
+      "content_type": "image/png",
+      "bytes": 972,
+      "sha256": "80b9ee05921f2130791b15f9865ae6900a0660f1b310734e90138478b873024f",
+      "repository_path": "recovery/trial-captures/112/casino-wbgame.jiligames.com/sy/Intro_ProgressBar.22ae1.png"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
