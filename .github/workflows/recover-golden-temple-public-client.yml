@@ -91,7 +91,9 @@ jobs:
               } catch(e) { records.push({url:response.url().split('?')[0],saved:false,error:String(e).slice(0,240)}); }
             });
             const errors=[];
-            page.on('pageerror', e=>errors.push(String(e).slice(0,300)));
+            const frameEvidence=[];
+            page.on('pageerror', e=>errors.push('pageerror '+String(e.stack||e).slice(0,1200)));
+            page.on('console', msg=>{ if(msg.type()==='error') errors.push('console '+msg.text().slice(0,800)); });
             page.on('requestfailed', r=>errors.push('request failed '+r.url().split('?')[0]+' '+(r.failure()?.errorText||'')));
             let navigationStatus=null, title='', bodyText='';
             try {
@@ -106,6 +108,7 @@ jobs:
               for (const frame of page.frames()) {
                 try {
                   const u=new URL(frame.url());
+                  frameEvidence.push({host:u.hostname,path:u.pathname,queryKeys:[...u.searchParams.keys()],hasQuery:!!u.search,hasHash:!!u.hash});
                   if (u.hostname===host && u.pathname.startsWith('/petra/') && !u.search && !u.hash) {
                     const html=Buffer.from(await frame.content(),'utf8');
                     const rel=safePath(frame.url())||'petra/index.html';
@@ -183,7 +186,7 @@ jobs:
             const report={
               game:'Golden Temple',catalogueId:191,clientDirectory:'/petra/',
               captureMethod:'Anonymous public trial response capture plus exact versioned Cocos import URL probes',
-              navigationStatus,title,bodyText:bodyText.slice(0,2000),startedAt:new Date().toISOString(),
+              navigationStatus,title,bodyText:bodyText.slice(0,2000),frameEvidence,startedAt:new Date().toISOString(),
               files:records,errors:errors.slice(0,200),
               summary:{filesSaved:records.filter(x=>x.saved).length,totalBytes:total,failed:records.filter(x=>!x.saved).length},
               limitations:['No credentials, cookies, SSO keys, query strings, private API responses, or wagering actions are stored.',
