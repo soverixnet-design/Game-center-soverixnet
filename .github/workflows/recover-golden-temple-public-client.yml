@@ -51,8 +51,12 @@ jobs:
           }
           function safePath(raw) {
             const u = new URL(raw);
-            if (u.hostname !== host || u.search || u.hash) return null;
+            if (u.hostname !== host || u.hash) return null;
             if (!u.pathname.startsWith('/petra/')) return null;
+            // Query-bearing HTML can contain temporary launch credentials; never save it.
+            // Public static resources may be requested with cache-busting query strings;
+            // keep their path only and discard the query entirely.
+            if (u.search && !/^\/petra\/(assets|cocos-js|src)\//.test(u.pathname)) return null;
             if (/\/(api|graphql|auth|login|session)\//i.test(u.pathname)) return null;
             let rel = path.posix.normalize(u.pathname).replace(/^\/+/, '');
             if (rel === 'petra/' || rel === 'petra') rel = 'petra/index.html';
@@ -67,7 +71,7 @@ jobs:
               const r = await fetch(u, {redirect:'follow',signal:AbortSignal.timeout(5000)});
               if (!r.ok) { records.push({path:rel,status:r.status,saved:false,reason:'public-url-not-found'}); return; }
               const final = new URL(r.url);
-              if (final.hostname !== host || final.search || final.hash) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
+              if (final.hostname !== host || final.hash || (final.search && !/^\/petra\/(assets|cocos-js|src)\//.test(final.pathname))) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
               const mime = (r.headers.get('content-type')||'').split(';')[0].toLowerCase();
               if (!/javascript|json|wasm|octet-stream|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) {
                 records.push({path:rel,status:r.status,mime,saved:false,reason:'unexpected-content-type'}); return;
@@ -169,7 +173,13 @@ jobs:
                   // Probe the known Cocos native extensions for every indexed UUID.
                   // Some JILI configs omit paths metadata for audio/spine UUIDs; extension
                   // probing avoids silently skipping those public client resources.
-                  const extCandidates=['.png','.webp','.jpg','.jpeg','.mp3','.ogg','.wav','.m4a','.aac','.bin','.json','.plist','.fnt','.ttf','.otf','.cconb'];
+                  const extCandidates = typeName==='cc.AudioClip' ? ['.mp3','.ogg','.wav','.m4a','.aac','.bin'] :
+                    ['cc.ImageAsset','cc.Texture2D','cc.SpriteFrame'].includes(typeName) ? ['.png','.webp','.jpg','.jpeg','.bin'] :
+                    typeName==='cc.BitmapFont' ? ['.fnt','.png','.json'] :
+                    typeName==='sp.SkeletonData' ? ['.json','.bin','.png'] :
+                    ['cc.ParticleAsset','cc.TextAsset'].includes(typeName) ? ['.json','.plist','.bin'] :
+                    ['cc.SpriteAtlas','cc.Asset','cc.Material','cc.Prefab',''].includes(typeName) ? ['.json','.plist','.bin','.cconb'] :
+                    ['.png','.webp','.jpg','.jpeg','.mp3','.ogg','.wav','.m4a','.aac','.bin','.json','.plist','.fnt','.ttf','.otf','.cconb'];
                   const probes=extCandidates.map(ext=>()=>probePublic(nativeBase+ext));
                   nativeTasks.push(...probes);
                 }
