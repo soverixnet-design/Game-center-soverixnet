@@ -64,7 +64,7 @@ jobs:
             requested.add(rel);
             try {
               const u = origin + '/' + rel;
-              const r = await fetch(u, {redirect:'follow'});
+              const r = await fetch(u, {redirect:'follow',signal:AbortSignal.timeout(10000)});
               if (!r.ok) { records.push({path:rel,status:r.status,saved:false,reason:'public-url-not-found'}); return; }
               const final = new URL(r.url);
               if (final.hostname !== host || final.search || final.hash) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
@@ -151,10 +151,12 @@ jobs:
                   if (!uuid || !/^[a-f0-9]+$/i.test(hash)) continue;
                   const base='petra/assets/'+bundle+'/native/'+uuid+'.'+hash;
                   const encodedBase='petra/assets/'+bundle+'/native/'+encodeURIComponent(uuid)+'.'+hash;
-                  for (const ext of ['png','jpg','jpeg','webp','mp3','ogg','wav','m4a','ttf','otf','bin','json','plist','cconb']) {
-                    await probePublic(base+'.'+ext);
-                    if (uuid.includes('/') || uuid.includes('+')) await probePublic(encodedBase+'.'+ext);
-                  }
+                  const probes=['png','jpg','jpeg','webp','mp3','ogg','wav','m4a','ttf','otf','bin','json','plist','cconb'].flatMap(ext => {
+                    const out=[probePublic(base+'.'+ext)];
+                    if (uuid.includes('/') || uuid.includes('+')) out.push(probePublic(encodedBase+'.'+ext));
+                    return out;
+                  });
+                  await Promise.all(probes);
                 }
                 // Explicitly listed pack identifiers may have their own versioned import file.
                 for (const pack of Object.keys(cfg.packs||{})) {
