@@ -1,0 +1,54 @@
+{
+  "catalogue_id": 263,
+  "catalogue_title": "The Pig House",
+  "trial_url": "https://jiligames.com/PlusTrial/263/en-US",
+  "page_title": "ThePigHouse",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 5,
+  "captured_bytes": 311444,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tph/JILI_NEW.ecdc2.png",
+      "content_type": "image/png",
+      "bytes": 242584,
+      "sha256": "34a9831751ff2e865bab71b2a0587a30f452b2fd0bf89aa1367e607d93d592a6",
+      "repository_path": "recovery/trial-captures/263/casino-wbgame.jiligames.com/tph/JILI_NEW.ecdc2.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tph/TaDa_Logo_APNG_s.19933.png",
+      "content_type": "image/png",
+      "bytes": 41805,
+      "sha256": "8fc93044e3c002244c71fd36d3b1fcc5ac189e671e9e12b295db8fefeadcc8e1",
+      "repository_path": "recovery/trial-captures/263/casino-wbgame.jiligames.com/tph/TaDa_Logo_APNG_s.19933.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tph/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/trial-captures/263/casino-wbgame.jiligames.com/tph/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tph/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/trial-captures/263/casino-wbgame.jiligames.com/tph/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/tph/src/import-map.8a37c.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "53c65751445040ae3210ac940cd6af21e909c29cad81e611a9a348d7eca719ef",
+      "repository_path": "recovery/trial-captures/263/casino-wbgame.jiligames.com/tph/src/import-map.8a37c.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
