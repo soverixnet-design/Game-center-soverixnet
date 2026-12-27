@@ -160,7 +160,7 @@ jobs:
                     if (bytes.length===15) fullUuid=compact.slice(0,2)+bytes.toString('hex');
                   }
                   if (fullUuid.length===32) fullUuid=fullUuid.slice(0,8)+'-'+fullUuid.slice(8,12)+'-'+fullUuid.slice(12,16)+'-'+fullUuid.slice(16,20)+'-'+fullUuid.slice(20);
-                  const nativeDir='petra/assets/'+bundle+'/native/'+fullUuid.slice(0,2)+'/'+fullUuid+'.'+hash+'/';
+                  const nativeBase='petra/assets/'+bundle+'/native/'+fullUuid.slice(0,2)+'/'+fullUuid+'.'+hash;
                   const pathType=cfg.paths?.[String(idx)]?.[1];
                   const typeName=cfg.types?.[pathType]||'';
                   const extCandidates=typeName==='cc.AudioClip'?['.mp3','.ogg','.wav','.m4a','.bin']:
@@ -169,7 +169,7 @@ jobs:
                     typeName==='cc.SpriteAtlas'?['.plist','.png','.bin']:
                     typeName==='sp.SkeletonData'?['.json','.bin','.png']:
                     ['.bin','.png','.jpg','.webp','.json','.cconb'];
-                  const probes=extCandidates.map(ext=>()=>probePublic(nativeDir+fullUuid+ext));
+                  const probes=extCandidates.map(ext=>()=>probePublic(nativeBase+ext));
                   nativeTasks.push(...probes);
                 }
                 // Explicitly listed pack identifiers may have their own versioned import file.
