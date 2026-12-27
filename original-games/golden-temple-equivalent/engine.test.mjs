@@ -1,8 +1,11 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import {playRound,makeGrid,createRng} from "./engine.mjs";
+import {playRound,makeGrid,createRng,evaluateGrid} from "./engine.mjs";
 test("grid has six columns and requested row count",()=>{const g=makeGrid(4,createRng(1));assert.equal(g.length,6);assert.ok(g.every(c=>c.length===4));});
 test("round output is bounded and has valid board",()=>{const r=playRound({bet:10,rng:createRng(42)});assert.ok(r.rows>=3&&r.rows<=6);assert.equal(r.grid.length,6);assert.ok(r.totalWin>=0);});
-test("invalid bet rejected",()=>{assert.throws(()=>playRound({bet:0}),/Invalid bet/);});
-test("max ways is reported only at 6 rows",()=>{const r=playRound({bet:1,rows:6,rng:createRng(7)});assert.equal(r.waysAtMax,46656);});
+test("invalid bet and grid dimensions rejected",()=>{assert.throws(()=>playRound({bet:0}),/Invalid bet/);assert.throws(()=>makeGrid(2),/Rows must/);});
+test("ways payout and winning cells are calculated across consecutive columns",()=>{const g=Array.from({length:6},()=>["gem","gem","stone"]);const r=evaluateGrid(g,10);assert.equal(r.wins[0].columns,6);assert.equal(r.wins[0].ways,64);assert.equal(r.payout,102.4);assert.equal(r.winningCells.length,12);});
+test("no win if first three columns do not match",()=>{const g=[["gem"],["ruby"],["gem"],["gem"],["gem"],["gem"]];assert.equal(evaluateGrid(g,10).wins.length,0);});
 test("free-spin rounds use multiplier and do not award another batch",()=>{const r=playRound({bet:1,rows:6,freeSpins:3,rng:createRng(123)});assert.equal(r.freeSpinMultiplier,2);assert.equal(r.freeSpinsAwarded,0);});
+test("max ways is reported only at 6 rows",()=>{const r=playRound({bet:1,rows:6,rng:createRng(7)});assert.equal(r.waysAtMax,46656);});
+test("cascade limit is enforced",()=>{assert.throws(()=>playRound({bet:1,maxCascades:99}),/cascade limit/);});
