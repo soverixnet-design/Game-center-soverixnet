@@ -91,3 +91,8 @@ The package metrics above were superseded by the current machine-generated statu
 - The local client boot and Game.scene load remain verified; **actual gameplay, complete shared-bundle assets, standalone operation, and provider-authorized launch remain unverified**.
 
 A retry of the public unauthenticated shared-bundle import workflow was queued by commit `974129e6bbd159794e18a3f52e1fd4a23bf6f734`; no corresponding Actions run was visible at the time of this reconciliation. Do not count that retry as completed.
+
+
+## Public font binaries added — 2026-12-27
+
+The public font capture workflow completed successfully and verified both font binaries for this game: `bahnschrift.ttf` (371,380 bytes, SHA-256 `bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd`) and `MyriadProBold.ttf` (96,484 bytes, SHA-256 `ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160`). Both are saved under `recovered-native/`. These add two verified client assets; they do not verify gameplay or provider server logic.
