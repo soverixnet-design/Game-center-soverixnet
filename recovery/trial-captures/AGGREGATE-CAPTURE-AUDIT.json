@@ -1,0 +1,2560 @@
+{
+  "generated_at": "2026-12-27T11:21:59.442306+00:00",
+  "scope": "JILI public catalogue static capture audit only",
+  "catalogue_entries": 276,
+  "unique_catalogue_ids": 276,
+  "expected_trial_routes": 251,
+  "batch_reports_found": 251,
+  "per_game_reports_found": 251,
+  "catalogue_only_entries": 25,
+  "prior_partial_recovery_entries": 6,
+  "captured_games_with_one_or_more_files": 250,
+  "zero_file_games": [
+    {
+      "slot": 129,
+      "catalogue_id": 5,
+      "title": "Hot Chilli",
+      "files": 0,
+      "bytes": 0,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    }
+  ],
+  "games_with_capture_errors": [],
+  "total_static_files": 944,
+  "total_captured_bytes": 9690887,
+  "total_capture_errors": 0,
+  "unique_asset_sha256_count": 112,
+  "reused_asset_hash_count": 55,
+  "file_extension_counts": {
+    ".css": 235,
+    ".gif": 2,
+    ".jpg": 1,
+    ".js": 415,
+    ".json": 246,
+    ".png": 45
+  },
+  "missing_reports": [],
+  "complete_packages_verified": 0,
+  "authorized_launch_integrations_verified": 0,
+  "gameplay_verified": 0,
+  "limitations": [
+    "This audit aggregates anonymous public HTML/CSS-referenced static captures only.",
+    "Runtime-loaded assets, private resources, server-side components, and authorization-dependent launch flows are not established.",
+    "A capture report or non-empty asset list does not prove a complete package or playable game.",
+    "No gameplay actions, betting, login, private API calls, or access-control bypasses were performed."
+  ],
+  "games": [
+    {
+      "slot": 0,
+      "catalogue_id": 794,
+      "title": "Chicken Dash Jackpot",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 1,
+      "catalogue_id": 737,
+      "title": "Jackpot Football",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 2,
+      "catalogue_id": 731,
+      "title": "Plinko Football",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 3,
+      "catalogue_id": 719,
+      "title": "Grand Golden Treasure",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 4,
+      "catalogue_id": 709,
+      "title": "Lucky Caramelo",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 5,
+      "catalogue_id": 705,
+      "title": "Storm of Seth 2",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 6,
+      "catalogue_id": 695,
+      "title": "Cash balloon",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 7,
+      "catalogue_id": 652,
+      "title": "Speed Andar Bahar",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 8,
+      "catalogue_id": 636,
+      "title": "Joker Coins Expanded",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 9,
+      "catalogue_id": 635,
+      "title": "Joker's Fortune",
+      "files": 5,
+      "bytes": 311444,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 10,
+      "catalogue_id": 621,
+      "title": "Crown of Fortune",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 11,
+      "catalogue_id": 595,
+      "title": "Dice & Drop",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 12,
+      "catalogue_id": 540,
+      "title": "Fortune Gems 500",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 13,
+      "catalogue_id": 539,
+      "title": "Super Ace SPEED",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 14,
+      "catalogue_id": 515,
+      "title": "Thor Dice",
+      "files": 4,
+      "bytes": 44906,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 15,
+      "catalogue_id": 448,
+      "title": "Rapid Gems 777",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 16,
+      "catalogue_id": 813,
+      "title": "Crash Cricket Legend",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 17,
+      "catalogue_id": 812,
+      "title": "Fortune Gems Legend",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 18,
+      "catalogue_id": 786,
+      "title": "Football Golden Cup",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 19,
+      "catalogue_id": 665,
+      "title": "Mines football",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 20,
+      "catalogue_id": 664,
+      "title": "Lucky Jaguar 500",
+      "files": 3,
+      "bytes": 27055,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 21,
+      "catalogue_id": 662,
+      "title": "Crash Trader",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 22,
+      "catalogue_id": 653,
+      "title": "Crash Fruit",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 23,
+      "catalogue_id": 624,
+      "title": "Lucky Roulette",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 24,
+      "catalogue_id": 623,
+      "title": "Coin of Lightning",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 25,
+      "catalogue_id": 613,
+      "title": "Mines Cricket",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 26,
+      "catalogue_id": 598,
+      "title": "Lucky Macaw",
+      "files": 3,
+      "bytes": 27055,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 27,
+      "catalogue_id": 597,
+      "title": "Supernova",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 28,
+      "catalogue_id": 594,
+      "title": "Fortune Hook Boom",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 29,
+      "catalogue_id": 593,
+      "title": "Devil Fire Twins",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 30,
+      "catalogue_id": 591,
+      "title": "100 Blazing Clover",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 31,
+      "catalogue_id": 590,
+      "title": "Clover Coins 4x4",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 32,
+      "catalogue_id": 589,
+      "title": "40 Sparkling Crown",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 33,
+      "catalogue_id": 588,
+      "title": "3 Super Ace",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 34,
+      "catalogue_id": 524,
+      "title": "Big Small Casino Royale",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 35,
+      "catalogue_id": 573,
+      "title": "Fortune Coins 2",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 36,
+      "catalogue_id": 474,
+      "title": "Amar Akbar Anthony",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 37,
+      "catalogue_id": 626,
+      "title": "Golden Treasure Lightning",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 38,
+      "catalogue_id": 545,
+      "title": "Clover Coins 3x3",
+      "files": 3,
+      "bytes": 27055,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 39,
+      "catalogue_id": 645,
+      "title": "Cash Stack",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 40,
+      "catalogue_id": 633,
+      "title": "Gallina Fortunata",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 41,
+      "catalogue_id": 571,
+      "title": "Royal Quest",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 42,
+      "catalogue_id": 505,
+      "title": "3 Witch's Lamp",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 43,
+      "catalogue_id": 698,
+      "title": "Frog Dash",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 44,
+      "catalogue_id": 586,
+      "title": "Party Ape",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 45,
+      "catalogue_id": 536,
+      "title": "Lucky Jaguar 2",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 46,
+      "catalogue_id": 526,
+      "title": "10 Sparkling Crown",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 47,
+      "catalogue_id": 541,
+      "title": "Money Pot DELUXE",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 48,
+      "catalogue_id": 495,
+      "title": "Boxing King Title Match",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 49,
+      "catalogue_id": 529,
+      "title": "Joker Coins",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 50,
+      "catalogue_id": 736,
+      "title": "Jackpot Fishing 2",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 51,
+      "catalogue_id": 690,
+      "title": "Chicken Dash",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 52,
+      "catalogue_id": 605,
+      "title": "Jackpot Joker FEVER",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 53,
+      "catalogue_id": 551,
+      "title": "Plinko of Mine",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 54,
+      "catalogue_id": 512,
+      "title": "Crash Puck",
+      "files": 4,
+      "bytes": 46833,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 55,
+      "catalogue_id": 408,
+      "title": "Safari King",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 56,
+      "catalogue_id": 542,
+      "title": "Super Ace 2",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 57,
+      "catalogue_id": 424,
+      "title": "Golden Empire 2",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 58,
+      "catalogue_id": 394,
+      "title": "Sweet Magic",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 59,
+      "catalogue_id": 554,
+      "title": "Golden Treasure",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 60,
+      "catalogue_id": 479,
+      "title": "Color Game",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 61,
+      "catalogue_id": 409,
+      "title": "Super Ace Joker",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 62,
+      "catalogue_id": 327,
+      "title": "Domino Go",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 63,
+      "catalogue_id": 274,
+      "title": "Keno Extra Bet",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 64,
+      "catalogue_id": 273,
+      "title": "Keno Super Chance",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 65,
+      "catalogue_id": 517,
+      "title": "Roma X Deluxe",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 66,
+      "catalogue_id": 307,
+      "title": "Treasure Quest",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 67,
+      "catalogue_id": 441,
+      "title": "Fortune Gems Scratch",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 68,
+      "catalogue_id": 442,
+      "title": "Go For Champion",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 69,
+      "catalogue_id": 378,
+      "title": "Golden Bank 2",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 70,
+      "catalogue_id": 422,
+      "title": "Fruity Wheel",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 71,
+      "catalogue_id": 421,
+      "title": "Lucky Jaguar",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 72,
+      "catalogue_id": 404,
+      "title": "Ultimate Texas Hold'em",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 73,
+      "catalogue_id": 436,
+      "title": "Fortune Roulette",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 74,
+      "catalogue_id": 374,
+      "title": "Lucky Doggy",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 75,
+      "catalogue_id": 376,
+      "title": "Shōgun",
+      "files": 3,
+      "bytes": 27055,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 76,
+      "catalogue_id": 462,
+      "title": "Cricket Roulette",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 77,
+      "catalogue_id": 379,
+      "title": "Money Pot",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 78,
+      "catalogue_id": 372,
+      "title": "3 Pot Dragons",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 79,
+      "catalogue_id": 324,
+      "title": "Nightfall Hunting",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 80,
+      "catalogue_id": 305,
+      "title": "Super E-Sabong",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 81,
+      "catalogue_id": 427,
+      "title": "Thai Hilo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 82,
+      "catalogue_id": 272,
+      "title": "Keno Bonus Number",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 83,
+      "catalogue_id": 400,
+      "title": "3 Lucky Piggy",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 84,
+      "catalogue_id": 375,
+      "title": "Poseidon",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 85,
+      "catalogue_id": 469,
+      "title": "Crash Cricket",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 86,
+      "catalogue_id": 440,
+      "title": "Boxing Extravaganza",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 87,
+      "catalogue_id": 397,
+      "title": "Jhandi Munda",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 88,
+      "catalogue_id": 439,
+      "title": "Super Ace Scratch",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 89,
+      "catalogue_id": 264,
+      "title": "Egypt's Glow",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 90,
+      "catalogue_id": 240,
+      "title": "Party Star",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 91,
+      "catalogue_id": 464,
+      "title": "Fortune King Jackpot",
+      "files": 4,
+      "bytes": 21921,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 92,
+      "catalogue_id": 403,
+      "title": "Super Ace Deluxe",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 93,
+      "catalogue_id": 389,
+      "title": "Fish Prawn Crab",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 94,
+      "catalogue_id": 302,
+      "title": "Money Coming Expand Bets",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 95,
+      "catalogue_id": 180,
+      "title": "Legacy of Egypt",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 96,
+      "catalogue_id": 420,
+      "title": "Crazy Hunter 2",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 97,
+      "catalogue_id": 407,
+      "title": "Crash Goal",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 98,
+      "catalogue_id": 263,
+      "title": "The Pig House",
+      "files": 5,
+      "bytes": 311444,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 99,
+      "catalogue_id": 262,
+      "title": "Speed Baccarat",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 100,
+      "catalogue_id": 299,
+      "title": "Witches Night",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 101,
+      "catalogue_id": 399,
+      "title": "3 Coin Treasures",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 102,
+      "catalogue_id": 300,
+      "title": "Fortune Gems 3",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 103,
+      "catalogue_id": 301,
+      "title": "Jackpot Joker",
+      "files": 5,
+      "bytes": 311213,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 104,
+      "catalogue_id": 252,
+      "title": "Zeus",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 105,
+      "catalogue_id": 258,
+      "title": "Devil Fire 2",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 106,
+      "catalogue_id": 171,
+      "title": "Sin City",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 107,
+      "catalogue_id": 49,
+      "title": "Super Ace",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 108,
+      "catalogue_id": 223,
+      "title": "Fortune Gems 2",
+      "files": 3,
+      "bytes": 27055,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 109,
+      "catalogue_id": 229,
+      "title": "Mines",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 110,
+      "catalogue_id": 197,
+      "title": "Color Game",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 111,
+      "catalogue_id": 103,
+      "title": "Golden Empire",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 112,
+      "catalogue_id": 289,
+      "title": "Ocean King Jackpot",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 113,
+      "catalogue_id": 115,
+      "title": "Agent Ace",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 114,
+      "catalogue_id": 32,
+      "title": "Jackpot Fishing",
+      "files": 4,
+      "bytes": 15095,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 115,
+      "catalogue_id": 261,
+      "title": "Crash Bonus",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 116,
+      "catalogue_id": 195,
+      "title": "Pearls of Bingo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 117,
+      "catalogue_id": 74,
+      "title": "Mega Fishing",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 118,
+      "catalogue_id": 112,
+      "title": "Journey West M",
+      "files": 20,
+      "bytes": 885865,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 119,
+      "catalogue_id": 118,
+      "title": "Big Small",
+      "files": 20,
+      "bytes": 622408,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 120,
+      "catalogue_id": 199,
+      "title": "Tongits Go",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 121,
+      "catalogue_id": 208,
+      "title": "Trial of Phoenix",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 122,
+      "catalogue_id": 228,
+      "title": "Arena Fighter",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 123,
+      "catalogue_id": 226,
+      "title": "Witches Night",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 124,
+      "catalogue_id": 214,
+      "title": "King Arthur",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 125,
+      "catalogue_id": 239,
+      "title": "Dabanggg",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 126,
+      "catalogue_id": 238,
+      "title": "Bangla Beauty",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 127,
+      "catalogue_id": 225,
+      "title": "Cricket King 18",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 128,
+      "catalogue_id": 9,
+      "title": "War Of Dragons",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 129,
+      "catalogue_id": 5,
+      "title": "Hot Chilli",
+      "files": 0,
+      "bytes": 0,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 130,
+      "catalogue_id": 1,
+      "title": "Royal Fishing",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 131,
+      "catalogue_id": 297,
+      "title": "Jogo Do Bicho",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 132,
+      "catalogue_id": 209,
+      "title": "Aztec Priestess",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 133,
+      "catalogue_id": 303,
+      "title": "Fortune Monkey",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 134,
+      "catalogue_id": 211,
+      "title": "Pusoy Go",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 135,
+      "catalogue_id": 221,
+      "title": "MINI FLUSH",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 136,
+      "catalogue_id": 163,
+      "title": "Ludo Quick",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 137,
+      "catalogue_id": 193,
+      "title": "Devil Fire",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 138,
+      "catalogue_id": 217,
+      "title": "Magic Lamp Bingo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 139,
+      "catalogue_id": 191,
+      "title": "Golden Temple",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 140,
+      "catalogue_id": 204,
+      "title": "Color Prediction",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 141,
+      "catalogue_id": 220,
+      "title": "Blackjack Lucky Ladies",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 142,
+      "catalogue_id": 242,
+      "title": "Plinko",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 143,
+      "catalogue_id": 216,
+      "title": "Candyland Bingo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 144,
+      "catalogue_id": 172,
+      "title": "Elf Bingo",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 145,
+      "catalogue_id": 219,
+      "title": "Blackjack",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 146,
+      "catalogue_id": 241,
+      "title": "Keno",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 147,
+      "catalogue_id": 198,
+      "title": "Sweet land",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 148,
+      "catalogue_id": 164,
+      "title": "Pirate Queen",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 149,
+      "catalogue_id": 254,
+      "title": "Mines Gold",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 150,
+      "catalogue_id": 236,
+      "title": "Wheel",
+      "files": 4,
+      "bytes": 1446502,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 151,
+      "catalogue_id": 235,
+      "title": "Limbo",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 152,
+      "catalogue_id": 224,
+      "title": "Go Rush",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 153,
+      "catalogue_id": 232,
+      "title": "Tower",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 154,
+      "catalogue_id": 233,
+      "title": "HILO",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 155,
+      "catalogue_id": 161,
+      "title": "TeenPatti 20-20",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 156,
+      "catalogue_id": 181,
+      "title": "WILD ACE",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 157,
+      "catalogue_id": 231,
+      "title": "Caribbean Stud Poker",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 158,
+      "catalogue_id": 176,
+      "title": "Master Tiger",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 159,
+      "catalogue_id": 212,
+      "title": "Dinosaur Tycoon II",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 160,
+      "catalogue_id": 183,
+      "title": "GOLDEN JOKER",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 161,
+      "catalogue_id": 77,
+      "title": "Boxing King",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 162,
+      "catalogue_id": 114,
+      "title": "European Roulette",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 163,
+      "catalogue_id": 177,
+      "title": "BINGO ADVENTURE",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 164,
+      "catalogue_id": 173,
+      "title": "West Hunter Bingo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 165,
+      "catalogue_id": 182,
+      "title": "GOLDEN LAND",
+      "files": 4,
+      "bytes": 27905,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 166,
+      "catalogue_id": 145,
+      "title": "Neko Fortune",
+      "files": 3,
+      "bytes": 27055,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 167,
+      "catalogue_id": 146,
+      "title": "World Cup",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 168,
+      "catalogue_id": 166,
+      "title": "WILD RACER",
+      "files": 5,
+      "bytes": 311213,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 169,
+      "catalogue_id": 200,
+      "title": "PAPPU",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 170,
+      "catalogue_id": 160,
+      "title": "Callbreak Quick",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 171,
+      "catalogue_id": 178,
+      "title": "GO GOAL BINGO",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 172,
+      "catalogue_id": 100,
+      "title": "Super Rich",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 173,
+      "catalogue_id": 142,
+      "title": "Bonus Hunter",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 174,
+      "catalogue_id": 136,
+      "title": "SAMBA",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 175,
+      "catalogue_id": 144,
+      "title": "JILI CAISHEN",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 176,
+      "catalogue_id": 72,
+      "title": "Teen Patti",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 177,
+      "catalogue_id": 179,
+      "title": "win drop",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 178,
+      "catalogue_id": 150,
+      "title": "Lucky Bingo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 179,
+      "catalogue_id": 135,
+      "title": "Mayan Empire",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 180,
+      "catalogue_id": 46,
+      "title": "Dragon Treasure",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 181,
+      "catalogue_id": 132,
+      "title": "Pool Rummy",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 182,
+      "catalogue_id": 38,
+      "title": "Fengshen",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 183,
+      "catalogue_id": 174,
+      "title": "Jackpot Bingo",
+      "files": 3,
+      "bytes": 38439,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 184,
+      "catalogue_id": 130,
+      "title": "Thor X",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 185,
+      "catalogue_id": 230,
+      "title": "Cricket Sah 75",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 186,
+      "catalogue_id": 126,
+      "title": "Bone Fortune",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 187,
+      "catalogue_id": 108,
+      "title": "Magic Lamp",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 188,
+      "catalogue_id": 148,
+      "title": "Bingo Carnaval",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 189,
+      "catalogue_id": 40,
+      "title": "Crazy FaFaFa",
+      "files": 3,
+      "bytes": 18772,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 190,
+      "catalogue_id": 42,
+      "title": "Dinosaur Tycoon",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 191,
+      "catalogue_id": 101,
+      "title": "MEDUSA",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 192,
+      "catalogue_id": 92,
+      "title": "Crazy Hunter",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 193,
+      "catalogue_id": 87,
+      "title": "Book of Gold",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 194,
+      "catalogue_id": 16,
+      "title": "Jungle King",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 195,
+      "catalogue_id": 139,
+      "title": "Fortune Bingo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 196,
+      "catalogue_id": 149,
+      "title": "CALACA BINGO",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 197,
+      "catalogue_id": 4,
+      "title": "God Of Martial",
+      "files": 3,
+      "bytes": 27055,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 198,
+      "catalogue_id": 153,
+      "title": "Crazy Pusher",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 199,
+      "catalogue_id": 35,
+      "title": "Crazy 777",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 200,
+      "catalogue_id": 137,
+      "title": "Gold Rush",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 201,
+      "catalogue_id": 125,
+      "title": "Sic Bo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 202,
+      "catalogue_id": 124,
+      "title": "7 up 7 down",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 203,
+      "catalogue_id": 36,
+      "title": "Bao boon chin",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 204,
+      "catalogue_id": 110,
+      "title": "Ali Baba",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 205,
+      "catalogue_id": 147,
+      "title": "Bingo Empire",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 206,
+      "catalogue_id": 109,
+      "title": "Fortune Gems",
+      "files": 5,
+      "bytes": 311213,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 207,
+      "catalogue_id": 151,
+      "title": "Super Bingo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 208,
+      "catalogue_id": 134,
+      "title": "Mega Ace",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 209,
+      "catalogue_id": 45,
+      "title": "Golden Bank",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 210,
+      "catalogue_id": 116,
+      "title": "Happy Taxi",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 211,
+      "catalogue_id": 76,
+      "title": "Party Night",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 212,
+      "catalogue_id": 111,
+      "title": "Number King",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 213,
+      "catalogue_id": 113,
+      "title": "POKER KING",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 214,
+      "catalogue_id": 102,
+      "title": "ROMA X",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 215,
+      "catalogue_id": 71,
+      "title": "Boom Legend",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 216,
+      "catalogue_id": 82,
+      "title": "Happy Fishing",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 217,
+      "catalogue_id": 159,
+      "title": "TeenPatti Joker",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 218,
+      "catalogue_id": 51,
+      "title": "Money Coming",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 219,
+      "catalogue_id": 152,
+      "title": "Baccarat",
+      "files": 4,
+      "bytes": 21921,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 220,
+      "catalogue_id": 60,
+      "title": "Dragon Fortune",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 221,
+      "catalogue_id": 122,
+      "title": "iRich Bingo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 222,
+      "catalogue_id": 30,
+      "title": "Bubble Beauty",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 223,
+      "catalogue_id": 106,
+      "title": "TWIN WINS",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 224,
+      "catalogue_id": 119,
+      "title": "All-Star Fishing",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 225,
+      "catalogue_id": 20,
+      "title": "Bombing Fish",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 226,
+      "catalogue_id": 17,
+      "title": "Shanghai Beauty",
+      "files": 3,
+      "bytes": 18772,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 227,
+      "catalogue_id": 143,
+      "title": "Bonus Bingo",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 228,
+      "catalogue_id": 58,
+      "title": "Golden Queen",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 229,
+      "catalogue_id": 85,
+      "title": "Pharaoh Treasure",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 230,
+      "catalogue_id": 2,
+      "title": "Chin Shi Huang",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 231,
+      "catalogue_id": 33,
+      "title": "Fortune Pig",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 232,
+      "catalogue_id": 27,
+      "title": "Speed 777",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 233,
+      "catalogue_id": 48,
+      "title": "Lucky Goldbricks",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 234,
+      "catalogue_id": 123,
+      "title": "Dragon & Tiger",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 235,
+      "catalogue_id": 91,
+      "title": "Lucky Coming",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 236,
+      "catalogue_id": 21,
+      "title": "FA FA FA",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 237,
+      "catalogue_id": 43,
+      "title": "XIYANGYANG",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 238,
+      "catalogue_id": 23,
+      "title": "Candy Baby",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 239,
+      "catalogue_id": 37,
+      "title": "Night City",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 240,
+      "catalogue_id": 26,
+      "title": "Hawaii Beauty",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 241,
+      "catalogue_id": 13,
+      "title": "Lucky Ball",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 242,
+      "catalogue_id": 14,
+      "title": "HYPER BURST",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 243,
+      "catalogue_id": 6,
+      "title": "Fortune tree",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 244,
+      "catalogue_id": 44,
+      "title": "DIAMOND PARTY",
+      "files": 4,
+      "bytes": 19994,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 245,
+      "catalogue_id": 78,
+      "title": "SECRET TREASURE",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 246,
+      "catalogue_id": 75,
+      "title": "AK47",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 247,
+      "catalogue_id": 79,
+      "title": "ANDAR BAHAR",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 248,
+      "catalogue_id": 253,
+      "title": "Video Poker",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 249,
+      "catalogue_id": 94,
+      "title": "Rummy",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    },
+    {
+      "slot": 250,
+      "catalogue_id": 127,
+      "title": "Callbreak",
+      "files": 3,
+      "bytes": 13527,
+      "errors": 0,
+      "complete_package_verified": false,
+      "gameplay_verified": false
+    }
+  ]
+}
