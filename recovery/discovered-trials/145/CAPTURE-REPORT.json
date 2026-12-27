@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 145,
+  "title": "Neko Fortune",
+  "trial_url": "https://jiligames.com/PlusTrial/145/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/ln/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 49136,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ln/",
+      "content_type": "text/html",
+      "bytes": 22081,
+      "sha256": "d81263549eae670b0c02830dc6f83f101e69606479ce55166bae3c5e28e190fa",
+      "repository_path": "recovery/discovered-trials/145/casino-wbgame.jiligames.com/ln/.html.__q_404f6701"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ln/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/145/casino-wbgame.jiligames.com/ln/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ln/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/145/casino-wbgame.jiligames.com/ln/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ln/src/import-map.b8e49.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "98c9a782027f74c9f260839356b368b5c0c35c013d0a9c14fca8eeeb603b0b7d",
+      "repository_path": "recovery/discovered-trials/145/casino-wbgame.jiligames.com/ln/src/import-map.b8e49.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
