@@ -140,7 +140,8 @@ jobs:
                 for (let i=0;i+1<versions.length;i+=2) {
                   const idx=Number(versions[i]), uuid=cfg.uuids[idx], hash=String(versions[i+1]);
                   if (uuid && /^[a-zA-Z0-9+/=_-]+$/.test(uuid) && /^[a-f0-9]+$/i.test(hash)) {
-                    await probePublic('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+uuid+'.'+hash+'.json');\n                    if (uuid.includes('/') || uuid.includes('+')) await probePublic('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+encodeURIComponent(uuid)+'.'+hash+'.json');
+                    await probePublic('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+uuid+'.'+hash+'.json');
+                    if (uuid.includes('/') || uuid.includes('+')) await probePublic('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+encodeURIComponent(uuid)+'.'+hash+'.json');
                   }
                 }
                 // Probe versioned native files using the extensions used by Cocos web bundles.
@@ -148,9 +149,11 @@ jobs:
                 for (let i=0;i+1<native.length;i+=2) {
                   const idx=Number(native[i]), uuid=cfg.uuids[idx], hash=String(native[i+1]);
                   if (!uuid || !/^[a-f0-9]+$/i.test(hash)) continue;
-                  const base='petra/assets/'+bundle+'/native/'+uuid+'.'+hash;\n                  const encodedBase='petra/assets/'+bundle+'/native/'+encodeURIComponent(uuid)+'.'+hash;
+                  const base='petra/assets/'+bundle+'/native/'+uuid+'.'+hash;
+                  const encodedBase='petra/assets/'+bundle+'/native/'+encodeURIComponent(uuid)+'.'+hash;
                   for (const ext of ['png','jpg','jpeg','webp','mp3','ogg','wav','m4a','ttf','otf','bin','json','plist','cconb']) {
-                    await probePublic(base+'.'+ext);\n                    if (uuid.includes('/') || uuid.includes('+')) await probePublic(encodedBase+'.'+ext);
+                    await probePublic(base+'.'+ext);
+                    if (uuid.includes('/') || uuid.includes('+')) await probePublic(encodedBase+'.'+ext);
                   }
                 }
                 // Explicitly listed pack identifiers may have their own versioned import file.
