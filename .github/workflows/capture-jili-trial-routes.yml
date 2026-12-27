@@ -40,10 +40,10 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: jili-capture-slot-179-win-drop
+          name: jili-capture-slot-179-lucky-bingo
           path: |
-            recovery/trial-captures/179/**
-            !recovery/trial-captures/179/CAPTURE-REPORT.json
+            recovery/trial-captures/150/**
+            !recovery/trial-captures/150/CAPTURE-REPORT.json
           if-no-files-found: ignore
           retention-days: 14
   commit:
@@ -61,16 +61,16 @@ jobs:
         uses: actions/download-artifact@v4
         continue-on-error: true
         with:
-          name: jili-capture-slot-179-win-drop
-          path: recovery/trial-captures/179
+          name: jili-capture-slot-179-lucky-bingo
+          path: recovery/trial-captures/150
       - name: Commit recovered game files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recovery/trial-captures/179/
+          git add recovery/trial-captures/150/
           if git diff --cached --quiet; then
             echo "No game files available from this run."
           else
-            git commit -m "Capture win drop public static assets"
+            git commit -m "Capture Lucky Bingo public static assets"
             git push origin HEAD:jili-catalog-inventory
           fi
