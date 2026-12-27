@@ -144,3 +144,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Audit workflow trigger: rerun aggregation after workflow registration.
