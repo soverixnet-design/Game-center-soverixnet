@@ -82,17 +82,28 @@ jobs:
             try {
               // Fetch from the live authorized trial page so same-origin session cookies are
               // honored, but persist only the static path and response bytes (never the launch URL).
+              let status = 0, mime = '', body = null;
               const response = await context.request.get(origin + '/' + rel, { timeout: 30000, headers: launchFrameUrl ? { referer: launchFrameUrl } : {} });
-              const r = {status:response.status(),url:response.url(),mime:response.headers()['content-type']||''};
-              if (r.status !== 200) { records.push({path:rel,status:r.status,saved:false,reason:'authorized-trial-session-fetch-failed'}); return; }
-              const final = new URL(r.url);
-              if (final.hostname !== host || final.hash || (final.search && !(final.pathname.startsWith('/petra/assets/') || final.pathname.startsWith('/petra/cocos-js/') || final.pathname.startsWith('/petra/src/')))) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
-              const mime = (r.mime||'').split(';')[0].toLowerCase();
-              if (!/javascript|json|wasm|octet-stream|text\/bin|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) {
-                records.push({path:rel,status:r.status,mime,saved:false,reason:'unexpected-content-type'}); return;
+              status = response.status(); mime = response.headers()['content-type'] || '';
+              if (status === 200) body = await response.body();
+              // Retry exact public static path inside the authenticated same-origin trial frame.
+              if (status !== 200 && gameFrame) {
+                const browserResult = await gameFrame.evaluate(async (assetPath) => {
+                  const response = await fetch('/' + assetPath, { credentials: 'include', cache: 'no-store' });
+                  const bytes = new Uint8Array(await response.arrayBuffer());
+                  let binary = '';
+                  for (let i = 0; i < bytes.length; i += 0x8000) binary += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+                  return { status: response.status, mime: response.headers.get('content-type') || '', body: btoa(binary) };
+                }, rel);
+                status = browserResult.status; mime = browserResult.mime;
+                if (status === 200) body = Buffer.from(browserResult.body, 'base64');
               }
-              const body = await response.body();
-              save(rel,body,mime,r.status);
+              if (status !== 200 || !body) { records.push({path:rel,status,saved:false,reason:'public-static-fetch-failed'}); return; }
+              const cleanMime = (mime||'').split(';')[0].toLowerCase();
+              if (!/javascript|json|wasm|octet-stream|text\/bin|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(cleanMime)) {
+                records.push({path:rel,status,mime:cleanMime,saved:false,reason:'unexpected-content-type'}); return;
+              }
+              save(rel,body,cleanMime,status);
             } catch(e) { records.push({path:rel,saved:false,error:String(e).slice(0,240)}); }
           }
           (async () => {
