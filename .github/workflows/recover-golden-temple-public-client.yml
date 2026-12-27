@@ -64,7 +64,7 @@ jobs:
             requested.add(rel);
             try {
               const u = origin + '/' + rel;
-              const r = await fetch(u, {redirect:'follow',signal:AbortSignal.timeout(10000)});
+              const r = await fetch(u, {redirect:'follow',signal:AbortSignal.timeout(5000)});
               if (!r.ok) { records.push({path:rel,status:r.status,saved:false,reason:'public-url-not-found'}); return; }
               const final = new URL(r.url);
               if (final.hostname !== host || final.search || final.hash) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
@@ -135,6 +135,7 @@ jobs:
                   try { bundleConfigs[bundle]=JSON.parse(fs.readFileSync(path.join(root,'petra/assets',bundle,candidates[0]),'utf8')); } catch {}
                 }
               }
+              const nativeTasks=[];
               for (const [bundle,cfg] of Object.entries(bundleConfigs)) {
                 const versions=cfg.versions?.import||[];
                 for (let i=0;i+1<versions.length;i+=2) {
@@ -156,7 +157,7 @@ jobs:
                     if (uuid.includes('/') || uuid.includes('+')) out.push(probePublic(encodedBase+'.'+ext));
                     return out;
                   });
-                  await Promise.all(probes);
+                  nativeTasks.push(...probes);
                 }
                 // Explicitly listed pack identifiers may have their own versioned import file.
                 for (const pack of Object.keys(cfg.packs||{})) {
@@ -166,6 +167,7 @@ jobs:
                   if (idx>=0 && hashPair) await probePublic('petra/assets/'+bundle+'/import/'+pack.slice(0,2)+'/'+pack+'.'+hashPair+'.json');
                 }
               }
+              for (let i=0;i<nativeTasks.length;i+=40) await Promise.all(nativeTasks.slice(i,i+40));
             } catch(e) { errors.push('bundle/import/native probe '+String(e).slice(0,300)); }
             const report={
               game:'Golden Temple',catalogueId:191,clientDirectory:'/petra/',
