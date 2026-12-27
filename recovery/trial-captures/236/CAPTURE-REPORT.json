@@ -1,0 +1,46 @@
+{
+  "catalogue_id": 236,
+  "catalogue_title": "Wheel",
+  "trial_url": "https://jiligames.com/PlusTrial/236/en-US",
+  "page_title": "Wheel",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 4,
+  "captured_bytes": 1446502,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/wheel/assets/aeon-DbB-2YX2.js",
+      "content_type": "text/javascript",
+      "bytes": 924531,
+      "sha256": "396af888a4cf5307a74ede5c743d830eb2bcf802f8a67a7c93b11bde5a8b81fd",
+      "repository_path": "recovery/trial-captures/236/casino-wbgame.jiligames.com/wheel/assets/aeon-DbB-2YX2.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/wheel/wh/image/feature/LoadingPageBg.eb2b6152.jpg",
+      "content_type": "image/jpeg",
+      "bytes": 205949,
+      "sha256": "eb2b615275f23f842eaf5538d7d9480e419f655299d39df310d5953bc7cf3681",
+      "repository_path": "recovery/trial-captures/236/casino-wbgame.jiligames.com/wheel/wh/image/feature/LoadingPageBg.eb2b6152.jpg"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/wheel/wh/image/feature/logo_en.8eb29037.png",
+      "content_type": "image/png",
+      "bytes": 22390,
+      "sha256": "8eb2903732ce8a330ee6fefe644deb954a4366a439ad0a7ab9c88895bd25f02e",
+      "repository_path": "recovery/trial-captures/236/casino-wbgame.jiligames.com/wheel/wh/image/feature/logo_en.8eb29037.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/wheel/wh/image/feature/Loading_left.2113dcd4.png",
+      "content_type": "image/png",
+      "bytes": 293632,
+      "sha256": "2113dcd451751e6c3930a523bda7791574b4be62287b4552973e1295eb91f466",
+      "repository_path": "recovery/trial-captures/236/casino-wbgame.jiligames.com/wheel/wh/image/feature/Loading_left.2113dcd4.png"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
