@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 159,
+  "title": "TeenPatti Joker",
+  "trial_url": "https://jiligames.com/PlusTrial/159/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/teenpatti3/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36867,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/teenpatti3/index.html",
+      "content_type": "text/html",
+      "bytes": 23340,
+      "sha256": "20ff0a986514781be09fb6be4c2cdde57f5a4eeba339aa745c48c5082fbb9370",
+      "repository_path": "recovery/discovered-trials/159/casino-wbgame.jiligames.com/teenpatti3/index.html.__q_3b64ec66"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/teenpatti3/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/159/casino-wbgame.jiligames.com/teenpatti3/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/teenpatti3/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/159/casino-wbgame.jiligames.com/teenpatti3/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/teenpatti3/src/import-map.6a86b.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "59f5f83da9bcfd9ef7202c2aec57f7da5790880167a3bbb35ff41e54be21cefa",
+      "repository_path": "recovery/discovered-trials/159/casino-wbgame.jiligames.com/teenpatti3/src/import-map.6a86b.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

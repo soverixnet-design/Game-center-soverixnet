@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 152,
+  "title": "Baccarat",
+  "trial_url": "https://jiligames.com/PlusTrial/152/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/baccarat/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 45189,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/baccarat/index.html",
+      "content_type": "text/html",
+      "bytes": 23268,
+      "sha256": "cdd8108ba225403f60aa01555d96e0c16b0eef1a18bf33d00bc197ab03c01927",
+      "repository_path": "recovery/discovered-trials/152/casino-wbgame.jiligames.com/baccarat/index.html.__q_7b81d75a"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/baccarat/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/152/casino-wbgame.jiligames.com/baccarat/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/baccarat/src/polyfills.bundle.43263.js",
+      "content_type": "text/javascript",
+      "bytes": 8394,
+      "sha256": "cb588d11797e0ca56123d979812db39c8b38dd01c5a6761b2aa5f79cb1d4c701",
+      "repository_path": "recovery/discovered-trials/152/casino-wbgame.jiligames.com/baccarat/src/polyfills.bundle.43263.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/baccarat/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/152/casino-wbgame.jiligames.com/baccarat/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/baccarat/src/import-map.f8dd2.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "6e8fa7692c9d04043da30d2a1c30052d0444840434748505ed11cb567000a4a9",
+      "repository_path": "recovery/discovered-trials/152/casino-wbgame.jiligames.com/baccarat/src/import-map.f8dd2.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 51,
+  "title": "Money Coming",
+  "trial_url": "https://jiligames.com/PlusTrial/51/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/mc/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 47172,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mc/",
+      "content_type": "text/html",
+      "bytes": 18895,
+      "sha256": "55f935ff6a566b3ab3af8fcd850a80f247e3dcfefee91c013f07cef512e85607",
+      "repository_path": "recovery/discovered-trials/51/casino-wbgame.jiligames.com/mc/.html.__q_e13b5a1c"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mc/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/51/casino-wbgame.jiligames.com/mc/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mc/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/51/casino-wbgame.jiligames.com/mc/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mc/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/51/casino-wbgame.jiligames.com/mc/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/mc/src/import-map.03acf.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "30aa4e57773393fa31d14a02f4bcbb1458ac874cf3149895bbb4868afb1db315",
+      "repository_path": "recovery/discovered-trials/51/casino-wbgame.jiligames.com/mc/src/import-map.03acf.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
