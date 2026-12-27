@@ -74,7 +74,7 @@ jobs:
               const r = {status:response.status(),url:response.url(),mime:response.headers()['content-type']||''};
               if (r.status !== 200) { records.push({path:rel,status:r.status,saved:false,reason:'authorized-trial-session-fetch-failed'}); return; }
               const final = new URL(r.url);
-              if (final.hostname !== host || final.hash || (final.search && !/^\\/petra\\/(assets|cocos-js|src)\\//.test(final.pathname))) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
+              if (final.hostname !== host || final.hash || (final.search && !(final.pathname.startsWith('/petra/assets/') || final.pathname.startsWith('/petra/cocos-js/') || final.pathname.startsWith('/petra/src/')))) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
               const mime = (r.mime||'').split(';')[0].toLowerCase();
               if (!/javascript|json|wasm|octet-stream|text\/bin|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) {
                 records.push({path:rel,status:r.status,mime,saved:false,reason:'unexpected-content-type'}); return;
