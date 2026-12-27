@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 132,
+  "title": "Pool Rummy",
+  "trial_url": "https://jiligames.com/PlusTrial/132/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/poolrummy/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36855,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/poolrummy/index.html",
+      "content_type": "text/html",
+      "bytes": 23328,
+      "sha256": "d20380d52def7bb7b3a4c707ce8f1e2fd0bd186b0d915c4ac8c16bf58dbb8e44",
+      "repository_path": "recovery/discovered-trials/132/casino-wbgame.jiligames.com/poolrummy/index.html.__q_236ad110"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/poolrummy/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/132/casino-wbgame.jiligames.com/poolrummy/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/poolrummy/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/132/casino-wbgame.jiligames.com/poolrummy/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/poolrummy/src/import-map.87ce0.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "5647883e803f9d72bd008fb996fab13ae03fae6208584a70d24190a62e31382b",
+      "repository_path": "recovery/discovered-trials/132/casino-wbgame.jiligames.com/poolrummy/src/import-map.87ce0.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
