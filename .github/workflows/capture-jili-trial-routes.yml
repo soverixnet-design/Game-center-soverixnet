@@ -67,10 +67,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recovery/trial-captures/119/
-          if git diff --cached --quiet; then
-            echo "No game files available from this run."
-          else
-            git commit -m "Capture All-Star Fishing public static assets"
-            git push origin HEAD:jili-catalog-inventory
+          echo "Downloaded artifact tree:"
+          find recovery/trial-captures/119 -type f -printf '%p (%s bytes)\n' || true
+          echo "Force-stage captured game assets (ignore rules must not discard recovery files):"
+          git add -f recovery/trial-captures/119/
+          staged_count="$(git diff --cached --name-only | wc -l)"
+          echo "Staged file count: ${staged_count}"
+          if [ "${staged_count}" -eq 0 ]; then
+            echo "::error::Artifact downloaded but no files were staged; inspect artifact layout."
+            exit 1
           fi
+          git diff --cached --stat
+          git commit -m "Capture All-Star Fishing public static assets"
+          git push origin HEAD:jili-catalog-inventory
