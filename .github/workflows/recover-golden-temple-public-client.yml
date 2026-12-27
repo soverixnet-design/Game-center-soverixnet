@@ -78,9 +78,9 @@ jobs:
               }, origin + '/' + rel);
               if (r.status !== 200) { records.push({path:rel,status:r.status,saved:false,reason:'authorized-trial-session-fetch-failed'}); return; }
               const final = new URL(r.url);
-              if (final.hostname !== host || final.hash || (final.search && !/^\\/petra\\/(assets|cocos-js|src)\\//.test(final.pathname))) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
+              if (final.hostname !== host || final.hash || (final.search && !/^\/petra\/(assets|cocos-js|src)\//.test(final.pathname))) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
               const mime = (r.mime||'').split(';')[0].toLowerCase();
-              if (!/javascript|json|wasm|octet-stream|text\\/bin|text\\/css|text\\/html|image\\/|audio\\/|font\\/|application\\/font|application\\/x-font/i.test(mime)) {
+              if (!/javascript|json|wasm|octet-stream|text\/bin|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) {
                 records.push({path:rel,status:r.status,mime,saved:false,reason:'unexpected-content-type'}); return;
               }
               const body = Buffer.from(r.base64,'base64');
@@ -183,7 +183,7 @@ jobs:
             } catch(e) { errors.push('bundle/import probe '+String(e).slice(0,300)); }
             const report={
               game:'Golden Temple',catalogueId:191,clientDirectory:'/petra/',
-              captureMethod:'Anonymous public trial response capture plus exact versioned Cocos import URL probes',
+              captureMethod:'Authorized public trial session capture plus exact versioned Cocos import URL probes',
               navigationStatus,title,bodyText:bodyText.slice(0,2000),frameEvidence,startedAt:new Date().toISOString(),
               files:records,errors:errors.slice(0,200),
               summary:{filesSaved:records.filter(x=>x.saved).length,totalBytes:total,failed:records.filter(x=>!x.saved).length},
