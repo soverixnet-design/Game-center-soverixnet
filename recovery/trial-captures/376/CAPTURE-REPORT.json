@@ -1,0 +1,38 @@
+{
+  "catalogue_id": 376,
+  "catalogue_title": "Shōgun",
+  "trial_url": "https://jiligames.com/PlusTrial/376/en-US",
+  "page_title": "",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 3,
+  "captured_bytes": 27055,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/samurai/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/trial-captures/376/casino-wbgame.jiligames.com/samurai/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/samurai/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/trial-captures/376/casino-wbgame.jiligames.com/samurai/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/samurai/src/import-map.1a22f.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "ce8527e92f2139b24826e8055ce061526e99d95af8efb1dbcd1fdcd289719362",
+      "repository_path": "recovery/trial-captures/376/casino-wbgame.jiligames.com/samurai/src/import-map.1a22f.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
