@@ -14,6 +14,11 @@ concurrency:
   cancel-in-progress: false
 jobs:
   capture:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6]
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -31,14 +36,14 @@ jobs:
           python -m playwright install --only-shell chromium
       - name: Capture public static assets sequentially
         env:
-          JILI_SHARD_INDEX: "0"
-          JILI_SHARD_COUNT: "1"
+          JILI_SHARD_INDEX: ${{ matrix.shard }}
+          JILI_SHARD_COUNT: "7"
         run: python scripts/recovery/capture_jili_trial_routes.py
       - name: Preserve partial capture even if a later step fails
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: jili-capture-all-trial-routes
+          name: jili-capture-shard-${{ matrix.shard }}
           path: recovery/trial-captures/
           if-no-files-found: ignore
           retention-days: 14
@@ -53,12 +58,13 @@ jobs:
         with:
           ref: jili-catalog-inventory
           fetch-depth: 0
-      - name: Download any completed capture artifact
+      - name: Download completed capture artifacts
         uses: actions/download-artifact@v4
         continue-on-error: true
         with:
-          name: jili-capture-all-trial-routes
+          pattern: jili-capture-shard-*
           path: recovery/trial-captures/
+          merge-multiple: true
       - name: Commit recovered files and capture reports
         run: |
           git config user.name "github-actions[bot]"
@@ -67,6 +73,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No capture files available from this run."
           else
-            git commit -m "Preserve JILI public trial asset captures"
+            git commit -m "Capture JILI public trial static assets in seven shards"
             git push origin HEAD:jili-catalog-inventory
           fi
