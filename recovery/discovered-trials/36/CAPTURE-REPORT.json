@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 36,
+  "title": "Bao boon chin",
+  "trial_url": "https://jiligames.com/PlusTrial/36/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/bbc/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 39337,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/bbc/",
+      "content_type": "text/html",
+      "bytes": 19343,
+      "sha256": "54a41edca0748851768dc0dfd9c712b7ba76ad924000f6d14da7235371c5a492",
+      "repository_path": "recovery/discovered-trials/36/casino-wbgame.jiligames.com/bbc/.html.__q_f6bb55d5"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/bbc/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/36/casino-wbgame.jiligames.com/bbc/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/bbc/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/discovered-trials/36/casino-wbgame.jiligames.com/bbc/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/bbc/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/36/casino-wbgame.jiligames.com/bbc/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/bbc/src/import-map.38f19.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "fbede5cf0eb7c89403bb47cf327ee87fe7b3ca7957672cdb608bb5c2b67325f6",
+      "repository_path": "recovery/discovered-trials/36/casino-wbgame.jiligames.com/bbc/src/import-map.38f19.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

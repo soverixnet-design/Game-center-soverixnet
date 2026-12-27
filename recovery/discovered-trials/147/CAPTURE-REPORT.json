@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 147,
+  "title": "Bingo Empire",
+  "trial_url": "https://jiligames.com/PlusTrial/147/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/147/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36729,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/147/index.html",
+      "content_type": "text/html",
+      "bytes": 23202,
+      "sha256": "1152234cfa13225ccacc5f3c49bc87e673c54db7c8a2482034e070bd350d578b",
+      "repository_path": "recovery/discovered-trials/147/casino-wbgame.jiligames.com/147/index.html.__q_6c93c59a"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/147/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/147/casino-wbgame.jiligames.com/147/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/147/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/147/casino-wbgame.jiligames.com/147/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/147/src/import-map.cfe54.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "4c774e97ce28f588a0c6ef6433107ae86511c0f3807229ff8cdda59d7fde719b",
+      "repository_path": "recovery/discovered-trials/147/casino-wbgame.jiligames.com/147/src/import-map.cfe54.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
