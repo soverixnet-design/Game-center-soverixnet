@@ -70,3 +70,5 @@ jobs:
           name: jili-731-alt-host-probe
           path: jili-731-alt-host-probe.json
           retention-days: 14
+
+# Recheck public alternate host availability — 2026-12-27.
