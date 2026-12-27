@@ -1,0 +1,52 @@
+name: Build Golden Temple Original Equivalent
+on:
+  workflow_dispatch:
+  push:
+    branches: [golden-temple-original-equivalent]
+    paths:
+      - "original-games/golden-temple-equivalent/**"
+      - ".github/workflows/build-golden-temple-equivalent.yml"
+permissions:
+  contents: read
+jobs:
+  test-package:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: original-games/golden-temple-equivalent
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Unit tests
+        run: npm test
+      - name: API and browser-client smoke test
+        run: |
+          npm start > /tmp/golden-temple.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill $SERVER_PID 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:4177/api/health >/tmp/health.json; then break; fi
+            sleep 1
+          done
+          node -e "const h=require('/tmp/health.json'); if(!h.ok) process.exit(1)"
+          curl -fsS http://127.0.0.1:4177/ | grep -q "Golden Temple"
+          curl -fsS http://127.0.0.1:4177/style.css | grep -q ".board"
+          curl -fsS -X POST -H 'content-type: application/json' -d '{"bet":10}' http://127.0.0.1:4177/api/spin >/tmp/spin.json
+          node -e "const s=require('/tmp/spin.json'); if(!s.round || typeof s.balance!=='number') process.exit(1)"
+      - name: Build source package
+        run: |
+          rm -rf data
+          cd ..
+          zip -qr ../../golden-temple-original-equivalent-v1.0.0.zip golden-temple-equivalent
+          cd golden-temple-equivalent
+          sha256sum ../../golden-temple-original-equivalent-v1.0.0.zip > PACKAGE-SHA256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: golden-temple-original-equivalent-v1.0.0
+          path: |
+            golden-temple-original-equivalent-v1.0.0.zip
+            original-games/golden-temple-equivalent/PACKAGE-SHA256.txt
+          if-no-files-found: error
+          retention-days: 30
