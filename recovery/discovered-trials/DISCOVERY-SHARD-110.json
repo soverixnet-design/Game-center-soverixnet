@@ -1,0 +1,20 @@
+{
+  "catalogue_total": 276,
+  "candidates_in_shard": 1,
+  "shard": 110,
+  "shards": 241,
+  "new_game_routes_found": 1,
+  "total_bytes": 1476680,
+  "results": [
+    {
+      "id": 236,
+      "title": "Wheel",
+      "status": 200,
+      "files": 5,
+      "bytes": 1476680,
+      "result": "public_shell_assets_captured"
+    }
+  ],
+  "complete_packages_verified": 0,
+  "gameplay_verified": 0
+}
