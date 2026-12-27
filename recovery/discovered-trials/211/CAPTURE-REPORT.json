@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 211,
+  "title": "Pusoy Go",
+  "trial_url": "https://jiligames.com/PlusTrial/211/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/pusoy/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36847,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/pusoy/index.html",
+      "content_type": "text/html",
+      "bytes": 23320,
+      "sha256": "fcb737dd942261bae942450e720b9b688c24b6a822de7e76945ccfbef3af9be7",
+      "repository_path": "recovery/discovered-trials/211/casino-wbgame.jiligames.com/pusoy/index.html.__q_a19c3a50"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/pusoy/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/211/casino-wbgame.jiligames.com/pusoy/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/pusoy/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/211/casino-wbgame.jiligames.com/pusoy/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/pusoy/src/import-map.6a86b.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "59f5f83da9bcfd9ef7202c2aec57f7da5790880167a3bbb35ff41e54be21cefa",
+      "repository_path": "recovery/discovered-trials/211/casino-wbgame.jiligames.com/pusoy/src/import-map.6a86b.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
