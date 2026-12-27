@@ -83,7 +83,7 @@ jobs:
               // Fetch from the live authorized trial page so same-origin session cookies are
               // honored, but persist only the static path and response bytes (never the launch URL).
               let status = 0, mime = '', body = null;
-              const response = await context.request.get(origin + '/' + rel, { timeout: 8000, headers: launchFrameUrl ? { referer: launchFrameUrl } : {} });
+              const response = await context.request.get(origin + '/' + rel, { timeout: 5000, headers: launchFrameUrl ? { referer: launchFrameUrl } : {} });
               status = response.status(); mime = response.headers()['content-type'] || '';
               if (status === 200) body = await response.body();
               // Retry with cookies copied in-memory from the authorized trial browser context.
@@ -96,7 +96,7 @@ jobs:
                   ...(cookieHeader ? { cookie: cookieHeader } : {})
                 };
                 const retryResponse = await context.request.get(origin + '/' + rel, {
-                  timeout: 30000, headers: retryHeaders
+                  timeout: 4000, headers: retryHeaders
                 });
                 status = retryResponse.status();
                 mime = retryResponse.headers()['content-type'] || mime;
@@ -167,6 +167,7 @@ jobs:
             } catch(e) { errors.push('navigation '+String(e).slice(0,300)); }
             // Fetch each bundle explicitly declared by settings.json, including the game bundle.
             const bundleConfigs = {};
+            const probeQueue = [];
             try {
               const settingsPath=path.join(root,'petra/src/settings.dcf27.json');
               const settings=JSON.parse(fs.readFileSync(settingsPath,'utf8'));
@@ -193,8 +194,8 @@ jobs:
                   if (uuid && /^[a-zA-Z0-9+/=_-]+$/.test(uuid) && /^[a-f0-9]+$/i.test(hash)) {
                     const decodedUuid = decodeCocosUuid(uuid);
                     // Test both Cocos URL forms: compact UUID (standard build path) and expanded UUID.
-                    await probePublic('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+uuid+'.'+hash+'.json');
-                    await probePublic('petra/assets/'+bundle+'/import/'+decodedUuid.slice(0,2)+'/'+decodedUuid+'.'+hash+'.json');
+                    probeQueue.push('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+uuid+'.'+hash+'.json');
+                    probeQueue.push('petra/assets/'+bundle+'/import/'+decodedUuid.slice(0,2)+'/'+decodedUuid+'.'+hash+'.json');
                   }
                 }
                 // Do not guess native extensions. The authorized live browser session
@@ -204,8 +205,12 @@ jobs:
                   if (!/^[a-zA-Z0-9]+$/.test(pack)) continue;
                   const idx=cfg.uuids.indexOf(pack);
                   const hashPair=versions.find((v,i)=>i%2===1 && Number(versions[i-1])===idx);
-                  if (idx>=0 && hashPair) await probePublic('petra/assets/'+bundle+'/import/'+pack.slice(0,2)+'/'+pack+'.'+hashPair+'.json');
+                  if (idx>=0 && hashPair) probeQueue.push('petra/assets/'+bundle+'/import/'+pack.slice(0,2)+'/'+pack+'.'+hashPair+'.json');
                 }
+              }
+              // Probe public UUID paths concurrently in bounded batches; never serialize hundreds of network timeouts.
+              for (let i=0; i<probeQueue.length; i+=24) {
+                await Promise.all(probeQueue.slice(i,i+24).map(rel=>probePublic(rel)));
               }
             } catch(e) { errors.push('bundle/import probe '+String(e).slice(0,300)); }
             const report={
