@@ -54,3 +54,5 @@ jobs:
             git commit -m "Capture JILI 737 public client assets"
             git push origin HEAD:jili-catalog-inventory
           fi
+
+# Trigger public recovery refresh 2026-12-27.
