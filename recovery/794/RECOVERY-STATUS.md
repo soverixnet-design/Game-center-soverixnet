@@ -43,3 +43,8 @@ Preserved in addition to the earlier files:
 - `cocos-js/assets/spine-CC34fKUR.wasm` — Spine WASM runtime.
 
 The ZIP was opened with the game's loaded `fflate` library. It contains 29 entries: 8 import `.bin` packs and 21 native `.bin`/`.plist` resources. The 8 import payloads whose standalone JSON endpoints had returned 404 are present in the ZIP; with the previously preserved large JSON import pack, all 9 manifest import-pack entries are accounted for. The manifest references 366 native versions, so the 21 ZIP native resources are only a partial native recovery. No standalone gameplay test has been performed.
+
+
+## Public font binaries added — 2026-12-27
+
+The public font capture workflow completed successfully and verified both font binaries for this game: `bahnschrift.ttf` (371,380 bytes, SHA-256 `bff1ca87ea35e376691498c618556411f0ee71784b32aa351e6e8f9e8bd609dd`) and `MyriadProBold.ttf` (96,484 bytes, SHA-256 `ede2a5dcff2822ef16620cfcee512927bcd91891d00a163996c7a518e8ee1160`). Both are saved under `recovered-native/`. These add two verified client assets; they do not verify gameplay or provider server logic.
