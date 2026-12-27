@@ -130,7 +130,7 @@ jobs:
               }
               // Main/internal configs already captured; merge and process all public bundle configs.
               for (const bundle of ['main','internal']) {
-                const candidates=fs.readdirSync(path.join(root,'petra/assets',bundle)).filter(x=>/^config\\..+\\.json$/.test(x));
+                const candidates=fs.readdirSync(path.join(root,'petra/assets',bundle)).filter(x=>/^config\..+\.json$/.test(x));
                 if (candidates.length) {
                   try { bundleConfigs[bundle]=JSON.parse(fs.readFileSync(path.join(root,'petra/assets',bundle,candidates[0]),'utf8')); } catch {}
                 }
