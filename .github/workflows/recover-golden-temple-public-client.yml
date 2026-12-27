@@ -161,7 +161,7 @@ jobs:
                   }
                   if (fullUuid.length===32) fullUuid=fullUuid.slice(0,8)+'-'+fullUuid.slice(8,12)+'-'+fullUuid.slice(12,16)+'-'+fullUuid.slice(16,20)+'-'+fullUuid.slice(20);
                   const base='petra/assets/'+bundle+'/native/'+fullUuid.slice(0,2)+'/'+fullUuid+'.'+hash;
-                  const pathType=Object.values(cfg.paths||{}).find(v=>cfg.uuids.indexOf(uuid)>=0 && v)?.[1];
+                  const pathType=cfg.paths?.[uuid]?.[1];
                   const typeName=cfg.types?.[pathType]||'';
                   const extCandidates=typeName==='cc.AudioClip'?['.mp3','.ogg','.wav','.m4a','.bin']:
                     ['cc.ImageAsset','cc.Texture2D'].includes(typeName)?['.png','.jpg','.webp','.jpeg','.bin']:
