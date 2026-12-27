@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 182,
+  "title": "GOLDEN LAND",
+  "trial_url": "https://jiligames.com/PlusTrial/182/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/gl/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 34916,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/gl/index.html",
+      "content_type": "text/html",
+      "bytes": 7011,
+      "sha256": "04312c7194e1ac0e38735b5ea7f5309eabf3e41008ac0d93b5978de16e8f0d65",
+      "repository_path": "recovery/discovered-trials/182/casino-wbgame.jiligames.com/gl/index.html.__q_1f44edfe"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/gl/style.e598f.css",
+      "content_type": "text/css",
+      "bytes": 1039,
+      "sha256": "b0c76da2a7ea9d7cd839b61ccdfd7df8c13c5516b57fc01cbe55b523a4b77cc1",
+      "repository_path": "recovery/discovered-trials/182/casino-wbgame.jiligames.com/gl/style.e598f.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/gl/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/182/casino-wbgame.jiligames.com/gl/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/gl/src/system.bundle.9ee14.js",
+      "content_type": "application/javascript",
+      "bytes": 12070,
+      "sha256": "168d8aa3fd7c346dc5f2fcebfa688b07d308e4754938f0b57675442bfc76cdbb",
+      "repository_path": "recovery/discovered-trials/182/casino-wbgame.jiligames.com/gl/src/system.bundle.9ee14.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/gl/src/import-map.4d341.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "817c8cee2d4ac202617c8449f5dc66c88dc2eec7add091741ef200acbf9cead4",
+      "repository_path": "recovery/discovered-trials/182/casino-wbgame.jiligames.com/gl/src/import-map.4d341.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

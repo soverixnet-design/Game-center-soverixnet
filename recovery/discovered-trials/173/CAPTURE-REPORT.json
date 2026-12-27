@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 173,
+  "title": "West Hunter Bingo",
+  "trial_url": "https://jiligames.com/PlusTrial/173/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/173/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36871,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/173/index.html",
+      "content_type": "text/html",
+      "bytes": 23344,
+      "sha256": "a8fb97bd67a994f5aaa689b617a5b204f73961ebf03645385006dc4f7992a1a0",
+      "repository_path": "recovery/discovered-trials/173/casino-wbgame.jiligames.com/173/index.html.__q_66a67767"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/173/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/173/casino-wbgame.jiligames.com/173/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/173/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/173/casino-wbgame.jiligames.com/173/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/173/src/import-map.cfe54.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "4c774e97ce28f588a0c6ef6433107ae86511c0f3807229ff8cdda59d7fde719b",
+      "repository_path": "recovery/discovered-trials/173/casino-wbgame.jiligames.com/173/src/import-map.cfe54.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
