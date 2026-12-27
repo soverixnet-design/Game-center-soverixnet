@@ -10,13 +10,13 @@ on:
       catalogue_slot:
         description: "Zero-based index among catalogue-only entries"
         required: true
-        default: "0"
+        default: "1"
         type: string
 permissions:
   contents: write
   actions: read
 concurrency:
-  group: jili-catalogue-only-slot-0
+  group: jili-catalogue-only-slot-1
   cancel-in-progress: false
 jobs:
   capture:
@@ -31,14 +31,14 @@ jobs:
           python-version: "3.12"
       - name: Capture public catalogue images only
         env:
-          JILI_CATALOGUE_SLOT: ${{ inputs.catalogue_slot || '0' }}
+          JILI_CATALOGUE_SLOT: ${{ inputs.catalogue_slot || '1' }}
         run: python scripts/recovery/capture_jili_catalogue_only.py
       - name: Upload captured catalogue images
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: jili-catalogue-slot-0-chicken-dash-10000
-          path: recovery/catalogue-only/748/**
+          name: jili-catalogue-slot-1-3-coin-wild-tiger
+          path: recovery/catalogue-only/622/**
           if-no-files-found: ignore
           retention-days: 14
       - name: Commit captured catalogue images
@@ -46,7 +46,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f recovery/catalogue-only/748/
+          git add -f recovery/catalogue-only/622/
           git diff --cached --quiet && exit 0
-          git commit -m "Capture Chicken Dash 10000 public catalogue images"
+          git commit -m "Capture 3 Coin Wild Tiger public catalogue images"
           git push origin HEAD:jili-catalog-inventory
