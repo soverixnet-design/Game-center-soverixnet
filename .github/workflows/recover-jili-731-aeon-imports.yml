@@ -173,3 +173,4 @@ jobs:
           retention-days: 14
 
 # Trigger follow-up commit so GitHub evaluates the new workflow on push.
+# 2026-12-27: rerun public unauthenticated aeon import recovery against current bundle manifests.
