@@ -223,6 +223,43 @@ jobs:
           (root / "index.html").write_text(html, encoding="utf-8")
           PY
           fi
+      - name: Verify packaged client over local HTTP
+        if: always()
+        shell: bash
+        run: |
+          if [ -f recovery/golden-temple-public-client/index.html ]; then
+            cat > /tmp/local-check.cjs <<'JS'
+          const {chromium}=require(process.cwd()+'/node_modules/playwright');
+          const http=require('http'),fs=require('fs'),path=require('path');
+          const root=path.resolve('recovery/golden-temple-public-client');
+          const mime={'.html':'text/html','.js':'application/javascript','.json':'application/json','.css':'text/css','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.mp3':'audio/mpeg','.ogg':'audio/ogg','.wav':'audio/wav','.wasm':'application/wasm','.bin':'application/octet-stream','.plist':'application/octet-stream'};
+          const server=http.createServer((req,res)=>{
+            const pathname=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname);
+            const file=path.resolve(root,'.'+pathname);
+            if(!file.startsWith(root+path.sep)&&file!==root){res.writeHead(403).end();return;}
+            fs.readFile(file,(err,data)=>{if(err){res.writeHead(404).end();return;}res.writeHead(200,{'content-type':mime[path.extname(file)]||'application/octet-stream','access-control-allow-origin':'*'});res.end(data);});
+          });
+          (async()=>{
+            await new Promise(r=>server.listen(4173,'127.0.0.1',r));
+            const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
+            const page=await browser.newPage({viewport:{width:1440,height:900}});
+            const errors=[],missing=[],external=[];
+            page.on('pageerror',e=>errors.push(String(e.stack||e).slice(0,1200)));
+            page.on('console',m=>{if(m.type()==='error')errors.push('console '+m.text().slice(0,800));});
+            page.on('requestfailed',r=>{const u=new URL(r.url());if(u.hostname==='127.0.0.1')missing.push({url:u.pathname,error:r.failure()?.errorText||''});else external.push(u.origin);});
+            page.on('response',r=>{if(r.status()>=400){const u=new URL(r.url());if(u.hostname==='127.0.0.1')missing.push({url:u.pathname,status:r.status()});}});
+            await page.route('**/*',route=>{const u=new URL(route.request().url());if(u.hostname!=='127.0.0.1')return route.abort();return route.continue();});
+            let status=null;
+            try{const r=await page.goto('http://127.0.0.1:4173/index.html',{waitUntil:'domcontentloaded',timeout:20000});status=r?.status()??null;await page.waitForTimeout(15000);await page.screenshot({path:path.join(root,'LOCAL-TEST.png'),fullPage:false});}
+            catch(e){errors.push('local navigation '+String(e).slice(0,500));}
+            const report={status,errors:errors.slice(0,100),missing:missing.slice(0,300),externalBlocked:[...new Set(external)].slice(0,100),screenshot:'LOCAL-TEST.png',note:'Local-only HTTP test; external network requests are blocked.'};
+            const p=path.join(root,'CAPTURE-REPORT.json');const d=JSON.parse(fs.readFileSync(p,'utf8'));d.localRuntimeTest=report;fs.writeFileSync(p,JSON.stringify(d,null,2));
+            console.log(JSON.stringify({status,errorCount:errors.length,missingCount:missing.length,externalBlocked:report.externalBlocked.length}));
+            await browser.close();server.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+            NODE_PATH="$GITHUB_WORKSPACE/node_modules" node /tmp/local-check.cjs
+          fi
       - name: Package evidence
         if: always()
         run: |
