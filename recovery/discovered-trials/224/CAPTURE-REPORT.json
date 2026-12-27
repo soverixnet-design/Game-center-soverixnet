@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 224,
+  "title": "Go Rush",
+  "trial_url": "https://jiligames.com/PlusTrial/224/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/aviator/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 41592,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/aviator/index.html",
+      "content_type": "text/html",
+      "bytes": 13315,
+      "sha256": "5bb72bccbc2c7ea6f90b3d2fdb9e6679e66f8b3522197e66256719c45278e5e5",
+      "repository_path": "recovery/discovered-trials/224/casino-wbgame.jiligames.com/aviator/index.html.__q_1639a2dd"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/aviator/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/224/casino-wbgame.jiligames.com/aviator/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/aviator/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/224/casino-wbgame.jiligames.com/aviator/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/aviator/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/224/casino-wbgame.jiligames.com/aviator/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/aviator/src/import-map.abad8.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "fc4931dd6ae1cb601c0c885525746fd3b8f5bf0b26fcc97cce1e9fcce8884fd3",
+      "repository_path": "recovery/discovered-trials/224/casino-wbgame.jiligames.com/aviator/src/import-map.abad8.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

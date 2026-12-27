@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 235,
+  "title": "Limbo",
+  "trial_url": "https://jiligames.com/PlusTrial/235/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/limbo/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 43256,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/limbo/",
+      "content_type": "text/html",
+      "bytes": 23262,
+      "sha256": "d8ceca920ddb054a30ea935998197eea5e760899462bab058804ce4ff6851801",
+      "repository_path": "recovery/discovered-trials/235/casino-wbgame.jiligames.com/limbo/.html.__q_d3133e5c"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/limbo/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/235/casino-wbgame.jiligames.com/limbo/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/limbo/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/discovered-trials/235/casino-wbgame.jiligames.com/limbo/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/limbo/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/235/casino-wbgame.jiligames.com/limbo/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/limbo/src/import-map.6a86b.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "59f5f83da9bcfd9ef7202c2aec57f7da5790880167a3bbb35ff41e54be21cefa",
+      "repository_path": "recovery/discovered-trials/235/casino-wbgame.jiligames.com/limbo/src/import-map.6a86b.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
