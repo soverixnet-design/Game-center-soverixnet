@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 40,
+  "title": "Crazy FaFaFa",
+  "trial_url": "https://jiligames.com/PlusTrial/40/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/ols3/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 40638,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ols3/",
+      "content_type": "text/html",
+      "bytes": 21866,
+      "sha256": "099eeccea839fcd132dca5bd628ac19e95527bbaedddd56a50e9e2ca98c56f9f",
+      "repository_path": "recovery/discovered-trials/40/casino-wbgame.jiligames.com/ols3/.html.__q_54298173"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ols3/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/discovered-trials/40/casino-wbgame.jiligames.com/ols3/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ols3/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/40/casino-wbgame.jiligames.com/ols3/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ols3/src/import-map.38f19.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "fbede5cf0eb7c89403bb47cf327ee87fe7b3ca7957672cdb608bb5c2b67325f6",
+      "repository_path": "recovery/discovered-trials/40/casino-wbgame.jiligames.com/ols3/src/import-map.38f19.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
