@@ -10,7 +10,7 @@ on:
       shard_index:
         description: 'Single game slot to capture (0-based)'
         required: true
-        default: '218
+        default: "218"
         type: string
 permissions:
   contents: write
@@ -33,7 +33,7 @@ jobs:
           python-version: "3.12"
       - name: Capture anonymous public HTML and CSS static assets
         env:
-          JILI_SHARD_INDEX: ${{ inputs.shard_index || '218 }}
+          JILI_SHARD_INDEX: ${{ inputs.shard_index || '218' }}
           JILI_SHARD_COUNT: "251"
         run: python scripts/recovery/capture_jili_trial_routes.py
       - name: Preserve only game files in the downloadable artifact
