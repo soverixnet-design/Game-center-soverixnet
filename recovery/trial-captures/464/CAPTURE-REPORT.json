@@ -1,0 +1,46 @@
+{
+  "catalogue_id": 464,
+  "catalogue_title": "Fortune King Jackpot",
+  "trial_url": "https://jiligames.com/PlusTrial/464/en-US",
+  "page_title": "",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 4,
+  "captured_bytes": 21921,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish16/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/trial-captures/464/casino-wbgame.jiligames.com/fish16/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish16/src/polyfills.bundle.43263.js",
+      "content_type": "text/javascript",
+      "bytes": 8394,
+      "sha256": "cb588d11797e0ca56123d979812db39c8b38dd01c5a6761b2aa5f79cb1d4c701",
+      "repository_path": "recovery/trial-captures/464/casino-wbgame.jiligames.com/fish16/src/polyfills.bundle.43263.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish16/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/trial-captures/464/casino-wbgame.jiligames.com/fish16/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish16/src/import-map.6552a.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "c8f4b4bb6989a70ffd667f7b89a16abcc56b493945612f7f827487e6cc01f3db",
+      "repository_path": "recovery/trial-captures/464/casino-wbgame.jiligames.com/fish16/src/import-map.6552a.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
