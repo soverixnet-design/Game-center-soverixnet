@@ -1,0 +1,297 @@
+name: Recover Golden Temple TaDa public client assets # public static asset probe retry 2
+
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/recover-golden-temple-tada-public-client.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Capture HTML, runtime and public Cocos bundle resources
+        shell: bash
+        run: |
+          mkdir -p recovery/golden-temple-tada-public-client
+          cat > /tmp/capture.cjs <<'JS'
+          const { chromium } = require(process.cwd() + '/node_modules/playwright');
+          const fs = require('fs');
+          const path = require('path');
+          const crypto = require('crypto');
+          const root = 'recovery/golden-temple-tada-public-client';
+          const host = 'wbgame.tadagaming.com';
+          const origin = 'https://' + host;
+          const maxFile = 25 * 1024 * 1024, maxTotal = 180 * 1024 * 1024;
+          const seen = new Set(), records = [], requested = new Set(), runtimeFailures = new Set();
+          let page, context, launchFrameUrl = '';
+          let total = 0;
+          function save(rel, body, mime, status=200) {
+            if (seen.has(rel)) return;
+            if (!body || body.length > maxFile || total + body.length > maxTotal) {
+              records.push({path:rel,status,mime,bytes:body?.length||0,saved:false,reason:'size-limit'}); return;
+            }
+            const dest = path.join(root, rel);
+            fs.mkdirSync(path.dirname(dest), {recursive:true});
+            fs.writeFileSync(dest, body); seen.add(rel); total += body.length;
+            records.push({path:rel,status,mime,bytes:body.length,sha256:crypto.createHash('sha256').update(body).digest('hex'),saved:true});
+          }
+          function safePath(raw) {
+            const u = new URL(raw);
+            if (u.hostname !== host || u.hash) return null;
+            if (!u.pathname.startsWith('/petra/') && !u.pathname.startsWith('/logo/')) return null;
+            // Query-bearing HTML can contain temporary launch credentials; never save it.
+            // Public static resources may be requested with cache-busting query strings;
+            // keep their path only and discard the query entirely.
+            if (u.search && !/^\/petra\/(assets|cocos-js|src)\//.test(u.pathname)) return null;
+            if (/\/(api|graphql|auth|login|session)\//i.test(u.pathname)) return null;
+            let rel = path.posix.normalize(u.pathname).replace(/^\/+/, '');
+            if (rel === 'petra/' || rel === 'petra') rel = 'petra/index.html';
+            if (rel.startsWith('..') || rel.includes('/../')) return null;
+            return rel;
+          }
+          // Cocos Creator stores 22-char compressed UUIDs in config.json, but import URLs
+          // use the decoded 36-char UUID. First two hex chars are retained; remaining
+          // 20 base64 chars encode the remaining 15 UUID bytes.
+          function decodeCocosUuid(compact) {
+            if (typeof compact !== 'string' || compact.length !== 22) return compact;
+            const prefix = compact.slice(0, 2);
+            if (!/^[0-9a-f]{2}$/i.test(prefix)) return compact;
+            const bytes = Buffer.from(compact.slice(2), 'base64');
+            if (bytes.length !== 15) return compact;
+            const hex = prefix + bytes.toString('hex');
+            return hex.slice(0,8)+'-'+hex.slice(8,12)+'-'+hex.slice(12,16)+'-'+hex.slice(16,20)+'-'+hex.slice(20,32);
+          }
+          async function probePublic(rel) {
+            if (seen.has(rel) || requested.has(rel)) return;
+            requested.add(rel);
+            try {
+              // Fetch from the live authorized trial page so same-origin session cookies are
+              // honored, but persist only the static path and response bytes (never the launch URL).
+              let status = 0, mime = '', body = null;
+              const response = await context.request.get(origin + '/' + rel, { timeout: 30000, headers: launchFrameUrl ? { referer: launchFrameUrl } : {} });
+              status = response.status(); mime = response.headers()['content-type'] || '';
+              if (status === 200) body = await response.body();
+              // Retry with cookies copied in-memory from the authorized trial browser context.
+              // Avoid page.evaluate here: the game runtime may mutate typed-array globals in its frame.
+              if (status !== 200) {
+                const cookies = await context.cookies(origin);
+                const cookieHeader = cookies.map(({name,value}) => name + '=' + value).join('; ');
+                const retryHeaders = {
+                  ...(launchFrameUrl ? { referer: launchFrameUrl } : {}),
+                  ...(cookieHeader ? { cookie: cookieHeader } : {})
+                };
+                const retryResponse = await context.request.get(origin + '/' + rel, {
+                  timeout: 30000, headers: retryHeaders
+                });
+                status = retryResponse.status();
+                mime = retryResponse.headers()['content-type'] || mime;
+                if (status === 200) body = await retryResponse.body();
+              }
+              if (status !== 200 || !body) { records.push({path:rel,status,saved:false,reason:'public-static-fetch-failed'}); return; }
+              const cleanMime = (mime||'').split(';')[0].toLowerCase();
+              if (!/javascript|json|wasm|octet-stream|text\/bin|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(cleanMime)) {
+                records.push({path:rel,status,mime:cleanMime,saved:false,reason:'unexpected-content-type'}); return;
+              }
+              save(rel,body,cleanMime,status);
+            } catch(e) { records.push({path:rel,saved:false,error:String(e).slice(0,240)}); }
+          }
+          (async () => {
+            const browser = await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
+            context = await browser.newContext({viewport:{width:1440,height:900},locale:'en-US'});
+            page = await context.newPage();
+            page.on('response', async response => {
+              try {
+                const rel = safePath(response.url());
+                if (!rel || seen.has(rel)) return;
+                if (response.status() !== 200) {
+                  const key = rel + ':' + response.status();
+                  if (!runtimeFailures.has(key)) {
+                    runtimeFailures.add(key);
+                    records.push({path:rel,status:response.status(),saved:false,reason:'runtime-http-error'});
+                  }
+                  return;
+                }
+                const headers = await response.allHeaders();
+                const mime = (headers['content-type']||'').split(';')[0].toLowerCase();
+                if (!/javascript|json|wasm|octet-stream|text\/bin|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) return;
+                const body = await response.body(); save(rel,body,mime,response.status());
+              } catch(e) { records.push({url:response.url().split('?')[0],saved:false,error:String(e).slice(0,240)}); }
+            });
+            const errors=[];
+            const frameEvidence=[];
+            page.on('pageerror', e=>errors.push('pageerror '+String(e.stack||e).slice(0,1200)));
+            page.on('console', msg=>{ if(msg.type()==='error') errors.push('console '+msg.text().slice(0,800)); });
+            page.on('requestfailed', r=>errors.push('request failed '+r.url().split('?')[0]+' '+(r.failure()?.errorText||'')));
+            let navigationStatus=null, title='', bodyText='';
+            try {
+              const response=await page.goto('https://tadagaming.com/PlusTrial/191/en-us',{waitUntil:'domcontentloaded',timeout:45000});
+              navigationStatus=response?.status()??null;
+              await page.waitForTimeout(60000);
+              title=await page.title().catch(()=> '');
+              bodyText=await page.locator('body').innerText().catch(()=> '');
+              const html=Buffer.from(await page.content().catch(()=>''),'utf8');
+              save('trial-entry.html',html,'text/html');
+              // Capture only the exact public logo/favicon paths referenced by the anonymous entry HTML.
+              for (const match of html.toString('utf8').matchAll(/(?:\.\.\/|\/)(logo\/[A-Za-z0-9_.-]+\.(?:webp|png|ico|jpg|jpeg))/g)) {
+                await probePublic(match[1]);
+              }
+              // Public trial may expose the game in a frame. Save only the actual public frame documents.
+              for (const frame of page.frames()) {
+                try {
+                  const u=new URL(frame.url());
+                  frameEvidence.push({host:u.hostname,path:u.pathname,queryKeys:[...u.searchParams.keys()],hasQuery:!!u.search,hasHash:!!u.hash});
+                  if (u.hostname===host && u.pathname.startsWith('/petra/') && u.search && !launchFrameUrl) { launchFrameUrl=frame.url(); }
+                  if (u.hostname===host && u.pathname.startsWith('/petra/') && !u.search && !u.hash) {
+                    const html=Buffer.from(await frame.content(),'utf8');
+                    const rel=safePath(frame.url())||'petra/index.html';
+                    save(rel,html,'text/html');
+                  }
+                } catch {}
+              }
+            } catch(e) { errors.push('navigation '+String(e).slice(0,300)); }
+            // Fetch each bundle explicitly declared by settings.json, including the game bundle.
+            const bundleConfigs = {};
+            try {
+              const settingsPath=path.join(root,'petra/src/settings.dcf27.json');
+              const settings=JSON.parse(fs.readFileSync(settingsPath,'utf8'));
+              for (const [bundle,version] of Object.entries(settings.assets?.bundleVers||{})) {
+                const cfgRel='petra/assets/'+bundle+'/config.'+version+'.json';
+                const jsRel='petra/assets/'+bundle+'/index.'+version+'.js';
+                if (!fs.existsSync(path.join(root,cfgRel))) await probePublic(cfgRel);
+                await probePublic(jsRel);
+                if (fs.existsSync(path.join(root,cfgRel))) {
+                  try { bundleConfigs[bundle]=JSON.parse(fs.readFileSync(path.join(root,cfgRel),'utf8')); } catch {}
+                }
+              }
+              // Main/internal configs already captured; merge and process all public bundle configs.
+              for (const bundle of ['main','internal']) {
+                const candidates=fs.readdirSync(path.join(root,'petra/assets',bundle)).filter(x=>/^config\..+\.json$/.test(x));
+                if (candidates.length) {
+                  try { bundleConfigs[bundle]=JSON.parse(fs.readFileSync(path.join(root,'petra/assets',bundle,candidates[0]),'utf8')); } catch {}
+                }
+              }
+              for (const [bundle,cfg] of Object.entries(bundleConfigs)) {
+                const versions=cfg.versions?.import||[];
+                for (let i=0;i+1<versions.length;i+=2) {
+                  const idx=Number(versions[i]), uuid=cfg.uuids[idx], hash=String(versions[i+1]);
+                  if (uuid && /^[a-zA-Z0-9+/=_-]+$/.test(uuid) && /^[a-f0-9]+$/i.test(hash)) {
+                    const decodedUuid = decodeCocosUuid(uuid);
+                    // Test both Cocos URL forms: compact UUID (standard build path) and expanded UUID.
+                    await probePublic('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+uuid+'.'+hash+'.json');
+                    await probePublic('petra/assets/'+bundle+'/import/'+decodedUuid.slice(0,2)+'/'+decodedUuid+'.'+hash+'.json');
+                  }
+                }
+                // Do not guess native extensions. The authorized live browser session
+                // captures exact native resources requested by the running Cocos client.
+                // Explicitly listed pack identifiers may have their own versioned import file.
+                for (const pack of Object.keys(cfg.packs||{})) {
+                  if (!/^[a-zA-Z0-9]+$/.test(pack)) continue;
+                  const idx=cfg.uuids.indexOf(pack);
+                  const hashPair=versions.find((v,i)=>i%2===1 && Number(versions[i-1])===idx);
+                  if (idx>=0 && hashPair) await probePublic('petra/assets/'+bundle+'/import/'+pack.slice(0,2)+'/'+pack+'.'+hashPair+'.json');
+                }
+              }
+            } catch(e) { errors.push('bundle/import probe '+String(e).slice(0,300)); }
+            const report={
+              game:'Golden Temple',catalogueId:191,clientDirectory:'/petra/',
+              captureMethod:'Authorized TaDa public trial session capture plus compact and expanded Cocos import URL probes',
+              navigationStatus,title,bodyText:bodyText.slice(0,2000),frameEvidence,startedAt:new Date().toISOString(),
+              files:records,errors:errors.slice(0,200),
+              summary:{filesSaved:records.filter(x=>x.saved).length,totalBytes:total,failed:records.filter(x=>!x.saved).length},
+              limitations:['No credentials, cookies, SSO keys, query strings, private API responses, or wagering actions are stored.',
+                'Only anonymous publicly served static client resources are included.',
+                'Provider server-side source and private gameplay services are not part of this client package.']
+            };
+            fs.writeFileSync(path.join(root,'CAPTURE-REPORT.json'),JSON.stringify(report,null,2));
+            console.log(JSON.stringify(report.summary));
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          NODE_PATH="$GITHUB_WORKSPACE/node_modules" node /tmp/capture.cjs
+      - name: Create standalone package entrypoint
+        if: always()
+        shell: bash
+        run: |
+          if [ -f recovery/golden-temple-tada-public-client/trial-entry.html ]; then
+            python - <<'PY'
+          from pathlib import Path
+          root = Path("recovery/golden-temple-tada-public-client")
+          html = (root / "trial-entry.html").read_text(encoding="utf-8")
+          if "<base " not in html.lower():
+              html = html.replace("<head>", '<head><base href="./petra/">', 1)
+          (root / "index.html").write_text(html, encoding="utf-8")
+          PY
+          fi
+      - name: Verify packaged client over local HTTP
+        if: always()
+        shell: bash
+        run: |
+          if [ -f recovery/golden-temple-tada-public-client/index.html ]; then
+            cat > /tmp/local-check.cjs <<'JS'
+          const {chromium}=require(process.cwd()+'/node_modules/playwright');
+          const http=require('http'),fs=require('fs'),path=require('path');
+          const root=path.resolve('recovery/golden-temple-tada-public-client');
+          const mime={'.html':'text/html','.js':'application/javascript','.json':'application/json','.css':'text/css','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.mp3':'audio/mpeg','.ogg':'audio/ogg','.wav':'audio/wav','.wasm':'application/wasm','.bin':'application/octet-stream','.plist':'application/octet-stream'};
+          const server=http.createServer((req,res)=>{
+            const pathname=decodeURIComponent(new URL(req.url,'http://127.0.0.1').pathname);
+            const file=path.resolve(root,'.'+pathname);
+            if(!file.startsWith(root+path.sep)&&file!==root){res.writeHead(403).end();return;}
+            fs.readFile(file,(err,data)=>{if(err){res.writeHead(404).end();return;}res.writeHead(200,{'content-type':mime[path.extname(file)]||'application/octet-stream','access-control-allow-origin':'*'});res.end(data);});
+          });
+          (async()=>{
+            await new Promise(r=>server.listen(4173,'127.0.0.1',r));
+            const browser=await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
+            const page=await browser.newPage({viewport:{width:1440,height:900}});
+            const errors=[],missing=[],external=[];
+            page.on('pageerror',e=>errors.push(String(e.stack||e).slice(0,1200)));
+            page.on('console',m=>{if(m.type()==='error')errors.push('console '+m.text().slice(0,800));});
+            page.on('requestfailed',r=>{const u=new URL(r.url());if(u.hostname==='127.0.0.1')missing.push({url:u.pathname,error:r.failure()?.errorText||''});else external.push(u.origin);});
+            page.on('response',r=>{if(r.status()>=400){const u=new URL(r.url());if(u.hostname==='127.0.0.1')missing.push({url:u.pathname,status:r.status()});}});
+            await page.route('**/*',route=>{const u=new URL(route.request().url());if(u.hostname!=='127.0.0.1')return route.abort();return route.continue();});
+            let status=null;
+            try{const r=await page.goto('http://127.0.0.1:4173/index.html',{waitUntil:'domcontentloaded',timeout:20000});status=r?.status()??null;await page.waitForTimeout(15000);await page.screenshot({path:path.join(root,'LOCAL-TEST.png'),fullPage:false});}
+            catch(e){errors.push('local navigation '+String(e).slice(0,500));}
+            const report={status,errors:errors.slice(0,100),missing:missing.slice(0,300),externalBlocked:[...new Set(external)].slice(0,100),screenshot:'LOCAL-TEST.png',note:'Local-only HTTP test; external network requests are blocked.'};
+            const p=path.join(root,'CAPTURE-REPORT.json');const d=JSON.parse(fs.readFileSync(p,'utf8'));d.localRuntimeTest=report;fs.writeFileSync(p,JSON.stringify(d,null,2));
+            console.log(JSON.stringify({status,errorCount:errors.length,missingCount:missing.length,externalBlocked:report.externalBlocked.length}));
+            await browser.close();server.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+            NODE_PATH="$GITHUB_WORKSPACE/node_modules" node /tmp/local-check.cjs
+          fi
+      - name: Package evidence
+        if: always()
+        run: |
+          cd recovery
+          zip -qr golden-temple-tada-public-client.zip golden-temple-tada-public-client
+      - name: Upload Golden Temple capture ZIP
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: golden-temple-tada-public-client
+          path: recovery/golden-temple-tada-public-client.zip
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Upload capture report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: golden-temple-tada-public-client-report
+          path: recovery/golden-temple-tada-public-client/CAPTURE-REPORT.json
+          if-no-files-found: warn
+          retention-days: 14
