@@ -150,13 +150,26 @@ jobs:
                 for (let i=0;i+1<native.length;i+=2) {
                   const idx=Number(native[i]), uuid=cfg.uuids[idx], hash=String(native[i+1]);
                   if (!uuid || !/^[a-f0-9]+$/i.test(hash)) continue;
-                  const base='petra/assets/'+bundle+'/native/'+uuid+'.'+hash;
-                  const encodedBase='petra/assets/'+bundle+'/native/'+encodeURIComponent(uuid)+'.'+hash;
-                  const probes=['png','jpg','jpeg','webp','mp3','ogg','wav','m4a','ttf','otf','bin','json','plist','cconb'].flatMap(ext => {
-                    const out=[()=>probePublic(base+'.'+ext)];
-                    if (uuid.includes('/') || uuid.includes('+')) out.push(()=>probePublic(encodedBase+'.'+ext));
-                    return out;
-                  });
+                  // Cocos compresses UUIDs to 22 chars in config. Runtime expands them
+                  // to 32 hex chars and shards native paths by the first two hex chars.
+                  const compact=uuid.split('@')[0];
+                  let fullUuid=compact;
+                  if (compact.length===22) {
+                    const alphabet='ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
+                    const bytes=Buffer.from(compact.slice(2)+'==','base64');
+                    if (bytes.length===15) fullUuid=compact.slice(0,2)+bytes.toString('hex');
+                  }
+                  if (fullUuid.length===32) fullUuid=fullUuid.slice(0,8)+'-'+fullUuid.slice(8,12)+'-'+fullUuid.slice(12,16)+'-'+fullUuid.slice(16,20)+'-'+fullUuid.slice(20);
+                  const base='petra/assets/'+bundle+'/native/'+fullUuid.slice(0,2)+'/'+fullUuid+'.'+hash;
+                  const pathType=Object.values(cfg.paths||{}).find(v=>cfg.uuids.indexOf(uuid)>=0 && v)?.[1];
+                  const typeName=cfg.types?.[pathType]||'';
+                  const extCandidates=typeName==='cc.AudioClip'?['.mp3','.ogg','.wav','.m4a','.bin']:
+                    ['cc.ImageAsset','cc.Texture2D'].includes(typeName)?['.png','.jpg','.webp','.jpeg','.bin']:
+                    typeName==='cc.BitmapFont'?['.fnt','.png','.bin']:
+                    typeName==='cc.SpriteAtlas'?['.plist','.png','.bin']:
+                    typeName==='sp.SkeletonData'?['.json','.bin','.png']:
+                    ['.bin','.png','.jpg','.webp','.json','.cconb'];
+                  const probes=extCandidates.map(ext=>()=>probePublic(base+ext));
                   nativeTasks.push(...probes);
                 }
                 // Explicitly listed pack identifiers may have their own versioned import file.
