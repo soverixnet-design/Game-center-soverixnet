@@ -6,11 +6,39 @@ const { randomInt, randomUUID } = require("node:crypto");
 const PORT = Number(process.env.PORT || 8787);
 const START_BALANCE = 10000;
 const MULTIPLIERS = [12, 5, 2, 1.2, 0.6, 0.3, 0.6, 1.2, 2, 5, 12];
+const DATA_DIR = process.env.DATA_DIR || path.join(__dirname, "data");
+const DATA_FILE = path.join(DATA_DIR, "state.json");
 const balances = new Map();
 const rounds = new Map();
+let writeQueue = Promise.resolve();
 
+function loadState() {
+  try {
+    const state = JSON.parse(fs.readFileSync(DATA_FILE, "utf8"));
+    for (const [player, balance] of Object.entries(state.balances || {})) {
+      if (Number.isSafeInteger(balance) && balance >= 0) balances.set(player, balance);
+    }
+    for (const round of (state.rounds || []).slice(-500)) {
+      if (round && typeof round.id === "string") rounds.set(round.id, round);
+    }
+  } catch (error) {
+    if (error.code !== "ENOENT") console.error("Could not load demo state:", error.message);
+  }
+}
+function persistState() {
+  const snapshot = JSON.stringify({
+    balances: Object.fromEntries(balances),
+    rounds: [...rounds.values()].slice(-500)
+  });
+  writeQueue = writeQueue.then(async () => {
+    await fs.promises.mkdir(DATA_DIR, { recursive: true });
+    const temp = DATA_FILE + ".tmp";
+    await fs.promises.writeFile(temp, snapshot, { mode: 0o600 });
+    await fs.promises.rename(temp, DATA_FILE);
+  });
+  return writeQueue;
+}
 function resolveOutcome() {
-  // Server-side outcome generation; the browser never chooses its payout slot.
   const slot = randomInt(0, MULTIPLIERS.length);
   return { slot, multiplier: MULTIPLIERS[slot] };
 }
@@ -26,13 +54,14 @@ function readBody(req) {
     req.on("error", reject);
   });
 }
+loadState();
 const server = http.createServer(async (req, res) => {
   if (req.method === "OPTIONS") { res.writeHead(204, { "access-control-allow-origin": "*", "access-control-allow-methods": "GET,POST,OPTIONS", "access-control-allow-headers": "content-type" }); return res.end(); }
   const url = new URL(req.url, "http://localhost");
   if (req.method === "GET" && url.pathname === "/api/state") {
-    const player = url.searchParams.get("player") || "demo";
-    if (!balances.has(player)) balances.set(player, START_BALANCE);
-    return json(res, 200, { player, balance: balances.get(player), multipliers: MULTIPLIERS, recent: [...rounds.values()].slice(-10).reverse() });
+    const player = (url.searchParams.get("player") || "demo").slice(0, 40);
+    if (!balances.has(player)) { balances.set(player, START_BALANCE); await persistState(); }
+    return json(res, 200, { player, balance: balances.get(player), multipliers: MULTIPLIERS, recent: [...rounds.values()].filter(r => r.player === player).slice(-10).reverse() });
   }
   if (req.method === "POST" && url.pathname === "/api/play") {
     try {
@@ -49,8 +78,9 @@ const server = http.createServer(async (req, res) => {
       balances.set(player, nextBalance);
       const round = { id: randomUUID(), player, bet, slot, multiplier, payout, net: payout - bet, balance: nextBalance, at: new Date().toISOString() };
       rounds.set(round.id, round);
+      await persistState();
       return json(res, 200, round);
-    } catch (error) { return json(res, 400, { error: error.message || "Bad request" }); }
+    } catch (error) { return json(res, 500, { error: error.message || "Could not save demo round." }); }
   }
   if (req.method === "GET" && url.pathname === "/") {
     res.writeHead(200, { "content-type": "text/html; charset=utf-8" });
@@ -59,4 +89,4 @@ const server = http.createServer(async (req, res) => {
   res.writeHead(404, { "content-type": "text/plain" }); res.end("Not found");
 });
 if (require.main === module) server.listen(PORT, () => console.log("Plinko Football running on :" + PORT));
-module.exports = { MULTIPLIERS, resolveOutcome, server };
+module.exports = { MULTIPLIERS, resolveOutcome, server, loadState, persistState, balances, rounds };
