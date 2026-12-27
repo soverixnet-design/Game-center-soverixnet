@@ -43,3 +43,5 @@ jobs:
             git commit -m "Capture and verify JILI public font binaries"
             git push origin HEAD:jili-catalog-inventory
           fi
+
+# Trigger public recovery refresh 2026-12-27.
