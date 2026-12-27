@@ -1,0 +1,1 @@
+Trigger GitHub Actions package build after workflow registration.
