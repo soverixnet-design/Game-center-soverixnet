@@ -1,4 +1,4 @@
-name: Recover Golden Temple TaDa public client assets # public static asset probe retry 2
+name: Recover Golden Temple TaDa public client assets # public static asset probe retry 3 - trigger capture
 
 on:
   push:
