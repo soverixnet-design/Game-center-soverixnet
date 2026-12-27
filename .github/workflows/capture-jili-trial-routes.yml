@@ -6,6 +6,12 @@ on:
       - ".github/workflows/capture-jili-trial-routes.yml"
       - "scripts/recovery/capture_jili_trial_routes.py"
   workflow_dispatch:
+    inputs:
+      shard_index:
+        description: 'Single game slot to capture (0-based)'
+        required: true
+        default: '0'
+        type: string
 permissions:
   contents: write
   actions: read
@@ -16,9 +22,6 @@ jobs:
   capture:
     strategy:
       fail-fast: false
-      max-parallel: 3
-      matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6]
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -36,14 +39,14 @@ jobs:
           python -m playwright install --only-shell chromium
       - name: Capture public static assets sequentially
         env:
-          JILI_SHARD_INDEX: ${{ matrix.shard }}
-          JILI_SHARD_COUNT: "7"
+          JILI_SHARD_INDEX: ${{ inputs.shard_index || '0' }}
+          JILI_SHARD_COUNT: "251"
         run: python scripts/recovery/capture_jili_trial_routes.py
       - name: Preserve partial capture even if a later step fails
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: jili-capture-shard-${{ matrix.shard }}
+          name: jili-capture-slot-${{ inputs.shard_index || '0' }}
           path: recovery/trial-captures/
           if-no-files-found: ignore
           retention-days: 14
@@ -73,6 +76,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No capture files available from this run."
           else
-            git commit -m "Capture JILI public trial static assets in seven shards"
+            git commit -m "Capture one JILI public trial route and static assets"
             git push origin HEAD:jili-catalog-inventory
           fi
