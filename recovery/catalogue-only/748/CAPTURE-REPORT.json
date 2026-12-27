@@ -1,0 +1,25 @@
+{
+  "catalogue_id": 748,
+  "title": "Chicken Dash 10000",
+  "slot": 0,
+  "capture_method": "anonymous_public_catalogue_image_urls",
+  "captured_count": 2,
+  "captured": [
+    {
+      "name": "cover.png",
+      "bytes": 333692,
+      "sha256": "82cc4ecc52c1bdc76cc49fc49ec0c1e6f6827acff598945e327323d37b82ecd3",
+      "source_url": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/BUWXD2442N7JCkKoSlvCtdMZdlh6AaYt008tCiI4.png"
+    },
+    {
+      "name": "intro.png",
+      "bytes": 158521,
+      "sha256": "0a838b4d197f49c29ead3beff69f95b0b21edd1bf2ece2d902b793c295561721",
+      "source_url": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HciFkaPUcdFTlyLqpV8egvQgG8gHuxk54xhWOE6U.png"
+    }
+  ],
+  "errors": [],
+  "game_package_verified": false,
+  "gameplay_verified": false,
+  "notes": "Only public catalogue cover/intro images are captured. No game code, private API, authentication, or gameplay assets are accessed."
+}
