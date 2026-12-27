@@ -35,14 +35,14 @@ jobs:
         run: |
           mkdir -p dist
           cd original-games
-          zip -r ../dist/Original_Plinko_Football_v1.0.0.zip plinko-football
+          zip -r ../dist/Plinko_Football_Game_Package_v1.0.2.zip plinko-football
           cd ..
-          unzip -t dist/Original_Plinko_Football_v1.0.0.zip
-          sha256sum dist/Original_Plinko_Football_v1.0.0.zip
+          unzip -t dist/Plinko_Football_Game_Package_v1.0.2.zip
+          sha256sum dist/Plinko_Football_Game_Package_v1.0.2.zip
       - name: Upload ZIP artifact
         uses: actions/upload-artifact@v4
         with:
-          name: original-plinko-football-v1.0.0
-          path: dist/Original_Plinko_Football_v1.0.0.zip
+          name: plinko-football-v1.0.2
+          path: dist/Plinko_Football_Game_Package_v1.0.2.zip
           if-no-files-found: error
           retention-days: 30
