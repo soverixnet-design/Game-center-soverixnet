@@ -74,7 +74,13 @@ jobs:
           staged_count="$(git diff --cached --name-only | wc -l)"
           echo "Staged file count: ${staged_count}"
           if [ "${staged_count}" -eq 0 ]; then
-            echo "::error::Artifact downloaded but no files were staged; inspect artifact layout."
+            tracked_count="$(git ls-files recovery/trial-captures/119/ | wc -l)"
+            echo "Already tracked file count: ${tracked_count}"
+            if [ "${tracked_count}" -gt 0 ]; then
+              echo "No changes to commit; this capture is already present in the recovery branch."
+              exit 0
+            fi
+            echo "::error::Artifact downloaded, but no new or previously tracked recovery files were found."
             exit 1
           fi
           git diff --cached --stat
