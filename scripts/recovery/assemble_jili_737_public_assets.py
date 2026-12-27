@@ -113,3 +113,5 @@ def main():
     (WORK/"BUILD-REPORT.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(report,indent=2))
 if __name__=="__main__": main()
+
+# Workflow refresh 2026-12-27: build verified public asset bundle.
