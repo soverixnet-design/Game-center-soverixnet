@@ -46,6 +46,11 @@ test("HTTP game supports concurrent rounds without losing balance updates", asyn
   assert.equal(final.recent.length,10);
   assert.equal(rounds.size,30);
 
+  const beforeInvalid=rounds.size;
+  const invalid=await fetch(base+"/api/play",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({player:"concurrency-test",bet:0})});
+  assert.equal(invalid.status,400);
+  assert.equal(rounds.size,beforeInvalid);
+
   // Reload the persisted JSON as a process restart would.
   balances.clear();rounds.clear();loadState();
   assert.equal(balances.get("concurrency-test"),expected);
