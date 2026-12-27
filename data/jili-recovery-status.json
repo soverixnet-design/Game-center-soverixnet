@@ -9,8 +9,8 @@
     "standalonePackagesVerified": 0,
     "authorizedLaunchIntegrationsVerified": 0,
     "partialAssetRecoveries": 6,
-    "trialPagesObserved": 65,
-    "catalogueOnly": 211
+    "trialPagesObserved": 251,
+    "catalogueOnly": 25
   },
   "games": [
     {
@@ -1887,13 +1887,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1MGJ2d35d7CoIVx9fRazxi5zp1x2x61ObYCoVoRB.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/8ROhkJW0srjid5CPVbyHmKNdjpH1qY3q4kXRapb4.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/505/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 698,
@@ -3019,13 +3026,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/LRcfaPqViKKsNAEnbU9kzKRpPqN32hlevQFLeRQ1.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/5yJUdBrK3HtrgBS6iybXH30IswxQZ9kmCrcTVjH5.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/307/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 441,
@@ -3033,13 +3047,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/GaYPdqyPSYpJWdyHXYp1wQ8wsant7E0TRXFs2La0.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/gdK6y5B4YAQnalqB5m7tqJqRFaclCHQlvd1oYfix.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/441/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 442,
@@ -3047,13 +3068,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/5VVzBBtgxRKSPyjXfwTXkyfWdrYNjJy5afBD7ziA.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/iJyqbHeciHGt8Qp53a0GRoIwyWaBZEQNrnWJFUUv.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/442/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 378,
@@ -3061,13 +3089,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/8tSoUsUIkTXm2Q6zdAqPYisaHsPKAMUL601K9oM7.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/KM0phT1Mg4rwUGFGhbWLY2xQI7Naf4xvqt865BUG.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/378/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 422,
@@ -3075,13 +3110,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Yo9632AFPyR1WRHSP6BbZf5Ah7AczPj6PVjtKkrW.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/02gSg1dMQ165QkWrNyJaclTRB0LJdkJ5siwtRlEf.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/422/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 421,
@@ -3089,13 +3131,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/lxeNG4sLMb28xCFYFlz9tUqPENNEEt0kJlKX3uMq.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/tpYtphO9xgJrFRjCAGa2uznfnsNb88s3vQtso4Us.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/421/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 404,
@@ -3103,13 +3152,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/SGHoo70Ox2KHTqqWqXYJTKGzEs9rT96vGLFQQy6u.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ETJFNms4rKtrw4L2ZdX32X0aXxtYAAupuHU6VUL9.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/404/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 436,
@@ -3117,13 +3173,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/iej9FSZIgkZe6NxSOTxccmmAlRRPmoaIakKCAx6F.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/VOR6obLWPtAXXk5aOIq9xhqCvmb8bXgLuqgmKQJD.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/436/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 374,
@@ -3131,13 +3194,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/FTZ6Pmh0o5XOQdwhAvlkBqIlkSKAM626dyTK1k4C.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/uJ0wmIp2SqbVHkZadZ9k3SkVZOIJMSVGNC1Ek5tD.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/374/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 376,
@@ -3145,13 +3215,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/5taxHJZLbZr3PfZTN2TmuSugyH1AetkKjWeV6Pb9.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/wc6WegbGQijsncVGnIJdWkKaHsm48JJyOwOa5eQz.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/376/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 462,
@@ -3159,13 +3236,20 @@
       "categoryType": 0,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Yt7q0jj7bJSi1moejsIvZpLdaNTtj5Tr7xEIM9Yw.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/80BJNNV1zYy1s2YlSEVxxRXGzRYaC572CvNfOErb.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/462/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 379,
@@ -3173,13 +3257,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/6O4Tg0VdII7qhmp2XHF4SxSAYrIFZzKhoIyIKcMB.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/8EMbE7YHdIcdRIeV01hkHMOM13767NMs4EXrAfqN.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/379/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 372,
@@ -3187,13 +3278,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1MJT61m80C9WsZor3IL3Mr7CDLZPhP6P2sBZ9FSf.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/AlOin9FJnhnVOrybAK0dMAaKiSew4PNOLhQQ8qAR.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/372/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 324,
@@ -3201,13 +3299,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/yRUXfXz12aosINtCZNYeyD4rptP2d64i3KJjtwcw.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ug2KEhhrtQZPOvfBYJsIEuoL5twJ6y9sPWpumCld.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/324/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 305,
@@ -3215,13 +3320,20 @@
       "categoryType": 0,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/d00cmLekD6qcVSHY8LOkfOLYP3xh5QrN4TjGx6Gg.jpg",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/I2p8fSG2xGyQvM2wVPjrLAa1XwzoPXv7CUTkwaki.jpg",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/305/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 427,
@@ -3229,13 +3341,20 @@
       "categoryType": 0,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/olmdrz8ghj5hJfOCBgjTUtSJQkwLZEw4yXblbXaZ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Wcr67f0p5xCRtXzJ29tmmeUSNLVlgR7rA0LpAk5h.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/427/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 272,
@@ -3243,13 +3362,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/rq2bWOVlQuxDPWWP4nVXpskgpzL5kfvBJCDJaJsx.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/woim15s8IItiMqHAsvFkKs3xq7I5pb74CnhCn5UG.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/272/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 400,
@@ -3257,13 +3383,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/mJQdkb638dXB5rnb4wa7JNdykSEM9qgeDahyo2Jw.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ORsZ9BUsluBW5SrUe2Zg49UU4IJjCNF3lzTLt6CQ.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/400/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 375,
@@ -3271,13 +3404,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/hpkVx3NkYdB1jkJCXRaqaKYQqSIyBanNZ5DwCuWP.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/jTmRGs1p07DbqHmo4wvw9A0CSGp6U6SPKLqX3Opi.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/375/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 469,
@@ -3285,13 +3425,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/9a2Ffep2jy7yyNOZievqWjneUSbpPV59J3xRWk7g.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/MFUZJM1ThbFSWgVUliF3tQL3rk03PVFjYgIKjJAQ.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/469/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 440,
@@ -3299,13 +3446,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/N6WNobOAZYpaFyhwmhWlIYjmBc0wq6XiZmo5Kxdl.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/G7LNRaSrmOyCh70Zzb8yqT68Rp4Xj9xRBm6nQ5W6.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/440/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 397,
@@ -3313,13 +3467,20 @@
       "categoryType": 0,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/P3qmXAlQ1Tl792yCPIu6UGt6W3UZoaJCSrQ5G83A.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/n15whhGC87uxxMEjDLjeKQzoPUm39DXqYEebavum.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/397/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 439,
@@ -3327,13 +3488,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ctUAxNLlYLc4CYeNDeqkgMlbpLVkqOALJnjBO64Z.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/uPSnjPthEU5uYaX5AtWjBTOx4Eq9UzhAIdw1zlGe.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/439/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 264,
@@ -3341,13 +3509,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/h50I9GaTJWWEGxZwXl3DNJxZxvGfscmSkMWaJFYJ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/dDM1q1Fm2pWayR6pyYIz4NbPXnKI9vJceTkDSQXL.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/264/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 240,
@@ -3355,13 +3530,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/fGueS9niNaR4gjGcsTdw3yVdADinXBiX7cOzMYuB.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/R0wDaqTuWxy26HqM5sybzmBJJdqdBCsUgk7ROMXC.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/240/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 464,
@@ -3369,13 +3551,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/XHKFtdoKMlVElWILsVAdS7LPV3keTYZAAYOi7Ws5.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/r0a2AvRHl6mOumU35ZbBLGbM8gXYuXfjVDZsLjV8.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/464/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 403,
@@ -3383,13 +3572,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/wyk22swsN05seukkxRdqAjzOIZCwhkvsUGFedrC6.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HskVGEVL6UgOWi8rabMgSoOviMD4pFZNuMU3pdvd.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/403/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 389,
@@ -3397,13 +3593,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/rB0ZIsw3e04IXfILdhT0aNbME9jG5RTpcJyJANMC.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/IXPGr6Mzuwt22iYqgs24WQeJJK8u94nQmfeRPISn.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/389/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 302,
@@ -3411,13 +3614,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/mkaNHK0mvUE8XZpQMEEEpTeOKbaKM24Kl8z1J4YB.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/n5LnxPCAJruglnvlflGwWv90X7ONRucIu6kBgNrh.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/302/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 180,
@@ -3425,13 +3635,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/hr2s2bdCRV9c3CNXmwm1ZazktTHROV45rDbCEAdK.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/wmngGe7gHkKjth12VLoQy60S5E68qGD8SkZDrQW3.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/180/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 420,
@@ -3439,13 +3656,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/aQgYU0UuHovt5epeVjz92cbGsc1G2uKIfdPJ5pyb.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/zG3yxYNJvQTLJpMNbvHZawLbHIzIzXmStAYJZlbz.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/420/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 407,
@@ -3453,13 +3677,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/voc2Bw0EW1vd75ijsBju4NB8fU1Ost8stJ7d3wcz.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Eyjfgo5I45y09wGjrscRi1Dqpv58DYdi8GMTSpEy.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/407/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 263,
@@ -3467,13 +3698,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/xGuraajrU9KTqWcDg1kT3g2mGije4QXM7hHKC6nQ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/PG6prYy7tSW1EJq6nhSxHwzoGJCyaUD5upKRus0E.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/263/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 262,
@@ -3481,13 +3719,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/DiUc1L4RWxX5eTOdB9mzoD1okJsREqCZmNyUFUI8.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/NVJ4ZZKj5qmLinIQYKX194xxCaufYFGirTOxAEKZ.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/262/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 299,
@@ -3495,13 +3740,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/cBnpBRaY11rdZjsBk0r5xnYF30smtkn7LwggSNSx.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/7W3DzuNROyR14GfECkd3QL20qwTU1RtCQteZr74J.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/299/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 399,
@@ -3509,13 +3761,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/2Ei8qPFF53hybulWPGQuOk6TYHsvQhueu3ZplieP.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/zsD94pEK7R7XJQgPzcjECGgpnJ0D80LudxkmlqKy.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/399/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 300,
@@ -3523,13 +3782,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/bPW0fMkqGM6aXc0p4UeegcJp6kGI1L1vvYwqe0oa.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/8lYBJBMzSLs2Rb6DTsHe4h8jmBfVeeUElsE8qbWa.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/300/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 301,
@@ -3537,13 +3803,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/5NRgrLmjiuySjpmvq5zxMli4WQph6nhCGwCSzCka.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/kmTzTiVNTv9UDZFLw95QWGCO7kSFSCWLsuNKVqdl.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/301/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 252,
@@ -3551,13 +3824,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/MBHlzTphKgp5qXO9qwVxxsCXEghEZeJm0YySTchp.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ev52lnWrF6soryGTnt5qafnuPOdHzhDjXoPlTPqf.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/252/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 258,
@@ -3565,13 +3845,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/j5wu4aZMm9X8b1w9sg8cDFprm9hSfcxzYV3H7LMO.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/3flwlSPsPtpqvPxZh2MKZuUNhGFvNzYO8YPucdi0.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/258/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 171,
@@ -3579,13 +3866,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/k3aoxJy3metidFCPioWMdvFDqhh8CCC0zMKq2kZS.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ucjaOJZCks4bkX8lXguqnCz90DSwMtCYyW2hnubj.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/171/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 49,
@@ -3593,13 +3887,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/7PJ1FLHKZPDV1q2izBYdrIo0EmmD9ny6s7shcGvr.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/7ycivbeSFZ2FzMIi4UfVi4vfmALw2iwP3gEaCsmO.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/49/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 223,
@@ -3607,13 +3908,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/KZv0aJk9dsNFcVWIfOPPhtZ22NVxM1rhpGr1ZI9k.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/LGmOw0w4iklkLKXz81LfNjNFjDQw5IlZgRSULqy2.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/223/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 229,
@@ -3621,13 +3929,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/njchRAOXoPgzNXoFvUpKkSG6tmCwUSOGaiDKkOJW.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/qDB9z8ezRNMxZ8DTW6ntRiPKYcEwUZXcYMiLD6ex.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/229/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 197,
@@ -3635,13 +3950,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/hIuBkvJXTpvGy7a0GkaQy4c3j9rj5qXTmd6tteWa.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HgWx6MbSdLY4SmTEcMzYPU1bJHiuow1ZOuARCehN.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/197/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 103,
@@ -3649,13 +3971,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/hGWLb9j2LOPPHyKFxKV2iiFb6ZUyTqvqVDkIhtPi.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/JdZft6x1gjDmu5DZdgRM5SIiYf8ukWR6pXErLONW.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/103/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 289,
@@ -3663,13 +3992,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/EWaDQAv8n39ZTO9h6JHdhIKBNcXja7wbMejY2wPX.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/0EKZ9RojHqDu3wBkUEZS9ijPOvjRoNJg60rXw6bz.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/289/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 115,
@@ -3677,13 +4013,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/rcX7HjBH6GchfP4Igck578DSF9Id8bwLCYOlJnhN.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/4iJOHHJMtF4wC89eaUiMLpQrTZWh7Ox15lgZSBV8.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/115/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 32,
@@ -3691,13 +4034,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/TjX0UkYvgvW7HCTQ8GNQpAZsecbLc7VRZotCKUEi.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/pOBz4ch4EuIeVeF0RtjC6k5EZVF7nvtk6xll1eyQ.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/32/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 261,
@@ -3705,13 +4055,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1aHAALotE4nOOd60SEF4BlHFy45epNtHScMtcu9V.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/8nQsbKAVvDLXd1e3r66LYWuvXBxmIe0GqgAJK9Hq.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/261/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 195,
@@ -3719,13 +4076,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/RaEPzQeZxmjrPDoFCoTmF2TWetJwowmlU4UZp2Ne.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/suJv6OQP7wckzN4YaEFIQNsM743skgxpy3lDOjDs.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/195/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 74,
@@ -3733,13 +4097,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/tNOanW3xlmDzYF6TuwrLbMCkFD6x0AIOam0OyZ9p.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/WXbKsTLPi9FLXRPEhh3PsSk0MpEZ94ePwc4aU4iX.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/74/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 112,
@@ -3747,13 +4118,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/tGXyz6SDFCnKnGkZlCpcYXXCHBem3WpWGsJExoZJ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/g6HCg3eDn8c2J0GUweVmZLJAVHkjbv6PM5FtavZ7.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/112/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 118,
@@ -3761,13 +4139,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/bXsNno8mHSbs5xN7MBmFi1Q6CgABwwYrtCv6WreS.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Kie4Vnf3vZvjpN4hKS7YlFtOAHj7bXMrBhF4FzoU.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/118/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 199,
@@ -3775,13 +4160,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/zp06zx9ttvlFuCcMGQCMqSdjnnPNilbbhdM5ck0F.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/uKU7o6jFKOu7JaXAtgH1kXtAp0Pkpg2cXTDK0OW0.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/199/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 208,
@@ -3789,13 +4181,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/TIwaJNDF7u1zRbbvJti5WFkPz1DQbtkDoKN9a2sL.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/N0ObtVvimsYAGsfVkhpnDiKjw9MyTd8rH4CpWuCj.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/208/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 228,
@@ -3803,13 +4202,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/vQGclMspzz5kExZ4ZCEGwJ9oKcGxuE5VEgMtvnCs.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/c5VgTbR3axH1Xv9noEJdJygBF8yn8dL2pGZ2f76w.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/228/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 226,
@@ -3817,13 +4223,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Jwoz3jKLeawOPNoSJ8Mkv7x4CwtrkyMz9aZxSNpg.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/iVleim1PQh0ru4zigjdFheWL4okAc8869Nt3unkK.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/226/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 214,
@@ -3831,13 +4244,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/PkNv3ZL7DNMRewU8nzMHGHjJoRihaopS5KSMliiD.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/U04cnvDwpBW97Okxz7KvZf7eOdlrB4i4gB3iLOce.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/214/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 239,
@@ -3845,13 +4265,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/01MwTyHN0QcmAbVl8ClW5wRQIIwrMtCknpwiJr72.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/6783DU3wFo7b6LxkeDkOLOCLJ15XzCuLc8fNskGA.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/239/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 238,
@@ -3859,13 +4286,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Dq4rlkmMmDOfs4AOcm5YioTNCcpbTZ4sh1DrwLb9.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/3zYqXEykzJtrTLVBtLVQqHx2NIoy7BgzguIWiGwa.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/238/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 225,
@@ -3873,13 +4307,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/jbjMrucMhjZYKiVdb97yYrTXxB2fk4Nzg4NP5rGl.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Yc0iRAnTEZQ1z1zRIKTGNdRrHRX7IwlekGes8kAs.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/225/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 9,
@@ -3887,13 +4328,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/FGoY3O20A2aQqKig4DWuZZW7CzrfZEtM1SIBeWqF.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/RWd5PJsYAUFdvkQnJVrQYUbrNd4WQ1G8u0P8oCZV.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/9/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 5,
@@ -3901,13 +4349,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/QAbXUckdq2C7RgBWulBtmuluwdZXhYdbxRIjkcQ6.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/XTnBcYssqDBiw7SfzGUBYMWICxyo5nRbnEZ7Xq25.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/5/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 1,
@@ -3915,13 +4370,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/N6a4SYocSP7I4mt2Db26AlNJpkd99OVk6CQP0AQ4.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/UUw0SMTzIp3UV3uJzzPdtoD5nbgo1mFlO8eSLI9P.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/1/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 297,
@@ -3929,16 +4391,22 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/IDzEqksxruhcPlFlR5oIQ2XMakamQ2fhs3YybkN5.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/a3YmJsavxSvcJ0vkhGoGr357Zwaj7WpLBnPjtURA.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
       "evidence": [
-        "client_canvas_or_cocos_container_observed"
+        "client_canvas_or_cocos_container_observed",
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
       ],
-      "clientCanvasContainerObserved": true
+      "clientCanvasContainerObserved": true,
+      "trialRoute": "https://jiligames.com/PlusTrial/297/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 209,
@@ -3946,13 +4414,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/V0HYX8oiEDhSTj2zD4h2sRyjJAM15r32uZW4O2GT.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/a7vxY4coDk5pFrwsZZ2kY8NsM1Bnb1rNK8kLXWBo.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/209/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 303,
@@ -3960,13 +4435,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/mI2SabLkTpO18QVtDqJzKh8GQPyiXsepQ5NgEaeR.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1c09luDhnuarYPWmhNZGFLbKvMkksQblvHe5ekrM.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/303/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 211,
@@ -3974,13 +4456,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/V8PJFvojgsHM5RQZSXOjku5S7evIlPaeh3ZtSYKt.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/QnQdA0mq5H1NG9JFvxSEyH1PCl9k3NdK9VcUfLGX.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/211/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 221,
@@ -3988,13 +4477,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/9OEUZ1XmVxtKr9mu66WyhYhxt4oPha8f8P57EUKd.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/KB1DA2TuYyBX2wUJ2OohtSCiYCkjC8zckX9RVrmt.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/221/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 163,
@@ -4002,13 +4498,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ip3YiSkLvZV20UUtZwxwIbPSc5SCxmgy63eGKukE.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/257u2QcvhZPriZH4zD3tXAnY1jGbF9gFZhxI1sLq.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/163/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 193,
@@ -4016,13 +4519,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/kyIyachn0BBYOWgr4AZgC3yRhuA4wCevtTaivYqc.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/DxIOnb8tRRFzDYCRnNfDB96W1c5hW05FcJnYcQe3.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/193/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 217,
@@ -4030,13 +4540,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/XRO1IHs67gWtUsn0oONjOaorRlLlYi6CP7LYagmj.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ieMawcvqi3RUeEESV8r71dGIcATywCCa4BtLgT0C.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/217/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 191,
@@ -4044,13 +4561,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Gai2PfCBQh158MijDKY6sWHHitftg0DaxGxNRyOl.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/n2tKMxUHewOCMFJ1LjhNud2idKX227AUr8GoQVbM.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/191/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 204,
@@ -4058,13 +4582,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/wNAZUY534UI8VLTx3tPzAb5QJBLYzbXSSN7yX3ZX.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/OzoHz1ixAYMGLYSCrff1s5MpjMaqY4qkPOBlbwsO.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/204/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 220,
@@ -4072,13 +4603,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/wXjjWn93QXr1FsnaaCCFCoqINhvYsNPEiC38dvp1.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/RWmxgDu1YSnj3uY4B2VMYTgq1K6NmTusEJEar6hm.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/220/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 242,
@@ -4086,13 +4624,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/0ooBv4ZrrdrOkkLzy0GvTMx6IWDOWd6Ar162mucr.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/x4eZ5K4sTx6GzI7BLkg960h7RRq3gNjrO67eRvcy.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/242/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 216,
@@ -4100,13 +4645,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/KUn1edWGXuZ2Qs0NSFk91mLzibH0c5E2Vv27BGSD.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/mbepjs3Al5MH2xJHsM2DAipJrgaXkech0BCNfvq3.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/216/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 172,
@@ -4114,13 +4666,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/t1RgFlLFRlwIslPdKbB7fD6kKDjLZhMURfhJKmQ9.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/4VBIElBczmC82gVKNNIlqaFU251QMxRDwo7MMPWV.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/172/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 219,
@@ -4128,13 +4687,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/kRmqCo5GZxOQlATQgAhsrGevoQaPOyZDzXjQHruA.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/XxRdNce4U0B7OAB1TAk5LCSnSooOUolIwOfofTAI.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/219/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 241,
@@ -4142,13 +4708,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/NaNTJ1olJ3HahDRnn2N2Gyo7mIBUahHlAk91Y3TU.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/UkIkTcp8lU4UZuGKGrLTwke9j2xdYEzk8hYHr9hS.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/241/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 198,
@@ -4156,13 +4729,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/tAQk2QrtJtvfjBq0iMR4fPxVPsmmid3zN19yeXNC.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/6gjWT5M7ESdWCYcF1mF8zRxlffhin11stP3oZi2q.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/198/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 164,
@@ -4170,13 +4750,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/8ncdlTBfe21aftuBT8qWpUeJhKR3mBSDcT25khfa.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/4ubG7KPOLQdHN5xdrX4gI8gWrY9ysIGlxZ5LcpmW.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/164/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 254,
@@ -4184,13 +4771,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/FAZoJJYr2v2c2HZt3JPDrBMlcCmjGtfh4fISawe9.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/BOtxz4YwxZHpbLfMgoCvrFibNa38XTJXbJQnbgdz.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/254/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 236,
@@ -4198,13 +4792,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/RJqvjeLlloNHmGQM6avHw0Mf7WwsIA1oL2sgFfod.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/bVg82SVHgWMpKl3W8gW6irFmhHpnN2WOc3ThZV3k.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/236/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 235,
@@ -4212,13 +4813,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ggJpbsupiHgKSU9tjYcUZZVMkVE9JJs0J7RXK7tN.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/C8LNLnsKehdqLboFSflHIDLAeCbzSK0pi9xsJq4t.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/235/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 224,
@@ -4226,13 +4834,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/fzNjJ5JTBpExJQGlNlOcswidGZDF9FrojHwU3okr.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/l2wF3J77OstjG7swSWxDj6Dt1LA2qSPMwGdy52Ts.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/224/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 232,
@@ -4240,13 +4855,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/EOBoV5Jw7qSj3PjxaBYsi8z4OHEMyMZpqhuh3VSR.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/RE8T5Lx6HirHUr1rMpIVnmto95tU81ULUiFBgTrG.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/232/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 233,
@@ -4254,13 +4876,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1AjDN7QzcsURs09IxXYkIN6gej7cu2Vk1g30ypgy.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/yvhe59l8MYfzyXOYF8Nqkb4lJcxqwgxbZ6l1LBAf.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/233/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 161,
@@ -4268,13 +4897,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/mcMJ7Wd1nUn2wsTlMyQo4HtNLDwnN1hf1jPO74e8.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/2oGhGWYdFohWUbGcGdegLGWPmNenLlCl7ARh06eP.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/161/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 181,
@@ -4282,13 +4918,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/i7Z6TzmOt79jvo9hFGZqlWR9gY35NuKqUurJrr61.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/aFNR1zyqjAF5D4xIPujkHRgNTgt4DdyGwvHN77sh.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/181/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 231,
@@ -4296,13 +4939,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/KZ0k7lqK5MO3Z13Bhbjqyk7ZU197nSGsV57OriXm.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/MqCrDyjqUj9hilsO2tJgzBVvrFa68DiRs8CAi0Yr.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/231/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 176,
@@ -4310,13 +4960,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/L3FjhJzsfYV7hdux2dAoThsPNdVmZjDrE0QEwBzF.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/bA9mCgRqYkpPLeHd43FJSJPUdwl3ggHgIHeiS0ob.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/176/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 212,
@@ -4324,13 +4981,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ylaMp5GKXDD35eCeh5zHWXETRRPi4tSX7zXtNtia.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/4TDn2z4twjrvDhPBulLETlCB2x0NOGfQ0YTN3k5S.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/212/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 183,
@@ -4338,13 +5002,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/qlIsW9FGjvtQ9A6KtnngRgdTxqX2mvMlG78l3uVX.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1uOksaG25bj68Cx1DHanQSjCuvSSWFxJ7pcYkQbA.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/183/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 77,
@@ -4352,13 +5023,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/7aygh0MAxhIcoy8eEQLaiEi2YkALj8vzQL5eAVz3.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/M5LoqW4yYYVmbMs8jrlBWppsFhMDSWqE9yqINrgc.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/77/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 114,
@@ -4366,13 +5044,20 @@
       "categoryType": 7,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/MxuNwA0kmPJ0ooiO9CiKIl7pWk1OOs6xb6UlG9mf.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/UCr6At6iwEEqhzEw3F7UqYocmzMrrBkRXDMSxmOu.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/114/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 177,
@@ -4380,13 +5065,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Lj9MhGxIVGNb0nHWQ2XKSADAl362LdfyiK2Savz0.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/fZjmZERkD44QFXBBpfWbbAYeR2HZlFdOy1crYdCT.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/177/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 173,
@@ -4394,13 +5086,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/S4exwRif4Cabn00RqnZnSkcY0C5EDTkpaUeNNwO2.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Xr0Ruzjf8TV2D4SSd5ONdvRT9baPszWbGsK4OYWR.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/173/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 182,
@@ -4408,13 +5107,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/WjXDFwh8M5eWgBMRZ6p1W2dXHoqPe2pXcObi007z.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/uAu151ZiLyhcILlTfT0OidceeAtH8hRxDWzcJtWn.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/182/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 145,
@@ -4422,13 +5128,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/yJwoTjb0bjlmqtOQ0DHfd08TNehf0EUgS5aRTy8v.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/VZRGHowsPgKVO4Wx1Cg1zaK6UBmN1MVjMHzBuHTA.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/145/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 146,
@@ -4436,13 +5149,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/b4sIPqPSk8D1rRahJe73fZSh4hNFQ0hoq2ZPHjqp.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/RubvW163jBzIJIj7Ls8DseMYyS39cNnlbcwLqefX.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/146/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 166,
@@ -4450,13 +5170,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/D7rPgfC5qqOptXZ3g5kj1IgQrFGzQvioBNgxSjws.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ThtINulvbiX5AHfasAQNP5WNO7xIEpUuCobEWRyR.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/166/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 200,
@@ -4464,13 +5191,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/uhCukC4NqcuqKRRrc8LdS5v96oP1Dhc41uFx3g6y.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/5Iq22Dcw65EkTBGFknogAJmYDIhnPf2cxM21BvId.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/200/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 160,
@@ -4478,13 +5212,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/70AF6Ja8MClfX5DdB4dcie8esTALR8QhM9JLBV0Y.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/D5m0mpk9XTSHNuYBPzKx7aoh8AZV7VVcG7O06xPE.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/160/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 178,
@@ -4492,13 +5233,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/2RDretSN5XCWzls7dNBb0pMG8U93b1deD1TltBsP.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/8AuRhJnaWyja7uyfcQQRCXq1X2v9UNhgEBdgypHr.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/178/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 100,
@@ -4506,13 +5254,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/yXCfYwfBRA4vu5txsj4jCLytixIT2UbfgQoDcDwQ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/tVWxwz3tQMKa3TPfMjq9GIm7pwiyEKHGWmDMlO0P.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/100/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 142,
@@ -4520,13 +5275,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/XUORwQmryDmofXQf5pLIRfIumn3IMyVXJi3EGQ2z.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/sGwnH7w0dmV98sYjXkGjH20zhziGYkiWqD3pvICz.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/142/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 136,
@@ -4534,13 +5296,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/owG8WvY3vYwDpFH9b7yxMnWav6LFiaSr3uPEE9z0.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/uqju8fzqNHgGOzBMfGAk86UwV3iSRhh2dJ9Ig434.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/136/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 144,
@@ -4548,13 +5317,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/vglTPc4K0CFKrBaesXwtkS1mQgBYSKzjTgvpLSOo.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/vsHrw9PzR4gkPPNn2XcJojiqtdiD2nyiyD8GN60E.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/144/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 72,
@@ -4562,13 +5338,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/2giUQUCbSvucoZ5AXpgHMSluH3zHIk2gky2muZjq.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/wG4eZ6N8Be4pzaMbckwbQmzRyedpfGLMTaIUTvsz.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/72/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 179,
@@ -4576,13 +5359,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/6r8rLdfMRRbjMkowVqchfOTZtBOrTSIGNTrRG6Yw.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/3wHFV4906wFPt9AFT5uuvSFL84rDvpocPlYkqvTi.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/179/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 150,
@@ -4590,13 +5380,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/UkPx0vPa4EkNo5PTceSUWJ1n5KKwtpHH9DhDzWi9.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/odnU37Nbql1uOElQjqDimmN6ieTAbgNCyKPxkIP4.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/150/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 135,
@@ -4604,13 +5401,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/OyITCSNeenpgxckfEEZP3BtfRPIhIVE3v6n9Kttk.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/GRydicVLIcV1EliCXdwpTFUPStmb2tdOBusaYm9R.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/135/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 46,
@@ -4618,13 +5422,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/U6sWJVdBdsToWBBCvOgB3tBhFfTj7hSOvkfqiu6O.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/na6wvzkVm3sIZzcmB50lz88JloJO2lijWtNpQICv.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/46/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 132,
@@ -4632,13 +5443,20 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/RtsXPoEBuoXAI6JIJe9WRSZgUJPrjgAoXV9oiQWh.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/n3y2si9HtU1g31kPLjF7GKPCQng9WFJGSev4EgeH.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/132/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 38,
@@ -4646,13 +5464,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/UW8l9pN4lp56qbNagfcJZFtDBwzjG6fvJBC16mRb.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/2zyjnzyHpfxBBLLSJpK79perLIQQklZHLBJ4tGf1.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/38/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 174,
@@ -4660,13 +5485,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/nZPv9MfR5PmeyhyWYdtd1QLVkGqszalOPD3PVJxK.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/XZ910sVOhF2tSDf7FCVFmhIXI6CWN9wmaU8LmHTB.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/174/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 130,
@@ -4674,13 +5506,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/f5xdZx4Lw0hpkHuaWDeeAkCrGmA4PwdxmLKuSqk7.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/hIqrVrY2nxEAKQa7usmdsB5wzDau4xb8sj62Mncs.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/130/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 230,
@@ -4688,13 +5527,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/RvTiZgZ2ek1Fn7PwIQz8xfZzU5E4hlu893SumkDO.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/r6H6rqMvIQavFhfFaX831OIUAjNFgSmollvgiY3l.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/230/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 126,
@@ -4702,13 +5548,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/bjX8oUb1IBxMkq8BmScUfzgvd0vHNGL5MZmt2GFG.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/0NMm5znugdsgOagdTNGinTDLOCWmBljNVyKBuccK.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/126/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 108,
@@ -4716,13 +5569,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/3XSkWVi0o1kmxgvvofOrdSMlxfwFSEikAtldS1Wf.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/nLgQLeo2bdl3ZV33xKuWCq36m5IADrGXWjpnECcr.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/108/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 148,
@@ -4730,13 +5590,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Hs3BbpThkd2lEqTXewT8xbW8vMGSRe3TPagHSHBr.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/VzFw4ezPPYhfJxJpLJk51ndghaGOkVNMK8O8AKF5.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/148/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 40,
@@ -4744,13 +5611,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/gADodOcT8pa5ZpBaO99BvqiRDWrxb5tOg6CVvlNL.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/xMq0C95WRtknLJC8ISOjiLD3p79oeaw2dcUqjZcD.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/40/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 42,
@@ -4758,13 +5632,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HYCPd5zopxaGd8ixVP4dKpNpcSyGUZVB72bpB2Ir.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/lyRatUBfpn0piCX284ivPyXCR7KlYqpRK0B0s1f0.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/42/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 101,
@@ -4772,13 +5653,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/WnLpdWRvM3CoHIyHmZz9RWLrckn2GgI65NFtl38C.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HklsQTpCPg3yxbpCUnzrk6tlhmAF4XJ2uYs6G1Ns.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/101/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 92,
@@ -4786,13 +5674,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/b9HiH2qvm4ivC3lDmQjKKw3aTxna30009YrvncbL.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/LwH0B3a3G2dK6C58OxoyVoA09zKhCMlXXEX75mqs.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/92/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 87,
@@ -4800,13 +5695,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/dPHslaFmKzIPLhxJWSFOfvsxTRPaYzH21kdY1B3h.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Qw37suZFMwVp2VJr5JwxD88mEAEln7oEtCkRQBLc.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/87/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 16,
@@ -4814,13 +5716,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/MfrPyMkAeCkf6sfjCDZVl5d4dFRSVFpvFCGkw2OE.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/znfDyGil7KHqljcKEyK5eaUAeA0l0A0DWSMeT2Ma.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/16/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 139,
@@ -4828,13 +5737,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/JCqe4ZliaGpeMxNs4TKujsM46tMNZYzPuXwQEicu.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/IdJRCOfQGQNPUSIMAZPzO2Ta8vMHoSPctpMOyNCt.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/139/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 149,
@@ -4842,13 +5758,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/pA0RlAgpmSR5pXlXna9z6kz9LtCJe1DqbNgJbr8l.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/gCkXo7ZvSiZbdV23Em7A2tPPvqdlz2tEujLeblYx.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/149/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 4,
@@ -4856,13 +5779,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/uzd8FCXxgmO4KcvJ8DjFkQU4pl1YYl4hP82X5od3.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/9VNpMeB5LhtPyXMHAqUEIS2934BmdDwnfS5aork4.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/4/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 153,
@@ -4870,13 +5800,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/6D2tTMkPHxxx4T5OQtRhzXlhyLeobPKCX8TOope6.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/gnvquoOVaSlqM6z630f1WSpsfu4gOsqKb6Mhh84q.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/153/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 35,
@@ -4884,13 +5821,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/KEsGoIB1hgup6dW46XQS4QVj1bpBRPkI5xFYE80X.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/W0rhf4hboBqVZVD8TMfV7TYULMgRZlVkIUXw1Fqp.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/35/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 137,
@@ -4898,13 +5842,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/rF3jbTc2gLAninwlZekzEOcBc5YPbM9lIKJyi2CJ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/SutNHWQCT0brUMPFoGtHWyhxDaV4faH5UJNQK2nF.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/137/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 125,
@@ -4912,13 +5863,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Ud370sheVzPY6CDhqo9gp09SY0Bsho2xMsHHCqBk.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/JDZAVn9fyULDVDaDBSc4aeEOVWEDGB5R3hc03KBR.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/125/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 124,
@@ -4926,13 +5884,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/PSW6euZpSINykaR8oFyOdIZPdZlkowDAPwRRogY4.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/upkjR1kr018AKtIBMWCvbK7FvNg7QSKqXlLRdPx1.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/124/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 36,
@@ -4940,13 +5905,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/nMjStFSu6QxT1qYRrHYAA7Vsyr51DnSGpxYHiTTu.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/anLonuWIeJpa4dHWHFuPuPdvjgGTGuaqj9Yg5197.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/36/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 110,
@@ -4954,13 +5926,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Lb1ecoXHLVmB1KHztDb6RTxlNQAvB9WYUDdB3GYJ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/trieiElNLzrCM5dBtXg1yteriX4r8kQxru2xrtOO.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/110/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 147,
@@ -4968,13 +5947,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/SmaBScNHqk79GPS2FJSpIgHD6liLMJ9zjgse1euf.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/jjtwtNcEN8i2kZNtvN2kZ8h5qbYQsQNi32HPwEZg.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/147/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 109,
@@ -4982,13 +5968,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/6zWBAFBet8nRceBKU7AfDKq1ktzzerzuhHS1W4dV.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/7hnsYn70DF8p9aAUBr9tPoqMjSDbBxzvNhXdrgle.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/109/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 151,
@@ -4996,13 +5989,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/f4ndkqiEx5NCMAKzxMOrcRYkiLLBqfkTMV64eGOm.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/gW6VHtgfllUgvzZ9mEx4HthoYLJOYCBTX0LntKEI.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/151/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 134,
@@ -5010,13 +6010,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Rc9z7xCtKrYe4ScjYvBMoAZUUuZs6lolE3EwRvMU.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/KhQJkNq2D5g7XaZQcgmHokHLENlr5nHenQqghQIp.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/134/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 45,
@@ -5024,13 +6031,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/nRxmO918aE3sK1xk2DgKVFH81tmytKO2KFOIFnYx.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/CzjCNYAOnopzNiDJgdfg7I6ZqWoO2bwqxGRMV8t5.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/45/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 116,
@@ -5038,13 +6052,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/JcflnHC7Kso7pSEeIwnHCVQjYvAcRNqnmJOkwZei.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/d3jhadDsYzjki9GA6izGTr7fCV1XKU66NYo3OGk8.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/116/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 76,
@@ -5052,13 +6073,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/JDnsDQfdy1rgKV0Thw6GndSyRuQDLfSmDNWoc48S.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HUOfU0QDJ01vsAGZM01hPtA4el1bmefvZCPadPrs.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/76/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 111,
@@ -5066,13 +6094,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/GTmKwq45NUuPc1E0m5aDRAQVJtp5LU5DT54eeg4z.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/5hOEjNI0BkwEg1fXLDAjOwSIKyXr88SV801rVocl.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/111/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 113,
@@ -5080,13 +6115,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/oh4JaNH1oSOa0H4G790HmXcH3J8Qb5DWDtOKMOz0.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/4NsN5Z6Wtuj7WcqQk9dFVteH5tjN7jPjek3FDZAr.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/113/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 102,
@@ -5094,13 +6136,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/nZPz4ZFNOZATrfSH1lNxJEe0KLbEfzV8y2LT2hej.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/BpFXjfHC5tyw1VgLnaD0ndSQR5HCTPL1t7g7Mpjj.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/102/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 71,
@@ -5108,13 +6157,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/x7IvtI99oCUD6pKtQjXQu0cGZRhZLyPn56xgDskh.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/VtYJXBajefF7mv1zpEsXrzV9OYjiPZq5fFF0wIqC.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/71/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 82,
@@ -5122,13 +6178,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/RAWSe2TQgRtwGqDjF4Dg7V0KvCROo5FVGmJsb6o7.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/jNkZM1wRpwUhTU3JRfsye0w5XhtMReUe7Z41JhXo.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/82/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 159,
@@ -5136,13 +6199,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/q8m19pL9Br92tAEQQBC6hkD6niANKmdHVEUMSoqN.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/wFW6mkGe8bdLOsmPQiVVWphtoYjouWfyXobzRxH0.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/159/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 51,
@@ -5150,13 +6220,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/nUq8VCGnm6E0WMsJaJ5chRPCPrOf91Iazhphd0Pf.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HATQOczYHAaTBMTevThuGPBJmGQTLoNpwKYCGJee.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/51/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 152,
@@ -5164,13 +6241,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/zAILCzlrYvlq12GXr8OkWtuSelcCHSoE3LJssFNv.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/xMuyUS9shoFDKa2Cmf7OVS74VLQkHCzZBmBFCEQg.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/152/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 60,
@@ -5178,13 +6262,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Og63gFwiGvdaamLAI1RQlW7TBpLq7NFmLAZGlSu6.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Ijn2pxxXE6BQoIuTHzMJymbTKdsERvdEop6tIQRN.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/60/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 122,
@@ -5192,13 +6283,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1biNMFTrPBjw8UIW4OTJO0Wd4PiHsqfzpF8NWzZP.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/TGeQujRMdVMMBnNYq1guhAdVHUJHl1ny2mJDXgRJ.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/122/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 30,
@@ -5206,13 +6304,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/yBePKE7NGF5rKC9vA5Tqpc7XtbCKRR9ItNVzjwhk.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/MEcJ9fYtLH1Bcyrh4fwV2YGvKQSitsJW2571BZTJ.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/30/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 106,
@@ -5220,13 +6325,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/hawOYY7jCyPsSJSAh5DqsxzO9RwcjNBLdonUERaG.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/fLafPjEM19jK7sdCoMJsXtzuRp4wDrvwg56vpGKn.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/106/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 119,
@@ -5234,13 +6346,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/gJHjaOXvIrXAf8otkBtO7GHzvOfpjB2bEYMojW6h.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/NMb6BIwOzFwCaVgdhCRpQPcR4MWvOkd9QIVvfeSR.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/119/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 20,
@@ -5248,13 +6367,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/tJ3l72gcPnsTybiMQPmcFdUowiDdUTQvXbjCbqRY.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1d2HzD8qNtfHGo6WbuoFBzUJuZ4OEigW2twPip9n.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/20/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 17,
@@ -5262,13 +6388,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/fGmMYsCMXtjPRgk0DwpeRomnG4HtCsBD5YK99HKj.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/XJsWYaFhZtz4szT4NuPihSsPWts5Lw3aPuYdP2Un.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/17/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 143,
@@ -5276,13 +6409,20 @@
       "categoryType": 5,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/AQLWXaYirseyIlqooFPuBtcbWxTXW4uj6w4RMo1h.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/9FMESX81aYNmdL0X2WaWzJb4Z3OfjtqViUgYP1yL.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/143/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 58,
@@ -5290,13 +6430,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/5GlnJrxN6ROYe1EvUfg0bZRg58zqHU6ouamQtOT2.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Aw9r80iVAeb4r93PrkruL8NskWqaEB4AKGCdGNsi.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/58/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 85,
@@ -5304,13 +6451,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/UBTiSJcubDayg2OB4ZcgLVQ1JlIX45Wnb3wEJ3iJ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/rwR2jADCmzvGxtGvgHkV1Dd9VC4ibn85Wa4vbrNq.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/85/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 2,
@@ -5318,13 +6472,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/cRLkkUpTuq54uvS473Qc08xmKLVzDyr810ShJ0AS.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/zzmyRGegMynQA2xjpexoeNtH7JHZPmIQJE2qzljd.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/2/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 33,
@@ -5332,13 +6493,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/6V8M4TwJerxSH6sohn9wER6kxrnJ7Oio0Z5hsvbB.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/qcHiZHhXxf3sS8tjqBIQmleM0dZP6Zd8aRoTTiRm.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/33/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 27,
@@ -5346,13 +6514,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/JLeiXnqnwXlBOutJPWhmCwbJIrScgsYItaystVbT.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/NCZbvwZLfx57PHKRckx5dIaHNmMGcYOcYFNXvYYT.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/27/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 48,
@@ -5360,13 +6535,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HCA9aCpTIuxte4QpqqPNt0wCOpFtnTGMfP9iCwcJ.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/wb6WqSCuNMSdhjDBksI5jFNlUPDuJiOsT5nO0UCB.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/48/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 123,
@@ -5374,13 +6556,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Msd4TdpRpg3WVJ92WgAFEF2ya5Tse1vmUWzLwFl5.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/McvkINbm4rp7hnRoF3eQNn1xmGim10cTPChH0I5f.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/123/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 91,
@@ -5388,13 +6577,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/MXwTdiEJPVWU71nSJPlApAKtRqylFTXaaleP1jXi.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/84zKPNK3RzuNY5tJh9E2jwIV5kzpxZBv4QoRfx9E.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/91/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 21,
@@ -5402,13 +6598,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/MpWNkkw9jLLG4DNj15Wwj7Bk2DUBgVvBrWl6INM2.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/YVH4ILoaSoPVtFWrDHWR5M4xecy4SrL8m1OyNY6q.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/21/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 43,
@@ -5416,13 +6619,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/L8h2p2JOxAkIU90nhoVMaM8R8TX7F71CFsNDGdL8.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/rv03MnyE113hguP39QJczWJ9aLo8KZuhXJAmtdSi.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/43/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 23,
@@ -5430,13 +6640,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/2NRSErKoMEtUKjscmP3joLhsmA9CQGuitXVXnw2T.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1SFcC1hKDrkfKOHWYPd0TFIwBm6Z9CGo7q2ceCrg.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/23/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 37,
@@ -5444,13 +6661,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/5oT0jy6Hf6siJuEF9GsMZqz3crTXQikKB0cvBbbB.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/l9tglMO9cITw8GJGwWjGKfyGmMDFW3Y9muWnNsH8.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/37/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 26,
@@ -5458,13 +6682,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/vbGv3pZBg8wcPb3vXgN4oDMlgkuP1fdMwlqIwAuu.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/lN6Ybit2SdaRj0O2hO2CBS7erbd1z751Qp4oBijo.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/26/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 13,
@@ -5472,13 +6703,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/2U2R12bOlHk7ZSnTSWlIA2iYii38jEX6n7D53KGV.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/HBKnNpHgmbeok9oQwOKmh3iG1xfE5ZYoyMrDN7b4.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/13/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 14,
@@ -5486,13 +6724,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/JVBrcYTOK5fBcqdSCOM1U8751fIAgF7WICtNyzNd.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/IZCkj7tIF1pyR9RcIQhXgZSOB4ixU0SHK3fz624l.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/14/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 6,
@@ -5500,13 +6745,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/34LVEK2rNMqQ7czfvJMncc058M2GArbjwXdE9RsI.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/1nJZS31DrT0NJqDfcfVDR5DGS12TiKniUahJ4efj.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/6/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 44,
@@ -5514,13 +6766,20 @@
       "categoryType": 1,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/9a4qDd1OXyudah9jFa5OEW8mFF6e18Ipe7dvsk9W.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/4LhhXd5mh6XpDVvEUiZ8CQT2oGBdxn9xWEHjs7iz.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/44/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 78,
@@ -5528,13 +6787,20 @@
       "categoryType": 3,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/N5wQjY5HYEqyuO8n2FRFrYxnv4wQHLmGvgq059I5.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/eueQzixkaZRfjuIOGmmj7cmrZsgMfeZwDsHOGqaq.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/78/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 75,
@@ -5542,13 +6808,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/Ar1vZBY8vsDcfuWEubNyfzTvYT2cysEwAyrH64FP.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/nzDx0ukpvmfwIZyb3btgMxzA8kn6gBJyrJfnuTps.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/75/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 79,
@@ -5556,13 +6829,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/tGMn4qKv1EgFYcBUik9P64QLHkbNQf8E7cUFMptf.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/nPx8kZFKWvD4ZLSQKW4PzeyAgL0KsO5oLbaumACM.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/79/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 253,
@@ -5570,16 +6850,22 @@
       "categoryType": 6,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/004e7zdOZsF9GMIhgFyGQ8AKb4AHjXz0HSTEdUb6.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
       "evidence": [
-        "client_canvas_or_cocos_container_observed"
+        "client_canvas_or_cocos_container_observed",
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
       ],
-      "clientCanvasContainerObserved": true
+      "clientCanvasContainerObserved": true,
+      "trialRoute": "https://jiligames.com/PlusTrial/253/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 94,
@@ -5587,13 +6873,20 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/kHAls9yoO4bW6G0waAlr4s8qSuOLSMuE4l0ahtjy.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/zTnjK2ymD9j3VKVJTHd4urstqG1FhMhtPYdOZDD1.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/94/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     },
     {
       "catalogueId": 127,
@@ -5601,15 +6894,22 @@
       "categoryType": 2,
       "coverUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ZMfIcnrYBnIcjet2ZUrzWFUwcFNBkw8NYH8kBPzd.png",
       "introImageUrl": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/E4x45QIbgbS4ioSHWL2hSFShI5dPuHxNq4hVKYqF.png",
-      "recoveryStatus": "catalogue_only",
+      "recoveryStatus": "trial_page_observed_package_not_recovered",
       "providerGameCode": null,
       "packageSource": null,
       "packageChecksum": null,
       "launchIntegration": null,
       "sandboxTest": "not_tested",
-      "evidence": []
+      "evidence": [
+        "public_trial_page_fetch_completed",
+        "anonymous_static_capture_report_http_200",
+        "gameplay_not_verified"
+      ],
+      "trialRoute": "https://jiligames.com/PlusTrial/127/en-US",
+      "publicTrialPageFetch": "completed",
+      "gameplayVerification": "not_verified"
     }
   ],
   "auditUpdatedAt": "2026-12-27",
-  "auditNote": "Shards 21-25: five new anonymous public trial shells captured. Reports HTTP 200, zero errors, positive byte counts and valid per-file SHA-256. Shell assets only; no complete packages or gameplay verified."
+  "auditNote": "Reconciled 2026-12-27 against 216 public anonymous CAPTURE-REPORT files: all 216 HTTP 200, zero recorded capture errors, all report titles/catalogue IDs aligned in verified sample checks; 186 previously catalogue-only entries now have their recorded public trial route and static-capture observation. Captures do not verify browser canvas, complete package, standalone playability, gameplay, or authorized launch integration. Existing 6 partial recoveries retained. No Sharika app or production D1 wallet changes."
 }
