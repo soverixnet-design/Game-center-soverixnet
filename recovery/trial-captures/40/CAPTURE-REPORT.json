@@ -1,0 +1,38 @@
+{
+  "catalogue_id": 40,
+  "catalogue_title": "Crazy FaFaFa",
+  "trial_url": "https://jiligames.com/PlusTrial/40/en-US",
+  "page_title": "",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 3,
+  "captured_bytes": 18772,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ols3/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/trial-captures/40/casino-wbgame.jiligames.com/ols3/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ols3/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/trial-captures/40/casino-wbgame.jiligames.com/ols3/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/ols3/src/import-map.38f19.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "fbede5cf0eb7c89403bb47cf327ee87fe7b3ca7957672cdb608bb5c2b67325f6",
+      "repository_path": "recovery/trial-captures/40/casino-wbgame.jiligames.com/ols3/src/import-map.38f19.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
