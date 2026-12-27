@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 37,
+  "title": "Night City",
+  "trial_url": "https://jiligames.com/PlusTrial/37/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/sweetheart5/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 37949,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sweetheart5/index.html",
+      "content_type": "text/html",
+      "bytes": 17955,
+      "sha256": "9d026ba8223b56e58dbd0c6ab524a0d542a40399f76a093f3533d73fb5dd66c8",
+      "repository_path": "recovery/discovered-trials/37/casino-wbgame.jiligames.com/sweetheart5/index.html.__q_6105d4de"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sweetheart5/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/37/casino-wbgame.jiligames.com/sweetheart5/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sweetheart5/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/discovered-trials/37/casino-wbgame.jiligames.com/sweetheart5/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sweetheart5/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/37/casino-wbgame.jiligames.com/sweetheart5/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sweetheart5/src/import-map.ae155.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "1a87d1f015dc4589c7aaf9d0bdb8cfbc5b8667cbd6f7f9b0ff27bbe54bdfcfa7",
+      "repository_path": "recovery/discovered-trials/37/casino-wbgame.jiligames.com/sweetheart5/src/import-map.ae155.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
