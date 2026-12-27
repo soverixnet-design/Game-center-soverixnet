@@ -1,0 +1,38 @@
+{
+  "catalogue_id": 197,
+  "catalogue_title": "Color Game",
+  "trial_url": "https://jiligames.com/PlusTrial/197/en-US",
+  "page_title": "",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 3,
+  "captured_bytes": 13527,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/197/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/trial-captures/197/casino-wbgame.jiligames.com/197/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/197/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/trial-captures/197/casino-wbgame.jiligames.com/197/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/197/src/import-map.a9932.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "82db74174862741b684fcad9a5f3cc5a32ba2b8955193b43a0bec931d5ca0e29",
+      "repository_path": "recovery/trial-captures/197/casino-wbgame.jiligames.com/197/src/import-map.a9932.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
