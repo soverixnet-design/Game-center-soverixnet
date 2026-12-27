@@ -153,8 +153,8 @@ jobs:
                   const base='petra/assets/'+bundle+'/native/'+uuid+'.'+hash;
                   const encodedBase='petra/assets/'+bundle+'/native/'+encodeURIComponent(uuid)+'.'+hash;
                   const probes=['png','jpg','jpeg','webp','mp3','ogg','wav','m4a','ttf','otf','bin','json','plist','cconb'].flatMap(ext => {
-                    const out=[probePublic(base+'.'+ext)];
-                    if (uuid.includes('/') || uuid.includes('+')) out.push(probePublic(encodedBase+'.'+ext));
+                    const out=[()=>probePublic(base+'.'+ext)];
+                    if (uuid.includes('/') || uuid.includes('+')) out.push(()=>probePublic(encodedBase+'.'+ext));
                     return out;
                   });
                   nativeTasks.push(...probes);
@@ -167,7 +167,7 @@ jobs:
                   if (idx>=0 && hashPair) await probePublic('petra/assets/'+bundle+'/import/'+pack.slice(0,2)+'/'+pack+'.'+hashPair+'.json');
                 }
               }
-              for (let i=0;i<nativeTasks.length;i+=40) await Promise.all(nativeTasks.slice(i,i+40));
+              for (let i=0;i<nativeTasks.length;i+=40) await Promise.all(nativeTasks.slice(i,i+40).map(fn=>fn()));
             } catch(e) { errors.push('bundle/import/native probe '+String(e).slice(0,300)); }
             const report={
               game:'Golden Temple',catalogueId:191,clientDirectory:'/petra/',
