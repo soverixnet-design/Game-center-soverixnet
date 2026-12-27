@@ -38,6 +38,7 @@ jobs:
           const origin = 'https://' + host;
           const maxFile = 25 * 1024 * 1024, maxTotal = 180 * 1024 * 1024;
           const seen = new Set(), records = [], requested = new Set(), runtimeFailures = new Set();
+          let page;
           let total = 0;
           function save(rel, body, mime, status=200) {
             if (seen.has(rel)) return;
@@ -90,7 +91,7 @@ jobs:
           (async () => {
             const browser = await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
             const context = await browser.newContext({viewport:{width:1440,height:900},locale:'en-US'});
-            const page = await context.newPage();
+            page = await context.newPage();
             page.on('response', async response => {
               try {
                 const rel = safePath(response.url());
