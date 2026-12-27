@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 17,
+  "title": "Shanghai Beauty",
+  "trial_url": "https://jiligames.com/PlusTrial/17/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/sweetheart/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 40698,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sweetheart/index.html",
+      "content_type": "text/html",
+      "bytes": 21926,
+      "sha256": "399bc98dd03e1c3a4c32702a3fb5547f47e18789a661407caf09818e6c765fe8",
+      "repository_path": "recovery/discovered-trials/17/casino-wbgame.jiligames.com/sweetheart/index.html.__q_da436ea0"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sweetheart/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/discovered-trials/17/casino-wbgame.jiligames.com/sweetheart/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sweetheart/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/17/casino-wbgame.jiligames.com/sweetheart/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/sweetheart/src/import-map.bf748.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "c957c8ce87c35ac00734fb2dd135f20b4f0981f0e060a27d79055ac78a4d6d77",
+      "repository_path": "recovery/discovered-trials/17/casino-wbgame.jiligames.com/sweetheart/src/import-map.bf748.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
