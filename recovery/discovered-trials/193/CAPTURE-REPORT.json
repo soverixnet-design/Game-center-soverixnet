@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 193,
+  "title": "Devil Fire",
+  "trial_url": "https://jiligames.com/PlusTrial/193/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/df/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 46235,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/df/",
+      "content_type": "text/html",
+      "bytes": 17958,
+      "sha256": "d32af48cc7cae15602224866690997a7c4798e51424866fcbcd732adec422ab5",
+      "repository_path": "recovery/discovered-trials/193/casino-wbgame.jiligames.com/df/.html.__q_9bd84f43"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/df/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/193/casino-wbgame.jiligames.com/df/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/df/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/discovered-trials/193/casino-wbgame.jiligames.com/df/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/df/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/193/casino-wbgame.jiligames.com/df/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/df/src/import-map.8a37c.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "53c65751445040ae3210ac940cd6af21e909c29cad81e611a9a348d7eca719ef",
+      "repository_path": "recovery/discovered-trials/193/casino-wbgame.jiligames.com/df/src/import-map.8a37c.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

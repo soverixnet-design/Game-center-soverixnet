@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 204,
+  "title": "Color Prediction",
+  "trial_url": "https://jiligames.com/PlusTrial/204/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/colorprediction/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36737,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/colorprediction/",
+      "content_type": "text/html",
+      "bytes": 23210,
+      "sha256": "0413f5071e3962994e609b9532cc77c9966af0d360a283f0677a0576d92b0b2b",
+      "repository_path": "recovery/discovered-trials/204/casino-wbgame.jiligames.com/colorprediction/.html.__q_d98421f2"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/colorprediction/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/204/casino-wbgame.jiligames.com/colorprediction/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/colorprediction/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/204/casino-wbgame.jiligames.com/colorprediction/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/colorprediction/src/import-map.9625f.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "65ee7e74fc4e6182e70d7863c4278f8052f69170b9bc9d0d0a74730775780979",
+      "repository_path": "recovery/discovered-trials/204/casino-wbgame.jiligames.com/colorprediction/src/import-map.9625f.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
