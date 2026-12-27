@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 219,
+  "title": "Blackjack",
+  "trial_url": "https://jiligames.com/PlusTrial/219/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/blackjack/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36855,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/blackjack/index.html",
+      "content_type": "text/html",
+      "bytes": 23328,
+      "sha256": "372871e4f3cba7c566b611b06900733329e66bd40c0b72030a085127325c22dc",
+      "repository_path": "recovery/discovered-trials/219/casino-wbgame.jiligames.com/blackjack/index.html.__q_d2a10f73"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/blackjack/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/219/casino-wbgame.jiligames.com/blackjack/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/blackjack/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/219/casino-wbgame.jiligames.com/blackjack/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/blackjack/src/import-map.3cf93.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "c21a7acd72271c112e10116708c558d010c51c5fe6839aae7a97c214b2d92e6c",
+      "repository_path": "recovery/discovered-trials/219/casino-wbgame.jiligames.com/blackjack/src/import-map.3cf93.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

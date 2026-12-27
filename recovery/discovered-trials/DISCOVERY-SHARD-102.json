@@ -1,0 +1,20 @@
+{
+  "catalogue_total": 276,
+  "candidates_in_shard": 1,
+  "shard": 102,
+  "shards": 241,
+  "new_game_routes_found": 1,
+  "total_bytes": 36849,
+  "results": [
+    {
+      "id": 242,
+      "title": "Plinko",
+      "status": 200,
+      "files": 4,
+      "bytes": 36849,
+      "result": "public_shell_assets_captured"
+    }
+  ],
+  "complete_packages_verified": 0,
+  "gameplay_verified": 0
+}

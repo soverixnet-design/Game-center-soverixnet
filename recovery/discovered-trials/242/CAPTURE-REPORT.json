@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 242,
+  "title": "Plinko",
+  "trial_url": "https://jiligames.com/PlusTrial/242/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/vplinko/",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36849,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/vplinko/",
+      "content_type": "text/html",
+      "bytes": 23322,
+      "sha256": "f9c4066f95bcfa43393a20a136e1a5317075ada10a2a6d547d77166b43bcf195",
+      "repository_path": "recovery/discovered-trials/242/casino-wbgame.jiligames.com/vplinko/.html.__q_54eb2b8e"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/vplinko/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/242/casino-wbgame.jiligames.com/vplinko/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/vplinko/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/242/casino-wbgame.jiligames.com/vplinko/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/vplinko/src/import-map.18ffb.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "00d1c30371be61a46ce5cb47e4b9f22f8619080c15205ef2d28921183b8a966f",
+      "repository_path": "recovery/discovered-trials/242/casino-wbgame.jiligames.com/vplinko/src/import-map.18ffb.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
