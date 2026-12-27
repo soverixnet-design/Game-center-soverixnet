@@ -1,0 +1,13 @@
+{
+  "catalogue_id": 5,
+  "catalogue_title": "Hot Chilli",
+  "trial_url": "https://jiligames.com/PlusTrial/5/en-US",
+  "page_title": "",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 0,
+  "captured_bytes": 0,
+  "captured": [],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
