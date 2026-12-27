@@ -1,0 +1,8 @@
+{
+  "name": "soverixnet-original-plinko-football",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original Plinko Football demo game with server-authoritative rounds",
+  "scripts": { "start": "node server.js", "test": "node --test" },
+  "engines": { "node": ">=20" }
+}
