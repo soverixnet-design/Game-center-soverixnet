@@ -1,0 +1,92 @@
+{
+  "generated_at": "2026-12-27",
+  "scope": "Public static capture diagnostics for JILI catalogue IDs 112 and 118, plus Hot Chilli ID 5",
+  "games": [
+    {
+      "id": 112,
+      "title": "Journey West M",
+      "page_title": "JourneyWestM",
+      "captured_files": 20,
+      "captured_bytes": 885865,
+      "errors": 0,
+      "engine": "Cocos Creator assetManager boot flow indicated by captured main JS",
+      "launch_scene": "db://assets/Scene/MainView.fire",
+      "bundle_versions": {
+        "internal": "803f8",
+        "Game": "116fe",
+        "main": "990fe"
+      },
+      "has_resources_bundle": false,
+      "has_start_scene_bundle": false,
+      "remote_bundles": [],
+      "subpackages": [],
+      "js_list": [],
+      "orientation": "landscape",
+      "unresolved_runtime_requirements": [
+        "Cocos engine runtime script (cc global provider)",
+        "internal bundle version 803f8",
+        "main bundle version 990fe",
+        "Game bundle version 116fe",
+        "MainView.fire scene and referenced serialized assets"
+      ]
+    },
+    {
+      "id": 118,
+      "title": "Big Small",
+      "page_title": "TaiXiu",
+      "captured_files": 20,
+      "captured_bytes": 622408,
+      "errors": 0,
+      "engine": "Cocos Creator assetManager boot flow indicated by captured main JS",
+      "launch_scene": "db://assets/Scene/MainView.fire",
+      "bundle_versions": {
+        "internal": "803f8",
+        "Game": "63723",
+        "main": "244d7"
+      },
+      "has_resources_bundle": false,
+      "has_start_scene_bundle": false,
+      "remote_bundles": [],
+      "subpackages": [],
+      "js_list": [],
+      "orientation": "unspecified",
+      "unresolved_runtime_requirements": [
+        "Cocos engine runtime script (cc global provider)",
+        "internal bundle version 803f8",
+        "main bundle version 244d7",
+        "Game bundle version 63723",
+        "MainView.fire scene and referenced serialized assets"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Hot Chilli",
+      "page_title": "",
+      "captured_files": 0,
+      "captured_bytes": 0,
+      "errors": 0,
+      "diagnosis": "Anonymous public HTTP capture returned no readable title and no HTML/CSS-referenced static files; not proof no public assets exist."
+    }
+  ],
+  "findings": [
+    "Both Cocos pages expose settings files with bundle version identifiers, but the capture set does not contain the engine runtime or the versioned Cocos bundle payloads.",
+    "The captured main JavaScript calls cc.assetManager.init(), loads the internal bundle, then loads the main bundle and launches db://assets/Scene/MainView.fire.",
+    "The Game bundle is declared in bundleVers but is not listed in remoteBundles; its exact load trigger is not proven by the captured static files.",
+    "No bundle URL or manifest URL is explicitly declared in the captured settings files. Do not invent or brute-force guessed bundle paths.",
+    "The current capture method follows HTML attributes, CSS URLs and @import references; it does not execute JavaScript or reconstruct computed Cocos asset-manager requests."
+  ],
+  "next_steps": [
+    "Inspect only publicly served page HTML and linked JavaScript for literal bundle/manifest URLs.",
+    "If the public page exposes a direct manifest or bundle URL, capture it with bounded size and same-site/public checks.",
+    "If bundle URLs are computed by Cocos runtime and cannot be derived from public source files, mark them unavailable rather than probing guessed endpoints.",
+    "Recheck Hot Chilli with a single controlled anonymous public-page fetch; preserve the zero-file result if it repeats."
+  ],
+  "verification": {
+    "complete_packages_verified": 0,
+    "authorized_launch_integrations_verified": 0,
+    "gameplay_verified": 0,
+    "private_api_or_login_used": false,
+    "access_control_bypass_used": false,
+    "sharika_or_production_wallet_modified": false
+  }
+}
