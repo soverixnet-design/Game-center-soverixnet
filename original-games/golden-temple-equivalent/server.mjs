@@ -1,7 +1,7 @@
 import http from "node:http";
 import { readFile as readStatic } from "node:fs/promises";
 import { randomBytes, randomInt } from "node:crypto";
-import { readFile, writeFile, rename } from "node:fs/promises";
+import { readFile, writeFile, rename, mkdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -13,7 +13,7 @@ const PORT=Number(process.env.PORT||4177);
 let state={balance:10000,rows:3,freeSpins:0,history:[]};
 let queue=Promise.resolve();
 async function load(){try{if(existsSync(DATA))state=JSON.parse(await readFile(DATA,"utf8"));}catch{state={balance:10000,rows:3,freeSpins:0,history:[]};}}
-async function save(){const tmp=DATA+".tmp";await writeFile(tmp,JSON.stringify(state,null,2));await rename(tmp,DATA);}
+async function save(){await mkdir(path.dirname(DATA),{recursive:true});const tmp=DATA+".tmp";await writeFile(tmp,JSON.stringify(state,null,2));await rename(tmp,DATA);}
 function serial(fn){const next=queue.then(fn);queue=next.catch(()=>{});return next;}
 function send(res,status,obj,headers={}){res.writeHead(status,{"content-type":"application/json; charset=utf-8","access-control-allow-origin":"*","cache-control":"no-store",...headers});res.end(JSON.stringify(obj));}
 async function body(req){let s="";for await(const c of req)s+=c;if(s.length>4096)throw new Error("Request too large");return s?JSON.parse(s):{};}
