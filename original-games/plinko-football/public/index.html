@@ -1,23 +1,41 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Plinko Football — Original Demo</title>
 <style>
-:root{color-scheme:dark;--bg:#07130f;--panel:#10231b;--gold:#f4c65e;--mint:#55d6a0;--muted:#9ab2a5}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#173d2c,#07130f 65%);color:#f5f7f2;font:16px system-ui,sans-serif;min-height:100vh}.wrap{max-width:920px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:.08em;color:var(--gold)}.balance{background:#183629;border:1px solid #32664d;border-radius:14px;padding:10px 16px}.panel{background:#10231b;border:1px solid #28513e;border-radius:20px;padding:18px;margin-top:18px;box-shadow:0 18px 60px #0005}.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.field{display:grid;gap:6px;color:var(--muted);font-size:13px}input{width:140px;background:#07130f;border:1px solid #39634e;color:white;border-radius:10px;padding:12px;font-size:18px}button{border:0;border-radius:12px;background:linear-gradient(135deg,#f5d27a,#c18b27);color:#1b180d;font-weight:900;padding:13px 24px;font-size:16px;cursor:pointer}button:disabled{opacity:.45;cursor:wait}canvas{display:block;width:100%;max-width:620px;margin:12px auto 0;background:linear-gradient(#0b2118,#0a1712);border-radius:16px}.slots{max-width:620px;margin:8px auto 0;display:grid;grid-template-columns:repeat(11,1fr);gap:4px}.slot{background:#234b37;border-radius:6px;text-align:center;padding:7px 0;font-size:11px;color:#f8d77f}.status{text-align:center;min-height:28px;color:var(--mint);margin-top:12px}.history{display:flex;gap:8px;flex-wrap:wrap}.pill{background:#1a392a;border-radius:20px;padding:7px 10px;font-size:12px;color:#d9e8de}.note{color:var(--muted);font-size:12px;line-height:1.5}
-</style></head><body><main class="wrap"><header class="top"><div><div class="brand">SO VERIXNET ORIGINAL GAME</div><h1 style="margin:4px 0">⚽ Plinko Football</h1><div class="note">Original physics-inspired arcade demo · virtual coins only</div></div><div class="balance">Demo balance: <strong id="balance">—</strong> coins</div></header>
+:root{color-scheme:dark;--panel:#10231b;--gold:#f4c65e;--mint:#55d6a0;--muted:#9ab2a5}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#173d2c,#07130f 65%);color:#f5f7f2;font:16px system-ui,sans-serif;min-height:100vh}.wrap{max-width:920px;margin:auto;padding:22px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:.08em;color:var(--gold)}.balance{background:#183629;border:1px solid #32664d;border-radius:14px;padding:10px 16px}.panel{background:var(--panel);border:1px solid #28513e;border-radius:20px;padding:18px;margin-top:18px;box-shadow:0 18px 60px #0005}.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.field{display:grid;gap:6px;color:var(--muted);font-size:13px}input{width:140px;background:#07130f;border:1px solid #39634e;color:white;border-radius:10px;padding:12px;font-size:18px}button{border:0;border-radius:12px;background:linear-gradient(135deg,#f5d27a,#c18b27);color:#1b180d;font-weight:900;padding:13px 24px;font-size:16px;cursor:pointer}button:disabled{opacity:.45;cursor:wait}canvas{display:block;width:100%;max-width:620px;height:auto;margin:12px auto 0;background:linear-gradient(#0b2118,#0a1712);border-radius:16px}.slots{max-width:620px;margin:8px auto 0;display:grid;grid-template-columns:repeat(11,1fr);gap:4px}.slot{background:#234b37;border-radius:6px;text-align:center;padding:7px 0;font-size:11px;color:#f8d77f}.slot.hit{background:#d9ad45;color:#17271c;box-shadow:0 0 15px #f4c65e}.status{text-align:center;min-height:28px;color:var(--mint);margin-top:12px}.history{display:flex;gap:8px;flex-wrap:wrap}.pill{background:#1a392a;border-radius:20px;padding:7px 10px;font-size:12px;color:#d9e8de}.note{color:var(--muted);font-size:12px;line-height:1.5}@media(max-width:520px){.wrap{padding:12px}.panel{padding:12px}.controls>*{flex:1}.field input{width:100%}.slot{font-size:10px;padding:6px 0}}
+</style></head><body><main class="wrap"><header class="top"><div><div class="brand">SOVERIXNET ORIGINAL GAME</div><h1 style="margin:4px 0">⚽ Plinko Football</h1><div class="note">Original peg-collision arcade demo · virtual coins only</div></div><div class="balance">Demo balance: <strong id="balance">—</strong> coins</div></header>
 <section class="panel"><div class="controls"><label class="field">Bet amount<input id="bet" type="number" min="1" max="1000" step="1" value="100"></label><button id="drop">KICK OFF · DROP BALL</button><span class="note">1–1,000 coins per round</span></div>
 <canvas id="board" width="620" height="430"></canvas><div class="slots" id="slots"></div><div class="status" id="status">Loading game…</div></section>
-<section class="panel"><h3 style="margin-top:0">Recent rounds</h3><div class="history" id="history"><span class="note">No rounds yet.</span></div><p class="note">Demo only. No deposits, withdrawals, cash value, or real-money wagering. Outcomes and balances are controlled by this demo server.</p></section></main>
+<section class="panel"><h3 style="margin-top:0">Recent rounds</h3><div class="history" id="history"><span class="note">No rounds yet.</span></div><p class="note">Demo only. No deposits, withdrawals, cash value, or real-money wagering. The server determines the result and stores demo balances on disk. The ball animation visualizes the server-selected result.</p></section></main>
 <script>
-const $=id=>document.getElementById(id), canvas=$("board"),ctx=canvas.getContext("2d");
-const mult=[12,5,2,1.2,.6,.3,.6,1.2,2,5,12], pegs=[];
+const $=id=>document.getElementById(id),canvas=$("board"),ctx=canvas.getContext("2d");
+const mult=[12,5,2,1.2,.6,.3,.6,1.2,2,5,12],pegs=[];
 for(let row=0;row<8;row++)for(let col=0;col<=row;col++)pegs.push({x:310+(col-row/2)*62,y:58+row*43});
 $("slots").innerHTML=mult.map(v=>'<div class="slot">'+v+'×</div>').join("");
-let busy=false, balance=0;
+let busy=false;
 function draw(ball=null){ctx.clearRect(0,0,620,430);ctx.strokeStyle="#244b38";ctx.lineWidth=2;for(let row=0;row<8;row++){ctx.beginPath();ctx.moveTo(310-row*31,58+row*43);ctx.lineTo(310+row*31,58+row*43);ctx.stroke()}for(const p of pegs){ctx.beginPath();ctx.arc(p.x,p.y,5,0,Math.PI*2);ctx.fillStyle="#e7c66f";ctx.fill()}if(ball){ctx.beginPath();ctx.arc(ball.x,ball.y,11,0,Math.PI*2);ctx.fillStyle="#f4f4ef";ctx.fill();ctx.strokeStyle="#e0b64f";ctx.lineWidth=3;ctx.stroke();ctx.beginPath();ctx.arc(ball.x,ball.y,5,0,Math.PI*2);ctx.strokeStyle="#1a5139";ctx.stroke()}}
 draw();
-async function api(path,body){const r=await fetch(path,body?{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)}:{});const d=await r.json();if(!r.ok)throw Error(d.error||"Request failed");return d}
-function showHistory(items){$("history").innerHTML=items.length?items.map(r=>'<span class="pill">'+r.multiplier+'× · '+r.net+(r.net>=0?' profit':' net')+'</span>').join(""):'<span class="note">No rounds yet.</span>'}
-async function refresh(){const s=await api("/api/state?player=demo");balance=s.balance;$("balance").textContent=balance.toLocaleString();showHistory(s.recent)}
-function animate(slot){return new Promise(resolve=>{let frame=0;const targetX=310+(slot-5)*31;function step(){frame++;const t=Math.min(frame/55,1),x=310+(targetX-310)*t+Math.sin(frame*.75)*(1-t)*35,y=25+390*t;draw({x,y});if(t<1)requestAnimationFrame(step);else{draw();resolve()}}requestAnimationFrame(step)})}
+async function api(url,body){const r=await fetch(url,body?{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)}:{});const d=await r.json();if(!r.ok)throw Error(d.error||"Request failed");return d}
+function showHistory(items){$("history").innerHTML=items.length?items.map(r=>'<span class="pill">'+r.multiplier+'× · '+(r.net>=0?'+':'')+r.net+' net</span>').join(""):'<span class="note">No rounds yet.</span>'}
+async function refresh(){const s=await api("/api/state?player=demo");$("balance").textContent=s.balance.toLocaleString();showHistory(s.recent)}
+function animate(targetSlot){return new Promise(resolve=>{
+ const targetX=310+(targetSlot-5)*31;let ball={x:310+(Math.random()-.5)*8,y:22,vx:(Math.random()-.5)*1.8,vy:0};
+ let last=0,elapsed=0,finished=false;
+ $("slots").querySelectorAll(".slot").forEach(n=>n.classList.remove("hit"));
+ function frame(now){if(!last)last=now;const dt=Math.min((now-last)/16.667,2);last=now;elapsed+=dt;
+  for(let k=0;k<Math.ceil(dt*2);k++){
+   ball.vy+=.16;ball.x+=ball.vx;ball.y+=ball.vy;
+   if(ball.x<18){ball.x=18;ball.vx=Math.abs(ball.vx)*.72}if(ball.x>602){ball.x=602;ball.vx=-Math.abs(ball.vx)*.72}
+   for(const p of pegs){const dx=ball.x-p.x,dy=ball.y-p.y,dist=Math.hypot(dx,dy),min=15;if(dist>0&&dist<min){const nx=dx/dist,ny=dy/dist;ball.x=p.x+nx*min;ball.y=p.y+ny*min;const dot=ball.vx*nx+ball.vy*ny;if(dot<0){ball.vx-=1.72*dot*nx;ball.vy-=1.72*dot*ny;ball.vx+=(Math.random()-.5)*.65}}}
+   // Gentle funnel guides the visual ball to the outcome already selected by the server.
+   if(ball.y>340){ball.vx+=(targetX-ball.x)*.0018;ball.vx*=.985}
+   ball.vx=Math.max(-4,Math.min(4,ball.vx));ball.vy=Math.min(7,ball.vy);
+  }
+  draw(ball);
+  if(ball.y>=410||elapsed>150){draw();$("slots").querySelectorAll(".slot")[targetSlot].classList.add("hit");resolve();return}
+  requestAnimationFrame(frame)
+ }
+ requestAnimationFrame(frame)
+})}
 $("drop").onclick=async()=>{if(busy)return;const bet=Number($("bet").value);if(!Number.isInteger(bet)||bet<1||bet>1000){$("status").textContent="Enter a whole-number bet from 1 to 1,000.";return}busy=true;$("drop").disabled=true;$("status").textContent="Ball in play…";try{const r=await api("/api/play",{player:"demo",bet});await animate(r.slot);$("status").textContent='Landed '+r.multiplier+'× · payout '+r.payout+' coins · net '+(r.net>=0?'+':'')+r.net;await refresh()}catch(e){$("status").textContent=e.message;await refresh().catch(()=>{})}finally{busy=false;$("drop").disabled=false}};
 refresh().then(()=>$("status").textContent="Ready — place a demo bet and drop the ball.").catch(e=>$("status").textContent=e.message);
 </script></body></html>
