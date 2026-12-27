@@ -1,0 +1,21 @@
+{
+  "shard_index": 184,
+  "shard_count": 251,
+  "trial_route_total": 1,
+  "games_captured": 1,
+  "total_bytes": 28277,
+  "results": [
+    {
+      "id": 130,
+      "title": "Thor X",
+      "files": 4,
+      "bytes": 28277,
+      "errors": 0
+    }
+  ],
+  "limitations": [
+    "Trial routes only; catalogue-only entries require separate public-launch discovery.",
+    "Only HTML-referenced assets and CSS-linked assets are collected; runtime-loaded resources may be absent.",
+    "Capture is not proof of package completeness or playability."
+  ]
+}
