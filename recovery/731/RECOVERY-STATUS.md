@@ -78,3 +78,16 @@ The local boot test proves that the reconstructed static client reaches the Coco
 - The only failed request and console error was the intentionally blocked external Google Analytics script; it is nonessential to the local client.
 - This audit found no missing local asset in the observed startup/scene path. It does not establish that every in-game screen or interaction has all required assets.
 - No clicks, login, SSO, bets, payments, forms, or provider API actions were performed. Gameplay remains unverified.
+
+
+## Reconciled package and shared-bundle inventory — 2026-12-27
+
+The package metrics above were superseded by the current machine-generated status and manifest. Use these current values instead of the earlier 369-file / 27,510,855-byte figures:
+
+- `package/PACKAGE-STATUS.json` reports **2,802 package files before the manifest**, totaling **100,660,222 bytes**; package metrics are marked verified.
+- `package/PACKAGE-MANIFEST.json` records SHA-256 values for the packaged files.
+- The public shared-bundle import report records **23/23 bundle configs fetched**, **253 import references**, **21 import files saved**, **232 unresolved**, and **7,877,929 bytes saved**. The report is `aeon-import-recovery/AEON-IMPORT-RECOVERY-REPORT.json`.
+- The client contains the Cocos runtime, game bundle and compiled client-side resources. This is not the provider's server source, authoritative RNG, wallet settlement service, or a server deployment package.
+- The local client boot and Game.scene load remain verified; **actual gameplay, complete shared-bundle assets, standalone operation, and provider-authorized launch remain unverified**.
+
+A retry of the public unauthenticated shared-bundle import workflow was queued by commit `974129e6bbd159794e18a3f52e1fd4a23bf6f734`; no corresponding Actions run was visible at the time of this reconciliation. Do not count that retry as completed.
