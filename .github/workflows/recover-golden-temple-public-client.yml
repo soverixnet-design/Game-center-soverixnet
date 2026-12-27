@@ -38,7 +38,7 @@ jobs:
           const origin = 'https://' + host;
           const maxFile = 25 * 1024 * 1024, maxTotal = 180 * 1024 * 1024;
           const seen = new Set(), records = [], requested = new Set(), runtimeFailures = new Set();
-          let page, context, gameFrame = null, launchFrameUrl = '';
+          let page, context, launchFrameUrl = '';
           let total = 0;
           function save(rel, body, mime, status=200) {
             if (seen.has(rel)) return;
@@ -87,8 +87,9 @@ jobs:
               status = response.status(); mime = response.headers()['content-type'] || '';
               if (status === 200) body = await response.body();
               // Retry exact public static path inside the authenticated same-origin trial frame.
-              if (status !== 200 && gameFrame) {
-                const browserResult = await gameFrame.evaluate(async (assetPath) => {
+              const retryFrame = page.frames().find(frame => { try { const u = new URL(frame.url()); return u.hostname === host && u.pathname.startsWith('/petra/') && u.search; } catch { return false; } });
+              if (status !== 200 && retryFrame) {
+                const browserResult = await retryFrame.evaluate(async (assetPath) => {
                   const response = await fetch('/' + assetPath, { credentials: 'include', cache: 'no-store' });
                   const bytes = new Uint8Array(await response.arrayBuffer());
                   let binary = '';
@@ -151,7 +152,7 @@ jobs:
                 try {
                   const u=new URL(frame.url());
                   frameEvidence.push({host:u.hostname,path:u.pathname,queryKeys:[...u.searchParams.keys()],hasQuery:!!u.search,hasHash:!!u.hash});
-                  if (u.hostname===host && u.pathname.startsWith('/petra/') && u.search && !launchFrameUrl) { launchFrameUrl=frame.url(); gameFrame=frame; }
+                  if (u.hostname===host && u.pathname.startsWith('/petra/') && u.search && !launchFrameUrl) { launchFrameUrl=frame.url(); }
                   if (u.hostname===host && u.pathname.startsWith('/petra/') && !u.search && !u.hash) {
                     const html=Buffer.from(await frame.content(),'utf8');
                     const rel=safePath(frame.url())||'petra/index.html';
