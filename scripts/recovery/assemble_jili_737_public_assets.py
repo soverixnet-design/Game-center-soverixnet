@@ -31,7 +31,7 @@ ARCHIVES = [
 "jili-737-public-native-assets-part-3b-2026-12-26.zip.b64",
 "jili-737-public-native-assets-part-4-2026-12-26.zip.b64",
 "jili-737-runtime-bootstrap-2026-12-26.zip.b64",
-"spine-CC34fKUR-2026-12-26.wasm.b64",
+
 ]
 INCLUDE_DIRS = [
 "assets", "extracted", "runtime-assets", "firecrawl-capture",
@@ -52,6 +52,14 @@ def main():
       "limitations":["Not a standalone playable build.",
       "Does not contain provider server source, authoritative RNG, wallet settlement, or launch integration.",
       "Only resources already present in this repository are packaged."]}
+    # The standalone Spine WASM is Base64, not a ZIP archive; preserve it directly.
+    wasm_b64 = BIN / "spine-CC34fKUR-2026-12-26.wasm.b64"
+    if wasm_b64.is_file():
+        payload = base64.b64decode(wasm_b64.read_text(encoding="ascii"), validate=True)
+        target = WORK / "recovered-archives" / "spine-CC34fKUR.wasm"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(payload)
+        manifest["archives"].append({"name": wasm_b64.name, "status": "decoded_wasm", "bytes": len(payload), "sha256": sha(payload)})
     for name in ARCHIVES:
         src = BIN / name
         if not src.is_file():
@@ -115,3 +123,4 @@ def main():
 if __name__=="__main__": main()
 
 # Workflow refresh 2026-12-27: build verified public asset bundle.
+\n# Fixed: standalone Spine WASM is decoded as a binary, not opened as ZIP.\n
