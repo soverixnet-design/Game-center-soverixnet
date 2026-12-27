@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 127,
+  "title": "Callbreak",
+  "trial_url": "https://jiligames.com/PlusTrial/127/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/callbreak/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 29777,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/callbreak/index.html",
+      "content_type": "text/html",
+      "bytes": 16250,
+      "sha256": "6772012d2d81bfa3dc488e4c6d328a635905e9b32fcca0c7016532e9a6d0e432",
+      "repository_path": "recovery/discovered-trials/127/casino-wbgame.jiligames.com/callbreak/index.html.__q_ea0f8166"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/callbreak/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/127/casino-wbgame.jiligames.com/callbreak/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/callbreak/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/127/casino-wbgame.jiligames.com/callbreak/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/callbreak/src/import-map.c111a.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "baad029e82f9651300ff82fc12e951237b1b78c1d967c381296fb533e02b8dab",
+      "repository_path": "recovery/discovered-trials/127/casino-wbgame.jiligames.com/callbreak/src/import-map.c111a.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 79,
+  "title": "ANDAR BAHAR",
+  "trial_url": "https://jiligames.com/PlusTrial/79/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/andarbahar/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36854,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/andarbahar/index.html",
+      "content_type": "text/html",
+      "bytes": 23327,
+      "sha256": "da4de012a1e82748e404541ff28c88cc9485e3fb2efcd87a345801a102a9c012",
+      "repository_path": "recovery/discovered-trials/79/casino-wbgame.jiligames.com/andarbahar/index.html.__q_e71851cf"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/andarbahar/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/79/casino-wbgame.jiligames.com/andarbahar/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/andarbahar/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/79/casino-wbgame.jiligames.com/andarbahar/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/andarbahar/src/import-map.6a86b.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "59f5f83da9bcfd9ef7202c2aec57f7da5790880167a3bbb35ff41e54be21cefa",
+      "repository_path": "recovery/discovered-trials/79/casino-wbgame.jiligames.com/andarbahar/src/import-map.6a86b.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}

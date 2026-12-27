@@ -1,0 +1,48 @@
+{
+  "catalogue_id": 75,
+  "title": "AK47",
+  "trial_url": "https://jiligames.com/PlusTrial/75/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/teenpatti2/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 4,
+  "captured_bytes": 36842,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/teenpatti2/index.html",
+      "content_type": "text/html",
+      "bytes": 23315,
+      "sha256": "265d2646fda103754415f1236d4f0ea808d61f8b34cfb7bcc0f6beafcd6677a9",
+      "repository_path": "recovery/discovered-trials/75/casino-wbgame.jiligames.com/teenpatti2/index.html.__q_ef267847"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/teenpatti2/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/75/casino-wbgame.jiligames.com/teenpatti2/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/teenpatti2/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/75/casino-wbgame.jiligames.com/teenpatti2/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/teenpatti2/src/import-map.6a86b.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "59f5f83da9bcfd9ef7202c2aec57f7da5790880167a3bbb35ff41e54be21cefa",
+      "repository_path": "recovery/discovered-trials/75/casino-wbgame.jiligames.com/teenpatti2/src/import-map.6a86b.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
