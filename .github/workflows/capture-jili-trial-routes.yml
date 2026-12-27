@@ -10,13 +10,13 @@ on:
       shard_index:
         description: 'Single game slot to capture (0-based)'
         required: true
-        default: "231"
+        default: "232"
         type: string
 permissions:
   contents: write
   actions: read
 concurrency:
-  group: jili-public-asset-capture-checkpoint-v231
+  group: jili-public-asset-capture-checkpoint-v232
   cancel-in-progress: false
 jobs:
   capture:
@@ -33,17 +33,17 @@ jobs:
           python-version: "3.12"
       - name: Capture anonymous public HTML and CSS static assets
         env:
-          JILI_SHARD_INDEX: ${{ inputs.shard_index || '231' }}
+          JILI_SHARD_INDEX: ${{ inputs.shard_index || '232' }}
           JILI_SHARD_COUNT: "251"
         run: python scripts/recovery/capture_jili_trial_routes.py
       - name: Preserve only game files in the downloadable artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: jili-capture-slot-231-fortune-pig
+          name: jili-capture-slot-232-speed-777
           path: |
-            recovery/trial-captures/33/**
-            !recovery/trial-captures/33/CAPTURE-REPORT.json
+            recovery/trial-captures/27/**
+            !recovery/trial-captures/27/CAPTURE-REPORT.json
           if-no-files-found: ignore
           retention-days: 14
   commit:
@@ -61,20 +61,20 @@ jobs:
         uses: actions/download-artifact@v4
         continue-on-error: true
         with:
-          name: jili-capture-slot-231-fortune-pig
-          path: recovery/trial-captures/33
+          name: jili-capture-slot-232-speed-777
+          path: recovery/trial-captures/27
       - name: Commit recovered game files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           echo "Downloaded artifact tree:"
-          find recovery/trial-captures/33 -type f -printf '%p (%s bytes)\n' || true
+          find recovery/trial-captures/27 -type f -printf '%p (%s bytes)\n' || true
           echo "Force-stage captured game assets (ignore rules must not discard recovery files):"
-          git add -f recovery/trial-captures/33/
+          git add -f recovery/trial-captures/27/
           staged_count="$(git diff --cached --name-only | wc -l)"
           echo "Staged file count: ${staged_count}"
           if [ "${staged_count}" -eq 0 ]; then
-            tracked_count="$(git ls-files recovery/trial-captures/33/ | wc -l)"
+            tracked_count="$(git ls-files recovery/trial-captures/27/ | wc -l)"
             echo "Already tracked file count: ${tracked_count}"
             if [ "${tracked_count}" -gt 0 ]; then
               echo "No changes to commit; this capture is already present in the recovery branch."
@@ -84,5 +84,5 @@ jobs:
             exit 1
           fi
           git diff --cached --stat
-          git commit -m "Capture Fortune Pig public static assets"
+          git commit -m "Capture Speed 777 public static assets"
           git push origin HEAD:jili-catalog-inventory
