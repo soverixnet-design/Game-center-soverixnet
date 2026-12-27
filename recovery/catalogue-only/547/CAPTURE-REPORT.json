@@ -1,0 +1,25 @@
+{
+  "catalogue_id": 547,
+  "title": "3 Coin Golden OX",
+  "slot": 4,
+  "capture_method": "anonymous_public_catalogue_image_urls",
+  "captured_count": 2,
+  "captured": [
+    {
+      "name": "cover.png",
+      "bytes": 395718,
+      "sha256": "1c68f3346758ae4635ba15eca544c6ed0a59c2769d962ac5320d7395e696c14e",
+      "source_url": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/nALzqeOVmDF7fHwRtWJ6tO2OHo3xwKvklGazNmq9.png"
+    },
+    {
+      "name": "intro.png",
+      "bytes": 199213,
+      "sha256": "4174d327584f88c4d16f9730d847170b77925eba33ca229e19e5c61cd2dd3c87",
+      "source_url": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/GyCeVFS12djE4KgunOH14Q2gn3eoaH4G2VVsHYAL.png"
+    }
+  ],
+  "errors": [],
+  "game_package_verified": false,
+  "gameplay_verified": false,
+  "notes": "Only public catalogue cover/intro images are captured. No game code, private API, authentication, or gameplay assets are accessed."
+}
