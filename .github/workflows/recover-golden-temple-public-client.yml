@@ -64,6 +64,18 @@ jobs:
             if (rel.startsWith('..') || rel.includes('/../')) return null;
             return rel;
           }
+          // Cocos Creator stores 22-char compressed UUIDs in config.json, but import URLs
+          // use the decoded 36-char UUID. First two hex chars are retained; remaining
+          // 20 base64 chars encode the remaining 15 UUID bytes.
+          function decodeCocosUuid(compact) {
+            if (typeof compact !== 'string' || compact.length !== 22) return compact;
+            const prefix = compact.slice(0, 2);
+            if (!/^[0-9a-f]{2}$/i.test(prefix)) return compact;
+            const bytes = Buffer.from(compact.slice(2), 'base64');
+            if (bytes.length !== 15) return compact;
+            const hex = prefix + bytes.toString('hex');
+            return hex.slice(0,8)+'-'+hex.slice(8,12)+'-'+hex.slice(12,16)+'-'+hex.slice(16,20)+'-'+hex.slice(20,32);
+          }
           async function probePublic(rel) {
             if (seen.has(rel) || requested.has(rel)) return;
             requested.add(rel);
@@ -163,8 +175,8 @@ jobs:
                 for (let i=0;i+1<versions.length;i+=2) {
                   const idx=Number(versions[i]), uuid=cfg.uuids[idx], hash=String(versions[i+1]);
                   if (uuid && /^[a-zA-Z0-9+/=_-]+$/.test(uuid) && /^[a-f0-9]+$/i.test(hash)) {
-                    await probePublic('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+uuid+'.'+hash+'.json');
-                    if (uuid.includes('/') || uuid.includes('+')) await probePublic('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+encodeURIComponent(uuid)+'.'+hash+'.json');
+                    const decodedUuid = decodeCocosUuid(uuid);
+                    await probePublic('petra/assets/'+bundle+'/import/'+decodedUuid.slice(0,2)+'/'+decodedUuid+'.'+hash+'.json');
                   }
                 }
                 // Do not guess native extensions. The authorized live browser session
