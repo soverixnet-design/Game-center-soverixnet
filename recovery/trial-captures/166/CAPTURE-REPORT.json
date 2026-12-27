@@ -1,0 +1,54 @@
+{
+  "catalogue_id": 166,
+  "catalogue_title": "WILD RACER",
+  "trial_url": "https://jiligames.com/PlusTrial/166/en-US",
+  "page_title": "WildRacer",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 5,
+  "captured_bytes": 311213,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/utaxi/JILI_NEW.png",
+      "content_type": "image/png",
+      "bytes": 242584,
+      "sha256": "34a9831751ff2e865bab71b2a0587a30f452b2fd0bf89aa1367e607d93d592a6",
+      "repository_path": "recovery/trial-captures/166/casino-wbgame.jiligames.com/utaxi/JILI_NEW.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/utaxi/TaDa_Logo_APNG_s.png",
+      "content_type": "image/png",
+      "bytes": 41805,
+      "sha256": "8fc93044e3c002244c71fd36d3b1fcc5ac189e671e9e12b295db8fefeadcc8e1",
+      "repository_path": "recovery/trial-captures/166/casino-wbgame.jiligames.com/utaxi/TaDa_Logo_APNG_s.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/utaxi/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/trial-captures/166/casino-wbgame.jiligames.com/utaxi/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/utaxi/src/system.bundle.692e9.js",
+      "content_type": "application/javascript",
+      "bytes": 12028,
+      "sha256": "f2c184ae5bfab28d52006d71c514f194360c18f51f32de916818973f7e680b07",
+      "repository_path": "recovery/trial-captures/166/casino-wbgame.jiligames.com/utaxi/src/system.bundle.692e9.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/utaxi/src/import-map.0021a.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "3b0ade5c47bd14d8cf634f6d30cae846924a8e8e0c4e71b1e23478896db935aa",
+      "repository_path": "recovery/trial-captures/166/casino-wbgame.jiligames.com/utaxi/src/import-map.0021a.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
