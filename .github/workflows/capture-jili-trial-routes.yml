@@ -65,7 +65,7 @@ jobs:
         uses: actions/download-artifact@v4
         continue-on-error: true
         with:
-          pattern: jili-capture-shard-*
+          pattern: jili-capture-slot-*
           path: recovery/trial-captures/
           merge-multiple: true
       - name: Commit recovered files and capture reports
