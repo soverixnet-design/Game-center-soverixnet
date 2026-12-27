@@ -1,4 +1,4 @@
-name: Recover Golden Temple public client assets # public static asset probe retry
+name: Recover Golden Temple public client assets # public static asset probe retry 2
 
 on:
   push:
