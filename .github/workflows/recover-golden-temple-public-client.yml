@@ -86,15 +86,21 @@ jobs:
               const response = await context.request.get(origin + '/' + rel, { timeout: 30000, headers: launchFrameUrl ? { referer: launchFrameUrl } : {} });
               status = response.status(); mime = response.headers()['content-type'] || '';
               if (status === 200) body = await response.body();
-              // Retry exact public static path inside the authenticated same-origin trial frame.
-              const retryFrame = page.frames().find(frame => { try { const u = new URL(frame.url()); return u.hostname === host && u.pathname.startsWith('/petra/') && u.search; } catch { return false; } });
-              if (status !== 200 && retryFrame) {
-                const browserResult = await retryFrame.evaluate(async (assetPath) => {
-                  const response = await fetch('/' + assetPath, { credentials: 'include', cache: 'no-store' });
-                  return { status: response.status, mime: response.headers.get('content-type') || '', body: await response.text() };
-                }, rel);
-                status = browserResult.status; mime = browserResult.mime;
-                if (status === 200) body = Buffer.from(browserResult.body, 'utf8');
+              // Retry with cookies copied in-memory from the authorized trial browser context.
+              // Avoid page.evaluate here: the game runtime may mutate typed-array globals in its frame.
+              if (status !== 200) {
+                const cookies = await context.cookies(origin);
+                const cookieHeader = cookies.map(({name,value}) => name + '=' + value).join('; ');
+                const retryHeaders = {
+                  ...(launchFrameUrl ? { referer: launchFrameUrl } : {}),
+                  ...(cookieHeader ? { cookie: cookieHeader } : {})
+                };
+                const retryResponse = await context.request.get(origin + '/' + rel, {
+                  timeout: 30000, headers: retryHeaders
+                });
+                status = retryResponse.status();
+                mime = retryResponse.headers()['content-type'] || mime;
+                if (status === 200) body = await retryResponse.body();
               }
               if (status !== 200 || !body) { records.push({path:rel,status,saved:false,reason:'public-static-fetch-failed'}); return; }
               const cleanMime = (mime||'').split(';')[0].toLowerCase();
