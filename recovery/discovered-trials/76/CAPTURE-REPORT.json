@@ -1,0 +1,56 @@
+{
+  "catalogue_id": 76,
+  "title": "Party Night",
+  "trial_url": "https://jiligames.com/PlusTrial/76/en-US",
+  "final_url": "https://casino-wbgame.jiligames.com/nightclub/index.html",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 5,
+  "captured_bytes": 37951,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/nightclub/index.html",
+      "content_type": "text/html",
+      "bytes": 17957,
+      "sha256": "f9bff19a70f041d5c0957ef5a863bbb2c011e9a51bae89d870c980ff85bb63e3",
+      "repository_path": "recovery/discovered-trials/76/casino-wbgame.jiligames.com/nightclub/index.html.__q_daa2e950"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/nightclub/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/discovered-trials/76/casino-wbgame.jiligames.com/nightclub/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/nightclub/src/polyfills.bundle.e60f8.js",
+      "content_type": "text/javascript",
+      "bytes": 6467,
+      "sha256": "a02f62b63f14b6cbd21910bb38ff09d0510d626cf88040d1de344c05a0ac71d7",
+      "repository_path": "recovery/discovered-trials/76/casino-wbgame.jiligames.com/nightclub/src/polyfills.bundle.e60f8.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/nightclub/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/discovered-trials/76/casino-wbgame.jiligames.com/nightclub/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/nightclub/src/import-map.bf748.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "c957c8ce87c35ac00734fb2dd135f20b4f0981f0e060a27d79055ac78a4d6d77",
+      "repository_path": "recovery/discovered-trials/76/casino-wbgame.jiligames.com/nightclub/src/import-map.bf748.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
