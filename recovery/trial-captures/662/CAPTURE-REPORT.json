@@ -1,0 +1,38 @@
+{
+  "catalogue_id": 662,
+  "catalogue_title": "Crash Trader",
+  "trial_url": "https://jiligames.com/PlusTrial/662/en-US",
+  "page_title": "",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 3,
+  "captured_bytes": 13527,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashtrader/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/trial-captures/662/casino-wbgame.jiligames.com/crashtrader/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashtrader/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/trial-captures/662/casino-wbgame.jiligames.com/crashtrader/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/crashtrader/src/import-map.f486d.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "65a8f55da20d648d876111e68510a3841f883a6cfbb4345f8ea6ce3d40b0917d",
+      "repository_path": "recovery/trial-captures/662/casino-wbgame.jiligames.com/crashtrader/src/import-map.f486d.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
