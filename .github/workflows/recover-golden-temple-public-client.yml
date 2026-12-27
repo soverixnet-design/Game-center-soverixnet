@@ -73,7 +73,7 @@ jobs:
               const final = new URL(r.url);
               if (final.hostname !== host || final.hash || (final.search && !/^\/petra\/(assets|cocos-js|src)\//.test(final.pathname))) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
               const mime = (r.headers.get('content-type')||'').split(';')[0].toLowerCase();
-              if (!/javascript|json|wasm|octet-stream|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) {
+              if (!/javascript|json|wasm|octet-stream|text\/bin|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) {
                 records.push({path:rel,status:r.status,mime,saved:false,reason:'unexpected-content-type'}); return;
               }
               const body = Buffer.from(await r.arrayBuffer());
@@ -90,7 +90,7 @@ jobs:
                 if (!rel || seen.has(rel) || response.status() !== 200) return;
                 const headers = await response.allHeaders();
                 const mime = (headers['content-type']||'').split(';')[0].toLowerCase();
-                if (!/javascript|json|wasm|octet-stream|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) return;
+                if (!/javascript|json|wasm|octet-stream|text\/bin|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) return;
                 const body = await response.body(); save(rel,body,mime,response.status());
               } catch(e) { records.push({url:response.url().split('?')[0],saved:false,error:String(e).slice(0,240)}); }
             });
