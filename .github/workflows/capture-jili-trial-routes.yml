@@ -16,7 +16,7 @@ permissions:
   contents: write
   actions: read
 concurrency:
-  group: jili-public-asset-capture-checkpoint-v132
+  group: jili-public-asset-capture-checkpoint-v133
   cancel-in-progress: false
 jobs:
   capture:
