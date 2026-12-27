@@ -1,0 +1,125 @@
+name: Recover Golden Temple public client assets
+
+on:
+  push:
+    branches: [jili-catalog-inventory]
+    paths:
+      - ".github/workflows/recover-golden-temple-public-client.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright Chromium
+        run: |
+          npm init -y
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Capture Golden Temple publicly served client files
+        shell: bash
+        run: |
+          mkdir -p recovery/golden-temple-public-client
+          cat > /tmp/capture.cjs <<'JS'
+          const { chromium } = require('playwright');
+          const fs = require('fs');
+          const path = require('path');
+          const crypto = require('crypto');
+          const root = 'recovery/golden-temple-public-client';
+          const host = 'casino-wbgame.jiligames.com';
+          const maxFile = 25 * 1024 * 1024;
+          const maxTotal = 150 * 1024 * 1024;
+          const seen = new Set();
+          const records = [];
+          let total = 0;
+          function safePath(url) {
+            const u = new URL(url);
+            if (u.hostname !== host || !u.pathname.startsWith('/petra/')) return null;
+            if (u.search || u.hash) return null;
+            if (/\/(api|graphql|auth|login|session)\//i.test(u.pathname)) return null;
+            const rel = path.posix.normalize(u.pathname).replace(/^\/+/, '');
+            if (rel.startsWith('..') || rel.includes('/../')) return null;
+            return rel;
+          }
+          (async () => {
+            const browser = await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
+            const context = await browser.newContext({viewport:{width:1440,height:900},locale:'en-US'});
+            const page = await context.newPage();
+            page.on('response', async response => {
+              try {
+                const rel = safePath(response.url());
+                if (!rel || seen.has(rel) || response.status() !== 200) return;
+                const headers = await response.allHeaders();
+                const mime = (headers['content-type'] || '').split(';')[0].toLowerCase();
+                const allowed = /javascript|json|wasm|octet-stream|text\/css|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime);
+                if (!allowed) return;
+                const body = await response.body();
+                if (!body.length || body.length > maxFile || total + body.length > maxTotal) {
+                  records.push({path:rel,status:response.status(),mime,bytes:body.length,saved:false,reason:'size-limit'});
+                  return;
+                }
+                const dest = path.join(root, rel);
+                fs.mkdirSync(path.dirname(dest), {recursive:true});
+                fs.writeFileSync(dest, body);
+                seen.add(rel); total += body.length;
+                records.push({path:rel,status:response.status(),mime,bytes:body.length,sha256:crypto.createHash('sha256').update(body).digest('hex'),saved:true});
+              } catch (e) {
+                records.push({url:response.url().split('?')[0],saved:false,error:String(e).slice(0,240)});
+              }
+            });
+            const errors=[];
+            page.on('pageerror', e=>errors.push(String(e).slice(0,300)));
+            page.on('requestfailed', r=>errors.push('request failed '+r.url().split('?')[0]+' '+(r.failure()?.errorText||'')));
+            let navigationStatus=null;
+            try {
+              const response=await page.goto('https://jiligames.com/PlusTrial/191/en-US',{waitUntil:'domcontentloaded',timeout:45000});
+              navigationStatus=response?.status()??null;
+              await page.waitForTimeout(45000);
+            } catch(e) { errors.push('navigation '+String(e).slice(0,300)); }
+            const title=await page.title().catch(()=> '');
+            const bodyText=await page.locator('body').innerText().catch(()=> '');
+            const report={
+              game:'Golden Temple',catalogueId:191,clientDirectory:'/petra/',
+              captureMethod:'Playwright response capture of anonymous public trial; static public resources only',
+              navigationStatus,title,bodyText:bodyText.slice(0,2000),
+              startedAt:new Date().toISOString(),files:records,errors:errors.slice(0,200),
+              summary:{filesSaved:records.filter(x=>x.saved).length,totalBytes:total,failed:records.filter(x=>!x.saved).length},
+              limitations:['No credentials, cookies, SSO keys, query strings, private API responses, or wagering actions are stored.',
+                'Only files actually requested by the public trial during this non-interactive session are captured.',
+                'This is a client capture, not the provider server source code or a verified complete deployable game package.']
+            };
+            fs.writeFileSync(path.join(root,'CAPTURE-REPORT.json'),JSON.stringify(report,null,2));
+            console.log(JSON.stringify(report.summary));
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+          node /tmp/capture.cjs
+      - name: Package evidence
+        if: always()
+        run: |
+          cd recovery
+          zip -qr golden-temple-public-client.zip golden-temple-public-client
+      - name: Upload Golden Temple capture ZIP
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: golden-temple-public-client
+          path: recovery/golden-temple-public-client.zip
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Upload capture report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: golden-temple-public-client-report
+          path: recovery/golden-temple-public-client/CAPTURE-REPORT.json
+          if-no-files-found: warn
+          retention-days: 14
