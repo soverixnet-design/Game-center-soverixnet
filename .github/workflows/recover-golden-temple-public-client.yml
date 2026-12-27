@@ -160,8 +160,8 @@ jobs:
                     if (bytes.length===15) fullUuid=compact.slice(0,2)+bytes.toString('hex');
                   }
                   if (fullUuid.length===32) fullUuid=fullUuid.slice(0,8)+'-'+fullUuid.slice(8,12)+'-'+fullUuid.slice(12,16)+'-'+fullUuid.slice(16,20)+'-'+fullUuid.slice(20);
-                  const base='petra/assets/'+bundle+'/native/'+fullUuid.slice(0,2)+'/'+fullUuid+'.'+hash;
-                  const pathType=cfg.paths?.[uuid]?.[1];
+                  const nativeDir='petra/assets/'+bundle+'/native/'+fullUuid.slice(0,2)+'/'+fullUuid+'.'+hash+'/';
+                  const pathType=cfg.paths?.[String(idx)]?.[1];
                   const typeName=cfg.types?.[pathType]||'';
                   const extCandidates=typeName==='cc.AudioClip'?['.mp3','.ogg','.wav','.m4a','.bin']:
                     ['cc.ImageAsset','cc.Texture2D'].includes(typeName)?['.png','.jpg','.webp','.jpeg','.bin']:
@@ -169,7 +169,7 @@ jobs:
                     typeName==='cc.SpriteAtlas'?['.plist','.png','.bin']:
                     typeName==='sp.SkeletonData'?['.json','.bin','.png']:
                     ['.bin','.png','.jpg','.webp','.json','.cconb'];
-                  const probes=extCandidates.map(ext=>()=>probePublic(base+ext));
+                  const probes=extCandidates.map(ext=>()=>probePublic(nativeDir+fullUuid+ext));
                   nativeTasks.push(...probes);
                 }
                 // Explicitly listed pack identifiers may have their own versioned import file.
