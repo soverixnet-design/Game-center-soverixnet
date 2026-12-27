@@ -1,0 +1,24 @@
+{
+  "catalogue_id": 5,
+  "title": "Hot Chilli",
+  "trial_url": "https://jiligames.com/PlusTrial/5/en-US",
+  "final_url": "https://uat-wb-api-2.jiligames.com/api1/LoginTrial",
+  "http_status": 200,
+  "page_title": "",
+  "browser_canvas_verified": false,
+  "captured_count": 1,
+  "captured_bytes": 52,
+  "captured": [
+    {
+      "host": "uat-wb-api-2.jiligames.com",
+      "url_path": "/api1/LoginTrial",
+      "content_type": "application/json",
+      "bytes": 52,
+      "sha256": "158700841cbdca2ba142caff319b0c1fb09ad96a9957dff581ed29ced84a025c",
+      "repository_path": "recovery/discovered-trials/5/uat-wb-api-2.jiligames.com/api1/LoginTrial.asset.__q_a184cca9"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Anonymous HTTP GET only; public HTML and directly referenced static assets. No browser canvas, gameplay, login, private API, or access-control bypass was attempted."
+}
