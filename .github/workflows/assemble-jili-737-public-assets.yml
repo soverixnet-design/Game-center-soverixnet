@@ -1,0 +1,43 @@
+name: Assemble JILI 737 public client recovery bundle
+
+on:
+  push:
+    branches:
+      - jili-catalog-inventory
+    paths:
+      - ".github/workflows/assemble-jili-737-public-assets.yml"
+      - "scripts/recovery/assemble_jili_737_public_assets.py"
+      - "recovery/737/binaries/**"
+      - "recovery/737/assets/**"
+      - "recovery/737/extracted/**"
+      - "recovery/737/runtime-assets/**"
+      - "recovery/737/firecrawl-capture/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: jili-737-public-package
+  cancel-in-progress: false
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout recovery branch
+        uses: actions/checkout@v4
+        with:
+          ref: jili-catalog-inventory
+      - name: Assemble and verify public assets
+        run: python3 scripts/recovery/assemble_jili_737_public_assets.py
+      - name: Upload assembled recovery bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: jili-737-public-client-recovery
+          path: |
+            dist/JILI-737-public-client-assets.zip
+            dist/jili-737-public-client-assets/BUILD-REPORT.json
+          if-no-files-found: error
+          retention-days: 14
