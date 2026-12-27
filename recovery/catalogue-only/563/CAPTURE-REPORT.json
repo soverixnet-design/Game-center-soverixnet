@@ -1,0 +1,25 @@
+{
+  "catalogue_id": 563,
+  "title": "3 Lucky Baozhu",
+  "slot": 3,
+  "capture_method": "anonymous_public_catalogue_image_urls",
+  "captured_count": 2,
+  "captured": [
+    {
+      "name": "cover.png",
+      "bytes": 433047,
+      "sha256": "9413152f2cca3a0b60e21cde0897445a6ac6e41ce68a294218da868edc224517",
+      "source_url": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/clVROsE5iAoJmjd033pJwfU1B5a6djG17RXxz4e9.png"
+    },
+    {
+      "name": "intro.png",
+      "bytes": 214407,
+      "sha256": "fa0349ea6e64d3d726d2e024d129cd64479b339cf76cac5fa3cbf333ded2c241",
+      "source_url": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/ZZYbbkedD61liUrwvcbNLG2nB4qWtZswos5LSr6x.png"
+    }
+  ],
+  "errors": [],
+  "game_package_verified": false,
+  "gameplay_verified": false,
+  "notes": "Only public catalogue cover/intro images are captured. No game code, private API, authentication, or gameplay assets are accessed."
+}
