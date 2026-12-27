@@ -13,7 +13,7 @@ permissions:
 jobs:
   capture:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,7 +24,7 @@ jobs:
           npm init -y
           npm install --no-save playwright
           npx playwright install --with-deps chromium
-      - name: Capture Golden Temple publicly served client files
+      - name: Capture HTML, runtime and public Cocos bundle resources
         shell: bash
         run: |
           mkdir -p recovery/golden-temple-public-client
@@ -35,19 +35,46 @@ jobs:
           const crypto = require('crypto');
           const root = 'recovery/golden-temple-public-client';
           const host = 'casino-wbgame.jiligames.com';
-          const maxFile = 25 * 1024 * 1024;
-          const maxTotal = 150 * 1024 * 1024;
-          const seen = new Set();
-          const records = [];
+          const origin = 'https://' + host;
+          const maxFile = 25 * 1024 * 1024, maxTotal = 180 * 1024 * 1024;
+          const seen = new Set(), records = [], requested = new Set();
           let total = 0;
-          function safePath(url) {
-            const u = new URL(url);
-            if (u.hostname !== host || !u.pathname.startsWith('/petra/')) return null;
-            if (u.search || u.hash) return null;
+          function save(rel, body, mime, status=200) {
+            if (seen.has(rel)) return;
+            if (!body || body.length > maxFile || total + body.length > maxTotal) {
+              records.push({path:rel,status,mime,bytes:body?.length||0,saved:false,reason:'size-limit'}); return;
+            }
+            const dest = path.join(root, rel);
+            fs.mkdirSync(path.dirname(dest), {recursive:true});
+            fs.writeFileSync(dest, body); seen.add(rel); total += body.length;
+            records.push({path:rel,status,mime,bytes:body.length,sha256:crypto.createHash('sha256').update(body).digest('hex'),saved:true});
+          }
+          function safePath(raw) {
+            const u = new URL(raw);
+            if (u.hostname !== host || u.search || u.hash) return null;
+            if (!u.pathname.startsWith('/petra/')) return null;
             if (/\/(api|graphql|auth|login|session)\//i.test(u.pathname)) return null;
-            const rel = path.posix.normalize(u.pathname).replace(/^\/+/, '');
+            let rel = path.posix.normalize(u.pathname).replace(/^\/+/, '');
+            if (rel === 'petra/' || rel === 'petra') rel = 'petra/index.html';
             if (rel.startsWith('..') || rel.includes('/../')) return null;
             return rel;
+          }
+          async function probePublic(rel) {
+            if (seen.has(rel) || requested.has(rel)) return;
+            requested.add(rel);
+            try {
+              const u = origin + '/' + rel;
+              const r = await fetch(u, {redirect:'follow'});
+              if (!r.ok) { records.push({path:rel,status:r.status,saved:false,reason:'public-url-not-found'}); return; }
+              const final = new URL(r.url);
+              if (final.hostname !== host || final.search || final.hash) { records.push({path:rel,status:r.status,saved:false,reason:'redirect-outside-static-host'}); return; }
+              const mime = (r.headers.get('content-type')||'').split(';')[0].toLowerCase();
+              if (!/javascript|json|wasm|octet-stream|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) {
+                records.push({path:rel,status:r.status,mime,saved:false,reason:'unexpected-content-type'}); return;
+              }
+              const body = Buffer.from(await r.arrayBuffer());
+              save(rel,body,mime,r.status);
+            } catch(e) { records.push({path:rel,saved:false,error:String(e).slice(0,240)}); }
           }
           (async () => {
             const browser = await chromium.launch({headless:true,args:['--use-angle=swiftshader','--enable-webgl','--ignore-gpu-blocklist']});
@@ -58,43 +85,65 @@ jobs:
                 const rel = safePath(response.url());
                 if (!rel || seen.has(rel) || response.status() !== 200) return;
                 const headers = await response.allHeaders();
-                const mime = (headers['content-type'] || '').split(';')[0].toLowerCase();
-                const allowed = /javascript|json|wasm|octet-stream|text\/css|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime);
-                if (!allowed) return;
-                const body = await response.body();
-                if (!body.length || body.length > maxFile || total + body.length > maxTotal) {
-                  records.push({path:rel,status:response.status(),mime,bytes:body.length,saved:false,reason:'size-limit'});
-                  return;
-                }
-                const dest = path.join(root, rel);
-                fs.mkdirSync(path.dirname(dest), {recursive:true});
-                fs.writeFileSync(dest, body);
-                seen.add(rel); total += body.length;
-                records.push({path:rel,status:response.status(),mime,bytes:body.length,sha256:crypto.createHash('sha256').update(body).digest('hex'),saved:true});
-              } catch (e) {
-                records.push({url:response.url().split('?')[0],saved:false,error:String(e).slice(0,240)});
-              }
+                const mime = (headers['content-type']||'').split(';')[0].toLowerCase();
+                if (!/javascript|json|wasm|octet-stream|text\/css|text\/html|image\/|audio\/|font\/|application\/font|application\/x-font/i.test(mime)) return;
+                const body = await response.body(); save(rel,body,mime,response.status());
+              } catch(e) { records.push({url:response.url().split('?')[0],saved:false,error:String(e).slice(0,240)}); }
             });
             const errors=[];
             page.on('pageerror', e=>errors.push(String(e).slice(0,300)));
             page.on('requestfailed', r=>errors.push('request failed '+r.url().split('?')[0]+' '+(r.failure()?.errorText||'')));
-            let navigationStatus=null;
+            let navigationStatus=null, title='', bodyText='';
             try {
               const response=await page.goto('https://jiligames.com/PlusTrial/191/en-US',{waitUntil:'domcontentloaded',timeout:45000});
               navigationStatus=response?.status()??null;
-              await page.waitForTimeout(45000);
+              await page.waitForTimeout(60000);
+              title=await page.title().catch(()=> '');
+              bodyText=await page.locator('body').innerText().catch(()=> '');
+              const html=Buffer.from(await page.content().catch(()=>''),'utf8');
+              save('trial-entry.html',html,'text/html');
+              // Public trial may expose the game in a frame. Save only the actual public frame documents.
+              for (const frame of page.frames()) {
+                try {
+                  const u=new URL(frame.url());
+                  if (u.hostname===host && u.pathname.startsWith('/petra/') && !u.search && !u.hash) {
+                    const html=Buffer.from(await frame.content(),'utf8');
+                    const rel=safePath(frame.url())||'petra/index.html';
+                    save(rel,html,'text/html');
+                  }
+                } catch {}
+              }
             } catch(e) { errors.push('navigation '+String(e).slice(0,300)); }
-            const title=await page.title().catch(()=> '');
-            const bodyText=await page.locator('body').innerText().catch(()=> '');
+            // Cocos config provides exact public import filenames and version hashes.
+            try {
+              const cfgPath=path.join(root,'petra/assets/main/config.36190.json');
+              if (fs.existsSync(cfgPath)) {
+                const cfg=JSON.parse(fs.readFileSync(cfgPath,'utf8'));
+                const versions=cfg.versions?.import||[];
+                for (let i=0;i+1<versions.length;i+=2) {
+                  const idx=Number(versions[i]), uuid=cfg.uuids[idx], hash=String(versions[i+1]);
+                  if (uuid && /^[a-zA-Z0-9+/=_-]+$/.test(uuid) && /^[a-f0-9]+$/i.test(hash)) {
+                    await probePublic('petra/assets/main/import/'+uuid.slice(0,2)+'/'+uuid+'.'+hash+'.json');
+                  }
+                }
+                // Packed scene/assets: probe only the bundle pack IDs explicitly listed in this public config.
+                for (const pack of Object.keys(cfg.packs||{})) {
+                  if (!/^[a-zA-Z0-9]+$/.test(pack)) continue;
+                  const versionPair=versions.find((v,i)=>i%2===1 && cfg.uuids[Number(versions[i-1])]===pack);
+                  const hash=versionPair||'';
+                  if (hash) await probePublic('petra/assets/main/import/'+pack.slice(0,2)+'/'+pack+'.'+hash+'.json');
+                }
+              }
+            } catch(e) { errors.push('config asset probe '+String(e).slice(0,300)); }
             const report={
               game:'Golden Temple',catalogueId:191,clientDirectory:'/petra/',
-              captureMethod:'Playwright response capture of anonymous public trial; static public resources only',
-              navigationStatus,title,bodyText:bodyText.slice(0,2000),
-              startedAt:new Date().toISOString(),files:records,errors:errors.slice(0,200),
+              captureMethod:'Anonymous public trial response capture plus exact versioned Cocos import URL probes',
+              navigationStatus,title,bodyText:bodyText.slice(0,2000),startedAt:new Date().toISOString(),
+              files:records,errors:errors.slice(0,200),
               summary:{filesSaved:records.filter(x=>x.saved).length,totalBytes:total,failed:records.filter(x=>!x.saved).length},
               limitations:['No credentials, cookies, SSO keys, query strings, private API responses, or wagering actions are stored.',
-                'Only files actually requested by the public trial during this non-interactive session are captured.',
-                'This is a client capture, not the provider server source code or a verified complete deployable game package.']
+                'Only anonymous publicly served static client resources are included.',
+                'Provider server-side source and private gameplay services are not part of this client package.']
             };
             fs.writeFileSync(path.join(root,'CAPTURE-REPORT.json'),JSON.stringify(report,null,2));
             console.log(JSON.stringify(report.summary));
