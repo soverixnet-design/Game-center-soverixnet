@@ -1,0 +1,25 @@
+{
+  "catalogue_id": 637,
+  "title": "ROMA X 10000",
+  "slot": 5,
+  "capture_method": "anonymous_public_catalogue_image_urls",
+  "captured_count": 2,
+  "captured": [
+    {
+      "name": "cover.png",
+      "bytes": 420135,
+      "sha256": "72444cfc8a275fbb8ca718dbce9742eb215f43807c3ad72a60b5cc509cf138ac",
+      "source_url": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/GdEFoX3ljSMUSS38e7vSoOtjDB6WqqugErp0yxsJ.png"
+    },
+    {
+      "name": "intro.png",
+      "bytes": 208559,
+      "sha256": "860573075af913dd7933feb176ab3af3ebb647d5f7841ff398aa49a79b2381a6",
+      "source_url": "https://wbgame.jlfafafa3.com/official-website/jili/img/games/XpBJOQwHzrQ8C6nhsU6u6L1WRZnwePZexhqL1xuS.png"
+    }
+  ],
+  "errors": [],
+  "game_package_verified": false,
+  "gameplay_verified": false,
+  "notes": "Only public catalogue cover/intro images are captured. No game code, private API, authentication, or gameplay assets are accessed."
+}
