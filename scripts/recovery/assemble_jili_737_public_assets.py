@@ -123,4 +123,5 @@ def main():
 if __name__=="__main__": main()
 
 # Workflow refresh 2026-12-27: build verified public asset bundle.
-\n# Fixed: standalone Spine WASM is decoded as a binary, not opened as ZIP.\n
+
+# Fixed: standalone Spine WASM is decoded as a binary, not opened as ZIP.
