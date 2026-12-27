@@ -114,27 +114,54 @@ jobs:
                 } catch {}
               }
             } catch(e) { errors.push('navigation '+String(e).slice(0,300)); }
-            // Cocos config provides exact public import filenames and version hashes.
+            // Fetch each bundle explicitly declared by settings.json, including the game bundle.
+            const bundleConfigs = {};
             try {
-              const cfgPath=path.join(root,'petra/assets/main/config.36190.json');
-              if (fs.existsSync(cfgPath)) {
-                const cfg=JSON.parse(fs.readFileSync(cfgPath,'utf8'));
+              const settingsPath=path.join(root,'petra/src/settings.dcf27.json');
+              const settings=JSON.parse(fs.readFileSync(settingsPath,'utf8'));
+              for (const [bundle,version] of Object.entries(settings.assets?.bundleVers||{})) {
+                const cfgRel='petra/assets/'+bundle+'/config.'+version+'.json';
+                const jsRel='petra/assets/'+bundle+'/index.'+version+'.js';
+                if (!fs.existsSync(path.join(root,cfgRel))) await probePublic(cfgRel);
+                await probePublic(jsRel);
+                if (fs.existsSync(path.join(root,cfgRel))) {
+                  try { bundleConfigs[bundle]=JSON.parse(fs.readFileSync(path.join(root,cfgRel),'utf8')); } catch {}
+                }
+              }
+              // Main/internal configs already captured; merge and process all public bundle configs.
+              for (const bundle of ['main','internal']) {
+                const candidates=fs.readdirSync(path.join(root,'petra/assets',bundle)).filter(x=>/^config\\..+\\.json$/.test(x));
+                if (candidates.length) {
+                  try { bundleConfigs[bundle]=JSON.parse(fs.readFileSync(path.join(root,'petra/assets',bundle,candidates[0]),'utf8')); } catch {}
+                }
+              }
+              for (const [bundle,cfg] of Object.entries(bundleConfigs)) {
                 const versions=cfg.versions?.import||[];
                 for (let i=0;i+1<versions.length;i+=2) {
                   const idx=Number(versions[i]), uuid=cfg.uuids[idx], hash=String(versions[i+1]);
                   if (uuid && /^[a-zA-Z0-9+/=_-]+$/.test(uuid) && /^[a-f0-9]+$/i.test(hash)) {
-                    await probePublic('petra/assets/main/import/'+uuid.slice(0,2)+'/'+uuid+'.'+hash+'.json');
+                    await probePublic('petra/assets/'+bundle+'/import/'+uuid.slice(0,2)+'/'+uuid+'.'+hash+'.json');
                   }
                 }
-                // Packed scene/assets: probe only the bundle pack IDs explicitly listed in this public config.
+                // Probe versioned native files using the extensions used by Cocos web bundles.
+                const native=cfg.versions?.native||[];
+                for (let i=0;i+1<native.length;i+=2) {
+                  const idx=Number(native[i]), uuid=cfg.uuids[idx], hash=String(native[i+1]);
+                  if (!uuid || !/^[a-f0-9]+$/i.test(hash)) continue;
+                  const base='petra/assets/'+bundle+'/native/'+uuid+'.'+hash;
+                  for (const ext of ['png','jpg','jpeg','webp','mp3','ogg','wav','m4a','ttf','otf','bin','json','plist','cconb']) {
+                    await probePublic(base+'.'+ext);
+                  }
+                }
+                // Explicitly listed pack identifiers may have their own versioned import file.
                 for (const pack of Object.keys(cfg.packs||{})) {
                   if (!/^[a-zA-Z0-9]+$/.test(pack)) continue;
-                  const versionPair=versions.find((v,i)=>i%2===1 && cfg.uuids[Number(versions[i-1])]===pack);
-                  const hash=versionPair||'';
-                  if (hash) await probePublic('petra/assets/main/import/'+pack.slice(0,2)+'/'+pack+'.'+hash+'.json');
+                  const idx=cfg.uuids.indexOf(pack);
+                  const hashPair=versions.find((v,i)=>i%2===1 && Number(versions[i-1])===idx);
+                  if (idx>=0 && hashPair) await probePublic('petra/assets/'+bundle+'/import/'+pack.slice(0,2)+'/'+pack+'.'+hashPair+'.json');
                 }
               }
-            } catch(e) { errors.push('config asset probe '+String(e).slice(0,300)); }
+            } catch(e) { errors.push('bundle/import/native probe '+String(e).slice(0,300)); }
             const report={
               game:'Golden Temple',catalogueId:191,clientDirectory:'/petra/',
               captureMethod:'Anonymous public trial response capture plus exact versioned Cocos import URL probes',
