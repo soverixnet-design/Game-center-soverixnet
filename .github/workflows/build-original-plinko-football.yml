@@ -1,0 +1,48 @@
+name: Build Original Plinko Football ZIP
+on:
+  push:
+    branches:
+      - original-plinko-football
+    paths:
+      - "original-games/plinko-football/**"
+      - ".github/workflows/build-original-plinko-football.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Run server logic tests
+        working-directory: original-games/plinko-football
+        run: npm test
+      - name: Verify package contents
+        working-directory: original-games/plinko-football
+        run: |
+          test -s server.js
+          test -s public/index.html
+          test -s package.json
+          test -s README.md
+          test -s test/game.test.js
+      - name: Create ZIP
+        run: |
+          mkdir -p dist
+          cd original-games
+          zip -r ../dist/Original_Plinko_Football_v1.0.0.zip plinko-football
+          cd ..
+          unzip -t dist/Original_Plinko_Football_v1.0.0.zip
+          sha256sum dist/Original_Plinko_Football_v1.0.0.zip
+      - name: Upload ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: original-plinko-football-v1.0.0
+          path: dist/Original_Plinko_Football_v1.0.0.zip
+          if-no-files-found: error
+          retention-days: 30
