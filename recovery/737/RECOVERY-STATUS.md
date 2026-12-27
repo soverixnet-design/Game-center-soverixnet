@@ -83,3 +83,14 @@ This extraction verifies the archive contents and byte sizes, not the correctnes
 - Generated `NATIVE-ASSET-INVENTORY.json` directly from the recovered Cocos game manifest: 345 native asset references, all 345 UUIDs unique.
 - The inventory records each UUID, version hash, resource path and Cocos resource type. File extensions are deliberately left unresolved until confirmed from the bundle runtime mapping or a successful public fetch; no guessed binary files are presented as recovered.
 - Additional native asset fetching was blocked in the prior run because the connected Firecrawl account returned an insufficient-credits response. No claim is made that all 345 native assets are recovered.
+
+
+## Consolidated public client recovery bundle — 2026-12-27
+
+- Package build workflow: Extract JILI 737 game ZIP run #6 (52142779925) — success.
+- Consolidated package workflow: Assemble JILI 737 public client recovery bundle run #4 (52142779979) — success.
+- Download artifact: jili-737-public-client-recovery (artifact ID 17989062980), 36,803,298 bytes.
+- Inner package: JILI-737-public-client-assets.zip, 37,023,235 bytes; SHA-256 1cc1b98581a7db3b914f997de31a12f8b8fedd9208260e752c867530be7b3782.
+- Consolidated manifest contains 924 repository files and 789 extracted archive entries. 16 ZIP archives passed CRC validation; the separate Spine WASM binary was decoded and SHA-256 recorded.
+- Inner ZIP integrity test passed with no corrupt entries.
+- Package is a consolidated public static client-resource recovery bundle. It is not a standalone playable build and does not contain provider server source, authoritative RNG, wallet settlement, or provider launch integration. Gameplay remains unverified.
