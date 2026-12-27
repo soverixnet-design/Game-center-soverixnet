@@ -1,0 +1,46 @@
+{
+  "catalogue_id": 32,
+  "catalogue_title": "Jackpot Fishing",
+  "trial_url": "https://jiligames.com/PlusTrial/32/en-US",
+  "page_title": "Jackpot Fishing",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 4,
+  "captured_bytes": 15095,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish3/style-mobile.1ebe8.css",
+      "content_type": "text/css",
+      "bytes": 4932,
+      "sha256": "08753053846b44185bd164b28d72a133995ea555501f781a67dd483fbb8d88ea",
+      "repository_path": "recovery/trial-captures/32/casino-wbgame.jiligames.com/fish3/style-mobile.1ebe8.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish3/bg.108ab.png",
+      "content_type": "image/png",
+      "bytes": 406,
+      "sha256": "99325cede463f0c14e8842ef2e262dc7fcb46106a6382e7b9cc7d334b2b84413",
+      "repository_path": "recovery/trial-captures/32/casino-wbgame.jiligames.com/fish3/bg.108ab.png"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish3/src/settings.77a3c.js",
+      "content_type": "text/javascript",
+      "bytes": 622,
+      "sha256": "312e4e868bad181cad0ed8265ac57fc8c6ee4241d69208bd5c6fe43c81ddf61a",
+      "repository_path": "recovery/trial-captures/32/casino-wbgame.jiligames.com/fish3/src/settings.77a3c.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/fish3/main.60819.js",
+      "content_type": "text/javascript",
+      "bytes": 9135,
+      "sha256": "61506b63a69bef08429826a23e9886653d7565bd8b3c87bad932e34bc5b3dbe0",
+      "repository_path": "recovery/trial-captures/32/casino-wbgame.jiligames.com/fish3/main.60819.js"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
