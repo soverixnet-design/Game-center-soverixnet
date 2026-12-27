@@ -1,0 +1,46 @@
+{
+  "catalogue_id": 605,
+  "catalogue_title": "Jackpot Joker FEVER",
+  "trial_url": "https://jiligames.com/PlusTrial/605/en-US",
+  "page_title": "",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 4,
+  "captured_bytes": 28277,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/jpjf/style.02f4a.css",
+      "content_type": "text/css",
+      "bytes": 1222,
+      "sha256": "338fc9d734af60103e6d303333e28b413f477b295fd7dd233dc7022320c56e48",
+      "repository_path": "recovery/trial-captures/605/casino-wbgame.jiligames.com/jpjf/style.02f4a.css"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/jpjf/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/trial-captures/605/casino-wbgame.jiligames.com/jpjf/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/jpjf/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/trial-captures/605/casino-wbgame.jiligames.com/jpjf/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/jpjf/src/import-map.8a37c.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "53c65751445040ae3210ac940cd6af21e909c29cad81e611a9a348d7eca719ef",
+      "repository_path": "recovery/trial-captures/605/casino-wbgame.jiligames.com/jpjf/src/import-map.8a37c.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
