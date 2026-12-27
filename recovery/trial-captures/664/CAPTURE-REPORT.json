@@ -1,0 +1,38 @@
+{
+  "catalogue_id": 664,
+  "catalogue_title": "Lucky Jaguar 500",
+  "trial_url": "https://jiligames.com/PlusTrial/664/en-US",
+  "page_title": "",
+  "capture_method": "anonymous_public_http_html_css_static_references",
+  "captured_count": 3,
+  "captured_bytes": 27055,
+  "captured": [
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/lj500/src/polyfills.bundle.5adbf.js",
+      "content_type": "application/javascript",
+      "bytes": 14750,
+      "sha256": "f1e4ced3322168d6b9915e782e4c1cf1055d75f66f2b38e7fcd60f48cf89082b",
+      "repository_path": "recovery/trial-captures/664/casino-wbgame.jiligames.com/lj500/src/polyfills.bundle.5adbf.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/lj500/src/system.bundle.543e6.js",
+      "content_type": "text/javascript",
+      "bytes": 12259,
+      "sha256": "90f192f3b04f7fcb5bba9c15745cdd1a798d9b855f752c5ee7e48bb526dd543d",
+      "repository_path": "recovery/trial-captures/664/casino-wbgame.jiligames.com/lj500/src/system.bundle.543e6.js"
+    },
+    {
+      "host": "casino-wbgame.jiligames.com",
+      "url_path": "/lj500/src/import-map.3604c.json",
+      "content_type": "application/json",
+      "bytes": 46,
+      "sha256": "5538bcdff39fe7c0c0acacf947158eb6c395ba949c8fd222ef8f1c5a2af55a93",
+      "repository_path": "recovery/trial-captures/664/casino-wbgame.jiligames.com/lj500/src/import-map.3604c.json"
+    }
+  ],
+  "errors": [],
+  "complete_package_verified": false,
+  "notes": "Only publicly referenced static assets from an anonymous page response and linked CSS are saved. No browser execution, login, gameplay action, private API, or access-control bypass was used; dynamic and unreferenced resources may be absent."
+}
