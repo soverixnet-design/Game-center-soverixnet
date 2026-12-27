@@ -178,6 +178,20 @@ jobs:
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
           NODE_PATH="$GITHUB_WORKSPACE/node_modules" node /tmp/capture.cjs
+      - name: Create standalone package entrypoint
+        if: always()
+        shell: bash
+        run: |
+          if [ -f recovery/golden-temple-public-client/trial-entry.html ]; then
+            python - <<'PY'
+          from pathlib import Path
+          root = Path("recovery/golden-temple-public-client")
+          html = (root / "trial-entry.html").read_text(encoding="utf-8")
+          if "<base " not in html.lower():
+              html = html.replace("<head>", '<head><base href="./petra/">', 1)
+          (root / "index.html").write_text(html, encoding="utf-8")
+          PY
+          fi
       - name: Package evidence
         if: always()
         run: |
