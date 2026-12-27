@@ -1,4 +1,5 @@
 import http from "node:http";
+import { readFile as readStatic } from "node:fs/promises";
 import { randomBytes, randomInt } from "node:crypto";
 import { readFile, writeFile, rename } from "node:fs/promises";
 import { existsSync } from "node:fs";
@@ -39,8 +40,12 @@ const server=http.createServer(async(req,res)=>{
       send(res,200,{round:record,balance:state.balance,rows:state.rows,freeSpins:state.freeSpins});
     }catch(e){send(res,400,{error:e.message||"Round failed"});}
   });
-  if(req.method==="GET"&&url.pathname==="/")return send(res,200,{message:"Open the game client at /game"});
-  if(req.method==="GET"&&url.pathname==="/game")return send(res,200,{message:"Serve index.html from this folder with a static host, or run the included local preview command."});
+  if(req.method==="GET"&&["/","/game","/index.html","/app.js","/style.css"].includes(url.pathname)){
+    const name=url.pathname==="/"||url.pathname==="/game"? "index.html":url.pathname.slice(1);
+    const types={"index.html":"text/html; charset=utf-8","app.js":"text/javascript; charset=utf-8","style.css":"text/css; charset=utf-8"};
+    try{const data=await readStatic(path.join(ROOT,name));res.writeHead(200,{"content-type":types[name],"cache-control":"no-store"});return res.end(data);}
+    catch{return send(res,404,{error:"Client file not found"});}
+  }
   send(res,404,{error:"Not found"});
 });
 await load();
