@@ -38,9 +38,7 @@ jobs:
       - name: Build source package
         run: |
           rm -rf data
-          cd ..
-          zip -qr ../../golden-temple-original-equivalent-v1.0.0.zip golden-temple-equivalent
-          cd golden-temple-equivalent
+          zip -qr ../../golden-temple-original-equivalent-v1.0.0.zip .
           sha256sum ../../golden-temple-original-equivalent-v1.0.0.zip > PACKAGE-SHA256.txt
       - uses: actions/upload-artifact@v4
         with:
