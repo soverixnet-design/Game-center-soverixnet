@@ -10,13 +10,13 @@ on:
       shard_index:
         description: 'Single game slot to capture (0-based)'
         required: true
-        default: '138'
+        default: '139'
         type: string
 permissions:
   contents: write
   actions: read
 concurrency:
-  group: jili-public-asset-capture-checkpoint-v138
+  group: jili-public-asset-capture-checkpoint-v139
   cancel-in-progress: false
 jobs:
   capture:
@@ -33,15 +33,17 @@ jobs:
           python-version: "3.12"
       - name: Capture anonymous public HTML and CSS static assets
         env:
-          JILI_SHARD_INDEX: ${{ inputs.shard_index || '138' }}
+          JILI_SHARD_INDEX: ${{ inputs.shard_index || '139' }}
           JILI_SHARD_COUNT: "251"
         run: python scripts/recovery/capture_jili_trial_routes.py
-      - name: Preserve partial capture even if a later step fails
+      - name: Preserve only game files in the downloadable artifact
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: jili-capture-slot-${{ inputs.shard_index || '138' }}
-          path: recovery/trial-captures/
+          name: jili-capture-slot-139-golden-temple
+          path: |
+            recovery/trial-captures/191/**
+            !recovery/trial-captures/191/CAPTURE-REPORT.json
           if-no-files-found: ignore
           retention-days: 14
   commit:
@@ -55,21 +57,20 @@ jobs:
         with:
           ref: jili-catalog-inventory
           fetch-depth: 0
-      - name: Download completed capture artifacts
+      - name: Download current game files only
         uses: actions/download-artifact@v4
         continue-on-error: true
         with:
-          pattern: jili-capture-slot-*
-          path: recovery/trial-captures/
-          merge-multiple: true
-      - name: Commit recovered files and capture reports
+          name: jili-capture-slot-139-golden-temple
+          path: recovery/trial-captures/191
+      - name: Commit recovered game files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add recovery/trial-captures/
+          git add recovery/trial-captures/191/
           if git diff --cached --quiet; then
-            echo "No capture files available from this run."
+            echo "No game files available from this run."
           else
-            git commit -m "Capture one JILI public trial route and static assets"
+            git commit -m "Capture JILI Golden Temple public static assets"
             git push origin HEAD:jili-catalog-inventory
           fi
