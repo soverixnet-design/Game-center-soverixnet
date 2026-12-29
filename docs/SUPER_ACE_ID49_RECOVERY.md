@@ -34,14 +34,14 @@ services/super-ace-id49-engine.mjs is an independently written mechanics scaffol
 - weighted symbol draws with an injected RNG;
 - left-to-right 1024-ways-style symbol counting;
 - wild substitution;
-- cascade removal/refill;
+- cascade removal/refill;\n- configurable base/free cascade multiplier ladders (third-party guide values can be supplied as configuration; they are not hardcoded as certified JILI math);
 - 3+ scatter free-spin trigger (award count configurable);
 - no wallet access and no payout claim.
 
 ## Required before playable settlement
 1. Obtain a verified, licensed paytable and exact symbol weights / reel strips / special-symbol rules.
 2. Confirm cascade multiplier, Golden Card conversion, Big/Little Joker behavior, free-game multiplier and retrigger rules against an authorized specification.
-3. Add independent golden test vectors from an authorized reference implementation.
+3. Verify Golden Card conversion timing, Joker placement/spread rules, multiplier reset/cap behavior, and free-game retrigger rules against an authorized specification; current code does not yet implement Golden Card/Joker transitions.\n4. Add independent golden test vectors from an authorized reference implementation.
 4. Add an isolated free-practice settlement adapter and idempotent round storage.
 5. Only after staging tests and explicit approval, consider a wallet adapter. This branch does not touch Sharika D1 or production.
 
