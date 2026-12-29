@@ -117,3 +117,18 @@ A direct read of that fallback's `assets/versions.json` returned HTTP 403 from t
 ### Consequence
 
 We have verified the official launcher metadata and the remote-bundle loading architecture. We have **not** recovered the actual remote `game` bundle, its gameplay scripts, provider RNG, reel strips, paytable, or settlement service. The isolated practice engine remains separate and cannot be described as the original JILI game. The next legitimate integration prerequisite is an authorized staging bundle/endpoint or provider-supplied test access and specification. Do not point the practice engine at the live provider service, and do not add wallet or production connectivity.
+
+
+## Cloudflare staging inventory inspection — 2026-12-29
+
+Read-only inspection of the existing Cloudflare staging Workers found:
+
+- `sentosa-games-api-staging.soverixnet.workers.dev` is a 38-entry catalogue/admin API backed by the separate `sentosa-games-core-staging` D1 database. Its routes expose catalogue reads, game metadata reads, iframe demo launch via stored `demo_url`, and admin-only preview/staging/disabled catalogue status changes. It does not expose a Super Ace ID49 game engine, provider RNG, ID49 session/round generation, or ID49 settlement route.
+- A read-only query of its `games` table returned 38 entries. No `super-ace`, `fullhouse`, or JILI ID49 entry exists. All listed entries were in `preview` status.
+- `soverix-games-provider-staging.soverixnet.workers.dev` is a separate B2B game-licensing/customer-order service bound to `soverix-games-licensing-staging` D1. It is not the game runtime or ID49 provider engine.
+- `soverix-assets-provider-staging` is a separate digital-assets licensing service. It is not the ID49 remote game bundle host.
+- The Sentosa staging D1 contains wallet and hosted-game tables for other projects, but no ID49 integration was found. No writes, migrations, wallet actions, catalogue edits, or deployment changes were made.
+
+### Result
+
+There is no verified existing isolated ID49 staging runtime to attach the recovered mechanics to. The catalogue-only Sentosa API and B2B licensing Worker were deliberately left unchanged. A new isolated practice-only Worker could be created from the independent simulator, but it would not be the original JILI client or server logic and must remain clearly labelled as a practice simulation with no wallet or payout settlement.
