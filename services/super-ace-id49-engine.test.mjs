@@ -64,6 +64,35 @@ test('converts a winning Golden Card into a wild at its cleared position',()=>{
  assert.deepEqual(first.goldenConvertedPositions,[[1,0],[1,1],[1,2],[1,3]]);
  assert.equal(r.wallet,'NOT_TOUCHED');
 });
+test('Big Joker spreads the configured number of wild copies only onto explicitly eligible reels',()=>{
+ const cfg={
+  ...config,
+  symbols:['A','K','W','S','BJ'],
+  weights:{A:1,K:1,W:1,S:1,BJ:1},
+  bigJoker:{symbol:'BJ',copyCount:2,eligibleReels:[1,2,3,4]},
+ };
+ const initial=[
+  0,0,0,0,
+  4,0,0,0,
+  0,0,0,0,
+  1,1,1,1,
+  1,1,1,1,
+ ];
+ let i=0;
+ const values=[...initial,...Array(100).fill(1)];
+ const rng=max=>values[i++]%max;
+ const r=runSuperAcePracticeRound({config:cfg,randomInt:rng});
+ const first=r.cascades[0];
+ assert.ok(first.wins.some(w=>w.symbol==='A'));
+ assert.equal(first.bigJokerSpreadPositions.length,2);
+ assert.ok(first.bigJokerSpreadPositions.every(([reel])=>[1,2,3,4].includes(reel)));
+ assert.ok(first.bigJokerSpreadPositions.every(([reel,row])=>r.finalGrid[reel][row]=== 'W' || r.cascades.length>1));
+ assert.equal(r.wallet,'NOT_TOUCHED');
+});
+test('rejects guessed or incomplete Big Joker configuration',()=>{
+ const cfg={...config,symbols:[...config.symbols,'BJ'],weights:{...config.weights,BJ:1},bigJoker:{symbol:'BJ',copyCount:2}};
+ assert.throws(()=>runSuperAcePracticeRound({config:cfg,randomInt:seq(Array(20).fill(0))}),/eligibleReels/);
+});
 test('does not convert a Golden Card that is not part of a winning chain',()=>{
  const cfg={
   ...config,
