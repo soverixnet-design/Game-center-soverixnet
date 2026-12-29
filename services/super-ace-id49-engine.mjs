@@ -1,3 +1,4 @@
+import { drawWeightedSymbol, evaluateLeftToRightWays, resolveCascades } from './slot-engine-primitives.mjs';
 // Independent Super Ace-style 5x4 mechanics scaffold for FREE PRACTICE only.
 // Not JILI's original server logic. No wallet debit or payout settlement.
 const REELS = 5, ROWS = 4;
@@ -118,7 +119,7 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
     collapseAndRefill(grid,positions,goldenPositions,config,randomInt);
     if (bigJokerTriggered) cascade.bigJokerSpreadPositions = spreadBigJokerWilds(grid,config,randomInt);
   }
-  return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:grid,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
+  return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:resolved.finalGrid,maxCascadesReached:resolved.maxStepsReached,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
 
 /**
