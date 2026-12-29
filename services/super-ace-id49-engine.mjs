@@ -3,6 +3,13 @@ import { createPokieCoreAdapter } from './pokie-core-adapter.mjs';
 // Not JILI's original server logic. No wallet debit or payout settlement.
 const REELS = 5, ROWS = 4;
 
+function assertInitialGrid(grid, config) {
+  if (!Array.isArray(grid) || grid.length !== REELS || grid.some(reel =>
+    !Array.isArray(reel) || reel.length !== ROWS || reel.some(symbol => !config.symbols.includes(symbol))
+  )) {
+    throw new TypeError('initialGrid must be a configured 5x4 symbol matrix');
+  }
+}
 function assertConfig(c) {
   if (!c || !Array.isArray(c.symbols) || c.symbols.length < 3) throw new TypeError('symbols required');
   if (!c.weights || typeof c.weights !== 'object') throw new TypeError('weights required');
@@ -34,13 +41,14 @@ function getCascadeMultiplier(config, gameMode, cascadeIndex) {
   }
   return ladder[Math.min(cascadeIndex - 1, ladder.length - 1)];
 }
-export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMode='base'}) {
+export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMode='base',initialGrid: suppliedInitialGrid}) {
   assertConfig(config);
   if(typeof randomInt!=='function') throw new TypeError('Inject a cryptographically secure randomInt(max)');
   if(!Number.isSafeInteger(maxCascades)||maxCascades<1||maxCascades>100) throw new RangeError('maxCascades must be 1..100');
   if (!['base','free'].includes(gameMode)) throw new TypeError('gameMode must be base or free');
   const adapter=createPokieCoreAdapter({config,randomInt});
-  const grid=adapter.generateGrid(), scatterCount=adapter.countScatters(grid);
+  if (suppliedInitialGrid !== undefined) assertInitialGrid(suppliedInitialGrid, config);
+  const grid=(suppliedInitialGrid ?? adapter.generateGrid()).map(reel => [...reel]), scatterCount=adapter.countScatters(grid);
   const freeSpinsAwarded=gameMode==='base'?adapter.freeGamesForScatterCount(scatterCount):0;
   const freeSpinsRetriggered=gameMode==='free' && scatterCount>=3?(config.freeSpinRetriggerAward ?? 5):0;
   const resolved = adapter.resolveCascades({
