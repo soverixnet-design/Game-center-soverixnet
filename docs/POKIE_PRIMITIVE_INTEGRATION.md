@@ -1,28 +1,30 @@
-# POKIE-inspired primitive integration — ID49 isolated branch
+# POKIE Core integration — isolated Super Ace ID49 practice engine
 
-Implemented on 2026-12-29 in `super-ace-id49-engine-20261229`.
+Implemented on `super-ace-id49-engine-20261229`. This is a separate, unmerged branch and is not deployed.
 
-## What changed
+## Third-party engine actually used
 
-The practice engine now delegates three generic mechanics primitives to a separate dependency-free module:
+- Dependency: `@fromstan/pokie-core@2.0.10`
+- License: ISC (retain the package's license notice when distributing it).
+- Runtime: Node.js >=22.12.0.
+- Integration: `services/pokie-core-adapter.mjs` uses POKIE's `VideoSlotConfig`, `SymbolsSequence`, `SymbolsCombinationsGenerator`, `SymbolsCombinationsAnalyzer`, and `VideoSlotWithFreeGamesConfig`.
+- POKIE generates the 5x4 combination, provides left-to-right ways evaluation including wild substitution, scatter counting, and scatter-to-free-game award lookup.
+- The adapter injects the caller-provided random source; it does not rely on POKIE's ambient `Math.random()` defaults.
 
-- `drawWeightedSymbol`: weighted discrete symbol sampling with an injected random source; it does not call ambient `Math.random()`.
-- `evaluateLeftToRightWays`: left-to-right consecutive-reel ways evaluation, including configured Wild, Little Joker, Big Joker and Golden Card base-symbol substitution.
-- `resolveCascades`: deterministic evaluate/apply sequencing with a hard maximum-step guard.
+## Mechanics still implemented by the isolated game adapter
 
-The ID49-specific module still owns its configurable Golden Card conversion, Big Joker spread, refill, free-spin/retrigger session state, and output contract. The helper module is inspired by the public architecture described by POKIE but is independently implemented; no POKIE source code or assets are copied and no runtime dependency is installed.
+The game-specific orchestration around the POKIE primitives currently handles cascade sequencing/refill, configured Golden Card conversion, Big Joker spread, multiplier display metadata, and the bounded free-spin session state machine. These are adapters around the third-party primitives, not copied from the user's old Super Ace or old game code. Cascade/free-game composition is deliberately kept outside POKIE's feature-chain session because the library documents restrictions on composing those feature types directly.
 
-## Validation added
+## Validation
 
-- `services/slot-engine-primitives.test.mjs` covers weighted draws, ways counting, left-to-right stopping, deterministic cascade sequencing and max-step protection.
-- CI now runs all `services/*.test.mjs` tests, in addition to the repository catalogue validation.
-- Existing ID49 tests remain in place.
+CI installs the pinned POKIE Core package and runs:
+- repository catalogue validation;
+- all `services/*.test.mjs` tests, including the adapter and ID49 practice tests.
 
-## Still intentionally disabled
+## Safety and scope
 
-- No authoritative paytable or payout calculation.
-- No provider reel strips, exact symbol weights, certified RNG, or original JILI remote game bundle.
-- No wallet, balance, ledger, live bet, production API, or Sharika D1 integration.
+- Practice-only: no authoritative JILI paytable, reel strips, symbol weights, or certified math model has been supplied.
+- No payout settlement, wallet debit/credit, ledger, live bet, production API, Sharika D1, or real-money operation.
+- POKIE's package is not an RGS, wallet, certification authority, or proof of regulatory compliance.
+- No old Super Ace code or older game engine is used as the source mechanics.
 - No merge to main and no production deployment.
-
-This is a more modular, testable practice engine, not a recovered or certified JILI ID49 server.
