@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { runSuperAcePracticeRound } from './super-ace-id49-engine.mjs';
+import { runSuperAcePracticeRound, SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE } from './super-ace-id49-engine.mjs';
 
 const config={
   symbols:['A','K','W','S'],
@@ -115,4 +115,14 @@ test('does not convert a Golden Card that is not part of a winning chain',()=>{
  const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(values)});
  assert.equal(r.cascades.length,0);
  assert.equal(r.finalGrid.flat().filter(s=>s==='GA').length,4);
+});
+
+test('publishes sourced ID49 mechanics reference without claiming a complete paytable',()=>{
+ assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.multiplierLadders.base,[1,2,3,5]);
+ assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.multiplierLadders.free,[2,4,6,10]);
+ assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.goldenSymbolReels,[1,2,3]);
+ assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.freeSpinsAward,10);
+ assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.freeSpinRetriggerAward,5);
+ assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.bigJoker.maxCopyCount,4);
+ assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.payoutStatus,'REFERENCE_ONLY_INCOMPLETE_PAYTABLE');
 });
