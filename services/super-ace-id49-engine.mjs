@@ -175,6 +175,7 @@ export const SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE = Object.freeze({
   }),
   goldenSymbolReels: Object.freeze([1, 2, 3]), // reels 2, 3, 4 in one-based display
   bigJoker: Object.freeze({ maxCopyCount: 4 }), // exact eligible reels are not established by this source
-  // No complete authoritative paytable is available; payout factors are deliberately omitted.\n  maxWinMultiple: 10000,
+  // No complete authoritative paytable is available; payout factors are deliberately omitted.
+  maxWinMultiple: 10000,
   payoutStatus: 'REFERENCE_ONLY_INCOMPLETE_PAYTABLE',
 });
