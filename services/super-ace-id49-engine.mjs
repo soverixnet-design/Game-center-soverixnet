@@ -120,3 +120,23 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
   return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:grid,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
 export const SUPER_ACE_ID49_GRID=Object.freeze({reels:REELS,rows:ROWS});
+
+ 
+// Public rule reference extracted from the independent review and JILI's public product page.
+// Secondary-review values are reference defaults only; this is not a certified JILI math model.
+export const SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE = Object.freeze({
+  freeSpinsAward: 10,
+  freeSpinRetriggerAward: 5,
+  multiplierLadders: Object.freeze({
+    base: Object.freeze([1, 2, 3, 5]),
+    free: Object.freeze([2, 4, 6, 10]),
+  }),
+  goldenSymbolReels: Object.freeze([1, 2, 3]), // reels 2, 3, 4 in one-based display
+  bigJoker: Object.freeze({ maxCopyCount: 4, eligibleReels: Object.freeze([1, 2, 3, 4]) }),
+  fiveOfAKindPayouts: Object.freeze({
+    ACE: 2.5, KING: 2, QUEEN: 1.5, JACK: 1,
+    SPADES: 0.5, HEARTS: 0.5, DIAMONDS: 0.25, CLUBS: 0.25,
+  }),
+  maxWinMultiple: 10000,
+  payoutStatus: 'REFERENCE_ONLY_INCOMPLETE_PAYTABLE',
+});
