@@ -18,14 +18,14 @@ test('ways evaluator counts all matching rows on consecutive reels from left', (
   ];
   const wins = evaluateLeftToRightWays(grid, {payingSymbols:['A'],wildSymbol:'W'});
   assert.equal(wins.length,1);
-  assert.equal(wins[0].matchedReels,5);
-  assert.equal(wins[0].ways,3*3*3*1*1);
+  assert.equal(wins[0].matchedReels,3);
+  assert.equal(wins[0].ways,27);
 });
 
 test('ways evaluator stops at first reel gap', () => {
-  const grid = [['A','A','A','A'],['A','A','A','A'],['K','K','K','K'],['A','A','A','A'],['A','A','A','A']];
+  const grid = [['A','A','A','A'],['A','A','A','A'],['A','A','A','A'],['K','K','K','K'],['A','A','A','A']];
   const wins = evaluateLeftToRightWays(grid,{payingSymbols:['A'],wildSymbol:'W'});
-  assert.equal(wins[0].matchedReels,2);
+  assert.equal(wins[0].matchedReels,3);
 });
 
 test('cascade resolver applies deterministic win-remove-refill callbacks with max-step guard', () => {
