@@ -85,6 +85,10 @@ export function createPokieCoreAdapter({ config, randomInt }) {
     generateGrid() {
       return generator.generateSymbolsCombination().toMatrix();
     },
+    drawSymbol(reel) {
+      const sequence = strips[reel];
+      return sequence.getSymbol(rng.getRandomInt(0, sequence.getSize()));
+    },
     evaluateWays(grid) {
       // Normalize documented special symbols into POKIE's symbol/wild model.
       const normalized = grid.map(reel => reel.map(symbol =>
