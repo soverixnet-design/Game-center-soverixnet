@@ -21,7 +21,7 @@ The third-party guides broadly describe these visible mechanics:
 - Little Joker occupies the converted position; Big Joker can spread to up to four positions on reels 2–5, according to one guide.
 - A base-game combo multiplier ladder of x1, x2, x3, x5 and a free-game ladder of x2, x4, x6, x10.
 - Three or more scatters trigger free games; one guide says 10 free games and +5 on a 3-scatter retrigger.
-- One guide lists five-of-a-kind returns against total bet: Ace 2.5x, King 2x, Queen 1.5x, Jack 1x, Spade/Heart 0.5x, Diamond/Club 0.25x.
+- One guide lists five-of-a-kind examples, but no complete, authoritative paytable was recovered; no 3-kind or 4-kind values are assumed.
 
 These claims are unverified third-party descriptions. They are useful as a feature checklist only, not as certified JILI math.
 
@@ -86,6 +86,6 @@ The page describes:
 - Big Joker converts up to four positions to Wild; Little Joker makes only its own position Wild.
 - The page lists five-of-a-kind examples only: Ace 2.5x, King 2x, Queen 1.5x, Jack 1x, Spades/Hearts 0.5x, Diamonds/Clubs 0.25x, before combo multiplier.
 
-This branch now adds configurable rule support for Golden Card reel eligibility, Free Game retrigger award, and a Big Joker copy-count ceiling of four. Little Joker is now represented as a local Wild substitute with no copied positions. The exact Big Joker count/target selection remains configurable and unverified. The code now stores a complete published 3/4/5-kind paytable reference for all eight regular symbols, based on CasinoPlus's guide and corroborating JILI bet-setting notes. It remains reference-only, not provider-certified; the engine still does not calculate payouts. Official reel strips, per-reel weights, and provider RNG remain unavailable.
+This branch now adds configurable rule support for Golden Card reel eligibility, Free Game retrigger award, and a Big Joker copy-count ceiling of four. Little Joker is now represented as a local Wild substitute with no copied positions. The exact Big Joker count/target selection remains configurable and unverified. No complete, independently verified 3/4/5-kind paytable was established from the accessible source material. Earlier candidate values were removed rather than treated as verified. The engine does not calculate payouts. Official reel strips, per-reel weights, and provider RNG remain unavailable.
 
 The above rules are a mechanics reference only. They are not copied code and do not establish that this independent practice engine is identical to JILI's original implementation.
