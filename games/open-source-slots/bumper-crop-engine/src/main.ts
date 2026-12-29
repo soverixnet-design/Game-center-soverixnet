@@ -31,7 +31,7 @@ async function spin(){
 $('bet-down').addEventListener('click',()=>{if(!busy){betIndex=Math.max(0,betIndex-1);refresh();}});
 $('bet-up').addEventListener('click',()=>{if(!busy){betIndex=Math.min(bets.length-1,betIndex+1);refresh();}});
 spinBtn.addEventListener('click',()=>void spin());
-$('sound').addEventListener('click',()=>{$('sound').textContent=$('sound').textContent==='SOUND ON'?'SOUND OFF':'SOUND ON';});
+
 $('info').addEventListener('click',()=>{$('modal').hidden=false;});
 $('close').addEventListener('click',()=>{$('modal').hidden=true;});
 $('modal').addEventListener('click',e=>{if(e.target===$('modal'))$('modal').hidden=true;});
