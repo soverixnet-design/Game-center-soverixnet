@@ -16,4 +16,4 @@ jobs:
       - name: Validate catalogue and public frontend
         run: node scripts/validate.mjs
       - name: Test isolated Super Ace ID49 mechanics
-        run: node --test services/super-ace-id49-engine.test.mjs
+        run: node --test services/*.test.mjs
