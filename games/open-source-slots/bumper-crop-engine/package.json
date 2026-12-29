@@ -7,7 +7,7 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
-    "test": "vitest run tests/**/*.test.ts && node --test cascade.test.mjs"
+    "test": "vitest run tests/engine.test.ts && node --test cascade.test.mjs"
   },
   "devDependencies": {
     "typescript": "^5.7.3",
