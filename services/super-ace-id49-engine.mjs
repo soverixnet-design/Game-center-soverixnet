@@ -17,7 +17,7 @@ function assertConfig(c) {
   }
   if (c.bigJoker !== undefined) {
     const b = c.bigJoker;
-    if (!b || typeof b !== 'object' || Array.isArray(b) || !c.symbols.includes(b.symbol) || b.symbol === c.wildSymbol || b.symbol === c.scatterSymbol) throw new TypeError('bigJoker.symbol must be a configured non-wild, non-scatter symbol');
+    if (!b || typeof b !== 'object' || Array.isArray(b) || !c.symbols.includes(b.symbol) || b.symbol === c.wildSymbol || b.symbol === c.scatterSymbol || c.payingSymbols.includes(b.symbol) || Object.hasOwn(c.goldenSymbols ?? {}, b.symbol)) throw new TypeError('bigJoker.symbol must be a configured non-wild, non-scatter symbol');
     if (!Number.isSafeInteger(b.copyCount) || b.copyCount < 1) throw new TypeError('bigJoker.copyCount must be a positive integer');
     if (!Array.isArray(b.eligibleReels) || b.eligibleReels.length === 0 || b.eligibleReels.some(n => !Number.isSafeInteger(n) || n < 0 || n >= REELS) || new Set(b.eligibleReels).size !== b.eligibleReels.length) throw new TypeError('bigJoker.eligibleReels must explicitly list unique zero-based reel indexes 0..4');
   }
