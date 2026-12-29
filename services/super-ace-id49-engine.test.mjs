@@ -169,5 +169,10 @@ test('publishes sourced ID49 mechanics reference without claiming a complete pay
  assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.freeSpinsAward,10);
  assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.freeSpinRetriggerAward,5);
  assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.bigJoker.maxCopyCount,4);
- assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.payoutStatus,'REFERENCE_ONLY_INCOMPLETE_PAYTABLE');
+ assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.paytableFactors.ACE,{3:0.5,4:1.5,5:2.5});
+ assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.paytableFactors.KING,{3:0.4,4:1.2,5:2});
+ assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.paytableFactors.QUEEN,{3:0.3,4:0.9,5:1.5});
+ assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.paytableFactors.JACK,{3:0.2,4:0.6,5:1});
+ assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.paytableFactors.SPADES,{3:0.1,4:0.3,5:0.5});
+ assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.paytableFactors.DIAMONDS,{3:0.05,4:0.15,5:0.25});\n assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.payoutStatus,'REFERENCE_ONLY_INCOMPLETE_PAYTABLE');
 });
