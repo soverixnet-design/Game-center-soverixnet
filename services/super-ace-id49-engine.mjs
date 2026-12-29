@@ -132,7 +132,7 @@ export const SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE = Object.freeze({
     free: Object.freeze([2, 4, 6, 10]),
   }),
   goldenSymbolReels: Object.freeze([1, 2, 3]), // reels 2, 3, 4 in one-based display
-  bigJoker: Object.freeze({ maxCopyCount: 4, eligibleReels: Object.freeze([1, 2, 3, 4]) }),
+  bigJoker: Object.freeze({ maxCopyCount: 4 }), // exact eligible reels are not established by this source
   fiveOfAKindPayouts: Object.freeze({
     ACE: 2.5, KING: 2, QUEEN: 1.5, JACK: 1,
     SPADES: 0.5, HEARTS: 0.5, DIAMONDS: 0.25, CLUBS: 0.25,
