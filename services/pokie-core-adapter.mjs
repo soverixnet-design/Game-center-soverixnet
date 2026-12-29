@@ -225,7 +225,7 @@ export function createPokieCoreAdapter({ config, randomInt }) {
         slotConfig,
         refillProvider,
         gridTransformer,
-        { maxCascadeSteps: maxSteps, onMaxCascadeStepsExceeded: 'throw' },
+        { maxCascadeSteps: maxSteps, onMaxCascadeStepsExceeded: 'stop' },
       );
       const result = resolver.resolve(initialGrid, availableBets[0]);
       const cascades = result.getCascadeSteps().map((step, index) => {
@@ -253,7 +253,7 @@ export function createPokieCoreAdapter({ config, randomInt }) {
       return {
         cascades,
         finalGrid: result.getFinalScreen(),
-        maxStepsReached: false,
+        maxStepsReached: Boolean(result.getMetadata().maxCascadeStepsExceeded),
       };
     },
     engine: '@fromstan/pokie-core@2.0.10',
