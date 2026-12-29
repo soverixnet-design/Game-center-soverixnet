@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { runSuperAcePracticeRound, runSuperAcePracticeSession, SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE } from './super-ace-id49-engine.mjs';
+import { runSuperAcePracticeRound, runSuperAcePracticeSession, runSuperAcePracticeSimulation, SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE } from './super-ace-id49-engine.mjs';
 
 const config={
   symbols:['A','K','W','S'],
@@ -170,4 +170,25 @@ test('publishes sourced ID49 mechanics reference without claiming a complete pay
  assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.freeSpinRetriggerAward,5);
  assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.bigJoker.maxCopyCount,4);
  assert.equal(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.payoutStatus,'REFERENCE_ONLY_INCOMPLETE_PAYTABLE');
+});
+
+
+test('simulation aggregates initial symbols and feature frequencies without payout/RTP claims',()=>{
+ const result=runSuperAcePracticeSimulation({config,randomInt:seq(Array(60).fill(0)),rounds:3});
+ assert.equal(result.rounds,3);
+ assert.equal(result.initialSymbolCounts.A,60);
+ assert.equal(result.initialSymbolCounts.K,0);
+ assert.equal(result.scatterHistogram[0],3);
+ assert.equal(result.freeSpinTriggers,0);
+ assert.equal(result.payoutMetrics,'OMITTED_NO_VERIFIED_PAYTABLE');
+ assert.equal(result.rtp,'NOT_ESTIMATED');
+ assert.equal(result.wallet,'NOT_TOUCHED');
+});
+
+test('simulation records scatter triggers and enforces its bounded round count',()=>{
+ const result=runSuperAcePracticeSimulation({config,randomInt:()=>3,rounds:2});
+ assert.equal(result.scatterHistogram[20],2);
+ assert.equal(result.freeSpinTriggers,2);
+ assert.equal(result.freeSpinTriggerRate,1);
+ assert.throws(()=>runSuperAcePracticeSimulation({config,randomInt:()=>0,rounds:100001}),/rounds/);
 });
