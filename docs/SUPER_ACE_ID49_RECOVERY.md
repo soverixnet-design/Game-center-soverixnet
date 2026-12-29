@@ -181,3 +181,10 @@ A further read-only search of all connected R2 buckets found the full stored HTM
 
 ### Updated recovery assessment
 The best recovered website artifact is now the complete 162,992-byte HTML client snapshot plus 46 Super Ace artwork/audio objects in R2. The missing part is the old server behind the embedded API routes. The existing Cloudflare Super Ace practice Worker is not that backend. No external API action, spin, bet, bonus purchase, wallet debit, or production change was made.
+
+
+## Bounded simulation and round audit — 2026-12-29
+
+The isolated practice engine now returns a copy of each round's initial 5×4 grid and exposes `runSuperAcePracticeSimulation` for bounded distribution diagnostics (1–100,000 rounds). The report aggregates initial symbol counts, scatter-count frequencies, cascade-count frequencies, Free Game trigger frequency, and maximum-cascade-cap hits.
+
+The simulator deliberately omits payout totals, RTP, expected value, and win-rate claims because the authoritative ID49 paytable, reel strips, and provider symbol weights are still unavailable. It uses only the caller-injected random source; it does not call `Math.random`, connect to a provider, or touch any wallet. Its output is a diagnostic of the supplied practice configuration, not a model of JILI's certified game mathematics.
