@@ -14,22 +14,26 @@ function assertConfig(c) {
     for (const [gold, base] of Object.entries(c.goldenSymbols)) {
       if (!c.symbols.includes(gold) || !c.payingSymbols.includes(base)) throw new TypeError('goldenSymbols must map configured symbols to payingSymbols');
     }
+    if (!Array.isArray(c.goldenSymbolReels) || c.goldenSymbolReels.length === 0 || c.goldenSymbolReels.some(n => !Number.isSafeInteger(n) || n < 0 || n >= REELS) || new Set(c.goldenSymbolReels).size !== c.goldenSymbolReels.length) throw new TypeError('goldenSymbolReels must explicitly list unique zero-based reel indexes');
   }
+  if (c.freeSpinRetriggerAward !== undefined && (!Number.isSafeInteger(c.freeSpinRetriggerAward) || c.freeSpinRetriggerAward < 1)) throw new TypeError('freeSpinRetriggerAward must be a positive integer');
   if (c.bigJoker !== undefined) {
     const b = c.bigJoker;
     if (!b || typeof b !== 'object' || Array.isArray(b) || !c.symbols.includes(b.symbol) || b.symbol === c.wildSymbol || b.symbol === c.scatterSymbol || c.payingSymbols.includes(b.symbol) || Object.hasOwn(c.goldenSymbols ?? {}, b.symbol)) throw new TypeError('bigJoker.symbol must be a configured non-wild, non-scatter symbol');
-    if (!Number.isSafeInteger(b.copyCount) || b.copyCount < 1) throw new TypeError('bigJoker.copyCount must be a positive integer');
+    if (!Number.isSafeInteger(b.copyCount) || b.copyCount < 1 || b.copyCount > 4) throw new TypeError('bigJoker.copyCount must be 1..4 (third-party described maximum; exact original count remains unverified)');
     if (!Array.isArray(b.eligibleReels) || b.eligibleReels.length === 0 || b.eligibleReels.some(n => !Number.isSafeInteger(n) || n < 0 || n >= REELS) || new Set(b.eligibleReels).size !== b.eligibleReels.length) throw new TypeError('bigJoker.eligibleReels must explicitly list unique zero-based reel indexes 0..4');
   }
 }
-function draw(c, rng) {
-  const total = c.symbols.reduce((n,s) => n + c.weights[s], 0), ticket = rng(total);
+function draw(c, rng, reel) {
+  const eligibleSymbols = c.goldenSymbols && Array.isArray(c.goldenSymbolReels) && !c.goldenSymbolReels.includes(reel)
+    ? c.symbols.filter(s => !Object.hasOwn(c.goldenSymbols, s)) : c.symbols;
+  const total = eligibleSymbols.reduce((n,s) => n + c.weights[s], 0), ticket = rng(total);
   if (!Number.isSafeInteger(ticket) || ticket < 0 || ticket >= total) throw new RangeError('randomInt(max) must return an integer in [0,max)');
   let cursor = ticket;
-  for (const s of c.symbols) { cursor -= c.weights[s]; if (cursor < 0) return s; }
+  for (const s of eligibleSymbols) { cursor -= c.weights[s]; if (cursor < 0) return s; }
   throw new Error('weighted draw failed');
 }
-function makeGrid(c,rng) { return Array.from({length:REELS},()=>Array.from({length:ROWS},()=>draw(c,rng))); }
+function makeGrid(c,rng) { return Array.from({length:REELS},(_,reel)=>Array.from({length:ROWS},()=>draw(c,rng,reel))); }
 function baseSymbol(symbol,c) { return c.goldenSymbols?.[symbol] ?? symbol; }
 function evaluateWays(grid,c) {
   const wins=[];
@@ -66,7 +70,7 @@ function collapseAndRefill(grid,positions,goldenPositions,c,rng) {
   for(let reel=0;reel<REELS;reel++) {
     const survivors=grid[reel].filter((_,row)=>!remove.has(reel+':'+row));
     const converted=grid[reel].filter((_,row)=>convert.has(reel+':'+row)).map(()=>c.wildSymbol);
-    const refill=Array.from({length:ROWS-survivors.length-converted.length},()=>draw(c,rng));
+    const refill=Array.from({length:ROWS-survivors.length-converted.length},()=>draw(c,rng,reel));
     grid[reel]=[...refill,...survivors,...converted];
   }
 }
@@ -96,7 +100,9 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
   if(!Number.isSafeInteger(maxCascades)||maxCascades<1||maxCascades>100) throw new RangeError('maxCascades must be 1..100');
   if (!['base','free'].includes(gameMode)) throw new TypeError('gameMode must be base or free');
   const grid=makeGrid(config,randomInt), scatterCount=grid.flat().filter(s=>s===config.scatterSymbol).length;
-  const freeSpinsAwarded=scatterCount>=3?config.freeSpinsAward:0, cascades=[];
+  const freeSpinsAwarded=gameMode==='base' && scatterCount>=3?config.freeSpinsAward:0;
+  const freeSpinsRetriggered=gameMode==='free' && scatterCount>=3?(config.freeSpinRetriggerAward ?? 5):0;
+  const cascades=[];
   for(let step=0;step<maxCascades;step++) {
     const wins=evaluateWays(grid,config); if(!wins.length) break;
     const unique=new Map(), goldenUnique=new Map();
@@ -111,6 +117,6 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
     collapseAndRefill(grid,positions,goldenPositions,config,randomInt);
     if (bigJokerTriggered) cascade.bigJokerSpreadPositions = spreadBigJokerWilds(grid,config,randomInt);
   }
-  return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,cascades,finalGrid:grid,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
+  return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:grid,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
 export const SUPER_ACE_ID49_GRID=Object.freeze({reels:REELS,rows:ROWS});
