@@ -44,14 +44,14 @@ These claims are unverified third-party descriptions. They are useful as a featu
 - configurable 3+ scatter free-spin award;
 - no wallet access and no payout calculation.
 
-The current code does NOT implement Golden Card/Joker transformations, Big/Little Joker placement, a complete free-game state machine, or an authoritative payout table.
+The current code now supports a configurable Golden Card-to-wild transition: configure `goldenSymbols` as a map from each golden symbol to its paying base symbol. When that golden symbol participates in a winning left-to-right combination, its cleared position is retained as the configured wild for the next cascade. Tests cover conversion after a win and retention when no win occurs. This is an independently configurable practice mechanic based on public descriptions, not a verified reproduction of JILI's internal implementation. Big Joker multi-position spread/selection, a complete free-game state machine, and an authoritative payout table are still not implemented.
 
 ## Required before any authentic settlement
 
 1. Obtain a verified, licensed paytable and exact symbol weights/reel strips/special-symbol rules.
 2. Confirm cascade multiplier, Golden Card conversion, Big/Little Joker behavior, free-game multiplier, and retrigger rules against an authorized specification.
 3. Verify Golden Card conversion timing, Joker placement/spread, multiplier reset/cap, and free-game retrigger behavior.
-4. Add independent golden test vectors from an authorized reference implementation.
+4. Verify Big Joker versus Little Joker selection and multi-position spread/placement with an authorized reference; current code only models the configurable single-position wild conversion.
 5. Build and test an isolated practice settlement adapter with idempotent round storage; keep it disconnected from real wallets.
 6. Only after staging tests and explicit approval, consider a wallet adapter. This branch must not touch Sharika D1 or production.
 
