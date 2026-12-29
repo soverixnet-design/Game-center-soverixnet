@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { runSuperAcePracticeRound, SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE } from './super-ace-id49-engine.mjs';
+import { runSuperAcePracticeRound, runSuperAcePracticeSession, SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE } from './super-ace-id49-engine.mjs';
 
 const config={
   symbols:['A','K','W','S'],
@@ -136,7 +136,32 @@ test('Little Joker substitutes only at its own cell without creating copied wild
  assert.equal(r.wallet,'NOT_TOUCHED');
 });
 
-test('publishes sourced ID49 mechanics reference without claiming a complete paytable',()=>{
+
+test('runs awarded free games and tracks retriggers in the session state machine',()=>{
+ const values=[...Array(20).fill(3),...Array(20).fill(3)];
+ let i=0;
+ const rng=max=>values[i++]%max;
+ const session=runSuperAcePracticeSession({config,randomInt:rng,maxFreeSpins:1});
+ assert.equal(session.baseSpinsPlayed,1);
+ assert.equal(session.freeSpinsAwarded,10);
+ assert.equal(session.freeSpinsPlayed,1);
+ assert.equal(session.freeSpinsRetriggered,5);
+ assert.equal(session.freeSpinsRemaining,14);
+ assert.equal(session.freeSpinLimitReached,true);
+ assert.equal(session.rounds[0].phase,'base');
+ assert.equal(session.rounds[1].phase,'free');
+ assert.equal(session.settlement,'NOT_CALCULATED_PAYTABLE_REQUIRED');
+ assert.equal(session.wallet,'NOT_TOUCHED');
+});
+test('runs a session without inventing a paytable or touching a wallet',()=>{
+ const session=runSuperAcePracticeSession({config,randomInt:seq(Array(20).fill(0))});
+ assert.equal(session.baseSpinsPlayed,1);
+ assert.equal(session.freeSpinsAwarded,0);
+ assert.equal(session.freeSpinsPlayed,0);
+ assert.equal(session.freeSpinsRemaining,0);
+ assert.equal(session.wallet,'NOT_TOUCHED');
+});
+\ntest('publishes sourced ID49 mechanics reference without claiming a complete paytable',()=>{
  assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.multiplierLadders.base,[1,2,3,5]);
  assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.multiplierLadders.free,[2,4,6,10]);
  assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.goldenSymbolReels,[1,2,3]);
