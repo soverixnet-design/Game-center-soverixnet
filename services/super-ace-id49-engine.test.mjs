@@ -117,6 +117,25 @@ test('does not convert a Golden Card that is not part of a winning chain',()=>{
  assert.equal(r.finalGrid.flat().filter(s=>s==='GA').length,4);
 });
 
+
+test('Little Joker substitutes only at its own cell without creating copied wilds',()=>{
+ const cfg={
+  ...config,
+  symbols:['A','K','W','S','LJ'],
+  weights:{A:1,K:1,W:1,S:1,LJ:1},
+  littleJokerSymbol:'LJ',
+ };
+ const initial=[...Array(11).fill(0),4,...Array(8).fill(1),...Array(100).fill(1)];
+ const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(initial),maxCascades:1});
+ const first=r.cascades[0];
+ const aWin=first.wins.find(w=>w.symbol==='A');
+ assert.ok(aWin);
+ assert.equal(aWin.ways,64);
+ assert.ok(aWin.positions.some(([reel,row])=>reel===2 && row===3));
+ assert.deepEqual(first.bigJokerSpreadPositions,[]);
+ assert.equal(r.wallet,'NOT_TOUCHED');
+});
+
 test('publishes sourced ID49 mechanics reference without claiming a complete paytable',()=>{
  assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.multiplierLadders.base,[1,2,3,5]);
  assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.multiplierLadders.free,[2,4,6,10]);
