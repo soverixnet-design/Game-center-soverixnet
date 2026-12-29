@@ -89,3 +89,31 @@ The page describes:
 This branch now adds configurable rule support for Golden Card reel eligibility, Free Game retrigger award, and a Big Joker copy-count ceiling of four. Little Joker is now represented as a local Wild substitute with no copied positions. The exact Big Joker count/target selection remains configurable and unverified. No complete, independently verified 3/4/5-kind paytable was established from the accessible source material. Earlier candidate values were removed rather than treated as verified. The engine does not calculate payouts. Official reel strips, per-reel weights, and provider RNG remain unavailable.
 
 The above rules are a mechanics reference only. They are not copied code and do not establish that this independent practice engine is identical to JILI's original implementation.
+
+
+## Official ID49 client bootstrap inspection — 2026-12-29
+
+The official public JILI launch page exposes a Cocos Creator 3.8.8 client at:
+- `https://casino-wbgame.jiligames.com/fullhouse/`
+
+The public Cocos scene pack at:
+- `/fullhouse/assets/main/import/07/07659ce1f.80bfd.json`
+
+contains a serialized game launcher component with these explicit fields:
+- `gameID: "49"`
+- `serverPath: "fullhouse"`
+- `gameBundleName: "game"`
+- `gamePrefabPath: "MainGame"`
+- `serverType: "Slot"`
+- `hardNums: 2`
+
+The main bundle manifest is publicly readable at:
+- `/fullhouse/assets/main/config.16e8b.json`
+
+It lists the main scene and UI assets, but it does not include the actual `game` remote bundle's gameplay source or server math. The public bootstrap JavaScript reads `LobbyData.cdnHost` at runtime and constructs a versioned remote URL for the `aeon` bundle. When no lobby host is supplied, the client code falls back to `https://test-wbgame.jlfafafa1.com/aeond/3.8/web-mobile`.
+
+A direct read of that fallback's `assets/versions.json` returned HTTP 403 from the research fetch. This is an access restriction, not evidence that the bundle does not exist. No attempt was made to bypass it, reuse session credentials, or probe protected endpoints.
+
+### Consequence
+
+We have verified the official launcher metadata and the remote-bundle loading architecture. We have **not** recovered the actual remote `game` bundle, its gameplay scripts, provider RNG, reel strips, paytable, or settlement service. The isolated practice engine remains separate and cannot be described as the original JILI game. The next legitimate integration prerequisite is an authorized staging bundle/endpoint or provider-supplied test access and specification. Do not point the practice engine at the live provider service, and do not add wallet or production connectivity.
