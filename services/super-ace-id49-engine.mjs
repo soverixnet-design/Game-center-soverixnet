@@ -1,6 +1,7 @@
 // Independent Super Ace-style 5x4 mechanics scaffold for FREE PRACTICE only.
 // Not JILI's original server logic. No wallet debit or payout settlement.
 const REELS = 5, ROWS = 4;
+
 function assertConfig(c) {
   if (!c || !Array.isArray(c.symbols) || c.symbols.length < 3) throw new TypeError('symbols required');
   if (!c.weights || typeof c.weights !== 'object') throw new TypeError('weights required');
@@ -8,6 +9,12 @@ function assertConfig(c) {
   if (!c.wildSymbol || !c.scatterSymbol || !c.symbols.includes(c.wildSymbol) || !c.symbols.includes(c.scatterSymbol)) throw new TypeError('configured wild/scatter symbols required');
   if (!Array.isArray(c.payingSymbols) || c.payingSymbols.some(s => !c.symbols.includes(s) || s === c.wildSymbol || s === c.scatterSymbol)) throw new TypeError('valid payingSymbols required');
   if (!Number.isSafeInteger(c.freeSpinsAward) || c.freeSpinsAward < 1) throw new TypeError('freeSpinsAward must be positive');
+  if (c.goldenSymbols !== undefined) {
+    if (!c.goldenSymbols || typeof c.goldenSymbols !== 'object' || Array.isArray(c.goldenSymbols)) throw new TypeError('goldenSymbols must map golden symbols to paying symbols');
+    for (const [gold, base] of Object.entries(c.goldenSymbols)) {
+      if (!c.symbols.includes(gold) || !c.payingSymbols.includes(base)) throw new TypeError('goldenSymbols must map configured symbols to payingSymbols');
+    }
+  }
 }
 function draw(c, rng) {
   const total = c.symbols.reduce((n,s) => n + c.weights[s], 0), ticket = rng(total);
@@ -17,18 +24,25 @@ function draw(c, rng) {
   throw new Error('weighted draw failed');
 }
 function makeGrid(c,rng) { return Array.from({length:REELS},()=>Array.from({length:ROWS},()=>draw(c,rng))); }
+function baseSymbol(symbol,c) { return c.goldenSymbols?.[symbol] ?? symbol; }
 function evaluateWays(grid,c) {
   const wins=[];
   for (const symbol of c.payingSymbols) {
-    let ways=1, matchedReels=0; const positions=[];
+    let ways=1, matchedReels=0; const positions=[], goldenPositions=[];
     for (let reel=0;reel<REELS;reel++) {
       const rows=[];
-      for(let row=0;row<ROWS;row++) if(grid[reel][row]===symbol || grid[reel][row]===c.wildSymbol) rows.push(row);
+      for(let row=0;row<ROWS;row++) {
+        const cell=grid[reel][row];
+        if(baseSymbol(cell,c)===symbol || cell===c.wildSymbol) {
+          rows.push(row);
+          if(c.goldenSymbols?.[cell]===symbol) goldenPositions.push([reel,row]);
+        }
+      }
       if(!rows.length) break;
       matchedReels++; ways*=rows.length;
       for(const row of rows) positions.push([reel,row]);
     }
-    if(matchedReels>=3) wins.push({symbol,matchedReels,ways,positions});
+    if(matchedReels>=3) wins.push({symbol,matchedReels,ways,positions,goldenPositions});
   }
   return wins;
 }
@@ -40,12 +54,14 @@ function getCascadeMultiplier(config, gameMode, cascadeIndex) {
   }
   return ladder[Math.min(cascadeIndex - 1, ladder.length - 1)];
 }
-function collapseAndRefill(grid,positions,c,rng) {
+function collapseAndRefill(grid,positions,goldenPositions,c,rng) {
   const remove=new Set(positions.map(([reel,row])=>reel+':'+row));
+  const convert=new Set(goldenPositions.map(([reel,row])=>reel+':'+row));
   for(let reel=0;reel<REELS;reel++) {
     const survivors=grid[reel].filter((_,row)=>!remove.has(reel+':'+row));
-    const refill=Array.from({length:ROWS-survivors.length},()=>draw(c,rng));
-    grid[reel]=[...refill,...survivors];
+    const converted=grid[reel].filter((_,row)=>convert.has(reel+':'+row)).map(()=>c.wildSymbol);
+    const refill=Array.from({length:ROWS-survivors.length-converted.length},()=>draw(c,rng));
+    grid[reel]=[...refill,...survivors,...converted];
   }
 }
 export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMode='base'}) {
@@ -57,11 +73,14 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
   const freeSpinsAwarded=scatterCount>=3?config.freeSpinsAward:0, cascades=[];
   for(let step=0;step<maxCascades;step++) {
     const wins=evaluateWays(grid,config); if(!wins.length) break;
-    const unique=new Map();
-    for(const win of wins) for(const [reel,row] of win.positions) unique.set(reel+':'+row,[reel,row]);
-    const positions=[...unique.values()];
-    cascades.push({cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),wins,removedPositions:positions});
-    collapseAndRefill(grid,positions,config,randomInt);
+    const unique=new Map(), goldenUnique=new Map();
+    for(const win of wins) {
+      for(const [reel,row] of win.positions) unique.set(reel+':'+row,[reel,row]);
+      for(const [reel,row] of win.goldenPositions) goldenUnique.set(reel+':'+row,[reel,row]);
+    }
+    const positions=[...unique.values()], goldenPositions=[...goldenUnique.values()];
+    cascades.push({cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),wins,removedPositions:positions,goldenConvertedPositions:goldenPositions});
+    collapseAndRefill(grid,positions,goldenPositions,config,randomInt);
   }
   return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,cascades,finalGrid:grid,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
