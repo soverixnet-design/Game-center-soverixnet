@@ -37,18 +37,6 @@ export function createPokieCoreAdapter({ config, randomInt }) {
     throw new TypeError('symbols and weights are required');
   }
   const rng = makeRandomSource(randomInt);
-  const slotConfig = new VideoSlotConfig();
-  slotConfig.setReelsNumber(REELS);
-  slotConfig.setReelsSymbolsNumber(ROWS);
-  slotConfig.setAvailableSymbols(config.symbols);
-  const wildSymbols = [...new Set([
-    config.wildSymbol,
-    config.littleJokerSymbol,
-    config.bigJoker?.symbol,
-  ].filter(Boolean))];
-  slotConfig.setWildSymbols(wildSymbols);
-  slotConfig.setScatterSymbols([config.scatterSymbol]);
-
   const totalWeight = config.symbols.reduce((sum, symbol) => {
     const weight = config.weights[symbol];
     if (!Number.isSafeInteger(weight) || weight <= 0) {
@@ -60,15 +48,32 @@ export function createPokieCoreAdapter({ config, randomInt }) {
     throw new RangeError(`total symbol weight must be <= ${MAX_REEL_STRIP}`);
   }
 
-  const strips = Array.from({ length: REELS }, () => {
-    const strip = [];
-    for (const symbol of config.symbols) {
-      for (let count = 0; count < config.weights[symbol]; count++) strip.push(symbol);
-    }
-    const sequence = new SymbolsSequence().fromArray(strip);
-    sequence.shuffle(rng);
-    return sequence;
-  });
+  let strips = [];
+  const sequenceFactory = {
+    generate(reelsNumber) {
+      strips = Array.from({ length: reelsNumber }, () => {
+        const strip = [];
+        for (const symbol of config.symbols) {
+          for (let count = 0; count < config.weights[symbol]; count++) strip.push(symbol);
+        }
+        return new SymbolsSequence().fromArray(strip).shuffle(rng);
+      });
+      return strips;
+    },
+  };
+  // Inject the strip generator so POKIE never falls back to ambient Math.random
+  // during VideoSlotConfig's automatic sequence regeneration.
+  const slotConfig = new VideoSlotConfig(undefined, sequenceFactory);
+  slotConfig.setReelsNumber(REELS);
+  slotConfig.setReelsSymbolsNumber(ROWS);
+  slotConfig.setAvailableSymbols(config.symbols);
+  const wildSymbols = [...new Set([
+    config.wildSymbol,
+    config.littleJokerSymbol,
+    config.bigJoker?.symbol,
+  ].filter(Boolean))];
+  slotConfig.setWildSymbols(wildSymbols);
+  slotConfig.setScatterSymbols([config.scatterSymbol]);
   slotConfig.setSymbolsSequences(strips);
 
   const freeGamesConfig = new VideoSlotWithFreeGamesConfig(slotConfig);
