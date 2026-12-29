@@ -52,7 +52,8 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
   assertConfig(config);
   if(typeof randomInt!=='function') throw new TypeError('Inject a cryptographically secure randomInt(max)');
   if(!Number.isSafeInteger(maxCascades)||maxCascades<1||maxCascades>100) throw new RangeError('maxCascades must be 1..100');
-  if (!['base','free'].includes(gameMode)) throw new TypeError('gameMode must be base or free');\n  const grid=makeGrid(config,randomInt), scatterCount=grid.flat().filter(s=>s===config.scatterSymbol).length;
+  if (!['base','free'].includes(gameMode)) throw new TypeError('gameMode must be base or free');
+  const grid=makeGrid(config,randomInt), scatterCount=grid.flat().filter(s=>s===config.scatterSymbol).length;
   const freeSpinsAwarded=scatterCount>=3?config.freeSpinsAward:0, cascades=[];
   for(let step=0;step<maxCascades;step++) {
     const wins=evaluateWays(grid,config); if(!wins.length) break;
