@@ -8,6 +8,7 @@ function assertConfig(c) {
   for (const s of c.symbols) if (!Number.isSafeInteger(c.weights[s]) || c.weights[s] <= 0) throw new TypeError('positive integer symbol weights required');
   if (!c.wildSymbol || !c.scatterSymbol || !c.symbols.includes(c.wildSymbol) || !c.symbols.includes(c.scatterSymbol)) throw new TypeError('configured wild/scatter symbols required');
   if (!Array.isArray(c.payingSymbols) || c.payingSymbols.some(s => !c.symbols.includes(s) || s === c.wildSymbol || s === c.scatterSymbol)) throw new TypeError('valid payingSymbols required');
+  if (c.littleJokerSymbol !== undefined && (!c.symbols.includes(c.littleJokerSymbol) || c.littleJokerSymbol === c.wildSymbol || c.littleJokerSymbol === c.scatterSymbol || c.payingSymbols.includes(c.littleJokerSymbol) || Object.hasOwn(c.goldenSymbols ?? {}, c.littleJokerSymbol))) throw new TypeError('littleJokerSymbol must be a configured non-paying, non-wild, non-scatter symbol');
   if (!Number.isSafeInteger(c.freeSpinsAward) || c.freeSpinsAward < 1) throw new TypeError('freeSpinsAward must be positive');
   if (c.goldenSymbols !== undefined) {
     if (!c.goldenSymbols || typeof c.goldenSymbols !== 'object' || Array.isArray(c.goldenSymbols)) throw new TypeError('goldenSymbols must map golden symbols to paying symbols');
@@ -19,7 +20,7 @@ function assertConfig(c) {
   if (c.freeSpinRetriggerAward !== undefined && (!Number.isSafeInteger(c.freeSpinRetriggerAward) || c.freeSpinRetriggerAward < 1)) throw new TypeError('freeSpinRetriggerAward must be a positive integer');
   if (c.bigJoker !== undefined) {
     const b = c.bigJoker;
-    if (!b || typeof b !== 'object' || Array.isArray(b) || !c.symbols.includes(b.symbol) || b.symbol === c.wildSymbol || b.symbol === c.scatterSymbol || c.payingSymbols.includes(b.symbol) || Object.hasOwn(c.goldenSymbols ?? {}, b.symbol)) throw new TypeError('bigJoker.symbol must be a configured non-wild, non-scatter symbol');
+    if (!b || typeof b !== 'object' || Array.isArray(b) || !c.symbols.includes(b.symbol) || b.symbol === c.wildSymbol || b.symbol === c.littleJokerSymbol || b.symbol === c.scatterSymbol || c.payingSymbols.includes(b.symbol) || Object.hasOwn(c.goldenSymbols ?? {}, b.symbol)) throw new TypeError('bigJoker.symbol must be a configured non-wild, non-scatter symbol');
     if (!Number.isSafeInteger(b.copyCount) || b.copyCount < 1 || b.copyCount > 4) throw new TypeError('bigJoker.copyCount must be 1..4 (third-party described maximum; exact original count remains unverified)');
     if (!Array.isArray(b.eligibleReels) || b.eligibleReels.length === 0 || b.eligibleReels.some(n => !Number.isSafeInteger(n) || n < 0 || n >= REELS) || new Set(b.eligibleReels).size !== b.eligibleReels.length) throw new TypeError('bigJoker.eligibleReels must explicitly list unique zero-based reel indexes 0..4');
   }
@@ -43,7 +44,7 @@ function evaluateWays(grid,c) {
       const rows=[];
       for(let row=0;row<ROWS;row++) {
         const cell=grid[reel][row];
-        if(baseSymbol(cell,c)===symbol || cell===c.wildSymbol || cell===c.bigJoker?.symbol) {
+        if(baseSymbol(cell,c)===symbol || cell===c.wildSymbol || cell===c.littleJokerSymbol || cell===c.bigJoker?.symbol) {
           rows.push(row);
           if(c.goldenSymbols?.[cell]===symbol) goldenPositions.push([reel,row]);
         }
@@ -80,7 +81,7 @@ function spreadBigJokerWilds(grid, config, randomInt) {
   const candidates = [];
   for (const reel of b.eligibleReels) {
     for (let row = 0; row < ROWS; row++) {
-      if (grid[reel][row] !== config.wildSymbol && grid[reel][row] !== b.symbol && grid[reel][row] !== config.scatterSymbol) candidates.push([reel,row]);
+      if (grid[reel][row] !== config.wildSymbol && grid[reel][row] !== config.littleJokerSymbol && grid[reel][row] !== b.symbol && grid[reel][row] !== config.scatterSymbol) candidates.push([reel,row]);
     }
   }
   const chosen = [];
