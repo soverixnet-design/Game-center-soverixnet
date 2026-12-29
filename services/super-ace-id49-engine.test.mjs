@@ -81,7 +81,7 @@ test('Big Joker spreads the configured number of wild copies only onto explicitl
  let i=0;
  const values=[...initial,...Array(100).fill(1)];
  const rng=max=>values[i++]%max;
- const r=runSuperAcePracticeRound({config:cfg,randomInt:rng});
+ const r=runSuperAcePracticeRound({config:cfg,randomInt:rng,maxCascades:1});
  const first=r.cascades[0];
  assert.ok(first.wins.some(w=>w.symbol==='A'));
  assert.equal(first.bigJokerSpreadPositions.length,2);
