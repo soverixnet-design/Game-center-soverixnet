@@ -161,7 +161,8 @@ test('runs a session without inventing a paytable or touching a wallet',()=>{
  assert.equal(session.freeSpinsRemaining,0);
  assert.equal(session.wallet,'NOT_TOUCHED');
 });
-\ntest('publishes sourced ID49 mechanics reference without claiming a complete paytable',()=>{
+
+test('publishes sourced ID49 mechanics reference without claiming a complete paytable',()=>{
  assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.multiplierLadders.base,[1,2,3,5]);
  assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.multiplierLadders.free,[2,4,6,10]);
  assert.deepEqual(SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE.goldenSymbolReels,[1,2,3]);
