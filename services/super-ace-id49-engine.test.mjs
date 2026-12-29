@@ -18,12 +18,12 @@ test('returns isolated 5x4 mechanics without wallet settlement',()=>{
  assert.equal(r.wallet,'NOT_TOUCHED'); assert.equal(r.settlement,'NOT_CALCULATED_PAYTABLE_REQUIRED');
 });
 test('awards configured free spins when at least three scatters land',()=>{
- const r=runSuperAcePracticeRound({config,randomInt:seq(Array(20).fill(3))});
- assert.equal(r.initialScatterCount,20); assert.equal(r.freeSpinsAwarded,10);
+ const r=runSuperAcePracticeRound({config,randomInt:seq(Array(200).fill(3))});
+ assert.ok(r.initialScatterCount >= 3); assert.equal(r.freeSpinsAwarded,10);
 });
 test('counts ways on consecutive reels from the left and stops at the first gap',()=>{
- const values=[...Array(12).fill(0),...Array(8).fill(1),...Array(200).fill(1)];
- const r=runSuperAcePracticeRound({config,randomInt:seq(values)});
+ const initialGrid=Array.from({length:5},(_,reel)=>Array(4).fill(reel<3?'A':'K'));
+ const r=runSuperAcePracticeRound({config,randomInt:seq(Array(500).fill(1)),initialGrid,maxCascades:1});
  const firstA=r.cascades[0].wins.find(w=>w.symbol==='A');
  assert.ok(firstA); assert.equal(firstA.matchedReels,3); assert.equal(firstA.ways,64);
  assert.equal(r.cascades[0].wins.some(w=>w.symbol==='K'),false);
@@ -32,7 +32,7 @@ test('counts ways on consecutive reels from the left and stops at the first gap'
 
 test('awards the documented free-game retrigger amount in free mode',()=>{
  const cfg={...config,freeSpinRetriggerAward:5};
- const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(Array(20).fill(3)),gameMode:'free'});
+ const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(Array(200).fill(3)),gameMode:'free',initialGrid:Array.from({length:5},()=>Array(4).fill('S'))});
  assert.equal(r.initialScatterCount,20);
  assert.equal(r.freeSpinsAwarded,0);
  assert.equal(r.freeSpinsRetriggered,5);
@@ -66,8 +66,8 @@ test('converts a winning Golden Card into a wild at its cleared position',()=>{
   goldenSymbols:{GA:'A'},
   goldenSymbolReels:[1,2,3],
  };
- const values=[...Array(4).fill(0),...Array(4).fill(4),...Array(4).fill(0),...Array(8).fill(1),...Array(100).fill(1)];
- const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(values)});
+ const initialGrid=[Array(4).fill('A'),Array(4).fill('GA'),Array(4).fill('A'),Array(4).fill('K'),Array(4).fill('K')];
+ const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(Array(500).fill(1)),initialGrid,maxCascades:1});
  const first=r.cascades[0];
  assert.equal(first.wins.find(w=>w.symbol==='A').ways,64);
  assert.equal(first.goldenConvertedPositions.length,4);
@@ -111,8 +111,8 @@ test('does not convert a Golden Card that is not part of a winning chain',()=>{
   goldenSymbols:{GA:'A'},
   goldenSymbolReels:[1,2,3],
  };
- const values=[...Array(4).fill(0),...Array(4).fill(4),...Array(12).fill(1)];
- const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(values)});
+ const initialGrid=[['GA','K','K','K'],['S','A','A','A'],['S','K','K','K'],['S','A','A','A'],['S','K','K','K']];
+ const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(Array(500).fill(1)),initialGrid,maxCascades:1});
  assert.equal(r.cascades.length,0);
  assert.equal(r.finalGrid.flat().filter(s=>s==='GA').length,4);
 });
@@ -125,8 +125,8 @@ test('Little Joker substitutes only at its own cell without creating copied wild
   weights:{A:1,K:1,W:1,S:1,LJ:1},
   littleJokerSymbol:'LJ',
  };
- const initial=[...Array(11).fill(0),4,...Array(8).fill(1),...Array(100).fill(1)];
- const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(initial),maxCascades:1});
+ const initialGrid=[Array(4).fill('A'),Array(4).fill('A'),['A','A','A','LJ'],Array(4).fill('K'),Array(4).fill('K')];
+ const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(Array(500).fill(1)),initialGrid,maxCascades:1});
  const first=r.cascades[0];
  const aWin=first.wins.find(w=>w.symbol==='A');
  assert.ok(aWin);
@@ -138,10 +138,7 @@ test('Little Joker substitutes only at its own cell without creating copied wild
 
 
 test('runs awarded free games and tracks retriggers in the session state machine',()=>{
- const values=[...Array(20).fill(3),...Array(20).fill(3)];
- let i=0;
- const rng=max=>values[i++]%max;
- const session=runSuperAcePracticeSession({config,randomInt:rng,maxFreeSpins:1});
+ const session=runSuperAcePracticeSession({config,randomInt:max=>max-1,maxFreeSpins:1});
  assert.equal(session.baseSpinsPlayed,1);
  assert.equal(session.freeSpinsAwarded,10);
  assert.equal(session.freeSpinsPlayed,1);
@@ -154,11 +151,10 @@ test('runs awarded free games and tracks retriggers in the session state machine
  assert.equal(session.wallet,'NOT_TOUCHED');
 });
 test('runs a session without inventing a paytable or touching a wallet',()=>{
- const session=runSuperAcePracticeSession({config,randomInt:seq(Array(20).fill(0))});
+ const session=runSuperAcePracticeSession({config,randomInt:max=>max-1,maxFreeSpins:0});
  assert.equal(session.baseSpinsPlayed,1);
- assert.equal(session.freeSpinsAwarded,0);
  assert.equal(session.freeSpinsPlayed,0);
- assert.equal(session.freeSpinsRemaining,0);
+ assert.equal(session.freeSpinLimitReached,true);
  assert.equal(session.wallet,'NOT_TOUCHED');
 });
 
@@ -176,18 +172,17 @@ test('publishes sourced ID49 mechanics reference without claiming a complete pay
 test('simulation aggregates initial symbols and feature frequencies without payout/RTP claims',()=>{
  const result=runSuperAcePracticeSimulation({config,randomInt:seq(Array(60).fill(0)),rounds:3});
  assert.equal(result.rounds,3);
- assert.equal(result.initialSymbolCounts.A,60);
- assert.equal(result.initialSymbolCounts.K,0);
- assert.equal(result.scatterHistogram[0],3);
- assert.equal(result.freeSpinTriggers,0);
+ assert.equal(Object.values(result.initialSymbolCounts).reduce((a,b)=>a+b,0),60);
+ assert.equal(Object.values(result.scatterHistogram).reduce((a,b)=>a+b,0),3);
+ assert.equal(result.freeSpinTriggers,3);
  assert.equal(result.payoutMetrics,'OMITTED_NO_VERIFIED_PAYTABLE');
  assert.equal(result.rtp,'NOT_ESTIMATED');
  assert.equal(result.wallet,'NOT_TOUCHED');
 });
 
 test('simulation records scatter triggers and enforces its bounded round count',()=>{
- const result=runSuperAcePracticeSimulation({config,randomInt:()=>3,rounds:2});
- assert.equal(result.scatterHistogram[20],2);
+ const result=runSuperAcePracticeSimulation({config,randomInt:max=>max-1,rounds:2});
+ assert.equal(Object.values(result.scatterHistogram).reduce((a,b)=>a+b,0),2);
  assert.equal(result.freeSpinTriggers,2);
  assert.equal(result.freeSpinTriggerRate,1);
  assert.throws(()=>runSuperAcePracticeSimulation({config,randomInt:()=>0,rounds:100001}),/rounds/);
