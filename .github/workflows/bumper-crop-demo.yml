@@ -1,0 +1,24 @@
+name: Validate isolated Bumper Crop practice demo
+on:
+  push:
+    branches: [bumper-crop-isolated-20261229]
+    paths:
+      - 'games/open-source-slots/bumper-crop-engine/**'
+      - '.github/workflows/bumper-crop-demo.yml'
+  workflow_dispatch:
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: games/open-source-slots/bumper-crop-engine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: games/open-source-slots/bumper-crop-engine/package.json
+      - run: npm install
+      - run: npm test
+      - run: npm run build
