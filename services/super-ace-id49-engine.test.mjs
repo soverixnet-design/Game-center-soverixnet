@@ -192,3 +192,25 @@ test('simulation records scatter triggers and enforces its bounded round count',
  assert.equal(result.freeSpinTriggerRate,1);
  assert.throws(()=>runSuperAcePracticeSimulation({config,randomInt:()=>0,rounds:100001}),/rounds/);
 });
+
+
+test('round audit records immutable before/after grids and feature decisions per cascade',()=>{
+ const cfg={
+  ...config,
+  symbols:['A','K','W','S','GA'],
+  weights:{A:1,K:1,W:1,S:1,GA:1},
+  goldenSymbols:{GA:'A'},
+  goldenSymbolReels:[1,2,3],
+ };
+ const values=[...Array(4).fill(0),...Array(4).fill(4),...Array(4).fill(0),...Array(8).fill(1),...Array(100).fill(1)];
+ const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(values)});
+ assert.equal(r.auditVersion,1);
+ assert.equal(r.initialGrid.length,5);
+ assert.equal(r.cascades[0].gridBefore.length,5);
+ assert.equal(r.cascades[0].gridAfter.length,5);
+ assert.equal(r.cascades[0].bigJokerTriggered,false);
+ assert.deepEqual(r.cascades[0].gridBefore,r.initialGrid);
+ assert.notDeepEqual(r.cascades[0].gridAfter,r.cascades[0].gridBefore);
+ assert.deepEqual(r.finalGrid,r.cascades.at(-1).gridAfter);
+ assert.equal(r.wallet,'NOT_TOUCHED');
+});
