@@ -42,6 +42,7 @@ These claims are unverified third-party descriptions. They are useful as a featu
 - cascade removal/refill;
 - configurable base/free cascade multiplier ladders (third-party values are not hardcoded as certified JILI math);
 - configurable 3+ scatter free-spin award;
+- configurable Little Joker behavior: its configured symbol substitutes as Wild only at its own cell and does not spread;
 - configurable Big Joker practice behavior: the caller must explicitly provide the Big Joker symbol, exact copy count, and eligible zero-based reel indexes; a triggered winning Big Joker selects targets without replacement and converts them to ordinary wilds;
 - no wallet access and no payout calculation.
 
@@ -84,6 +85,6 @@ The page describes:
 - Big Joker converts up to four positions to Wild; Little Joker makes only its own position Wild.
 - The page lists five-of-a-kind examples only: Ace 2.5x, King 2x, Queen 1.5x, Jack 1x, Spades/Hearts 0.5x, Diamonds/Clubs 0.25x, before combo multiplier.
 
-This branch now adds configurable rule support for Golden Card reel eligibility, Free Game retrigger award, and a Big Joker copy-count ceiling of four. The exact Big Joker count/target selection remains configurable and unverified. The engine still does not calculate payouts: the review page does not supply the complete 3/4/5-kind paytable for every symbol, official reel strips, per-reel weights, or the provider RNG.
+This branch now adds configurable rule support for Golden Card reel eligibility, Free Game retrigger award, and a Big Joker copy-count ceiling of four. Little Joker is now represented as a local Wild substitute with no copied positions. The exact Big Joker count/target selection remains configurable and unverified. The engine still does not calculate payouts: the review page does not supply the complete 3/4/5-kind paytable for every symbol, official reel strips, per-reel weights, or the provider RNG.
 
 The above rules are a mechanics reference only. They are not copied code and do not establish that this independent practice engine is identical to JILI's original implementation.
