@@ -132,3 +132,30 @@ Read-only inspection of the existing Cloudflare staging Workers found:
 ### Result
 
 There is no verified existing isolated ID49 staging runtime to attach the recovered mechanics to. The catalogue-only Sentosa API and B2B licensing Worker were deliberately left unchanged. A new isolated practice-only Worker could be created from the independent simulator, but it would not be the original JILI client or server logic and must remain clearly labelled as a practice simulation with no wallet or payout settlement.
+
+
+## Additional recovered Cloudflare resources — 2026-12-29
+
+A full read-only inventory of the connected Cloudflare account found older Super Ace-related staging resources that were not in the first ID49 scan:
+
+### `streamplay-super-ace-ledger-test-api`
+- Deployed Worker with a bound D1 database named `streamplay-ledger-test`.
+- Source contains an isolated Super Ace-style practice spin route, injected cryptographic random draw, server-side symbol evaluation, virtual-credit debit/credit, round settlement/recovery, and authenticated player wallet routes.
+- Its internal game identifier is `SPG-025`, rules label in source is `super-ace-server-practice-v1`.
+- This is a previous independent practice implementation, NOT the original JILI ID49 server. Its source has a simplified symbol/weight/payout model, does not implement the full verified Golden Joker/Big Joker/Free Games rules, and must not be treated as certified JILI math.
+- Its D1 currently contains 9 players, 9 wallets, 15 rounds, 9 actions and 21 ledger entries across multiple test game IDs. This confirms it was used for prior testing, not that it holds original JILI provider results.
+
+### `sbg2` and `jili-game-wallet-staging`
+- A separate Worker named `sbg2` is bound to D1 `jili-game-wallet-staging`.
+- It exposes an HMAC-protected demo wallet event endpoint with bet/win/adjustment ledger rows.
+- Database currently has 0 wallet users and 0 ledger rows.
+- This is a wallet adapter only; no game client, RNG, reel strips, paytable or ID49 engine was found in it.
+
+### R2 assets
+- Bucket `streamplay-assets-recovered` contains 46 objects under `recovered-v2/slots/super_ace/`: game logo, card and Golden Card artwork, Big/Little Joker, Scatter, controls, intro artwork and 11 audio files.
+- Object metadata points many of these asset copies to `https://livestreamgames.sheikhit.net/slots/super_ace/`; this establishes an asset-source trail, not proof that these files are the original JILI client bundle or that all rights/versions match.
+- No JavaScript/TypeScript game runtime, Cocos bundle manifest, reel-strip data, authoritative RNG weights, or server math file exists under that Super Ace R2 prefix.
+- The separate `recovered-v2/deep-assets/slots/super_ace/thumb-super-ace.png` is a catalogue thumbnail only.
+
+### Recovery conclusion
+The user's Cloudflare account does contain prior Super Ace practice server code, a separate empty JILI wallet staging adapter, and a partial Super Ace asset collection. None of these is the official JILI ID49 remote game bundle or original provider server logic. Preserve all three as evidence; do not overwrite, repurpose, or deploy them. Continue looking for the missing original client bundle/config and any older source archive in the connected private repositories/backups.
