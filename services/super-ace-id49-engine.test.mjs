@@ -12,6 +12,17 @@ test('awards configured free spins when at least three scatters land',()=>{
  const r=runSuperAcePracticeRound({config,randomInt:seq(Array(20).fill(3))});
  assert.equal(r.initialScatterCount,20); assert.equal(r.freeSpinsAwarded,10);
 });
+test('counts ways across the first three consecutive reels and stops at a gap',()=>{
+ // First 3 reels are all A (4 x 4 x 4 ways); reels 4-5 are K.
+ // The cascade refill is also K, so it cannot create another A win.
+ const values=[...Array(12).fill(0),...Array(8).fill(1),...Array(100).fill(1)];
+ const r=runSuperAcePracticeRound({config,randomInt:seq(values)});
+ const firstA=r.cascades[0].wins.find(w=>w.symbol==='A');
+ assert.equal(firstA.matchedReels,3);
+ assert.equal(firstA.ways,64);
+ assert.equal(r.cascades.some(c=>c.wins.some(w=>w.symbol==='A')),true);
+ assert.equal(r.wallet,'NOT_TOUCHED');
+});
 test('rejects an invalid random source',()=>{
  assert.throws(()=>runSuperAcePracticeRound({config,randomInt:()=>-1}),/randomInt/);
 });
