@@ -1,4 +1,3 @@
-import { resolveCascades } from './slot-engine-primitives.mjs';
 import { createPokieCoreAdapter } from './pokie-core-adapter.mjs';
 // Independent Super Ace-style 5x4 mechanics scaffold for FREE PRACTICE only.
 // Not JILI's original server logic. No wallet debit or payout settlement.
@@ -35,36 +34,6 @@ function getCascadeMultiplier(config, gameMode, cascadeIndex) {
   }
   return ladder[Math.min(cascadeIndex - 1, ladder.length - 1)];
 }
-function collapseAndRefill(grid,positions,goldenPositions,adapter,config) {
-  const remove=new Set(positions.map(([reel,row])=>reel+':'+row));
-  const convert=new Set(goldenPositions.map(([reel,row])=>reel+':'+row));
-  for(let reel=0;reel<REELS;reel++) {
-    const survivors=grid[reel].filter((_,row)=>!remove.has(reel+':'+row));
-    const converted=grid[reel].filter((_,row)=>convert.has(reel+':'+row)).map(()=>config.wildSymbol);
-    const refill=Array.from({length:ROWS-survivors.length-converted.length},()=>adapter.drawSymbol(reel));
-    grid[reel]=[...refill,...survivors,...converted];
-  }
-}
-function spreadBigJokerWilds(grid, config, randomInt) {
-  const b = config.bigJoker;
-  if (!b) return [];
-  const candidates = [];
-  for (const reel of b.eligibleReels) {
-    for (let row = 0; row < ROWS; row++) {
-      if (grid[reel][row] !== config.wildSymbol && grid[reel][row] !== config.littleJokerSymbol && grid[reel][row] !== b.symbol && grid[reel][row] !== config.scatterSymbol) candidates.push([reel,row]);
-    }
-  }
-  const chosen = [];
-  const pool = [...candidates];
-  for (let i = 0; i < Math.min(b.copyCount, pool.length); i++) {
-    const index = randomInt(pool.length);
-    if (!Number.isSafeInteger(index) || index < 0 || index >= pool.length) throw new RangeError('randomInt(max) must return an integer in [0,max)');
-    const [reel,row] = pool.splice(index,1)[0];
-    grid[reel][row] = config.wildSymbol;
-    chosen.push([reel,row]);
-  }
-  return chosen;
-}
 export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMode='base'}) {
   assertConfig(config);
   if(typeof randomInt!=='function') throw new TypeError('Inject a cryptographically secure randomInt(max)');
@@ -74,23 +43,11 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
   const grid=adapter.generateGrid(), scatterCount=adapter.countScatters(grid);
   const freeSpinsAwarded=gameMode==='base'?adapter.freeGamesForScatterCount(scatterCount):0;
   const freeSpinsRetriggered=gameMode==='free' && scatterCount>=3?(config.freeSpinRetriggerAward ?? 5):0;
-  const resolved = resolveCascades({
+  const resolved = adapter.resolveCascades({
     initialGrid: grid,
     maxSteps: maxCascades,
-    evaluate: currentGrid => adapter.evaluateWays(currentGrid),
-    applyCascade: (currentGrid, wins, step) => {
-      const unique = new Map(), goldenUnique = new Map();
-      for (const win of wins) {
-        for (const [reel,row] of win.positions) unique.set(reel+':'+row,[reel,row]);
-        for (const [reel,row] of win.goldenPositions) goldenUnique.set(reel+':'+row,[reel,row]);
-      }
-      const positions = [...unique.values()], goldenPositions = [...goldenUnique.values()];
-      const bigJokerTriggered = Boolean(config.bigJoker) && positions.some(([reel,row]) => currentGrid[reel][row] === config.bigJoker.symbol);
-      const cascade = {cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),gridBefore:currentGrid.map(reel=>[...reel]),wins,removedPositions:positions,goldenConvertedPositions:goldenPositions,bigJokerTriggered,bigJokerSpreadPositions:[]};
-      collapseAndRefill(currentGrid,positions,goldenPositions,adapter,config);
-      if (bigJokerTriggered) cascade.bigJokerSpreadPositions = spreadBigJokerWilds(currentGrid,config,randomInt);
-      cascade.gridAfter = currentGrid.map(reel=>[...reel]);
-      return cascade;
+    onCascade: cascade => {
+      cascade.multiplier = getCascadeMultiplier(config, gameMode, cascade.cascadeIndex);
     },
   });
   const cascades = resolved.cascades;
