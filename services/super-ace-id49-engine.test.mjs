@@ -61,7 +61,7 @@ test('converts a winning Golden Card into a wild at its cleared position',()=>{
  const first=r.cascades[0];
  assert.equal(first.wins.find(w=>w.symbol==='A').ways,64);
  assert.equal(first.goldenConvertedPositions.length,4);
- assert.equal(r.finalGrid.flat().filter(s=>s==='W').length>=4,true);
+ assert.deepEqual(first.goldenConvertedPositions,[[1,0],[1,1],[1,2],[1,3]]);
  assert.equal(r.wallet,'NOT_TOUCHED');
 });
 test('does not convert a Golden Card that is not part of a winning chain',()=>{
