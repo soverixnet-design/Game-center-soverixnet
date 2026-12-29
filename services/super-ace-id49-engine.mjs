@@ -35,12 +35,12 @@ function getCascadeMultiplier(config, gameMode, cascadeIndex) {
   }
   return ladder[Math.min(cascadeIndex - 1, ladder.length - 1)];
 }
-function collapseAndRefill(grid,positions,goldenPositions,adapter) {
+function collapseAndRefill(grid,positions,goldenPositions,adapter,config) {
   const remove=new Set(positions.map(([reel,row])=>reel+':'+row));
   const convert=new Set(goldenPositions.map(([reel,row])=>reel+':'+row));
   for(let reel=0;reel<REELS;reel++) {
     const survivors=grid[reel].filter((_,row)=>!remove.has(reel+':'+row));
-    const converted=grid[reel].filter((_,row)=>convert.has(reel+':'+row)).map(()=>c.wildSymbol);
+    const converted=grid[reel].filter((_,row)=>convert.has(reel+':'+row)).map(()=>config.wildSymbol);
     const refill=Array.from({length:ROWS-survivors.length-converted.length},()=>adapter.drawSymbol(reel));
     grid[reel]=[...refill,...survivors,...converted];
   }
@@ -87,7 +87,7 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
       const positions = [...unique.values()], goldenPositions = [...goldenUnique.values()];
       const bigJokerTriggered = Boolean(config.bigJoker) && positions.some(([reel,row]) => currentGrid[reel][row] === config.bigJoker.symbol);
       const cascade = {cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),gridBefore:currentGrid.map(reel=>[...reel]),wins,removedPositions:positions,goldenConvertedPositions:goldenPositions,bigJokerTriggered,bigJokerSpreadPositions:[]};
-      collapseAndRefill(currentGrid,positions,goldenPositions,adapter);
+      collapseAndRefill(currentGrid,positions,goldenPositions,adapter,config);
       if (bigJokerTriggered) cascade.bigJokerSpreadPositions = spreadBigJokerWilds(currentGrid,config,randomInt);
       cascade.gridAfter = currentGrid.map(reel=>[...reel]);
       return cascade;
