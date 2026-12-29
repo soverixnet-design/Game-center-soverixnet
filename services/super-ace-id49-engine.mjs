@@ -15,6 +15,12 @@ function assertConfig(c) {
       if (!c.symbols.includes(gold) || !c.payingSymbols.includes(base)) throw new TypeError('goldenSymbols must map configured symbols to payingSymbols');
     }
   }
+  if (c.bigJoker !== undefined) {
+    const b = c.bigJoker;
+    if (!b || typeof b !== 'object' || Array.isArray(b) || !c.symbols.includes(b.symbol) || b.symbol === c.wildSymbol || b.symbol === c.scatterSymbol) throw new TypeError('bigJoker.symbol must be a configured non-wild, non-scatter symbol');
+    if (!Number.isSafeInteger(b.copyCount) || b.copyCount < 1) throw new TypeError('bigJoker.copyCount must be a positive integer');
+    if (!Array.isArray(b.eligibleReels) || b.eligibleReels.length === 0 || b.eligibleReels.some(n => !Number.isSafeInteger(n) || n < 0 || n >= REELS) || new Set(b.eligibleReels).size !== b.eligibleReels.length) throw new TypeError('bigJoker.eligibleReels must explicitly list unique zero-based reel indexes 0..4');
+  }
 }
 function draw(c, rng) {
   const total = c.symbols.reduce((n,s) => n + c.weights[s], 0), ticket = rng(total);
@@ -33,7 +39,7 @@ function evaluateWays(grid,c) {
       const rows=[];
       for(let row=0;row<ROWS;row++) {
         const cell=grid[reel][row];
-        if(baseSymbol(cell,c)===symbol || cell===c.wildSymbol) {
+        if(baseSymbol(cell,c)===symbol || cell===c.wildSymbol || cell===c.bigJoker?.symbol) {
           rows.push(row);
           if(c.goldenSymbols?.[cell]===symbol) goldenPositions.push([reel,row]);
         }
@@ -64,6 +70,26 @@ function collapseAndRefill(grid,positions,goldenPositions,c,rng) {
     grid[reel]=[...refill,...survivors,...converted];
   }
 }
+function spreadBigJokerWilds(grid, config, randomInt) {
+  const b = config.bigJoker;
+  if (!b) return [];
+  const candidates = [];
+  for (const reel of b.eligibleReels) {
+    for (let row = 0; row < ROWS; row++) {
+      if (grid[reel][row] !== config.wildSymbol && grid[reel][row] !== b.symbol && grid[reel][row] !== config.scatterSymbol) candidates.push([reel,row]);
+    }
+  }
+  const chosen = [];
+  const pool = [...candidates];
+  for (let i = 0; i < Math.min(b.copyCount, pool.length); i++) {
+    const index = randomInt(pool.length);
+    if (!Number.isSafeInteger(index) || index < 0 || index >= pool.length) throw new RangeError('randomInt(max) must return an integer in [0,max)');
+    const [reel,row] = pool.splice(index,1)[0];
+    grid[reel][row] = config.wildSymbol;
+    chosen.push([reel,row]);
+  }
+  return chosen;
+}
 export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMode='base'}) {
   assertConfig(config);
   if(typeof randomInt!=='function') throw new TypeError('Inject a cryptographically secure randomInt(max)');
@@ -79,8 +105,11 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
       for(const [reel,row] of win.goldenPositions) goldenUnique.set(reel+':'+row,[reel,row]);
     }
     const positions=[...unique.values()], goldenPositions=[...goldenUnique.values()];
-    cascades.push({cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),wins,removedPositions:positions,goldenConvertedPositions:goldenPositions});
+    const bigJokerTriggered = Boolean(config.bigJoker) && positions.some(([reel,row]) => grid[reel][row] === config.bigJoker.symbol);
+    const cascade = {cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),wins,removedPositions:positions,goldenConvertedPositions:goldenPositions,bigJokerSpreadPositions:[]};
+    cascades.push(cascade);
     collapseAndRefill(grid,positions,goldenPositions,config,randomInt);
+    if (bigJokerTriggered) cascade.bigJokerSpreadPositions = spreadBigJokerWilds(grid,config,randomInt);
   }
   return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,cascades,finalGrid:grid,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
