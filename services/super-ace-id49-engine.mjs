@@ -120,7 +120,47 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
   }
   return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:grid,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
-export const SUPER_ACE_ID49_GRID=Object.freeze({reels:REELS,rows:ROWS});
+
+/**
+ * Runs a complete practice session: paid/base spins first, then each awarded
+ * free spin, including retriggers. This is a mechanics simulator only:
+ * no stake, balance, payout, or wallet operation is performed.
+ */
+export function runSuperAcePracticeSession({config,randomInt,baseSpins=1,maxCascades=20,maxFreeSpins=1000}) {
+  assertConfig(config);
+  if (typeof randomInt !== 'function') throw new TypeError('Inject a cryptographically secure randomInt(max)');
+  if (!Number.isSafeInteger(baseSpins) || baseSpins < 1 || baseSpins > 100) throw new RangeError('baseSpins must be 1..100');
+  if (!Number.isSafeInteger(maxFreeSpins) || maxFreeSpins < 0 || maxFreeSpins > 10000) throw new RangeError('maxFreeSpins must be 0..10000');
+  const rounds = [];
+  let freeSpinsAwarded = 0, freeSpinsRetriggered = 0, freeSpinsPlayed = 0;
+  for (let i = 0; i < baseSpins; i++) {
+    const round = runSuperAcePracticeRound({config,randomInt,maxCascades,gameMode:'base'});
+    rounds.push({sequence:rounds.length+1,phase:'base',...round});
+    freeSpinsAwarded += round.freeSpinsAwarded;
+  }
+  let pendingFreeSpins = freeSpinsAwarded;
+  while (pendingFreeSpins > 0 && freeSpinsPlayed < maxFreeSpins) {
+    pendingFreeSpins--;
+    const round = runSuperAcePracticeRound({config,randomInt,maxCascades,gameMode:'free'});
+    rounds.push({sequence:rounds.length+1,phase:'free',...round});
+    freeSpinsPlayed++;
+    freeSpinsRetriggered += round.freeSpinsRetriggered;
+    pendingFreeSpins += round.freeSpinsRetriggered;
+  }
+  return {
+    gameId:49,
+    rounds,
+    baseSpinsPlayed:baseSpins,
+    freeSpinsAwarded,
+    freeSpinsRetriggered,
+    freeSpinsPlayed,
+    freeSpinsRemaining:pendingFreeSpins,
+    freeSpinLimitReached:pendingFreeSpins > 0,
+    settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',
+    wallet:'NOT_TOUCHED',
+  };
+}
+\nexport const SUPER_ACE_ID49_GRID=Object.freeze({reels:REELS,rows:ROWS});
 
  
 // Public rule reference extracted from the independent review and JILI's public product page.
