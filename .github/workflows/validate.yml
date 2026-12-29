@@ -12,7 +12,9 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
+          node-version: '22.12.0'
+      - name: Install isolated POKIE Core mechanics dependency
+        run: npm install --no-save --ignore-scripts --no-package-lock @fromstan/pokie-core@2.0.10
       - name: Validate catalogue and public frontend
         run: node scripts/validate.mjs
       - name: Test isolated Super Ace ID49 mechanics
