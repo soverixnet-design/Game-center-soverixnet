@@ -32,6 +32,14 @@ function evaluateWays(grid,c) {
   }
   return wins;
 }
+function getCascadeMultiplier(config, gameMode, cascadeIndex) {
+  const ladder = config.multiplierLadders?.[gameMode];
+  if (!ladder) return null;
+  if (!Array.isArray(ladder) || ladder.length === 0 || ladder.some(n => !Number.isFinite(n) || n <= 0)) {
+    throw new TypeError(`multiplierLadders.${gameMode} must be a non-empty array of positive numbers`);
+  }
+  return ladder[Math.min(cascadeIndex - 1, ladder.length - 1)];
+}
 function collapseAndRefill(grid,positions,c,rng) {
   const remove=new Set(positions.map(([reel,row])=>reel+':'+row));
   for(let reel=0;reel<REELS;reel++) {
@@ -40,20 +48,20 @@ function collapseAndRefill(grid,positions,c,rng) {
     grid[reel]=[...refill,...survivors];
   }
 }
-export function runSuperAcePracticeRound({config,randomInt,maxCascades=20}) {
+export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMode='base'}) {
   assertConfig(config);
   if(typeof randomInt!=='function') throw new TypeError('Inject a cryptographically secure randomInt(max)');
   if(!Number.isSafeInteger(maxCascades)||maxCascades<1||maxCascades>100) throw new RangeError('maxCascades must be 1..100');
-  const grid=makeGrid(config,randomInt), scatterCount=grid.flat().filter(s=>s===config.scatterSymbol).length;
+  if (!['base','free'].includes(gameMode)) throw new TypeError('gameMode must be base or free');\n  const grid=makeGrid(config,randomInt), scatterCount=grid.flat().filter(s=>s===config.scatterSymbol).length;
   const freeSpinsAwarded=scatterCount>=3?config.freeSpinsAward:0, cascades=[];
   for(let step=0;step<maxCascades;step++) {
     const wins=evaluateWays(grid,config); if(!wins.length) break;
     const unique=new Map();
     for(const win of wins) for(const [reel,row] of win.positions) unique.set(reel+':'+row,[reel,row]);
     const positions=[...unique.values()];
-    cascades.push({cascadeIndex:step+1,multiplierStep:step+1,wins,removedPositions:positions});
+    cascades.push({cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),wins,removedPositions:positions});
     collapseAndRefill(grid,positions,config,randomInt);
   }
-  return {gameId:49,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,cascades,finalGrid:grid,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
+  return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,cascades,finalGrid:grid,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
 export const SUPER_ACE_ID49_GRID=Object.freeze({reels:REELS,rows:ROWS});
