@@ -106,7 +106,7 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
     },
   });
   const cascades = resolved.cascades;
-  return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:resolved.finalGrid,maxCascadesReached:resolved.maxStepsReached,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
+  return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialGrid:grid.map(reel=>[...reel]),initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:resolved.finalGrid,maxCascadesReached:resolved.maxStepsReached,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
 
 /**
@@ -167,3 +167,41 @@ export const SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE = Object.freeze({
   maxWinMultiple: 10000,
   payoutStatus: 'REFERENCE_ONLY_INCOMPLETE_PAYTABLE',
 });
+
+
+/**
+ * Bounded deterministic practice simulation for distribution diagnostics.
+ * Reports observed symbols/features only; it never estimates RTP or payouts.
+ */
+export function runSuperAcePracticeSimulation({config,randomInt,rounds=1000,maxCascades=20}) {
+  assertConfig(config);
+  if (typeof randomInt !== 'function') throw new TypeError('Inject a cryptographically secure randomInt(max)');
+  if (!Number.isSafeInteger(rounds) || rounds < 1 || rounds > 100000) throw new RangeError('rounds must be 1..100000');
+  const initialSymbolCounts = Object.fromEntries(config.symbols.map(symbol => [symbol, 0]));
+  const scatterHistogram = {};
+  const cascadeHistogram = {};
+  let freeSpinTriggers = 0, roundsWithCascades = 0, maxCascadeCapReached = 0;
+  for (let i = 0; i < rounds; i++) {
+    const round = runSuperAcePracticeRound({config,randomInt,maxCascades,gameMode:'base'});
+    for (const symbol of round.initialGrid.flat()) initialSymbolCounts[symbol]++;
+    scatterHistogram[round.initialScatterCount] = (scatterHistogram[round.initialScatterCount] ?? 0) + 1;
+    cascadeHistogram[round.cascades.length] = (cascadeHistogram[round.cascades.length] ?? 0) + 1;
+    if (round.freeSpinsAwarded > 0) freeSpinTriggers++;
+    if (round.cascades.length > 0) roundsWithCascades++;
+    if (round.maxCascadesReached) maxCascadeCapReached++;
+  }
+  return {
+    gameId:49,
+    rounds,
+    initialSymbolCounts,
+    scatterHistogram,
+    cascadeHistogram,
+    freeSpinTriggers,
+    freeSpinTriggerRate: freeSpinTriggers / rounds,
+    roundsWithCascades,
+    maxCascadeCapReached,
+    payoutMetrics:'OMITTED_NO_VERIFIED_PAYTABLE',
+    rtp:'NOT_ESTIMATED',
+    wallet:'NOT_TOUCHED',
+  };
+}
