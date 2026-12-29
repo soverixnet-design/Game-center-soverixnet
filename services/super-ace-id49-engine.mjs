@@ -32,14 +32,7 @@ function draw(c, rng, reel) {
   return drawWeightedSymbol(eligibleSymbols, c.weights, rng);
 }
 function makeGrid(c,rng) { return Array.from({length:REELS},(_,reel)=>Array.from({length:ROWS},()=>draw(c,rng,reel))); }
-function baseSymbol(symbol,c) { return c.goldenSymbols?.[symbol] ?? symbol; }
 function evaluateWays(grid,c) {
-  const wins=[];
-  for (const symbol of c.payingSymbols) {
-    let ways=1, matchedReels=0; const positions=[], goldenPositions=[];
-    for (let reel=0;reel<REELS;reel++) {
-      const rows=[];
-      for(let row=0;row<Rfunction evaluateWays(grid,c) {
   return evaluateLeftToRightWays(grid, {
     payingSymbols: c.payingSymbols,
     wildSymbol: c.wildSymbol,
@@ -48,7 +41,11 @@ function evaluateWays(grid,c) {
     goldenSymbols: c.goldenSymbols,
   });
 }
-array of positive numbers`);
+function getCascadeMultiplier(config, gameMode, cascadeIndex) {
+  const ladder = config.multiplierLadders?.[gameMode];
+  if (!ladder) return null;
+  if (!Array.isArray(ladder) || ladder.length === 0 || ladder.some(n => !Number.isFinite(n) || n <= 0)) {
+    throw new TypeError(`multiplierLadders.${gameMode} must be a non-empty array of positive numbers`);
   }
   return ladder[Math.min(cascadeIndex - 1, ladder.length - 1)];
 }
