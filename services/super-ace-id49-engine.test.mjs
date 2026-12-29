@@ -85,8 +85,8 @@ test('Big Joker spreads the configured number of wild copies only onto explicitl
  const first=r.cascades[0];
  assert.ok(first.wins.some(w=>w.symbol==='A'));
  assert.equal(first.bigJokerSpreadPositions.length,2);
- assert.ok(first.bigJokerSpreadPositions.every(([reel])=>[1,2,3,4].includes(reel)));
- assert.ok(first.bigJokerSpreadPositions.every(([,row])=>row>=0 && row<4));
+ assert.deepEqual(first.bigJokerSpreadPositions,[[1,1],[1,2]]);
+ assert.equal(new Set(first.bigJokerSpreadPositions.map(([reel,row])=>`${reel}:${row}`)).size,2);
  assert.equal(r.wallet,'NOT_TOUCHED');
 });
 test('rejects guessed or incomplete Big Joker configuration',()=>{
