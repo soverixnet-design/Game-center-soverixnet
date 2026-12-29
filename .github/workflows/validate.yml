@@ -1,7 +1,7 @@
 name: Validate public Game Center
 on:
   push:
-    branches: [main]
+    branches: [main, super-ace-id49-engine-20261229]
   pull_request:
 jobs:
   validate:
