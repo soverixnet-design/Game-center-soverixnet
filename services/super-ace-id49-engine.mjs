@@ -99,14 +99,15 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
       }
       const positions = [...unique.values()], goldenPositions = [...goldenUnique.values()];
       const bigJokerTriggered = Boolean(config.bigJoker) && positions.some(([reel,row]) => currentGrid[reel][row] === config.bigJoker.symbol);
-      const cascade = {cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),wins,removedPositions:positions,goldenConvertedPositions:goldenPositions,bigJokerSpreadPositions:[]};
+      const cascade = {cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),gridBefore:currentGrid.map(reel=>[...reel]),wins,removedPositions:positions,goldenConvertedPositions:goldenPositions,bigJokerTriggered,bigJokerSpreadPositions:[]};
       collapseAndRefill(currentGrid,positions,goldenPositions,config,randomInt);
       if (bigJokerTriggered) cascade.bigJokerSpreadPositions = spreadBigJokerWilds(currentGrid,config,randomInt);
+      cascade.gridAfter = currentGrid.map(reel=>[...reel]);
       return cascade;
     },
   });
   const cascades = resolved.cascades;
-  return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialGrid:grid.map(reel=>[...reel]),initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:resolved.finalGrid,maxCascadesReached:resolved.maxStepsReached,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
+  return {auditVersion:1,gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialGrid:grid.map(reel=>[...reel]),initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:resolved.finalGrid,maxCascadesReached:resolved.maxStepsReached,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
 
 /**
