@@ -42,16 +42,17 @@ These claims are unverified third-party descriptions. They are useful as a featu
 - cascade removal/refill;
 - configurable base/free cascade multiplier ladders (third-party values are not hardcoded as certified JILI math);
 - configurable 3+ scatter free-spin award;
+- configurable Big Joker practice behavior: the caller must explicitly provide the Big Joker symbol, exact copy count, and eligible zero-based reel indexes; a triggered winning Big Joker selects targets without replacement and converts them to ordinary wilds;
 - no wallet access and no payout calculation.
 
-The current code now supports a configurable Golden Card-to-wild transition: configure `goldenSymbols` as a map from each golden symbol to its paying base symbol. When that golden symbol participates in a winning left-to-right combination, its cleared position is retained as the configured wild for the next cascade. Tests cover conversion after a win and retention when no win occurs. This is an independently configurable practice mechanic based on public descriptions, not a verified reproduction of JILI's internal implementation. Big Joker multi-position spread/selection, a complete free-game state machine, and an authoritative payout table are still not implemented.
+The current code now supports a configurable Golden Card-to-wild transition: configure `goldenSymbols` as a map from each golden symbol to its paying base symbol. When that golden symbol participates in a winning left-to-right combination, its cleared position is retained as the configured wild for the next cascade. Tests cover conversion after a win and retention when no win occurs. This is an independently configurable practice mechanic based on public descriptions, not a verified reproduction of JILI's internal implementation. Big Joker spread is now represented by an explicit configurable practice rule. Public guides do not establish the authentic copy count or target-selection algorithm, so the code has no guessed defaults: the caller must supply both. This is not verified JILI server behavior. A complete free-game state machine and authoritative payout table remain unimplemented.
 
 ## Required before any authentic settlement
 
 1. Obtain a verified, licensed paytable and exact symbol weights/reel strips/special-symbol rules.
 2. Confirm cascade multiplier, Golden Card conversion, Big/Little Joker behavior, free-game multiplier, and retrigger rules against an authorized specification.
 3. Verify Golden Card conversion timing, Joker placement/spread, multiplier reset/cap, and free-game retrigger behavior.
-4. Verify Big Joker versus Little Joker selection and multi-position spread/placement with an authorized reference; current code only models the configurable single-position wild conversion.
+4. Verify Big Joker copy count, eligible reels, target selection, timing, and interaction with Little Joker against an authorized reference; current configurable spread is only a practice simulation.
 5. Build and test an isolated practice settlement adapter with idempotent round storage; keep it disconnected from real wallets.
 6. Only after staging tests and explicit approval, consider a wallet adapter. This branch must not touch Sharika D1 or production.
 
