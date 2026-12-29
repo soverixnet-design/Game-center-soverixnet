@@ -160,7 +160,8 @@ export function runSuperAcePracticeSession({config,randomInt,baseSpins=1,maxCasc
     wallet:'NOT_TOUCHED',
   };
 }
-\nexport const SUPER_ACE_ID49_GRID=Object.freeze({reels:REELS,rows:ROWS});
+
+export const SUPER_ACE_ID49_GRID=Object.freeze({reels:REELS,rows:ROWS});
 
  
 // Public rule reference extracted from the independent review and JILI's public product page.
