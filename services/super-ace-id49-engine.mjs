@@ -29,11 +29,7 @@ function assertConfig(c) {
 function draw(c, rng, reel) {
   const eligibleSymbols = c.goldenSymbols && Array.isArray(c.goldenSymbolReels) && !c.goldenSymbolReels.includes(reel)
     ? c.symbols.filter(s => !Object.hasOwn(c.goldenSymbols, s)) : c.symbols;
-  const total = eligibleSymbols.reduce((n,s) => n + c.weights[s], 0), ticket = rng(total);
-  if (!Number.isSafeInteger(ticket) || ticket < 0 || ticket >= total) throw new RangeError('randomInt(max) must return an integer in [0,max)');
-  let cursor = ticket;
-  for (const s of eligibleSymbols) { cursor -= c.weights[s]; if (cursor < 0) return s; }
-  throw new Error('weighted draw failed');
+  return drawWeightedSymbol(eligibleSymbols, c.weights, rng);
 }
 function makeGrid(c,rng) { return Array.from({length:REELS},(_,reel)=>Array.from({length:ROWS},()=>draw(c,rng,reel))); }
 function baseSymbol(symbol,c) { return c.goldenSymbols?.[symbol] ?? symbol; }
@@ -43,26 +39,16 @@ function evaluateWays(grid,c) {
     let ways=1, matchedReels=0; const positions=[], goldenPositions=[];
     for (let reel=0;reel<REELS;reel++) {
       const rows=[];
-      for(let row=0;row<ROWS;row++) {
-        const cell=grid[reel][row];
-        if(baseSymbol(cell,c)===symbol || cell===c.wildSymbol || cell===c.littleJokerSymbol || cell===c.bigJoker?.symbol) {
-          rows.push(row);
-          if(c.goldenSymbols?.[cell]===symbol) goldenPositions.push([reel,row]);
-        }
-      }
-      if(!rows.length) break;
-      matchedReels++; ways*=rows.length;
-      for(const row of rows) positions.push([reel,row]);
-    }
-    if(matchedReels>=3) wins.push({symbol,matchedReels,ways,positions,goldenPositions});
-  }
-  return wins;
+      for(let row=0;row<Rfunction evaluateWays(grid,c) {
+  return evaluateLeftToRightWays(grid, {
+    payingSymbols: c.payingSymbols,
+    wildSymbol: c.wildSymbol,
+    littleJokerSymbol: c.littleJokerSymbol,
+    bigJokerSymbol: c.bigJoker?.symbol,
+    goldenSymbols: c.goldenSymbols,
+  });
 }
-function getCascadeMultiplier(config, gameMode, cascadeIndex) {
-  const ladder = config.multiplierLadders?.[gameMode];
-  if (!ladder) return null;
-  if (!Array.isArray(ladder) || ladder.length === 0 || ladder.some(n => !Number.isFinite(n) || n <= 0)) {
-    throw new TypeError(`multiplierLadders.${gameMode} must be a non-empty array of positive numbers`);
+array of positive numbers`);
   }
   return ladder[Math.min(cascadeIndex - 1, ladder.length - 1)];
 }
@@ -104,21 +90,25 @@ export function runSuperAcePracticeRound({config,randomInt,maxCascades=20,gameMo
   const grid=makeGrid(config,randomInt), scatterCount=grid.flat().filter(s=>s===config.scatterSymbol).length;
   const freeSpinsAwarded=gameMode==='base' && scatterCount>=3?config.freeSpinsAward:0;
   const freeSpinsRetriggered=gameMode==='free' && scatterCount>=3?(config.freeSpinRetriggerAward ?? 5):0;
-  const cascades=[];
-  for(let step=0;step<maxCascades;step++) {
-    const wins=evaluateWays(grid,config); if(!wins.length) break;
-    const unique=new Map(), goldenUnique=new Map();
-    for(const win of wins) {
-      for(const [reel,row] of win.positions) unique.set(reel+':'+row,[reel,row]);
-      for(const [reel,row] of win.goldenPositions) goldenUnique.set(reel+':'+row,[reel,row]);
-    }
-    const positions=[...unique.values()], goldenPositions=[...goldenUnique.values()];
-    const bigJokerTriggered = Boolean(config.bigJoker) && positions.some(([reel,row]) => grid[reel][row] === config.bigJoker.symbol);
-    const cascade = {cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),wins,removedPositions:positions,goldenConvertedPositions:goldenPositions,bigJokerSpreadPositions:[]};
-    cascades.push(cascade);
-    collapseAndRefill(grid,positions,goldenPositions,config,randomInt);
-    if (bigJokerTriggered) cascade.bigJokerSpreadPositions = spreadBigJokerWilds(grid,config,randomInt);
-  }
+  const resolved = resolveCascades({
+    initialGrid: grid,
+    maxSteps: maxCascades,
+    evaluate: currentGrid => evaluateWays(currentGrid, config),
+    applyCascade: (currentGrid, wins, step) => {
+      const unique = new Map(), goldenUnique = new Map();
+      for (const win of wins) {
+        for (const [reel,row] of win.positions) unique.set(reel+':'+row,[reel,row]);
+        for (const [reel,row] of win.goldenPositions) goldenUnique.set(reel+':'+row,[reel,row]);
+      }
+      const positions = [...unique.values()], goldenPositions = [...goldenUnique.values()];
+      const bigJokerTriggered = Boolean(config.bigJoker) && positions.some(([reel,row]) => currentGrid[reel][row] === config.bigJoker.symbol);
+      const cascade = {cascadeIndex:step+1,multiplier:getCascadeMultiplier(config,gameMode,step+1),wins,removedPositions:positions,goldenConvertedPositions:goldenPositions,bigJokerSpreadPositions:[]};
+      collapseAndRefill(currentGrid,positions,goldenPositions,config,randomInt);
+      if (bigJokerTriggered) cascade.bigJokerSpreadPositions = spreadBigJokerWilds(currentGrid,config,randomInt);
+      return cascade;
+    },
+  });
+  const cascades = resolved.cascades;
   return {gameId:49,gameMode,gridSize:{reels:REELS,rows:ROWS},initialScatterCount:scatterCount,freeSpinsAwarded,freeSpinsRetriggered,cascades,finalGrid:resolved.finalGrid,maxCascadesReached:resolved.maxStepsReached,settlement:'NOT_CALCULATED_PAYTABLE_REQUIRED',wallet:'NOT_TOUCHED'};
 }
 
