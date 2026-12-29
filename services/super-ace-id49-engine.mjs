@@ -175,22 +175,6 @@ export const SUPER_ACE_ID49_PUBLIC_RULE_REFERENCE = Object.freeze({
   }),
   goldenSymbolReels: Object.freeze([1, 2, 3]), // reels 2, 3, 4 in one-based display
   bigJoker: Object.freeze({ maxCopyCount: 4 }), // exact eligible reels are not established by this source
-  // Published operator/game-guide reference factors; not provider-certified.
-  // Values are listed as paytable factors before ways and cascade multiplier.
-  paytableFactors: Object.freeze({
-    ACE: Object.freeze({3: 0.5, 4: 1.5, 5: 2.5}),
-    KING: Object.freeze({3: 0.4, 4: 1.2, 5: 2.0}),
-    QUEEN: Object.freeze({3: 0.3, 4: 0.9, 5: 1.5}),
-    JACK: Object.freeze({3: 0.2, 4: 0.6, 5: 1.0}),
-    SPADES: Object.freeze({3: 0.1, 4: 0.3, 5: 0.5}),
-    HEARTS: Object.freeze({3: 0.1, 4: 0.3, 5: 0.5}),
-    DIAMONDS: Object.freeze({3: 0.05, 4: 0.15, 5: 0.25}),
-    CLUBS: Object.freeze({3: 0.05, 4: 0.15, 5: 0.25}),
-  }),
-  fiveOfAKindPayouts: Object.freeze({
-    ACE: 2.5, KING: 2, QUEEN: 1.5, JACK: 1,
-    SPADES: 0.5, HEARTS: 0.5, DIAMONDS: 0.25, CLUBS: 0.25,
-  }),
-  maxWinMultiple: 10000,
+  // No complete authoritative paytable is available; payout factors are deliberately omitted.\n  maxWinMultiple: 10000,
   payoutStatus: 'REFERENCE_ONLY_INCOMPLETE_PAYTABLE',
 });
