@@ -69,3 +69,21 @@ The client code was inspected as a mechanics reference, not copied:
 - The code uses DOM image equality and `Math.random()`, and contains client-side state only. It does not expose a server RNG, signed round, authoritative paytable, or wallet settlement.
 
 These findings are why the clone's random mapping is not transplanted. Actual weights, reel strips, payout table, Golden Card/Joker transformations, and free-game rules still require an authorized specification or golden test vectors.
+
+
+## Online-Gambling Super Ace rules reference (review page, not JILI specification)
+
+Source reviewed live on 2026-12-29:
+- https://www.online-gambling.com/philippines/slots/super-ace/
+- The page labels itself an independent review and says its 97% RTP figure is not published by JILI. Its details are treated as secondary observations, not provider-certified math.
+
+The page describes:
+- Golden Cards on reels 2, 3, and 4 (zero-based indexes 1, 2, 3); a Golden Card participating in a win flips into a Joker for the next cascade.
+- Base cascade multipliers x1, x2, x3, x5; Free Games x2, x4, x6, x10.
+- Three or more scatters award 10 Free Games; three or more scatters during Free Games retrigger +5.
+- Big Joker converts up to four positions to Wild; Little Joker makes only its own position Wild.
+- The page lists five-of-a-kind examples only: Ace 2.5x, King 2x, Queen 1.5x, Jack 1x, Spades/Hearts 0.5x, Diamonds/Clubs 0.25x, before combo multiplier.
+
+This branch now adds configurable rule support for Golden Card reel eligibility, Free Game retrigger award, and a Big Joker copy-count ceiling of four. The exact Big Joker count/target selection remains configurable and unverified. The engine still does not calculate payouts: the review page does not supply the complete 3/4/5-kind paytable for every symbol, official reel strips, per-reel weights, or the provider RNG.
+
+The above rules are a mechanics reference only. They are not copied code and do not establish that this independent practice engine is identical to JILI's original implementation.
