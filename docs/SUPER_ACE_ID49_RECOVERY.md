@@ -159,3 +159,25 @@ A full read-only inventory of the connected Cloudflare account found older Super
 
 ### Recovery conclusion
 The user's Cloudflare account does contain prior Super Ace practice server code, a separate empty JILI wallet staging adapter, and a partial Super Ace asset collection. None of these is the official JILI ID49 remote game bundle or original provider server logic. Preserve all three as evidence; do not overwrite, repurpose, or deploy them. Continue looking for the missing original client bundle/config and any older source archive in the connected private repositories/backups.
+
+
+## Full Super Ace website snapshot recovered from R2 — 2026-12-29
+
+A further read-only search of all connected R2 buckets found the full stored HTML source object:
+
+- Bucket: `streamplay-assets-recovered`
+- Object: `recovered-v2/deep-source/super-ace_game_1`
+- Size: 162,992 bytes; 4,168 lines; served/stored as `text/html; charset=utf-8`.
+- It contains the complete responsive Super Ace game-page UI, 5 reel-column DOM, animation sequence, paytable/help modal, spin history/leaderboard UI, audio references, and response-driven cascade/free-spin presentation.
+- It does not contain the authoritative spin engine. The client calls server routes and expects the server to return `initial_grid`, `cascades`, `scatter_positions`, `free_spins_sequence`, `win_amount`, and `new_balance`.
+- Embedded API route references are `/super-ace/api/spin`, `/super-ace/api/buy-bonus`, `/super-ace/api/leaderboard`, and a user-history route. The source contains a dynamic CSRF token and a source-key field; those values are deliberately not copied into recovery notes or reused.
+- The public host root currently redirects to `/play` and returns HTTP 200 with a lobby listing Super Ace and many other games. The previously embedded game-page path `/super-ace` currently returns HTTP 404. Firecrawl map of the host only discovered the lobby/root; no public backend source route was discovered.
+- The HTML explains expected client-side response fields and presentation behavior, but does not prove or disclose the server's RNG, reel strips, authoritative paytable, Big Joker target algorithm, or settlement implementation.
+
+### Cross-account repository check
+- The connected Yfast GitHub account has `yfastvpn/super-ace-game-1`, which contains two ID49 archive parts and a separate ID439 Scratch archive. Its commit history contains only archive uploads and the archive-inspection workflow; no original backend source files were present.
+- `yfastvpn/jili-games-recovery-private` contains only a minimal README.
+- Searches across the connected Yfast repositories for the old API host and endpoint names returned no source matches.
+
+### Updated recovery assessment
+The best recovered website artifact is now the complete 162,992-byte HTML client snapshot plus 46 Super Ace artwork/audio objects in R2. The missing part is the old server behind the embedded API routes. The existing Cloudflare Super Ace practice Worker is not that backend. No external API action, spin, bet, bonus purchase, wallet debit, or production change was made.
