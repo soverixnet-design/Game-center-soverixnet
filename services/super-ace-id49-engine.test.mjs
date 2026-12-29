@@ -114,7 +114,7 @@ test('does not convert a Golden Card that is not part of a winning chain',()=>{
  const initialGrid=[['GA','K','K','K'],['S','A','A','A'],['S','K','K','K'],['S','A','A','A'],['S','K','K','K']];
  const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(Array(500).fill(1)),initialGrid,maxCascades:1});
  assert.equal(r.cascades.length,0);
- assert.equal(r.finalGrid.flat().filter(s=>s==='GA').length,4);
+ assert.equal(r.finalGrid.flat().filter(s=>s==='GA').length,1);
 });
 
 
