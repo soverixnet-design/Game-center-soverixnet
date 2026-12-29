@@ -62,3 +62,27 @@ test('rejects invalid injected randomness and oversized reel strips', () => {
   const huge = { ...config, weights: { A: 10000, K: 1, W: 1, S: 1 } };
   assert.throws(() => createPokieCoreAdapter({ config: huge, randomInt: rng }), /total symbol weight/);
 });
+
+test('POKIE Core CascadingSpinResolver resolves ways wins and performs the terminal refill evaluation', () => {
+  const adapter = createPokieCoreAdapter({ config, randomInt: max => max - 1 });
+  const initialGrid = [
+    ['A', 'A', 'A', 'A'],
+    ['A', 'A', 'A', 'A'],
+    ['A', 'A', 'A', 'A'],
+    ['K', 'K', 'K', 'K'],
+    ['K', 'K', 'K', 'K'],
+  ];
+  const result = adapter.resolveCascades({ initialGrid, maxSteps: 1 });
+  assert.equal(result.cascades.length, 1);
+  assert.equal(result.cascades[0].wins.find(win => win.symbol === 'A').ways, 64);
+  assert.equal(result.cascades[0].removedPositions.length, 12);
+  assert.deepEqual(result.finalGrid.slice(0, 3).flat(), Array(12).fill('S'));
+});
+
+test('POKIE Core cascade resolver rejects an invalid cascade bound', () => {
+  const adapter = createPokieCoreAdapter({ config, randomInt: max => max - 1 });
+  assert.throws(() => adapter.resolveCascades({
+    initialGrid: Array.from({ length: 5 }, () => Array(4).fill('K')),
+    maxSteps: 0,
+  }), /maxSteps/);
+});
