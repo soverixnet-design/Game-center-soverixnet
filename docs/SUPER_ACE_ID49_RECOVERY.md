@@ -188,3 +188,6 @@ The best recovered website artifact is now the complete 162,992-byte HTML client
 The isolated practice engine now returns a copy of each round's initial 5×4 grid and exposes `runSuperAcePracticeSimulation` for bounded distribution diagnostics (1–100,000 rounds). The report aggregates initial symbol counts, scatter-count frequencies, cascade-count frequencies, Free Game trigger frequency, and maximum-cascade-cap hits.
 
 The simulator deliberately omits payout totals, RTP, expected value, and win-rate claims because the authoritative ID49 paytable, reel strips, and provider symbol weights are still unavailable. It uses only the caller-injected random source; it does not call `Math.random`, connect to a provider, or touch any wallet. Its output is a diagnostic of the supplied practice configuration, not a model of JILI's certified game mathematics.
+
+
+Each practice round now carries `auditVersion: 1`, the original 5×4 grid, and a per-cascade before/after grid snapshot with the evaluated wins, removed positions, Golden Card conversions, Big Joker trigger decision, and resulting spread positions. These snapshots support deterministic test inspection and debugging; they are not provider-signed records or proof of fairness.
