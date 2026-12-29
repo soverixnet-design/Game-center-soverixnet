@@ -29,6 +29,15 @@ test('counts ways on consecutive reels from the left and stops at the first gap'
  assert.equal(r.cascades[0].wins.some(w=>w.symbol==='K'),false);
  assert.equal(r.wallet,'NOT_TOUCHED');
 });
+
+test('awards the documented free-game retrigger amount in free mode',()=>{
+ const cfg={...config,freeSpinRetriggerAward:5};
+ const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(Array(20).fill(3)),gameMode:'free'});
+ assert.equal(r.initialScatterCount,20);
+ assert.equal(r.freeSpinsAwarded,0);
+ assert.equal(r.freeSpinsRetriggered,5);
+});
+
 test('rejects an invalid random source',()=>{
  assert.throws(()=>runSuperAcePracticeRound({config,randomInt:()=>-1}),/randomInt/);
 });
@@ -55,6 +64,7 @@ test('converts a winning Golden Card into a wild at its cleared position',()=>{
   symbols:['A','K','W','S','GA'],
   weights:{A:1,K:1,W:1,S:1,GA:1},
   goldenSymbols:{GA:'A'},
+  goldenSymbolReels:[1,2,3],
  };
  const values=[...Array(4).fill(0),...Array(4).fill(4),...Array(4).fill(0),...Array(8).fill(1),...Array(100).fill(1)];
  const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(values)});
@@ -99,6 +109,7 @@ test('does not convert a Golden Card that is not part of a winning chain',()=>{
   symbols:['A','K','W','S','GA'],
   weights:{A:1,K:1,W:1,S:1,GA:1},
   goldenSymbols:{GA:'A'},
+  goldenSymbolReels:[1,2,3],
  };
  const values=[...Array(4).fill(0),...Array(4).fill(4),...Array(12).fill(1)];
  const r=runSuperAcePracticeRound({config:cfg,randomInt:seq(values)});
