@@ -25,3 +25,16 @@ services/super-ace-id49-engine.mjs is an independently written mechanics scaffol
 5. Only after staging tests and explicit approval, consider a wallet adapter. This branch does not touch Sharika D1 or production.
 
 The engine deliberately returns NOT_CALCULATED_PAYTABLE_REQUIRED. Do not expose it as an authentic JILI game or connect it to a wallet until the missing rules are verified.
+
+
+## Additional ScatterClone source audit (main.js)
+The client code was inspected directly. It is not a safe source of production probability or payout rules:
+- Initial draw is Math.floor(Math.random() * 520) + 1, so the only possible values are 1–520.
+- The switch cases for values 521 and 522 (Wild and Red Wild) are therefore unreachable during initial spins.
+- The mapping repeats the condition random == 64 where the Golden Heart case appears intended; the Golden Heart symbol is not assigned by that mapping.
+- Scatter is mapped to values 513–520 (8 of 520 outcomes in this clone's initial draw).
+- Golden variants appear as isolated single values in the ranges; the clone's mapping is not an official JILI reel strip or verified probability table.
+- The code uses DOM image equality and Math.random(), and contains client-side state only. It does not expose a server RNG, round signature, authoritative paytable, or wallet settlement.
+- Golden-card conversion and Red Wild placement are implemented as visual/client-side mutations, not as a trusted settlement contract.
+
+These findings are reasons NOT to transplant the clone's random mapping. The independent engine accepts an injected secure RNG and configurable symbol weights; the actual weights, reel strips, payout table, Golden Card/Red Wild transformations, and free-game multiplier still require a licensed specification or authorized golden test vectors.
